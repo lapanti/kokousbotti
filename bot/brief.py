@@ -136,6 +136,24 @@ def _theme_stats(entries: list[dict]) -> dict[str, dict[str, int]]:
     return stats
 
 
+# One initiative in the title ("Valtuustoaloite nro 17/2022: …", "Nuorisovaltuuston aloite …",
+# "Vastaus valtuustoaloitteeseen …"), not the plural listing items or "aloittamisoikeus".
+_INITIATIVE_TITLE = re.compile(r"aloite\b|aloitteeseen\b|aloitteen\b", re.IGNORECASE)
+
+
+def is_initiative(item: dict) -> bool:
+    """kuntapaatokset marks an item as an initiative on the word stem alone, so it also flags
+    the listings ("Vireillä olevat valtuustoaloitteet") and "aloittamisoikeus" permits. Those
+    parse with no ref, proposer party or name; keep such an item only when its title names
+    one initiative."""
+    ini = item.get("initiative")
+    if not ini:
+        return False
+    if ini.get("ref") or ini.get("party") or ini.get("name"):
+        return True
+    return bool(_INITIATIVE_TITLE.search(item.get("title") or ""))
+
+
 def _initiative_row(e: dict) -> dict:
     ini = e["item"]["initiative"]
     return {
@@ -211,7 +229,7 @@ def analyze_meeting(
     initiatives, seen = [], set()
     for e in idx.entries:
         ini = e["item"].get("initiative")
-        if not ini or e["date"] >= date:
+        if not is_initiative(e["item"]) or e["date"] >= date:
             continue
         same_case = e["item"].get("case_no") in cases
         same_theme = (

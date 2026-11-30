@@ -12,7 +12,7 @@ from pathlib import Path
 from unittest import mock
 
 from kuntapaatokset import config, crawl
-from bot.brief import _alignment, _theme, euro_amounts
+from bot.brief import _alignment, _theme, euro_amounts, is_initiative
 from bot import upcoming
 from bot.caseno import case_no_of, extract_case_no
 from bot.related import Index, classify_outcome, is_routine, related_items
@@ -64,6 +64,29 @@ class EuroTest(unittest.TestCase):
     def test_none(self):
         self.assertEqual(euro_amounts("ei rahaa"), [])
         self.assertEqual(euro_amounts(None), [])
+
+
+class InitiativeTest(unittest.TestCase):
+    EMPTY = {"ref": None, "proposer": "…", "party": None, "name": None}
+
+    def test_parsed_initiative(self):
+        self.assertTrue(is_initiative({"title": "Valtuustoaloite 17/2026: X",
+                                       "initiative": {"ref": "17/2026", "party": "vihr"}}))
+
+    def test_listing_and_permit_dropped(self):
+        for title in ("Vireillä olevat valtuustoaloitteet",
+                      "Kunnanvaltuuston kokouksessa jätetyt valtuustoaloitteet",
+                      "Aloittamisoikeuden hakeminen erillisenä toimenpiteenä",
+                      "Porkkalan lukion aloituspaikkojen hyväksyminen"):
+            self.assertFalse(is_initiative({"title": title, "initiative": self.EMPTY}), title)
+
+    def test_unparsed_single_initiative_kept(self):
+        for title in ("Nuorisovaltuuston aloite nuorten kesätyömahdollisuuksista",
+                      "Valtuustoaloite nro 17/2022: Pitkä hiihtolatu Kirkkonummelle"):
+            self.assertTrue(is_initiative({"title": title, "initiative": self.EMPTY}), title)
+
+    def test_none(self):
+        self.assertFalse(is_initiative({"title": "Valtuustoaloite 1/2026"}))
 
 
 class ThemeTest(unittest.TestCase):
