@@ -36,6 +36,7 @@ mkdir -p ~/.config/kokousbotti && chmod 700 ~/.config/kokousbotti
 cp config.example.json ~/.config/kokousbotti/config.json   # täytä kunta, puolue ja oikeat id:t
 printf '%s' '<bot token>' > ~/.config/kokousbotti/token && chmod 600 ~/.config/kokousbotti/token
 export PYTHONPATH=../kuntapaatokset
+export KUNTAPAATOKSET_DATA="$PWD/data"   # historia tästä reposta, kuten CI:ssä
 export DISCORD_BOT_TOKEN="$(cat ~/.config/kokousbotti/token)"
 C=~/.config/kokousbotti/config.json
 
