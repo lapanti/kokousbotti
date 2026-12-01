@@ -23,12 +23,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: lapanti/kuntapaatokset
-          ssh-key: ${{ secrets.KUNTAPAATOKSET_DEPLOY_KEY }}
           path: kuntapaatokset
           persist-credentials: false
-      # The decision history lives in this repository's data/. kuntapaatokset reads and writes
-      # <checkout>/data, so that path is pointed here; new meetings land in this repo's data/.
-      - run: rm -rf kuntapaatokset/data && ln -s "$GITHUB_WORKSPACE/data" kuntapaatokset/data
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,6 +32,9 @@ jobs:
       - run: python -m bot run
         env:
           PYTHONPATH: kuntapaatokset
+          # The decision history lives in this repository's data/: kuntapaatokset reads it from
+          # here and writes newly crawled meetings here.
+          KUNTAPAATOKSET_DATA: ${{ github.workspace }}/data
           BOT_CONFIG: ${{ secrets.BOT_CONFIG }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
       # Also after a failed run: meetings crawled before the failure are history worth keeping.

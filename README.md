@@ -65,7 +65,7 @@ Botin lukema päätöshistoria on tämän repon `data/<kunta>/`-kansiossa: `bodi
 alkuperäiset asiakirjat ovat kunnan julkisia asiakirjoja. `SOURCE` kertoo, minkä kuntapaatokset-
 version parseri datan kirjoitti.
 
-- **CI** osoittaa `kuntapaatokset/data`-polun tähän kansioon ja committaa ajossa hakemansa uudet
+- **CI** osoittaa `KUNTAPAATOKSET_DATA`-muuttujan tähän kansioon ja committaa ajossa hakemansa uudet
   kokoukset takaisin (`chore(data): meetings crawled <päivä>`).
 - **Täydennys** kuntapaatokset-datasetistä (uusi kunta, parserimuutoksen jälkeinen `reparse`,
   esityslistan korvaava pöytäkirja): `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>`.
@@ -85,8 +85,7 @@ slug, `focus` puoluekoodi, ja `bodies`-avaimet ovat kuntapaatokset-datan toimiel
 
 ## GitHub Actions
 
-Secretit: `BOT_CONFIG` (konfiguraatio yhdellä rivillä), `DISCORD_BOT_TOKEN` ja
-`KUNTAPAATOKSET_DEPLOY_KEY` (read-only deploy key kuntapaatokset-repoon). Loki on julkinen, joten
+Secretit: `BOT_CONFIG` (konfiguraatio yhdellä rivillä) ja `DISCORD_BOT_TOKEN`. Loki on julkinen, joten
 botti tulostaa vain lukumääriä. `--dry-run` ja `tags` kieltäytyvät toimimasta CI:ssä.
 
 ## Testit
