@@ -21,9 +21,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      # The kuntapaatokset commit the bot was tested with (KUNTAPAATOKSET_REF): the bot uses its
+      # internals, and the parser that writes data/ has to match the one that wrote it before.
+      - id: kp
+        run: echo "ref=$(tr -d '[:space:]' < KUNTAPAATOKSET_REF)" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         with:
           repository: lapanti/kuntapaatokset
+          ref: ${{ steps.kp.outputs.ref }}
           path: kuntapaatokset
           persist-credentials: false
       - uses: actions/setup-python@v5

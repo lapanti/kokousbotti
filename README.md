@@ -165,12 +165,15 @@ vain kerran, ja tila luetaan ketjusta itsestään.
 Botin lukema päätöshistoria on kansiossa `data/<kunta>/`: `bodies.json`, valtuustokausien
 `roster-*.json`-puoluekartat ja `meetings/`. Ne ovat julkisten pöytäkirjojen johdannaisia, ja
 alkuperäiset asiakirjat ovat kunnan julkisia asiakirjoja. `SOURCE` kertoo, millä kuntapaatokset-
-versiolla data on jäsennetty. Version pitää vastata sitä parseria, jota botti ajaa.
+versiolla data on jäsennetty. Version pitää vastata sitä parseria, jota botti ajaa, joten CI
+hakee kuntapaatokset-repon juuritiedoston `KUNTAPAATOKSET_REF` nimeämästä commitista.
+Testityönkulku ajetaan lisäksi viikoittain kuntapaatokset-repon uusinta versiota vastaan.
 
 - **CI** osoittaa `KUNTAPAATOKSET_DATA`-muuttujan tähän kansioon ja committaa ajossa hakemansa uudet
   kokoukset takaisin.
 - **Täydennys** kuntapaatokset-datasetistä tehdään komennolla
-  `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>`. Sitä tarvitaan, kun otetaan käyttöön
+  `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>`. Se päivittää myös
+  `KUNTAPAATOKSET_REF`-tiedoston ja kieltäytyy, jos checkoutin commitia ei ole pushattu. Sitä tarvitaan, kun otetaan käyttöön
   uusi kunta, kun data on jäsennetty uudelleen parserimuutoksen jälkeen (`reparse`) tai kun
   pöytäkirja korvaa esityslistan.
 

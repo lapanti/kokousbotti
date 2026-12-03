@@ -8,17 +8,33 @@
 # Copies what the bot reads: bodies.json, the rosters that party attribution uses, and
 # meetings/. Leaves out candidates-*.json, persons.json and every other derived file.
 # Meetings the bot crawled itself are overwritten by the dataset's version of the same id.
-# Records the kuntapaatokset commit in data/<muni>/SOURCE, because the parser that wrote the
-# data has to match the one the bot runs (a parser change means reparse there, then sync).
+# Records the kuntapaatokset commit in data/<muni>/SOURCE and in KUNTAPAATOKSET_REF, which CI
+# checks out: the parser that wrote the data has to match the one the bot runs (a parser
+# change means reparse there, then sync). The commit must be pushed, or CI cannot fetch it.
 set -euo pipefail
 kp=${1:?kuntapaatokset checkout}
 muni=${2:?municipality slug}
+case "$muni" in
+  ""|*/*|.*) echo "bad municipality slug: $muni" >&2; exit 1 ;;
+esac
 src="$kp/data/$muni"
-dst="$(cd "$(dirname "$0")/.." && pwd)/data/$muni"
+root="$(cd "$(dirname "$0")/.." && pwd)"
+dst="$root/data/$muni"
 [ -f "$src/bodies.json" ] || { echo "no $src/bodies.json" >&2; exit 1; }
+rev=$(git -C "$kp" rev-parse HEAD)
+if [ -z "$(git -C "$kp" branch -r --contains "$rev" 2>/dev/null)" ]; then
+  echo "kuntapaatokset $rev is on no remote branch: push it first" >&2
+  exit 1
+fi
 mkdir -p "$dst/meetings"
 cp "$src/bodies.json" "$dst/"
-cp "$src"/roster-*.json "$dst/"
+shopt -s nullglob
+rosters=("$src"/roster-*.json)
+shopt -u nullglob
+if [ ${#rosters[@]} -gt 0 ]; then
+  cp "${rosters[@]}" "$dst/"
+fi
 cp -r "$src/meetings/." "$dst/meetings/"
-printf 'kuntapaatokset %s\nsynced %s\n' "$(git -C "$kp" rev-parse --short HEAD)" "$(date -u +%F)" > "$dst/SOURCE"
-echo "$dst: $(find "$dst/meetings" -name '*.json' | wc -l) meetings"
+printf 'kuntapaatokset %s\nsynced %s\n' "${rev:0:7}" "$(date -u +%F)" > "$dst/SOURCE"
+echo "$rev" > "$root/KUNTAPAATOKSET_REF"
+echo "$dst: $(find "$dst/meetings" -name '*.json' | wc -l) meetings, KUNTAPAATOKSET_REF ${rev:0:7}"

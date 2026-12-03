@@ -14,6 +14,9 @@ jobs:
   keepalive:
     runs-on: ubuntu-latest
     steps:
-      - run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/poll.yml/enable"
+      - run: |
+          for wf in poll.yml test.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable"
+          done
         env:
           GH_TOKEN: ${{ github.token }}

@@ -15,7 +15,7 @@ the attendance poll.
 | Types | `MYPYPATH=../kuntapaatokset mypy` |
 | Preview a post | `python -m bot run --dry-run --config <config> --meeting <id>` |
 | Forum tags | `python -m bot tags --config <config>` |
-| Refresh history | `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>` |
+| Refresh history | `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>` (also sets `KUNTAPAATOKSET_REF`) |
 
 CI (`.github/workflows/poll.yml`) runs `python -m bot run` four times a day and `polls` hourly, then
 commits newly crawled meetings as `chore(data): meetings crawled <date>`. `test.yml` runs lint,
