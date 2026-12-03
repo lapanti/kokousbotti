@@ -1,0 +1,24 @@
+# Tool configuration only: the bot is run as `python -m bot`, not installed as a package.
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, bugbear, pyupgrade, blind except, ruff's own rules.
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "RUF"]
+ignore = [
+    "RUF001",  # the no-break spaces and en dashes in the Finnish copy are intentional
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["bot"]
+known-third-party = ["kuntapaatokset"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["bot"]
+check_untyped_defs = true
+warn_unused_ignores = true
+# kuntapaatokset ships no type information; check how the bot uses it, not its internals.
+follow_imports = "silent"

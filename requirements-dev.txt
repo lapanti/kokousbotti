@@ -1,0 +1,7 @@
+-r requirements.txt
+# Pinned so the CI gate gives the same answer on every run; bump deliberately.
+coverage==7.18.0
+mypy==2.4.1
+ruff==0.17.6
+types-PyYAML
+types-requests
