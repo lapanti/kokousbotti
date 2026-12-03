@@ -18,8 +18,9 @@ in the genitive + " kokous" ("Kunnanhallituksen kokous").
 `municipality` is a kuntapaatokset `config/municipalities/<slug>.yaml` slug. `focus` is the
 party code (as kuntapaatokset normalises it) whose same-side shares the brief shows. Keys of
 `bodies` are body slugs, the directory names under kuntapaatokset's data/<muni>/meetings/.
-Only listed bodies are followed. `mode` is `full` (the focus party sits on the body: mentions +
-the full brief) or `short` (no representation: a few lines).
+Only listed bodies are followed. `mode` is `full` (the focus party sits on the body: its
+members are mentioned) or `short` (no representation: nobody is mentioned); the post is
+otherwise the same.
 """
 
 from __future__ import annotations
