@@ -120,6 +120,11 @@ class RenderTest(unittest.TestCase):
         self.assertNotIn("<@", msg["content"])
         self.assertEqual(msg["allowed_mentions"], {"parse": [], "users": []})
 
+    def test_routine_items_on_own_lines(self):
+        desc = render.full_message(_brief(3), ())["embeds"][0]["description"]
+        self.assertTrue(desc.startswith("**§1** [Kokouksen laillisuus]"), desc[:80])
+        self.assertNotIn("Rutiiniasiat", desc)
+
     def test_member_line(self):
         msg = render.message(_brief(3), "full", (MEMBER,))
         self.assertIn(f"Varsinaiset jäsenet: <@{MEMBER}>", msg["content"])
