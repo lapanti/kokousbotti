@@ -3,9 +3,14 @@
 """New meetings of the followed bodies, crawled through the public kuntapaatokset package.
 
 Built for a fresh CI runner: `run` gives the Fetcher an empty temporary cache, so every page
-read here is a live fetch, and a portal update since an earlier crawl is always seen. History is
-not crawled. A meeting id not on disk costs one meeting-page fetch to learn its date. Only a
-meeting dated `since` or later has its items crawled. Meetings already on disk are read from disk.
+read here is a live fetch: the body pages, and so the list of meetings, are always current.
+History is not crawled. A meeting id not on disk costs one meeting-page fetch to learn its date.
+Only a meeting dated `since` or later has its items crawled.
+
+A meeting already on disk is read from disk and not fetched again, so a later change to that
+agenda (an added item, a lisäesityslista) is not seen. That is deliberate: the bot posts a
+meeting once, from its first crawl, and re-crawling every upcoming agenda on every run would
+multiply the fetches. The dataset's version replaces it on the next `sync-data.sh`.
 """
 
 from __future__ import annotations
