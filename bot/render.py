@@ -5,8 +5,11 @@ and 6000 characters across all embeds (4096 per embed description), so `fit` she
 deterministically: the lowest-signal items lose detail first, then drop out into a
 "+N pykälää esityslistalla" line. Items are always shown in agenda order.
 
-Wording follows kuntapaatokset's honesty rules: raw JAA/EI/TYHJÄ totals, never "for"/"against";
-the contested flag is labelled a heuristic; † marks small n and ⚠ a parser-flagged vote.
+Each item's second line says in plain words why it may deserve attention: an earlier roll
+call on the case, a dissent, a large sum, a theme that often goes to a vote, or earlier
+handlings. Items with one of the first four get a 🔸. Wording follows kuntapaatokset's honesty
+rules: raw JAA/EI/TYHJÄ totals, never "for"/"against", and a parser-flagged vote never shows
+its totals.
 """
 
 from __future__ import annotations
@@ -18,15 +21,18 @@ DESCRIPTION_MAX = 4096
 EMBEDS_TOTAL_MAX = 6000
 SAFETY = 50  # headroom for Discord's own counting of multi-byte characters
 TITLE_MAX = 90
-SHORT_TOP = 5
 BIG_AMOUNT = 100_000
+# A theme "often goes to a vote" at this share of its items this term, out of at least
+# THEME_MIN_N (the same thresholds as brief.py's contested heuristic).
+THEME_VOTED_SHARE = 0.15
+THEME_MIN_N = 5
+MARK = "🔸"
 
 WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"]
 
 FOOTER = (
     "Automaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat raakoja: JAA:n merkitys "
-    "riippuu äänestysjärjestyksestä. kiistanalainen? on heuristiikka · † pieni n · "
-    "⚠ jäsentäjän epäilyttäväksi merkitsemä äänestys"
+    "riippuu äänestysjärjestyksestä."
 )
 
 
@@ -110,47 +116,67 @@ def priority(item: dict) -> int:
 
 def _totals(vote: dict) -> str:
     t = vote.get("totals") or {}
-    flag = " ⚠" if vote.get("suspect") else ""
-    return f"JAA {t.get('jaa', 0)} / EI {t.get('ei', 0)} / TYHJÄ {t.get('tyhja', 0)}{flag}"
+    return f"JAA {t.get('jaa', 0)} / EI {t.get('ei', 0)} / TYHJÄ {t.get('tyhja', 0)}"
 
 
-def _history_parts(item: dict, level: int) -> list[str]:
-    history = item.get("history") or []
-    if not history:
-        return []
-    latest = history[0]
-    # A diaarinumero can cover a whole class of matters (every resignation, every etuosto
-    # decision of a year), so the line says what matched rather than claiming the same matter.
-    label = " (otsikko-osuma)" if latest["match"] == "title" else " samalla diaarinumerolla"
-    head = f"{len(history)} aiempaa käsittelyä{label}"
-    if level < 3:
-        return [head]
-    head += f": {latest['body']} {fi_date(latest['date'])}"
-    if latest.get("outcome") and latest["outcome"] != "tuntematon":
-        head += f" – {latest['outcome']}"
-    parts = [head]
-    voted = next((h for h in history if h.get("votes")), None)
-    if voted:
-        parts.append(f"äänestys {fi_date(voted['date'])}: {_totals(voted['votes'][0])}")
+def _vote_reason(item: dict) -> str | None:
+    """The latest earlier roll call on the case, or on a matter with the same title."""
+    for match, lead in (("case_no", "Asiasta äänestettiin aiemmin"),
+                        ("title", "Vastaavasta asiasta äänestettiin")):
+        voted = next((h for h in item.get("history") or [] if h["match"] == match and h.get("votes")),
+                     None)
+        if voted:
+            where = f"{lead} ({voted['body']} {fi_date(voted['date'])})"
+            vote = voted["votes"][0]
+            # A parser-flagged vote is named but its totals are not repeated.
+            return where if vote.get("suspect") else f"{where}: {_totals(vote)}"
+    return None
+
+
+def _theme_often_voted(item: dict) -> bool:
+    n, voted = item.get("theme_n") or 0, item.get("theme_voted") or 0
+    return (item.get("theme") not in (None, "luokittelematon")
+            and n >= THEME_MIN_N and voted / n >= THEME_VOTED_SHARE)
+
+
+def reasons(item: dict) -> tuple[list[str], list[str]]:
+    """Plain-language notes for an item: (attention reasons, context). Attention reasons earn
+    the 🔸; context only says the case has been handled before."""
+    attention, context = [], []
+    vote = _vote_reason(item)
+    if vote:
+        attention.append(vote)
     for d in (item.get("dissents") or [])[:1]:
-        who = ", ".join(d.get("parties") or []) or "puolue ei tiedossa"
-        parts.append(f"eriävä mielipide {fi_date(d['date'])} ({who})")
-    return parts
+        who = ", ".join(d.get("parties") or [])
+        attention.append(f"Eriävä mielipide aiemmin ({d['body']} {fi_date(d['date'])}"
+                         + (f", {who})" if who else ")"))
+    if (item.get("max_amount") or 0) >= BIG_AMOUNT:
+        attention.append(f"Suurin mainittu summa {eur(item['max_amount'])}")
+    if _theme_often_voted(item):
+        attention.append(f"Aihepiiristä ({item['theme']}) äänestetty tällä kaudella "
+                         f"{item['theme_voted']}/{item['theme_n']} kertaa")
+    # Same diaarinumero only: a title match without a vote is mostly a recurring heading.
+    same_case = [h for h in item.get("history") or [] if h["match"] == "case_no"]
+    if same_case:
+        latest = same_case[0]
+        text = f"Käsitelty aiemmin ({latest['body']} {fi_date(latest['date'])}"
+        if latest.get("outcome") and latest["outcome"] != "tuntematon":
+            text += f": {latest['outcome']}"
+        text += ")"
+        if len(same_case) > 1:
+            text += f", yhteensä {len(same_case)} kertaa"
+        context.append(text)
+    return attention, context
 
 
 def item_line(item: dict, level: int) -> str:
-    """One agenda item at a detail level: 3 full, 2 amount + history count, 1 flag, 0 bare."""
-    line = f"**§{item['ordinal']}** " + _link(_clean(item.get("title")), item.get("url"))
-    parts: list[str] = []
-    if level >= 2 and item.get("max_amount"):
-        parts.append(f"suurin mainittu summa {eur(item['max_amount'])}")
-    if level >= 2:
-        parts.extend(_history_parts(item, level))
-    if level >= 3 and item.get("theme_voted") and item.get("theme") != "luokittelematon":
-        parts.append(f"{item['theme']}: {item['theme_voted']}/{item['theme_n']} äänestetty tällä kaudella")
-    if level >= 1 and item.get("contested_heuristic"):
-        parts.append("kiistanalainen?")
-    return line + ("\n  " + " · ".join(parts) if parts else "")
+    """One agenda item at a detail level: 3 every note, 2 attention reasons, 1 the first
+    reason, 0 the title alone. The 🔸 stays at every level."""
+    attention, context = reasons(item)
+    mark = f"{MARK} " if attention else ""
+    line = f"{mark}**§{item['ordinal']}** " + _link(_clean(item.get("title")), item.get("url"))
+    notes = (attention + context) if level >= 3 else attention if level == 2 else attention[:1] if level == 1 else []
+    return line + "".join(f"\n  ↳ {n}" for n in notes)
 
 
 def _routine_line(items: list[dict]) -> str | None:
@@ -167,25 +193,9 @@ def _background(brief: dict) -> str:
     a = brief.get("alignment") or {}
     rows = a.get("rows") or []
     if rows and not all(r["low_n"] for r in rows):
-        shares = ", ".join(
-            f"{r['party']} {round(100 * r['rate'])} % ({r['same']}/{r['total']}){'†' if r['low_n'] else ''}"
-            for r in rows
-        )
-        line = (f"**Samalla puolella kuin {a['focus']}** tässä toimielimessä tällä kaudella "
-                f"({a['roll_calls']} äänestystä): {shares}")
-        if a.get("suspect_excluded"):
-            line += f" · {a['suspect_excluded']} ⚠-äänestystä jätetty pois"
-        lines.append(line)
-    inits = brief.get("initiatives") or []
-    same_case = [i for i in inits if i["match"] == "case_no"][:5]
-    same_theme = [i for i in inits if i["match"] == "theme"][:3]
-    for label, group in (("Aloitteet samasta asiasta", same_case),
-                         ("Aloitteita samasta teemasta tällä kaudella", same_theme)):
-        if group:
-            lines.append(f"**{label}:**")
-            for i in group:
-                party = i.get("party") or "puolue ei tiedossa"
-                lines.append(f"• {_link(_clean(i.get('title'), 80), i.get('url'))} – {party}, {fi_date(i['date'])}")
+        lines.append(f"**Samalla puolella kuin {a['focus']}** tässä toimielimessä tällä kaudella "
+                     f"({a['roll_calls']} äänestystä):")
+        lines.extend(f"• {r['party']} {round(100 * r['rate'])} % ({r['same']}/{r['total']})" for r in rows)
     return "\n".join(lines)
 
 
@@ -228,7 +238,7 @@ def full_message(brief: dict, members: tuple[str, ...]) -> dict:
         f"{_link('Esityslista', m.get('url'), no_preview=True)} · {n} pykälää"
     )
     if members:
-        content += "\n" + " ".join(f"<@{u}>" for u in members)
+        content += "\nVarsinaiset jäsenet: " + " ".join(f"<@{u}>" for u in members)
     content = content[:CONTENT_MAX]
 
     background = _background(brief)[:1800]
@@ -250,35 +260,9 @@ def full_message(brief: dict, members: tuple[str, ...]) -> dict:
     }
 
 
-def short_message(brief: dict) -> dict:
-    """A few lines for a body where the focus party has no member: no mentions, no embeds."""
-    m = brief["meeting"]
-    items = [i for i in brief.get("items") or [] if not i.get("routine")]
-    top = sorted(items, key=lambda i: (-priority(i), int(i["ordinal"] or 0)))[:SHORT_TOP]
-    shown = [i for i in items if i in top]  # agenda order
-    head = (f"**{m['body']}** – {weekday(m['date'])} {fi_date(m['date'])} · "
-            f"{_link('Esityslista', m.get('url'), no_preview=True)}")
-    lines = [head]
-    for i in shown:
-        parts = []
-        if i.get("max_amount"):
-            parts.append(eur(i["max_amount"]))
-        if i.get("contested_heuristic"):
-            parts.append("kiistanalainen?")
-        lines.append(f"§{i['ordinal']} " + _link(_clean(i.get("title"), 80), i.get("url"), no_preview=True)
-                     + (" · " + " · ".join(parts) if parts else ""))
-    rest = len(brief.get("items") or []) - len(shown)
-    if rest:
-        lines.append(f"+{rest} muuta pykälää")
-    content = "\n".join(lines)
-    while len(content) > CONTENT_MAX and len(lines) > 2:
-        lines.pop(-2)
-        content = "\n".join(lines)
-    return {"content": content[:CONTENT_MAX], "allowed_mentions": {"parse": []}}
-
-
 def message(brief: dict, mode: str, members: tuple[str, ...]) -> dict:
-    return full_message(brief, members) if mode == "full" else short_message(brief)
+    """Every body gets the same post; `short` (the focus party has no seat) mentions no one."""
+    return full_message(brief, members if mode == "full" else ())
 
 
 def embed_chars(msg: dict) -> int:

@@ -91,15 +91,46 @@ class RenderTest(unittest.TestCase):
         text = json.dumps(render.full_message(_brief(12), ()), ensure_ascii=False).lower()
         for banned in ("puolesta", "vastaan", "kannatti", "vastusti"):
             self.assertNotIn(banned, text)
-        self.assertIn("heuristiikka", text)
         self.assertIn("jaa 30 / ei 20 / tyhjä 1", text)
 
-    def test_short_has_no_mentions_or_embeds(self):
-        msg = render.short_message(_brief(20))
-        self.assertNotIn("embeds", msg)
+    def test_suspect_vote_totals_hidden(self):
+        item = _item(4)  # its votes are parser-flagged
+        attention, _ = render.reasons(item)
+        self.assertIn("Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026)", attention)
+        self.assertNotIn("JAA", " ".join(attention))
+
+    def test_item_notes(self):
+        attention, context = render.reasons(_item(2))
+        self.assertEqual(attention[0], "Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026): "
+                                       "JAA 30 / EI 20 / TYHJÄ 1")
+        self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, vihr)")
+        self.assertEqual(context, ["Käsitelty aiemmin (Kunnanvaltuusto 1.5.2026: palautettu), yhteensä 3 kertaa"])
+        self.assertTrue(render.item_line(_item(2), 0).startswith(render.MARK))
+
+    def test_title_match_without_vote_is_silent(self):
+        item = _item(2, dissents=[], max_amount=None, theme_n=0,
+                     history=[{"date": "2026-05-01", "body": "Kunnanhallitus", "match": "title",
+                               "outcome": "hyväksytty", "votes": []}])
+        self.assertEqual(render.reasons(item), ([], []))
+        self.assertNotIn("\n", render.item_line(item, 3))
+
+    def test_short_mode_same_post_without_mentions(self):
+        msg = render.message(_brief(20), "short", (MEMBER,))
+        self.assertEqual([e["title"] for e in msg["embeds"]], ["Pykälät", "Tausta"])
         self.assertNotIn("<@", msg["content"])
-        self.assertEqual(msg["allowed_mentions"], {"parse": []})
-        self.assertLessEqual(len(re.findall(r"^§", msg["content"], re.M)), render.SHORT_TOP)
+        self.assertEqual(msg["allowed_mentions"], {"parse": [], "users": []})
+
+    def test_member_line(self):
+        msg = render.message(_brief(3), "full", (MEMBER,))
+        self.assertIn(f"Varsinaiset jäsenet: <@{MEMBER}>", msg["content"])
+
+    def test_background_bullets_without_legend(self):
+        msg = render.full_message(_brief(3), ())
+        bg = msg["embeds"][1]["description"]
+        self.assertIn("\n• vas 91 % (10/11)", bg)
+        self.assertNotIn("⚠", bg)
+        self.assertNotIn("Aloit", bg)
+        self.assertEqual(msg["embeds"][1]["footer"]["text"], render.FOOTER)
 
     def test_thread_name(self):
         self.assertEqual(render.thread_name(_brief(2)), "Kunnanhallituksen kokous 5.10.2026")
