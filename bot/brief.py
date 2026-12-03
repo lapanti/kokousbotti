@@ -30,7 +30,7 @@ from kuntapaatokset.config import Municipality
 from kuntapaatokset.issues import classify_theme, norm_party
 from kuntapaatokset.parse import parse_dissents
 from .caseno import case_no_of
-from .related import Index, build_index, is_routine, related_items
+from .related import Index, build_index, is_routine, lost_proposals, related_items
 
 # A theme counts as often voted in a body when at least this many of its items this term
 # went to a roll call, out of at least THEME_MIN_N items.
@@ -200,6 +200,17 @@ def analyze_meeting(
                     for d in parse_dissents(text):
                         dissents.append({"date": h["date"], "body": h["body"], "url": h["url"],
                                          "parties": d["parties"]})
+        # The focus party's proposals that lost a roll call in an earlier handling of the same
+        # case (any earlier one, not just the newest few in `history`), newest first.
+        focus_lost = []
+        if item.get("case_no") and not routine:
+            for e in idx.by_case.get(item["case_no"], []):
+                if e["date"] >= date or e["doctype"] != "Pöytäkirja" or e["meeting_id"] == meeting.get("id"):
+                    continue
+                for lost in lost_proposals(e["item"], focus):
+                    focus_lost.append({"date": e["date"], "body": e["body"], "url": e["item"].get("url"),
+                                       **lost})
+            focus_lost.sort(key=lambda r: r["date"], reverse=True)
         often_voted = stats["n"] >= THEME_MIN_N and stats["voted"] / stats["n"] >= THEME_VOTED_SHARE
         contested = not routine and (any(h["votes"] for h in history) or bool(dissents) or often_voted)
         if not routine:
@@ -221,6 +232,7 @@ def analyze_meeting(
             "max_amount": max(amounts) if amounts else None,
             "history": history,
             "dissents": dissents,
+            "focus_lost": focus_lost,
         })
 
     # Initiatives: same case as an agenda item (any time), or same theme this term.

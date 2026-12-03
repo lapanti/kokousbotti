@@ -25,10 +25,12 @@ SAFETY = 50  # headroom for Discord's own counting of multi-byte characters
 TITLE_MAX = 90
 BIG_AMOUNT = 100_000
 MARK = "🔸"  # outside the BMP: two UTF-16 units, so `_size` counts it twice
+LOST_MARK = "❗"  # the focus party's proposal lost a roll call on this case before
 
 WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"]
 
 FOOTER = (
+    "❗ = ehdotuksemme on hävinnyt äänestyksen aiemmin samassa asiassa.\n"
     "🔸 = asiasta äänestetty tai eriävä mielipide aiemmin, vähintään 100 000 € tai usein "
     "äänestetty aihepiiri.\n\nAutomaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat "
     "raakoja: JAA:n merkitys riippuu äänestysjärjestyksestä."
@@ -128,7 +130,8 @@ def post_keys(name: str, tag: str, date: str) -> set[tuple]:
 
 def priority(item: dict) -> int:
     return (
-        4 * bool(item.get("contested_heuristic"))
+        8 * bool(item.get("focus_lost"))
+        + 4 * bool(item.get("contested_heuristic"))
         + 2 * bool((item.get("max_amount") or 0) >= BIG_AMOUNT)
         + bool(item.get("history"))
     )
@@ -163,6 +166,15 @@ def reasons(item: dict) -> tuple[list[str], list[str]]:
     """Plain-language notes for an item: (attention reasons, context). Attention reasons earn
     the 🔸; context only says the case has been handled before."""
     attention, context = [], []
+    lost = item.get("focus_lost") or []
+    if lost:
+        last = lost[0]
+        text = f"Ehdotuksemme hävisi äänestyksessä ({last['body']} {fi_date(last['date'])}"
+        text += f": {last['proposer']})" if last.get("proposer") else ")"
+        earlier = len({(r["date"], r.get("proposer")) for r in lost}) - 1
+        if earlier:
+            text += ", lisäksi kerran aiemmin" if earlier == 1 else f", lisäksi {earlier} kertaa aiemmin"
+        attention.append(text)
     vote = _vote_reason(item)
     if vote:
         attention.append(vote)
@@ -194,7 +206,7 @@ def item_line(item: dict, level: int) -> str:
     reason, 0 the title alone. The 🔸 stays at every level."""
     # Routine items (laillisuus, tarkastajat, …): the title is all there is to say.
     attention, context = ([], []) if item.get("routine") else reasons(item)
-    mark = f"{MARK} " if attention else ""
+    mark = f"{LOST_MARK} " if item.get("focus_lost") and not item.get("routine") else f"{MARK} " if attention else ""
     line = f"{mark}**§{item['ordinal']}** " + _link(_clean(item.get("title")), item.get("url"))
     notes = (attention + context) if level >= 3 else attention if level == 2 else attention[:1] if level == 1 else []
     return line + "".join(f"\n  ↳ {n}" for n in notes)
