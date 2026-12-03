@@ -78,15 +78,17 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
 
     # A dry run reads the forum too when a token is at hand, so it shows what a real run skips.
     token = os.environ.get("DISCORD_BOT_TOKEN")
-    existing: set[str] | None = None
+    existing: set[tuple] | None = None
     if not args.dry_run or token or discord is not None:
         if not token and discord is None:
             log.error("TokenMissing")
             return 2
         discord = discord or Discord(token)
         try:
-            # Compared loosely (render.dedupe_key) so hand-made threads count too.
-            existing = {render.dedupe_key(n) for n in discord.thread_names(cfg.guild_id, cfg.forum_id)}
+            # By loose name or by tag + date (render.thread_keys), so hand-made threads count too.
+            existing = set()
+            for t in discord.threads(cfg.guild_id, cfg.forum_id):
+                existing |= render.thread_keys(t["name"], t["tags"])
         except DiscordError as e:
             log.error("DiscordError", e.status)
             return 1
@@ -102,19 +104,19 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
         try:
             brief = analyze_meeting(muni, f["meeting"], f["body_slug"], idx=idx, focus=cfg.focus)
             name = render.thread_name(brief, body.thread_name)
-            key = render.dedupe_key(name)
+            keys = render.post_keys(name, body.tag, f["meeting"]["date"])
             msg = render.message(brief, body.mode, body.members)
             if args.dry_run:
                 print(json.dumps({"name": name, "tag": body.tag, "message": msg,
                                   "embed_chars": render.embed_chars(msg),
-                                  "thread_exists": None if existing is None else key in existing},
+                                  "thread_exists": None if existing is None else bool(keys & existing)},
                                  ensure_ascii=False, indent=2))
                 continue
-            if key in existing:
+            if keys & existing:
                 stats["jo_olemassa"] += 1
                 continue
             discord.create_forum_post(cfg.forum_id, name, msg, body.tag)
-            existing.add(key)
+            existing |= keys
             stats["postattu"] += 1
         except DiscordError as e:
             stats["virheita"] += 1

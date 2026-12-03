@@ -53,8 +53,9 @@ Huomioita:
 - Ketjun nimi on `<Toimielimen> kokous d.m.yyyy` (esim. `Kunnanhallituksen kokous 5.10.2026`).
   Oman nimen voi antaa konfiguraatiossa (`"thread_name": "Kuntakehityslautakunnan kokous"`).
   Ruotsinkielisille toimielimille nimi pitää antaa aina.
-- Tuplapostaukset estetään nimellä: kirjainkoko, vuosiluku ja etunollat ohitetaan, joten käsin
-  avattu `Kuntakehityslautakunnan kokous 6.10.` estää botin postauksen. Kuivaharjoitus näyttää
+- Tuplapostaukset estetään kahdella tavalla. Ketju on jo olemassa, jos sillä on toimielimen tägi
+  ja nimessä kokouksen päivä (`Kh 30.11.`, `Kuntakehitys to 19.11.`), tai jos sen nimi on sama
+  kuin botin antama (kirjainkoko, vuosiluku ja etunollat ohitetaan). Kuivaharjoitus näyttää
   `thread_exists`-kentässä, löytyykö ketju jo, kun token on asetettu.
 - Ajo ilman `--meeting`-parametria hakee sivut tyhjään väliaikaiseen välimuistiin ja kirjoittaa uudet
   esityslistat kuntapaatokset-checkoutin `data/`-kansioon. Historia (aiemmat käsittelyt,

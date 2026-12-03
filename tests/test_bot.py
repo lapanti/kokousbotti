@@ -169,6 +169,17 @@ class RenderTest(unittest.TestCase):
             self.assertEqual(render.dedupe_key(variant), key, variant)
         self.assertNotEqual(render.dedupe_key("Kuntakehityslautakunnan kokous 7.10.2026"), key)
 
+    def test_thread_keys_read_dates_in_free_names(self):
+        T = "55"
+        for name, want in (("Kh 30.11.", (30, 11)), ("Kuntakehitys to 19.11.", (19, 11)),
+                           ("Kunnanvaltuusto 7.12.2026", (7, 12)), ("Sivin kokous 12.11", (12, 11)),
+                           ("Kh 28.9", (28, 9)), ("Valtuustoryhmän kokous 06.09.2026", (6, 9))):
+            dates = {(k[2], k[3]) for k in render.thread_keys(name, [T]) if k[0] == "tag"}
+            self.assertEqual(dates, {want}, name)
+        self.assertEqual({k for k in render.thread_keys("Kh 30.11.", []) if k[0] == "tag"}, set())
+        self.assertTrue(render.post_keys("Kunnanvaltuuston kokous 7.12.2026", T, "2026-12-07")
+                        & render.thread_keys("Kunnanvaltuusto 7.12.2026", [T]))
+
 
 class ConfigTest(unittest.TestCase):
     def test_parse(self):
@@ -184,12 +195,13 @@ class ConfigTest(unittest.TestCase):
 
 
 class FakeDiscord:
-    def __init__(self, existing=()):
-        self.existing = set(existing)
+    def __init__(self, existing=(), tagged=()):
+        self.threads_ = [{"name": n, "tags": []} for n in existing] + [
+            {"name": n, "tags": list(tags)} for n, tags in tagged]
         self.posts = []
 
-    def thread_names(self, guild_id, forum_id):
-        return set(self.existing)
+    def threads(self, guild_id, forum_id):
+        return list(self.threads_)
 
     def create_forum_post(self, forum_id, name, message, tag):
         self.posts.append((name, message, tag))
@@ -231,6 +243,17 @@ class RunTest(unittest.TestCase):
         self.assertIn("tagi_puuttuu=1", log)
         self.assertEqual(code, 1)  # a missing tag fails the run so it shows in Actions
 
+    def test_hand_named_thread_with_tag_and_date_counts(self):
+        found = [_found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501"),
+                 _found("kunnanhallitus", "Kunnanhallitus", "2026-10-12", "502"),
+                 _found("kunnanhallitus", "Kunnanhallitus", "2026-10-19", "503")]
+        discord = FakeDiscord(tagged=[("Kh 5.10.", [TAG]),          # same tag and date: exists
+                                      ("Topa 12.10.", ["999"]),     # other body's tag: not it
+                                      ("Kh 19.10", [TAG])])         # no trailing dot
+        _, log = self._run(discord, found)
+        self.assertEqual([p[0] for p in discord.posts], ["Kunnanhallituksen kokous 12.10.2026"])
+        self.assertIn("jo_olemassa=2", log)
+
     def test_public_log_leaks_nothing(self):
         found = [_found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501")]
 
@@ -249,7 +272,7 @@ class RunTest(unittest.TestCase):
         import requests
 
         class Down(FakeDiscord):
-            def thread_names(self, guild_id, forum_id):
+            def threads(self, guild_id, forum_id):
                 raise requests.ConnectionError(f"https://discord.com/api/v10/guilds/{guild_id}/threads/active")
 
         out = io.StringIO()

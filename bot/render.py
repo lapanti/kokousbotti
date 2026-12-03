@@ -105,6 +105,27 @@ def dedupe_key(name: str | None) -> str:
     return _DATE_IN_NAME.sub(lambda m: f"{int(m.group(1))}.{int(m.group(2))}", text).rstrip(". ")
 
 
+_DAY_MONTH = re.compile(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?!\d)")
+
+
+def thread_keys(name: str | None, tags: list[str]) -> set[tuple]:
+    """What an existing forum thread covers: its loose name, and (tag, day, month) for every
+    date in the name. Hand-made threads are named freely ("Kh 30.11.", "Kuntakehitys to 19.11.",
+    "Kunnanvaltuusto 7.12.2026"), but carry the body's tag and the meeting date."""
+    keys: set[tuple] = {("name", dedupe_key(name))}
+    for d, m in _DAY_MONTH.findall(name or ""):
+        if 1 <= int(d) <= 31 and 1 <= int(m) <= 12:
+            keys |= {("tag", str(t), int(d), int(m)) for t in tags}
+    return keys
+
+
+def post_keys(name: str, tag: str, date: str) -> set[tuple]:
+    """The keys a new post would claim; it already exists when any is taken. The year is not
+    compared: only the newest archived threads are read, so a year-old one is out of view."""
+    _, m, d = date.split("-")
+    return {("name", dedupe_key(name)), ("tag", str(tag), int(d), int(m))}
+
+
 def priority(item: dict) -> int:
     return (
         4 * bool(item.get("contested_heuristic"))
