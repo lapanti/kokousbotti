@@ -25,6 +25,7 @@ from tests import fixture  # tests read tests/fixtures/data, never data/
 from tests.test_attendance import CFG as POLL_CFG
 from tests.test_attendance import KH_TAG, NOW, _poll_msg, _thread
 from tests.test_bot import CFG, MEMBER, FakeDiscord
+from tests.test_brief import FakeFetcher
 from tests.test_discord import FakeResponse
 from tests.test_discord import _client as discord_client
 
@@ -178,7 +179,7 @@ class UpcomingEdgeTest(unittest.TestCase):
 
         muni = kconfig.load("kirkkonummi")
         with mock.patch.object(upcoming, "engine_for", return_value=Engine()):
-            found = upcoming.upcoming_meetings(muni, object(), "2026-09-15", body_ids=["2"])
+            found = upcoming.upcoming_meetings(muni, FakeFetcher(), "2026-09-15", body_ids=["2"])
         self.assertEqual(found, [])  # 9001 (1.9.) is past and listed first: nothing after it
 
 

@@ -13,6 +13,7 @@ from typing import ClassVar
 from unittest import mock
 
 from kuntapaatokset import config, crawl
+from kuntapaatokset.http import Fetcher
 
 from bot import upcoming
 from bot.brief import _alignment, _theme, euro_amounts, is_initiative
@@ -193,10 +194,11 @@ class AlignmentTest(unittest.TestCase):
         self.assertTrue(rows["sdp"]["low_n"])
 
 
-class FakeFetcher:
-    """Serves canned pages by URL substring; records every request."""
+class FakeFetcher(Fetcher):
+    """Serves canned pages by URL substring; records every request. Never fetches."""
 
-    def __init__(self, pages: dict[str, str], cache_dir: str = "/nonexistent"):
+    def __init__(self, pages: dict[str, str] | None = None, cache_dir: str = "/nonexistent"):  # no super()
+        pages = pages or {}
         self.pages = pages
         self.cache_dir = Path(cache_dir)
         self.calls: list[tuple[str, bool]] = []

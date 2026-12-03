@@ -113,15 +113,16 @@ def _thread(tid, name, tag, owner=FakeDiscord.BOT):
     return {"id": tid, "name": name, "tags": [tag], "owner_id": owner, "active": True}
 
 
-class FollowUpTest(unittest.TestCase):
-    def _polls(self, discord):
-        out = io.StringIO()
-        with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok", "CI": "true"}), \
-             mock.patch.object(botmain, "_now", return_value=NOW), \
-             contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-            code = botmain.polls(types.SimpleNamespace(dry_run=False, config=None), discord=discord)
-        return code, out.getvalue()
+def _polls(discord):
+    out = io.StringIO()
+    with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok", "CI": "true"}), \
+         mock.patch.object(botmain, "_now", return_value=NOW), \
+         contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        code = botmain.polls(types.SimpleNamespace(dry_run=False, config=None), discord=discord)
+    return code, out.getvalue()
 
+
+class FollowUpTest(unittest.TestCase):
     def test_pings_and_does_not_repeat(self):
         threads = [_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
                    _thread("t2", "Kunnanvaltuuston kokous 7.12.2026", KV_TAG),
@@ -130,7 +131,7 @@ class FollowUpTest(unittest.TestCase):
         msgs = {"t1": [_poll_msg("p1")], "t2": [_poll_msg("p2")], "t3": [], "t4": []}
         voters = {("t1", "p1", 2): [M, "555"], ("t2", "p2", 2): [L, R, V1]}
         discord = FakeDiscord(threads=threads, messages=msgs, voters=voters)
-        code, log = self._polls(discord)
+        code, log = _polls(discord)
         self.assertEqual(code, 0)
         replies = [(c, b["content"].split(",")[0]) for c, b in discord.sent if "content" in b]
         self.assertEqual(replies, [("t1", f"<@{D}>"),
@@ -146,21 +147,19 @@ class FollowUpTest(unittest.TestCase):
         if "t4" in discord.messages_:
             discord.messages_["t4"][0].update(_poll_msg("p4"))
         discord.sent.clear()
-        _, log = self._polls(discord)
+        _, log = _polls(discord)
         self.assertEqual(discord.sent, [])
         self.assertEqual(log.strip(), "kyselyt=0 varapingit=0 virheita=0")
 
 
 class ThreadScopeTest(unittest.TestCase):
-    _polls = FollowUpTest._polls
-
     def test_archived_future_thread_pinged_past_meeting_skipped(self):
         archived = {**_thread("t5", "Kunnanhallituksen kokous 8.12.2026", KH_TAG), "active": False}
         past = _thread("t6", "Kunnanhallituksen kokous 2.12.2026", KH_TAG)
         discord = FakeDiscord(threads=[archived, past],
                               messages={"t5": [_poll_msg("p5")], "t6": [_poll_msg("p6")]},
                               voters={("t5", "p5", 2): [M], ("t6", "p6", 2): [M]})
-        _, log = self._polls(discord)
+        _, log = _polls(discord)
         self.assertEqual([c for c, _ in discord.sent], ["t5"])
         self.assertEqual(log.strip(), "kyselyt=0 varapingit=1 virheita=0")
 
@@ -178,8 +177,8 @@ class MessagesTest(unittest.TestCase):
             return sorted([m for m in msgs if int(m["id"]) > after], key=lambda m: int(m["id"]))[:100]
 
         d = Discord("tok")
-        d._request = fake_request
-        out = d.messages("1000")
+        with mock.patch.object(d, "_request", fake_request):
+            out = d.messages("1000")
         self.assertEqual(len(out), 250)
         self.assertEqual(out[0]["id"], "1250")  # newest first
         self.assertEqual(calls, ["1000", "1100", "1200"])

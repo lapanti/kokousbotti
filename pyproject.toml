@@ -18,7 +18,8 @@ known-third-party = ["kuntapaatokset"]
 
 [tool.mypy]
 python_version = "3.12"
-files = ["bot"]
+files = ["bot", "tests"]
+explicit_package_bases = true  # tests/ is imported as `tests.*`
 check_untyped_defs = true
 warn_unused_ignores = true
 # kuntapaatokset ships no type information; check how the bot uses it, not its internals.

@@ -19,6 +19,7 @@ from bot import render
 from bot.config import ConfigError, parse
 from bot.discord import Discord
 from tests import fixture
+from tests.test_brief import FakeFetcher
 
 MEMBER = "123456789012345678"
 TAG = "223456789012345678"
@@ -241,10 +242,12 @@ class ConfigTest(unittest.TestCase):
                 parse(raw)
 
 
-class FakeDiscord:
+class FakeDiscord(Discord):
+    """In memory; overrides every public method, so the real client never makes a request."""
+
     BOT = "700000000000000001"
 
-    def __init__(self, existing=(), tagged=(), threads=(), messages=None, voters=None):
+    def __init__(self, existing=(), tagged=(), threads=(), messages=None, voters=None):  # no super(): no session
         self.threads_ = [{"name": n, "tags": [], "active": False} for n in existing] + [
             {"name": n, "tags": list(tags), "active": False} for n, tags in tagged] + list(threads)
         self.messages_ = messages or {}
@@ -303,7 +306,7 @@ class RunTest(unittest.TestCase):
              mock.patch.object(botmain, "upcoming_meetings", return_value=found), \
              mock.patch.object(botmain, "followed_body_ids", return_value=["2"]), \
              contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
-            code = botmain.run(args, discord=discord, fetcher=object())
+            code = botmain.run(args, discord=discord, fetcher=FakeFetcher())
         return code, out.getvalue() + err.getvalue()
 
     def test_posts_dedupes_and_flags_missing_tag(self):
@@ -378,7 +381,7 @@ class RunTest(unittest.TestCase):
         with mock.patch.dict("os.environ", {"BOT_CONFIG": json.dumps(cfg), "DISCORD_BOT_TOKEN": "t"}), \
              mock.patch.object(botmain, "find_meeting", return_value=hit), \
              contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-            code = botmain.run(args, discord=FakeDiscord(), fetcher=object())
+            code = botmain.run(args, discord=FakeDiscord(), fetcher=FakeFetcher())
         self.assertIn("ei_seurattu=1", out.getvalue())
         self.assertIn("tuntematon_slug=1", out.getvalue())
         self.assertEqual(code, 1)
