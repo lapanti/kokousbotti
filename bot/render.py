@@ -32,7 +32,7 @@ WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "laua
 
 FOOTER = (
     "🔸 = asiasta äänestetty tai eriävä mielipide aiemmin, vähintään 100 000 € tai usein "
-    "äänestetty aihepiiri. Automaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat "
+    "äänestetty aihepiiri.\n\nAutomaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat "
     "raakoja: JAA:n merkitys riippuu äänestysjärjestyksestä."
 )
 
