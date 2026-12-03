@@ -10,7 +10,7 @@ the attendance poll.
 | Intent | Command |
 |---|---|
 | Install | `pip install -r requirements-dev.txt` (plus a `../kuntapaatokset` checkout on `PYTHONPATH`) |
-| Tests | `PYTHONPATH=../kuntapaatokset KUNTAPAATOKSET_DATA=data python -m unittest discover -s tests` |
+| Tests | `PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests` |
 | Lint | `ruff check bot tests` |
 | Types | `MYPYPATH=../kuntapaatokset mypy` |
 | Preview a post | `python -m bot run --dry-run --config <config> --meeting <id>` |
@@ -34,8 +34,8 @@ types and tests on every pull request and push to `main`.
 - Vote figures stay raw JAA/EI/TYHJÄ counts. The bot never infers who was "for" something.
 - Output is deterministic: no LLM calls, no guessing. Post and poll copy is Finnish.
 - `data/` is derived from public minutes; change it via CI or `sync-data.sh`, not by hand.
-- Run the tests, `ruff check` and `mypy` before every commit. The tests read `data/`, so set
-  `KUNTAPAATOKSET_DATA=data` (a kuntapaatokset checkout carries no data of its own).
+- Run the tests, `ruff check` and `mypy` before every commit. Tests read only the made-up
+  `tests/fixtures/data` (`tests/fixture.py`), never `data/`; a test module imports `tests.fixture`.
 
 ## Git
 

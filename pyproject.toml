@@ -12,7 +12,7 @@ ignore = [
 ]
 
 [tool.ruff.lint.isort]
-known-first-party = ["bot"]
+known-first-party = ["bot", "tests"]
 known-third-party = ["kuntapaatokset"]
 
 [tool.mypy]

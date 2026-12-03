@@ -18,6 +18,7 @@ from bot import upcoming
 from bot.brief import _alignment, _theme, euro_amounts, is_initiative
 from bot.caseno import case_no_of, extract_case_no
 from bot.related import Index, classify_outcome, is_routine, lost_proposals, related_items
+from tests import fixture  # noqa: F401 — tests read tests/fixtures/data, never data/
 
 
 class CaseNoTest(unittest.TestCase):

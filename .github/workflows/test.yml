@@ -1,7 +1,7 @@
 name: test
 
 # Lint, type check and tests on every pull request and on main. Uses no secrets: the tests run
-# against fake Discord clients and this repository's data/.
+# against fake Discord clients and the made-up data in tests/fixtures/data.
 on:
   pull_request:
   push:
@@ -21,8 +21,6 @@ jobs:
     timeout-minutes: 10
     env:
       PYTHONPATH: kuntapaatokset
-      # Read at import time: the tests read the decision history in this repository's data/.
-      KUNTAPAATOKSET_DATA: ${{ github.workspace }}/data
     steps:
       - uses: actions/checkout@v4
         with:

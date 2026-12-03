@@ -1,0 +1,24 @@
+{
+  "id": "9100",
+  "body": "Kunnanhallitus",
+  "doctype": "Esityslista",
+  "date": "2026-10-05",
+  "url": "https://example.invalid/meeting/9100",
+  "items": [
+    {
+      "id": "9100-1",
+      "ordinal": "1",
+      "title": "Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://example.invalid/item/9100-1",
+      "sections": {}
+    },
+    {
+      "id": "9100-3",
+      "ordinal": "3",
+      "title": "Testikadun liikennejärjestelyt",
+      "case_no": "77/10.00.00/2026",
+      "url": "https://example.invalid/item/9100-3",
+      "sections": {"paatosehdotus": "Kunnanhallitus päättää hyväksyä liikennejärjestelyt."}
+    }
+  ]
+}

@@ -16,6 +16,7 @@ from unittest import mock
 from bot import __main__ as botmain
 from bot import render
 from bot.config import ConfigError, parse
+from tests import fixture
 
 MEMBER = "123456789012345678"
 TAG = "223456789012345678"
@@ -192,6 +193,39 @@ class RenderTest(unittest.TestCase):
                         & render.thread_keys("Kunnanvaltuusto 7.12.2026", [T]))
 
 
+class FixtureDataTest(unittest.TestCase):
+    def test_no_test_reads_the_real_data(self):
+        self.assertEqual(fixture.data_roots(), {fixture.FIXTURE_DATA})
+
+
+class DryRunTest(unittest.TestCase):
+    """`run --dry-run --meeting` end to end on the fixture data: no token, no Discord."""
+
+    def _dry_run(self, meeting: str) -> tuple[int, str]:
+        args = types.SimpleNamespace(dry_run=True, config=None, meeting=meeting, since=None)
+        out = io.StringIO()
+        with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True), \
+             contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+            code = botmain.run(args)
+        return code, out.getvalue()
+
+    def test_prints_payload_with_lost_proposal_and_dissent(self):
+        code, text = self._dry_run("9100")
+        self.assertEqual(code, 0)
+        payload = json.loads(text[: text.rindex("}") + 1])
+        self.assertEqual(payload["name"], "Kunnanhallituksen kokous 5.10.2026")
+        self.assertEqual(payload["tag"], TAG)
+        self.assertIsNone(payload["thread_exists"])  # no token: the forum is not read
+        desc = payload["message"]["embeds"][0]["description"]
+        self.assertIn(f"{render.LOST_MARK} **§3**", desc)
+        self.assertIn("Ehdotuksemme hävisi äänestyksessä (Kunnanhallitus 1.9.2026: Maija Meikäläinen)", desc)
+        self.assertIn("Eriävä mielipide aiemmin (Kunnanhallitus 1.9.2026, vihr)", desc)
+        self.assertIn("uusia=1 postattu=0", text)
+
+    def test_meeting_not_on_disk(self):
+        self.assertEqual(self._dry_run("1234"), (1, "virhe=MeetingNotOnDisk\n"))
+
+
 class ConfigTest(unittest.TestCase):
     def test_parse(self):
         cfg = parse(CFG)
@@ -322,7 +356,7 @@ class RunTest(unittest.TestCase):
         from pathlib import Path
 
         meeting = _found("perusturvalautakunta", "Perusturvalautakunta", "2026-10-05", "601")["meeting"]
-        hit = (Path("data/kirkkonummi/meetings/perusturvalautakunta/601.json"), meeting)
+        hit = (Path("meetings/perusturvalautakunta/601.json"), meeting)
         args = types.SimpleNamespace(dry_run=False, config=None, meeting="601", since=None)
         out = io.StringIO()
         with mock.patch.dict("os.environ", {"BOT_CONFIG": json.dumps(cfg), "DISCORD_BOT_TOKEN": "t"}), \

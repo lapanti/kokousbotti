@@ -1,7 +1,7 @@
 """The public Actions log: bot.log's own guards, and that the error and refusal paths of
 every command print counters, statuses and type names only.
 
-Run: PYTHONPATH=../kuntapaatokset KUNTAPAATOKSET_DATA=data python -m unittest discover -s tests
+Run: PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 """
 
 from __future__ import annotations

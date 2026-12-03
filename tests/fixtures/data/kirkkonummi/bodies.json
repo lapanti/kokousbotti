@@ -1,0 +1,5 @@
+[
+  {"id": "1", "name": "Kunnanvaltuusto", "url": "https://example.invalid/bodies/1"},
+  {"id": "2", "name": "Kunnanhallitus", "url": "https://example.invalid/bodies/2"},
+  {"id": "3", "name": "Vammaisneuvosto", "url": "https://example.invalid/bodies/3"}
+]

@@ -1,6 +1,6 @@
 """Discord REST client: retries, errors without bodies, pagination, forum filtering.
 
-Run: PYTHONPATH=../kuntapaatokset KUNTAPAATOKSET_DATA=data python -m unittest discover -s tests
+Run: PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 """
 
 from __future__ import annotations

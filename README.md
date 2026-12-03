@@ -198,15 +198,15 @@ sivun otsake. Osioista löytyy numero noin puolelle niistä kohdista, joille kok
 
 ```sh
 pip install -r requirements-dev.txt
-PYTHONPATH=../kuntapaatokset KUNTAPAATOKSET_DATA=data python -m unittest discover -s tests
+PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 ruff check bot tests
 MYPYPATH=../kuntapaatokset mypy
 ```
 
 Testit eivät tarvitse verkkoa eivätkä Discord-tokenia. Discord-asiakas ja HTTP-haku korvataan
-testeissä valeoliolla. Testit lukevat tämän repon `data/`-hakemistoa, joten
-`KUNTAPAATOKSET_DATA=data` tarvitaan. `.github/workflows/test.yml` ajaa samat tarkistukset
-jokaisessa pull requestissa.
+testeissä valeoliolla. Testit lukevat vain keksittyä `tests/fixtures/data`-aineistoa, eivät
+tämän repon `data/`-hakemistoa, jota CI päivittää. `.github/workflows/test.yml` ajaa samat
+tarkistukset jokaisessa pull requestissa.
 
 ### Säännöt
 

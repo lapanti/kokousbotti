@@ -1,0 +1,36 @@
+{
+  "id": "9001",
+  "body": "Kunnanhallitus",
+  "doctype": "Pöytäkirja",
+  "date": "2026-09-01",
+  "url": "https://example.invalid/meeting/9001",
+  "items": [
+    {
+      "id": "9001-5",
+      "ordinal": "5",
+      "title": "Testikadun liikennejärjestelyt",
+      "case_no": "77/10.00.00/2026",
+      "url": "https://example.invalid/item/9001-5",
+      "decision": "Kunnanhallitus hyväksyi päätösehdotuksen äänin 8-3.",
+      "sections": {
+        "paatos": "Äänestyksen jälkeen kunnanhallitus hyväksyi päätösehdotuksen. Maija Meikäläinen (vihreät) jätti eriävän mielipiteen."
+      },
+      "proposals": [
+        {"proposer": "Maija Meikäläinen", "party": "vihr", "kind": "vastaehdotus"}
+      ],
+      "votes": [
+        {
+          "totals": {"jaa": 8, "ei": 3, "tyhja": 0},
+          "parties": {"jaa": {"kok": 5, "sdp": 3}, "ei": {"vihr": 3}, "tyhja": {}},
+          "suspect": false,
+          "direction": {
+            "winner": "jaa",
+            "jaa_kind": "pohjaehdotus",
+            "ei_label": "Maija Meikäläisen vastaehdotusta",
+            "ei_kind": "vastaehdotus"
+          }
+        }
+      ]
+    }
+  ]
+}
