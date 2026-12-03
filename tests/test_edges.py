@@ -32,8 +32,12 @@ from tests.test_discord import _client as discord_client
 
 def _call(fn, env: dict, args, **kwargs) -> tuple[int, str]:
     out = io.StringIO()
-    with mock.patch.dict("os.environ", env, clear=True), mock.patch.object(botmain, "_now", return_value=NOW), \
-         contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+    with (
+        mock.patch.dict("os.environ", env, clear=True),
+        mock.patch.object(botmain, "_now", return_value=NOW),
+        contextlib.redirect_stdout(out),
+        contextlib.redirect_stderr(out),
+    ):
         code = fn(args, **kwargs)
     return code, out.getvalue()
 
@@ -45,8 +49,9 @@ class CommandErrorTest(unittest.TestCase):
                 raise DiscordError(403)
 
         args = types.SimpleNamespace(dry_run=False, config=None, meeting="9100", since=None)
-        self.assertEqual(_call(botmain.run, {"BOT_CONFIG": CFG}, args, discord=Forbidden()),
-                         (1, "virhe=DiscordError status=403\n"))
+        self.assertEqual(
+            _call(botmain.run, {"BOT_CONFIG": CFG}, args, discord=Forbidden()), (1, "virhe=DiscordError status=403\n")
+        )
 
     def test_tags_api_error(self):
         class Forbidden(FakeDiscord):
@@ -54,16 +59,20 @@ class CommandErrorTest(unittest.TestCase):
                 raise DiscordError(404)
 
         args = types.SimpleNamespace(config=None)
-        self.assertEqual(_call(botmain.tags, {"BOT_CONFIG": CFG}, args, discord=Forbidden()),
-                         (1, "virhe=DiscordError status=404\n"))
+        self.assertEqual(
+            _call(botmain.tags, {"BOT_CONFIG": CFG}, args, discord=Forbidden()), (1, "virhe=DiscordError status=404\n")
+        )
 
 
 class PollsDryRunTest(unittest.TestCase):
     def test_prints_what_it_would_send(self):
-        threads = [_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
-                   _thread("t2", "Kunnanhallituksen kokous 9.12.2026", KH_TAG)]
-        discord = FakeDiscord(threads=threads, messages={"t1": [], "t2": [_poll_msg("p2")]},
-                              voters={("t2", "p2", 2): ["301"]})
+        threads = [
+            _thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
+            _thread("t2", "Kunnanhallituksen kokous 9.12.2026", KH_TAG),
+        ]
+        discord = FakeDiscord(
+            threads=threads, messages={"t1": [], "t2": [_poll_msg("p2")]}, voters={("t2", "p2", 2): ["301"]}
+        )
         args = types.SimpleNamespace(dry_run=True, config=None)
         code, text = _call(botmain.polls, {"BOT_CONFIG": POLL_CFG}, args, discord=discord)
         self.assertEqual(code, 0)
@@ -76,11 +85,16 @@ class PollsDryRunTest(unittest.TestCase):
     def test_closed_poll_is_left_alone(self):
         closed = _poll_msg("p1")
         closed["poll"]["expiry"] = "2026-12-01T10:00:00Z"  # before NOW
-        discord = FakeDiscord(threads=[_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG)],
-                              messages={"t1": [closed]}, voters={("t1", "p1", 2): ["301"]})
+        discord = FakeDiscord(
+            threads=[_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG)],
+            messages={"t1": [closed]},
+            voters={("t1", "p1", 2): ["301"]},
+        )
         args = types.SimpleNamespace(dry_run=False, config=None)
-        self.assertEqual(_call(botmain.polls, {"BOT_CONFIG": POLL_CFG}, args, discord=discord),
-                         (0, "kyselyt=0 varapingit=0 virheita=0\n"))
+        self.assertEqual(
+            _call(botmain.polls, {"BOT_CONFIG": POLL_CFG}, args, discord=discord),
+            (0, "kyselyt=0 varapingit=0 virheita=0\n"),
+        )
         self.assertEqual(discord.sent, [])
 
 
@@ -92,8 +106,7 @@ class AttendanceEdgeTest(unittest.TestCase):
         self.assertTrue(at.poll_open({"poll": {}}, NOW))
 
     def test_poll_without_no_answer(self):
-        self.assertIsNone(at.no_answer_id({"poll": {"answers": [{"answer_id": 1,
-                                                                 "poll_media": {"text": at.YES}}]}}))
+        self.assertIsNone(at.no_answer_id({"poll": {"answers": [{"answer_id": 1, "poll_media": {"text": at.YES}}]}}))
 
 
 class ConfigEdgeTest(unittest.TestCase):
@@ -116,13 +129,17 @@ class BriefEdgeTest(unittest.TestCase):
     def setUp(self):
         self.muni = kconfig.load("kirkkonummi")
         self.idx = build_index(self.muni)
-        self.meeting = json.loads((fixture.FIXTURE_DATA / "kirkkonummi" / "meetings" / "kunnanhallitus"
-                                   / "9100.json").read_text(encoding="utf-8"))
+        self.meeting = json.loads(
+            (fixture.FIXTURE_DATA / "kirkkonummi" / "meetings" / "kunnanhallitus" / "9100.json").read_text(
+                encoding="utf-8"
+            )
+        )
 
     def test_same_case_initiative(self):
         brief = analyze_meeting(self.muni, self.meeting, "kunnanhallitus", idx=self.idx, focus="vihr")
-        self.assertEqual([(i["ref"], i["party"], i["match"]) for i in brief["initiatives"]],
-                         [("3/2026", "vihr", "case_no")])
+        self.assertEqual(
+            [(i["ref"], i["party"], i["match"]) for i in brief["initiatives"]], [("3/2026", "vihr", "case_no")]
+        )
         self.assertEqual(brief["alignment"]["roll_calls"], 1)
 
     def test_before_any_term_has_no_term_history(self):
@@ -157,8 +174,9 @@ class DiscordEdgeTest(unittest.TestCase):
         self.assertEqual(len(session.calls), 1)
 
     def test_forum_tags(self):
-        client, _ = discord_client(FakeResponse(200, {"available_tags": [{"id": "5", "name": "Hallitus",
-                                                                          "emoji_id": None}]}))
+        client, _ = discord_client(
+            FakeResponse(200, {"available_tags": [{"id": "5", "name": "Hallitus", "emoji_id": None}]})
+        )
         self.assertEqual(client.forum_tags("2"), [{"id": "5", "name": "Hallitus"}])
 
 

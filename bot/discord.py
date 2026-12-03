@@ -20,8 +20,13 @@ MAX_ATTEMPTS = 4
 
 
 def _thread(t: dict, *, active: bool) -> dict:
-    return {"id": str(t.get("id")), "name": t.get("name"), "tags": t.get("applied_tags") or [],
-            "owner_id": str(t.get("owner_id")), "active": active}
+    return {
+        "id": str(t.get("id")),
+        "name": t.get("name"),
+        "tags": t.get("applied_tags") or [],
+        "owner_id": str(t.get("owner_id")),
+        "active": active,
+    }
 
 
 class DiscordError(Exception):
@@ -33,10 +38,12 @@ class DiscordError(Exception):
 class Discord:
     def __init__(self, token: str, session: requests.Session | None = None):
         self._session = session or requests.Session()
-        self._session.headers.update({
-            "Authorization": f"Bot {token}",
-            "User-Agent": USER_AGENT,
-        })
+        self._session.headers.update(
+            {
+                "Authorization": f"Bot {token}",
+                "User-Agent": USER_AGENT,
+            }
+        )
 
     def _request(self, method: str, path: str, **kwargs) -> Any:  # decoded JSON: a dict or a list
         for _ in range(MAX_ATTEMPTS):
@@ -64,8 +71,7 @@ class Discord:
         for t in active.get("threads", []):
             if t.get("parent_id") == forum_id:
                 out.append(_thread(t, active=True))
-        archived = self._request("GET", f"/channels/{forum_id}/threads/archived/public",
-                                 params={"limit": 100})
+        archived = self._request("GET", f"/channels/{forum_id}/threads/archived/public", params={"limit": 100})
         for t in archived.get("threads", []):
             out.append(_thread(t, active=False))
         return out
@@ -80,8 +86,7 @@ class Discord:
         out: list[dict] = []
         after = channel_id  # a forum thread's id is its starter message's id
         for _ in range(max_pages):
-            page = self._request("GET", f"/channels/{channel_id}/messages",
-                                 params={"after": after, "limit": 100})
+            page = self._request("GET", f"/channels/{channel_id}/messages", params={"after": after, "limit": 100})
             if not page:
                 break
             out += page
@@ -99,8 +104,9 @@ class Discord:
         out, after = [], None
         while True:
             params = {"limit": 100, **({"after": after} if after else {})}
-            page = self._request("GET", f"/channels/{channel_id}/polls/{message_id}/answers/{answer_id}",
-                                 params=params).get("users", [])
+            page = self._request(
+                "GET", f"/channels/{channel_id}/polls/{message_id}/answers/{answer_id}", params=params
+            ).get("users", [])
             out += [str(u["id"]) for u in page]
             if len(page) < 100:
                 return out

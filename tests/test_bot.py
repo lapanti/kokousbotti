@@ -25,28 +25,48 @@ MEMBER = "123456789012345678"
 TAG = "223456789012345678"
 SECRET_TITLE = "Salainen testiotsikko Masalan hoivakoti"
 
-CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "vihr",
-    "guild_id": "900000000000000001", "forum_id": "900000000000000002",
-    "bodies": {
-        "kunnanhallitus": {"tag": TAG, "mode": "full", "members": [MEMBER]},
-        "vammaisneuvosto": {"mode": "short"},
-    },
-})
+CFG = json.dumps(
+    {
+        "municipality": "kirkkonummi",
+        "focus": "vihr",
+        "guild_id": "900000000000000001",
+        "forum_id": "900000000000000002",
+        "bodies": {
+            "kunnanhallitus": {"tag": TAG, "mode": "full", "members": [MEMBER]},
+            "vammaisneuvosto": {"mode": "short"},
+        },
+    }
+)
 
 
 def _item(n: int, **kw) -> dict:
     base = {
-        "id": f"1-{n}", "ordinal": str(n), "title": f"{SECRET_TITLE} {n} " + "pitkä otsikko " * 5,
-        "url": f"https://example.invalid/item/{n}", "routine": False, "case_no": None,
-        "theme": "sote/hyvinvointi", "theme_voted": 3, "theme_n": 20,
-        "contested_heuristic": n % 3 == 0, "max_amount": 1_250_000.0 if n % 2 else None,
-        "history": [{
-            "date": "2026-05-01", "body": "Kunnanvaltuusto", "body_slug": "kunnanvaltuusto",
-            "ordinal": "4", "title": "x", "url": "https://example.invalid/h", "doctype": "Pöytäkirja",
-            "outcome": "palautettu", "match": "case_no",
-            "votes": [{"totals": {"jaa": 30, "ei": 20, "tyhja": 1}, "suspect": n == 4}],
-        }] * 3,
+        "id": f"1-{n}",
+        "ordinal": str(n),
+        "title": f"{SECRET_TITLE} {n} " + "pitkä otsikko " * 5,
+        "url": f"https://example.invalid/item/{n}",
+        "routine": False,
+        "case_no": None,
+        "theme": "sote/hyvinvointi",
+        "theme_voted": 3,
+        "theme_n": 20,
+        "contested_heuristic": n % 3 == 0,
+        "max_amount": 1_250_000.0 if n % 2 else None,
+        "history": [
+            {
+                "date": "2026-05-01",
+                "body": "Kunnanvaltuusto",
+                "body_slug": "kunnanvaltuusto",
+                "ordinal": "4",
+                "title": "x",
+                "url": "https://example.invalid/h",
+                "doctype": "Pöytäkirja",
+                "outcome": "palautettu",
+                "match": "case_no",
+                "votes": [{"totals": {"jaa": 30, "ei": 20, "tyhja": 1}, "suspect": n == 4}],
+            }
+        ]
+        * 3,
         "dissents": [{"date": "2026-05-01", "body": "Kunnanvaltuusto", "url": "u", "parties": ["vihr"]}],
     }
     base.update(kw)
@@ -56,15 +76,34 @@ def _item(n: int, **kw) -> dict:
 def _brief(n_items: int) -> dict:
     items = [_item(1, routine=True, title="Kokouksen laillisuus")] + [_item(i) for i in range(2, n_items + 1)]
     return {
-        "meeting": {"id": "1", "body": "Kunnanhallitus", "body_slug": "kunnanhallitus",
-                    "date": "2026-10-05", "doctype": "Esityslista", "url": "https://example.invalid/m"},
+        "meeting": {
+            "id": "1",
+            "body": "Kunnanhallitus",
+            "body_slug": "kunnanhallitus",
+            "date": "2026-10-05",
+            "doctype": "Esityslista",
+            "url": "https://example.invalid/m",
+        },
         "items": items,
-        "alignment": {"focus": "vihr", "roll_calls": 29, "suspect_excluded": 1, "rows": [
-            {"party": "vas", "same": 10, "total": 11, "rate": 0.909, "low_n": False},
-            {"party": "kd", "same": 1, "total": 2, "rate": 0.5, "low_n": True},
-        ]},
-        "initiatives": [{"ref": "1/2026", "party": "vihr", "date": "2026-01-01", "title": "Aloite",
-                         "url": "https://example.invalid/a", "match": "case_no"}],
+        "alignment": {
+            "focus": "vihr",
+            "roll_calls": 29,
+            "suspect_excluded": 1,
+            "rows": [
+                {"party": "vas", "same": 10, "total": 11, "rate": 0.909, "low_n": False},
+                {"party": "kd", "same": 1, "total": 2, "rate": 0.5, "low_n": True},
+            ],
+        },
+        "initiatives": [
+            {
+                "ref": "1/2026",
+                "party": "vihr",
+                "date": "2026-01-01",
+                "title": "Aloite",
+                "url": "https://example.invalid/a",
+                "match": "case_no",
+            }
+        ],
     }
 
 
@@ -113,27 +152,40 @@ class RenderTest(unittest.TestCase):
 
     def test_item_notes(self):
         attention, context = render.reasons(_item(2))
-        self.assertEqual(attention[0], "Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026): "
-                                       "JAA 30 / EI 20 / TYHJÄ 1")
+        self.assertEqual(
+            attention[0], "Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026): JAA 30 / EI 20 / TYHJÄ 1"
+        )
         self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, vihr)")
         self.assertEqual(context, ["Käsitelty aiemmin (Kunnanvaltuusto 1.5.2026: palautettu), yhteensä 3 kertaa"])
         self.assertTrue(render.item_line(_item(2), 0).startswith(render.MARK))
 
     def test_focus_lost_first_with_own_mark(self):
-        item = _item(2, focus_lost=[
-            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
-            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
-            {"date": "2026-09-01", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "y"}])
+        item = _item(
+            2,
+            focus_lost=[
+                {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
+                {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
+                {"date": "2026-09-01", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "y"},
+            ],
+        )
         attention, _ = render.reasons(item)
-        self.assertEqual(attention[0], "Ehdotuksemme hävisi äänestyksessä (Kunnanhallitus 5.10.2026: "
-                                       "Maija Meikäläinen), lisäksi kerran aiemmin")
+        self.assertEqual(
+            attention[0],
+            "Ehdotuksemme hävisi äänestyksessä (Kunnanhallitus 5.10.2026: Maija Meikäläinen), lisäksi kerran aiemmin",
+        )
         self.assertTrue(render.item_line(item, 0).startswith(render.LOST_MARK))
         self.assertIn(render.LOST_MARK, render.FOOTER)
 
     def test_title_match_without_vote_is_silent(self):
-        item = _item(2, dissents=[], max_amount=None, theme_n=0,
-                     history=[{"date": "2026-05-01", "body": "Kunnanhallitus", "match": "title",
-                               "outcome": "hyväksytty", "votes": []}])
+        item = _item(
+            2,
+            dissents=[],
+            max_amount=None,
+            theme_n=0,
+            history=[
+                {"date": "2026-05-01", "body": "Kunnanhallitus", "match": "title", "outcome": "hyväksytty", "votes": []}
+            ],
+        )
         self.assertEqual(render.reasons(item), ([], []))
         self.assertNotIn("\n", render.item_line(item, 3))
 
@@ -162,8 +214,9 @@ class RenderTest(unittest.TestCase):
 
     def test_thread_name(self):
         self.assertEqual(render.thread_name(_brief(2)), "Kunnanhallituksen kokous 5.10.2026")
-        self.assertEqual(render.thread_name(_brief(2), "Ympäristölautakunnan kokous"),
-                         "Ympäristölautakunnan kokous 5.10.2026")
+        self.assertEqual(
+            render.thread_name(_brief(2), "Ympäristölautakunnan kokous"), "Ympäristölautakunnan kokous 5.10.2026"
+        )
 
     def test_genitive(self):
         cases = {
@@ -179,21 +232,31 @@ class RenderTest(unittest.TestCase):
 
     def test_dedupe_key_is_loose(self):
         key = render.dedupe_key("Ympäristölautakunnan kokous 6.10.2026")
-        for variant in ("ympäristölautakunnan kokous 6.10.", "Ympäristölautakunnan  kokous 06.10.2026",
-                        "Ympäristölautakunnan kokous 6.10"):
+        for variant in (
+            "ympäristölautakunnan kokous 6.10.",
+            "Ympäristölautakunnan  kokous 06.10.2026",
+            "Ympäristölautakunnan kokous 6.10",
+        ):
             self.assertEqual(render.dedupe_key(variant), key, variant)
         self.assertNotEqual(render.dedupe_key("Ympäristölautakunnan kokous 7.10.2026"), key)
 
     def test_thread_keys_read_dates_in_free_names(self):
         T = "55"
-        for name, want in (("Hallitus 30.11.", (30, 11)), ("Lautakunta ti 19.11.", (19, 11)),
-                           ("Kunnanvaltuusto 7.12.2026", (7, 12)), ("Sivistys 12.11", (12, 11)),
-                           ("Hallitus 28.9", (28, 9)), ("Ryhmän kokous 06.09.2026", (6, 9))):
+        for name, want in (
+            ("Hallitus 30.11.", (30, 11)),
+            ("Lautakunta ti 19.11.", (19, 11)),
+            ("Kunnanvaltuusto 7.12.2026", (7, 12)),
+            ("Sivistys 12.11", (12, 11)),
+            ("Hallitus 28.9", (28, 9)),
+            ("Ryhmän kokous 06.09.2026", (6, 9)),
+        ):
             dates = {(k[2], k[3]) for k in render.thread_keys(name, [T]) if k[0] == "tag"}
             self.assertEqual(dates, {want}, name)
         self.assertEqual({k for k in render.thread_keys("Hallitus 30.11.", []) if k[0] == "tag"}, set())
-        self.assertTrue(render.post_keys("Kunnanvaltuuston kokous 7.12.2026", T, "2026-12-07")
-                        & render.thread_keys("Kunnanvaltuusto 7.12.2026", [T]))
+        self.assertTrue(
+            render.post_keys("Kunnanvaltuuston kokous 7.12.2026", T, "2026-12-07")
+            & render.thread_keys("Kunnanvaltuusto 7.12.2026", [T])
+        )
 
 
 class FixtureDataTest(unittest.TestCase):
@@ -207,8 +270,11 @@ class DryRunTest(unittest.TestCase):
     def _dry_run(self, meeting: str) -> tuple[int, str]:
         args = types.SimpleNamespace(dry_run=True, config=None, meeting=meeting, since=None)
         out = io.StringIO()
-        with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True), \
-             contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        with (
+            mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True),
+            contextlib.redirect_stdout(out),
+            contextlib.redirect_stderr(out),
+        ):
             code = botmain.run(args)
         return code, out.getvalue()
 
@@ -236,8 +302,7 @@ class ConfigTest(unittest.TestCase):
         self.assertIsNone(cfg.bodies["vammaisneuvosto"].tag)
 
     def test_rejects_bad(self):
-        for raw in ("{", "{}", json.dumps({"guild_id": 1, "forum_id": 2,
-                                          "bodies": {"x": {"tag": 1, "mode": "loud"}}})):
+        for raw in ("{", "{}", json.dumps({"guild_id": 1, "forum_id": 2, "bodies": {"x": {"tag": 1, "mode": "loud"}}})):
             with self.assertRaises(ConfigError):
                 parse(raw)
 
@@ -248,8 +313,11 @@ class FakeDiscord(Discord):
     BOT = "700000000000000001"
 
     def __init__(self, existing=(), tagged=(), threads=(), messages=None, voters=None):  # no super(): no session
-        self.threads_ = [{"name": n, "tags": [], "active": False} for n in existing] + [
-            {"name": n, "tags": list(tags), "active": False} for n, tags in tagged] + list(threads)
+        self.threads_ = (
+            [{"name": n, "tags": [], "active": False} for n in existing]
+            + [{"name": n, "tags": list(tags), "active": False} for n, tags in tagged]
+            + list(threads)
+        )
         self.messages_ = messages or {}
         self.voters = voters or {}
         self.posts, self.sent = [], []
@@ -290,11 +358,28 @@ class FakeDiscordTest(unittest.TestCase):
 
 
 def _found(slug, body, date, mid):
-    items = [{"id": f"{mid}-1", "ordinal": "1", "title": SECRET_TITLE, "url": "https://example.invalid/i",
-              "sections": {"paatosehdotus": "Lautakunta päättää 2 000 000 euroa."}, "votes": []}]
-    return {"body_slug": slug, "path": "x",
-            "meeting": {"id": mid, "body": body, "doctype": "Esityslista", "date": date,
-                        "url": "https://example.invalid/m", "items": items}}
+    items = [
+        {
+            "id": f"{mid}-1",
+            "ordinal": "1",
+            "title": SECRET_TITLE,
+            "url": "https://example.invalid/i",
+            "sections": {"paatosehdotus": "Lautakunta päättää 2 000 000 euroa."},
+            "votes": [],
+        }
+    ]
+    return {
+        "body_slug": slug,
+        "path": "x",
+        "meeting": {
+            "id": mid,
+            "body": body,
+            "doctype": "Esityslista",
+            "date": date,
+            "url": "https://example.invalid/m",
+            "items": items,
+        },
+    }
 
 
 class RunTest(unittest.TestCase):
@@ -302,10 +387,13 @@ class RunTest(unittest.TestCase):
         args = types.SimpleNamespace(dry_run=False, config=None, meeting=None, since="2026-10-01")
         out, err = io.StringIO(), io.StringIO()
         env = {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok-secret-value", "CI": "true"}
-        with mock.patch.dict("os.environ", env), \
-             mock.patch.object(botmain, "upcoming_meetings", return_value=found), \
-             mock.patch.object(botmain, "followed_body_ids", return_value=["2"]), \
-             contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+        with (
+            mock.patch.dict("os.environ", env),
+            mock.patch.object(botmain, "upcoming_meetings", return_value=found),
+            mock.patch.object(botmain, "followed_body_ids", return_value=["2"]),
+            contextlib.redirect_stdout(out),
+            contextlib.redirect_stderr(err),
+        ):
             code = botmain.run(args, discord=discord, fetcher=FakeFetcher())
         return code, out.getvalue() + err.getvalue()
 
@@ -325,12 +413,18 @@ class RunTest(unittest.TestCase):
         self.assertEqual(code, 1)  # a missing tag fails the run so it shows in Actions
 
     def test_hand_named_thread_with_tag_and_date_counts(self):
-        found = [_found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501"),
-                 _found("kunnanhallitus", "Kunnanhallitus", "2026-10-12", "502"),
-                 _found("kunnanhallitus", "Kunnanhallitus", "2026-10-19", "503")]
-        discord = FakeDiscord(tagged=[("Hallitus 5.10.", [TAG]),      # same tag and date: exists
-                                      ("Tekninen 12.10.", ["999"]),  # other body's tag: not it
-                                      ("Hallitus 19.10", [TAG])])      # no trailing dot
+        found = [
+            _found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501"),
+            _found("kunnanhallitus", "Kunnanhallitus", "2026-10-12", "502"),
+            _found("kunnanhallitus", "Kunnanhallitus", "2026-10-19", "503"),
+        ]
+        discord = FakeDiscord(
+            tagged=[
+                ("Hallitus 5.10.", [TAG]),  # same tag and date: exists
+                ("Tekninen 12.10.", ["999"]),  # other body's tag: not it
+                ("Hallitus 19.10", [TAG]),
+            ]
+        )  # no trailing dot
         _, log = self._run(discord, found)
         self.assertEqual([p[0] for p in discord.posts], ["Kunnanhallituksen kokous 12.10.2026"])
         self.assertIn("jo_olemassa=2", log)
@@ -344,8 +438,7 @@ class RunTest(unittest.TestCase):
 
         for discord in (FakeDiscord(), Boom()):
             _, log = self._run(discord, found)
-            for secret in (MEMBER, TAG, SECRET_TITLE, "tok-secret-value", "example.invalid",
-                           "Kunnanhallitus"):
+            for secret in (MEMBER, TAG, SECRET_TITLE, "tok-secret-value", "example.invalid", "Kunnanhallitus"):
                 self.assertNotIn(secret, log)
             self.assertIsNone(re.search(r"\d{17,20}", log))
 
@@ -358,11 +451,14 @@ class RunTest(unittest.TestCase):
 
         out = io.StringIO()
         env = {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok-secret-value", "CI": "true"}
-        with mock.patch.dict("os.environ", env), \
-             mock.patch.object(botmain, "Discord", lambda token: Down()), \
-             mock.patch.object(botmain, "upcoming_meetings", return_value=[]), \
-             mock.patch.object(botmain, "Fetcher", lambda **kw: object()), \
-             contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        with (
+            mock.patch.dict("os.environ", env),
+            mock.patch.object(botmain, "Discord", lambda token: Down()),
+            mock.patch.object(botmain, "upcoming_meetings", return_value=[]),
+            mock.patch.object(botmain, "Fetcher", lambda **kw: object()),
+            contextlib.redirect_stdout(out),
+            contextlib.redirect_stderr(out),
+        ):
             code = botmain.main(["run"])
         self.assertEqual(code, 1)
         self.assertIn("virhe=ConnectionError", out.getvalue())
@@ -378,9 +474,12 @@ class RunTest(unittest.TestCase):
         hit = (Path("meetings/perusturvalautakunta/601.json"), meeting)
         args = types.SimpleNamespace(dry_run=False, config=None, meeting="601", since=None)
         out = io.StringIO()
-        with mock.patch.dict("os.environ", {"BOT_CONFIG": json.dumps(cfg), "DISCORD_BOT_TOKEN": "t"}), \
-             mock.patch.object(botmain, "find_meeting", return_value=hit), \
-             contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        with (
+            mock.patch.dict("os.environ", {"BOT_CONFIG": json.dumps(cfg), "DISCORD_BOT_TOKEN": "t"}),
+            mock.patch.object(botmain, "find_meeting", return_value=hit),
+            contextlib.redirect_stdout(out),
+            contextlib.redirect_stderr(out),
+        ):
             code = botmain.run(args, discord=FakeDiscord(), fetcher=FakeFetcher())
         self.assertIn("ei_seurattu=1", out.getvalue())
         self.assertIn("tuntematon_slug=1", out.getvalue())
@@ -388,8 +487,10 @@ class RunTest(unittest.TestCase):
 
     def test_dry_run_refused_in_ci(self):
         args = types.SimpleNamespace(dry_run=True, config=None, meeting=None, since=None)
-        with mock.patch.dict("os.environ", {"CI": "true", "BOT_CONFIG": CFG}), \
-             contextlib.redirect_stderr(io.StringIO()):
+        with (
+            mock.patch.dict("os.environ", {"CI": "true", "BOT_CONFIG": CFG}),
+            contextlib.redirect_stderr(io.StringIO()),
+        ):
             self.assertEqual(botmain.run(args), 2)
 
 

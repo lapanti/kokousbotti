@@ -73,7 +73,7 @@ def _link(text: str, url: str | None, *, no_preview: bool = False) -> str:
 # group already uses for hand-made threads. Only the last word inflects:
 # "Rakennus- ja ympäristölautakunta" -> "Rakennus- ja ympäristölautakunnan".
 _GENITIVE = [
-    ("kunta", "kunnan"),        # lautakunta, johtokunta, toimikunta
+    ("kunta", "kunnan"),  # lautakunta, johtokunta, toimikunta
     ("hallitus", "hallituksen"),
     ("valtuusto", "valtuuston"),
     ("jaosto", "jaoston"),
@@ -146,10 +146,8 @@ def _totals(vote: dict) -> str:
 
 def _vote_reason(item: dict) -> str | None:
     """The latest earlier roll call on the case, or on a matter with the same title."""
-    for match, lead in (("case_no", "Asiasta äänestettiin aiemmin"),
-                        ("title", "Vastaavasta asiasta äänestettiin")):
-        voted = next((h for h in item.get("history") or [] if h["match"] == match and h.get("votes")),
-                     None)
+    for match, lead in (("case_no", "Asiasta äänestettiin aiemmin"), ("title", "Vastaavasta asiasta äänestettiin")):
+        voted = next((h for h in item.get("history") or [] if h["match"] == match and h.get("votes")), None)
         if voted:
             where = f"{lead} ({voted['body']} {fi_date(voted['date'])})"
             vote = voted["votes"][0]
@@ -160,8 +158,7 @@ def _vote_reason(item: dict) -> str | None:
 
 def _theme_often_voted(item: dict) -> bool:
     n, voted = item.get("theme_n") or 0, item.get("theme_voted") or 0
-    return (item.get("theme") not in (None, "luokittelematon")
-            and n >= THEME_MIN_N and voted / n >= THEME_VOTED_SHARE)
+    return item.get("theme") not in (None, "luokittelematon") and n >= THEME_MIN_N and voted / n >= THEME_VOTED_SHARE
 
 
 def reasons(item: dict) -> tuple[list[str], list[str]]:
@@ -182,13 +179,13 @@ def reasons(item: dict) -> tuple[list[str], list[str]]:
         attention.append(vote)
     for d in (item.get("dissents") or [])[:1]:
         who = ", ".join(d.get("parties") or [])
-        attention.append(f"Eriävä mielipide aiemmin ({d['body']} {fi_date(d['date'])}"
-                         + (f", {who})" if who else ")"))
+        attention.append(f"Eriävä mielipide aiemmin ({d['body']} {fi_date(d['date'])}" + (f", {who})" if who else ")"))
     if (item.get("max_amount") or 0) >= BIG_AMOUNT:
         attention.append(f"Suurin mainittu summa {eur(item['max_amount'])}")
     if _theme_often_voted(item):
-        attention.append(f"Aihepiiristä ({item['theme']}) äänestetty tällä kaudella "
-                         f"{item['theme_voted']}/{item['theme_n']} kertaa")
+        attention.append(
+            f"Aihepiiristä ({item['theme']}) äänestetty tällä kaudella {item['theme_voted']}/{item['theme_n']} kertaa"
+        )
     # Same diaarinumero only: a title match without a vote is mostly a recurring heading.
     same_case = [h for h in item.get("history") or [] if h["match"] == "case_no"]
     if same_case:
@@ -219,8 +216,9 @@ def _background(brief: dict) -> str:
     a = brief.get("alignment") or {}
     rows = a.get("rows") or []
     if rows and not all(r["low_n"] for r in rows):
-        lines.append(f"**Samalla puolella kuin {a['focus']}** tässä toimielimessä tällä kaudella "
-                     f"({a['roll_calls']} äänestystä):")
+        lines.append(
+            f"**Samalla puolella kuin {a['focus']}** tässä toimielimessä tällä kaudella ({a['roll_calls']} äänestystä):"
+        )
         lines.extend(f"• {r['party']} {round(100 * r['rate'])} % ({r['same']}/{r['total']})" for r in rows)
     return "\n".join(lines)
 

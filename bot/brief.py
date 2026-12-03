@@ -95,9 +95,12 @@ def _term_entries(muni: Municipality, idx: Index, body_slug: str, date: str) -> 
     if not term:
         return []
     return [
-        e for e in idx.entries
-        if e["body_slug"] == body_slug and e["doctype"] == "Pöytäkirja"
-        and e["date"] < date and muni.term_for_date(e["date"]) == term
+        e
+        for e in idx.entries
+        if e["body_slug"] == body_slug
+        and e["doctype"] == "Pöytäkirja"
+        and e["date"] < date
+        and muni.term_for_date(e["date"]) == term
     ]
 
 
@@ -120,8 +123,13 @@ def _alignment(entries: list[dict], focus: str) -> dict:
                 total[party] += 1
                 same[party] += side == sides[focus]
     rows = [
-        {"party": p, "same": same[p], "total": total[p], "rate": round(same[p] / total[p], 3),
-         "low_n": total[p] < MIN_AGREE_N}
+        {
+            "party": p,
+            "same": same[p],
+            "total": total[p],
+            "rate": round(same[p] / total[p], 3),
+            "low_n": total[p] < MIN_AGREE_N,
+        }
         for p in sorted(total, key=lambda p: (-same[p] / total[p], p))
     ]
     return {"focus": focus, "roll_calls": n_votes, "suspect_excluded": n_suspect, "rows": rows}
@@ -160,8 +168,11 @@ def is_initiative(item: dict) -> bool:
 def _initiative_row(e: dict) -> dict:
     ini = e["item"]["initiative"]
     return {
-        "ref": ini.get("ref"), "party": norm_party(ini["party"]) if ini.get("party") else None,
-        "date": e["date"], "title": e["item"].get("title"), "url": e["item"].get("url"),
+        "ref": ini.get("ref"),
+        "party": norm_party(ini["party"]) if ini.get("party") else None,
+        "date": e["date"],
+        "title": e["item"].get("title"),
+        "url": e["item"].get("url"),
     }
 
 
@@ -174,8 +185,10 @@ def _dissents(idx: Index, item: dict, history: list[dict]) -> list[dict]:
         for e in idx.by_case.get(item.get("case_no") or "", []):
             if e["item"].get("url") == h["url"]:
                 text = " ".join(str(v) for v in (e["item"].get("sections") or {}).values())
-                out += [{"date": h["date"], "body": h["body"], "url": h["url"], "parties": d["parties"]}
-                        for d in parse_dissents(text)]
+                out += [
+                    {"date": h["date"], "body": h["body"], "url": h["url"], "parties": d["parties"]}
+                    for d in parse_dissents(text)
+                ]
     return out
 
 
@@ -189,8 +202,10 @@ def _focus_lost(idx: Index, item: dict, meeting: dict, focus: str) -> list[dict]
     for e in idx.by_case.get(item["case_no"], []):
         if e["date"] >= date or e["doctype"] != "Pöytäkirja" or e["meeting_id"] == meeting.get("id"):
             continue
-        out += [{"date": e["date"], "body": e["body"], "url": e["item"].get("url"), **lost}
-                for lost in lost_proposals(e["item"], focus)]
+        out += [
+            {"date": e["date"], "body": e["body"], "url": e["item"].get("url"), **lost}
+            for lost in lost_proposals(e["item"], focus)
+        ]
     return sorted(out, key=lambda r: r["date"], reverse=True)
 
 
@@ -217,8 +232,7 @@ def analyze_meeting(
             item["case_no"] = case
         routine = is_routine(item.get("title"))
         secs = item.get("sections") or {}
-        theme = _theme(item.get("title"), secs.get("paatosehdotus") or item.get("decision"),
-                       meeting.get("body"))
+        theme = _theme(item.get("title"), secs.get("paatosehdotus") or item.get("decision"), meeting.get("body"))
         stats = theme_stats.get(theme, {"n": 0, "voted": 0})
         history = related_items(idx, item, meeting)
         amounts = euro_amounts(_item_text(item))
@@ -228,25 +242,27 @@ def analyze_meeting(
         contested = not routine and (any(h["votes"] for h in history) or bool(dissents) or often_voted)
         if not routine:
             item_themes.add(theme)
-        items.append({
-            "id": item.get("id"),
-            "ordinal": item.get("ordinal"),
-            "title": item.get("title"),
-            "url": item.get("url"),
-            "routine": routine,
-            "case_no": item.get("case_no"),
-            "valmistelija": secs.get("valmistelija"),
-            "attachments": len(item.get("attachments") or []),
-            "theme": theme,
-            "theme_suggested": True,
-            "theme_voted": stats["voted"],
-            "theme_n": stats["n"],
-            "contested_heuristic": contested,
-            "max_amount": max(amounts) if amounts else None,
-            "history": history,
-            "dissents": dissents,
-            "focus_lost": focus_lost,
-        })
+        items.append(
+            {
+                "id": item.get("id"),
+                "ordinal": item.get("ordinal"),
+                "title": item.get("title"),
+                "url": item.get("url"),
+                "routine": routine,
+                "case_no": item.get("case_no"),
+                "valmistelija": secs.get("valmistelija"),
+                "attachments": len(item.get("attachments") or []),
+                "theme": theme,
+                "theme_suggested": True,
+                "theme_voted": stats["voted"],
+                "theme_n": stats["n"],
+                "contested_heuristic": contested,
+                "max_amount": max(amounts) if amounts else None,
+                "history": history,
+                "dissents": dissents,
+                "focus_lost": focus_lost,
+            }
+        )
 
     # Initiatives: same case as an agenda item (any time), or same theme this term.
     cases = {i["case_no"] for i in items if i["case_no"]}
@@ -258,7 +274,8 @@ def analyze_meeting(
             continue
         same_case = e["item"].get("case_no") in cases
         same_theme = (
-            term is not None and muni.term_for_date(e["date"]) == term
+            term is not None
+            and muni.term_for_date(e["date"]) == term
             and classify_theme(e["item"].get("title"), None) in item_themes
         )
         key = ini.get("ref") or e["item"].get("url")
@@ -271,8 +288,12 @@ def analyze_meeting(
 
     return {
         "meeting": {
-            "id": meeting.get("id"), "body": meeting.get("body"), "body_slug": body_slug,
-            "date": date, "doctype": meeting.get("doctype"), "url": meeting.get("url"),
+            "id": meeting.get("id"),
+            "body": meeting.get("body"),
+            "body_slug": body_slug,
+            "date": date,
+            "doctype": meeting.get("doctype"),
+            "url": meeting.get("url"),
         },
         "term": term.election if term else None,
         "items": items,

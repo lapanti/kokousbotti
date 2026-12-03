@@ -70,5 +70,4 @@ def error(kind: str, status: int | None = None) -> None:
     """An error by kind (an exception class name) and optional HTTP status. No message text:
     exception messages can carry URLs, ids or response bodies."""
     kind = kind if _SAFE_KEY.match(kind.lower()) else "Error"
-    print(f"virhe={kind}" + (f" status={status}" if status is not None else ""),
-          file=sys.stderr, flush=True)
+    print(f"virhe={kind}" + (f" status={status}" if status is not None else ""), file=sys.stderr, flush=True)

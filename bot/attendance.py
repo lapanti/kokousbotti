@@ -37,20 +37,23 @@ _NAME_DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})\s*$")
 
 def poll_hours(meeting_date: str, now: datetime.datetime) -> int:
     """Hours from `now` to noon on the meeting day (Helsinki), within Discord's 1..768."""
-    end = datetime.datetime.combine(datetime.date.fromisoformat(meeting_date),
-                                    datetime.time(12), tzinfo=HELSINKI)
+    end = datetime.datetime.combine(datetime.date.fromisoformat(meeting_date), datetime.time(12), tzinfo=HELSINKI)
     hours = math.ceil((end - now).total_seconds() / 3600)
     return max(1, min(POLL_HOURS_MAX, hours))
 
 
 def poll_message(meeting_date: str, now: datetime.datetime) -> dict:
-    return {"poll": {
-        "question": {"text": QUESTION},
-        "answers": [{"poll_media": {"text": YES, "emoji": {"name": "👍"}}},
-                    {"poll_media": {"text": NO, "emoji": {"name": "😢"}}}],
-        "duration": poll_hours(meeting_date, now),
-        "allow_multiselect": False,
-    }}
+    return {
+        "poll": {
+            "question": {"text": QUESTION},
+            "answers": [
+                {"poll_media": {"text": YES, "emoji": {"name": "👍"}}},
+                {"poll_media": {"text": NO, "emoji": {"name": "😢"}}},
+            ],
+            "duration": poll_hours(meeting_date, now),
+            "allow_multiselect": False,
+        }
+    }
 
 
 def name_date(thread_name: str | None) -> str | None:
@@ -68,8 +71,7 @@ def find_poll(messages: list[dict], bot_id: str) -> dict | None:
     """The bot's attendance poll among a thread's messages."""
     for msg in messages:
         poll = msg.get("poll") or {}
-        if str((msg.get("author") or {}).get("id")) == bot_id and \
-                (poll.get("question") or {}).get("text") == QUESTION:
+        if str((msg.get("author") or {}).get("id")) == bot_id and (poll.get("question") or {}).get("text") == QUESTION:
             return msg
     return None
 
@@ -106,8 +108,9 @@ def plan_personal(absent: list[str], deputy_of: dict[str, str]) -> list[tuple[st
     return [(deputy_of[m], "certain", m) for m in absent if m in deputy_of]
 
 
-def plan_ordered(absent: list[str], deputies: tuple[str, ...], declined: set[str],
-                 n_off: int) -> list[tuple[str, str, str]]:
+def plan_ordered(
+    absent: list[str], deputies: tuple[str, ...], declined: set[str], n_off: int
+) -> list[tuple[str, str, str]]:
     """(deputy, kind, cause) down an ordered deputy list; `cause` is whose seat it is."""
     queue = list(absent)
     held, queue = queue[:n_off], queue[n_off:]  # seats an off-Discord deputy may fill
@@ -130,8 +133,7 @@ def plan_ordered(absent: list[str], deputies: tuple[str, ...], declined: set[str
 
 def todo(plan: list[tuple[str, str, str]], sent: set[tuple[str, str]]) -> list[tuple[str, str, str]]:
     """The planned pings not yet sent. A certain ping follows an earlier possible one."""
-    return [(d, kind, cause) for d, kind, cause in plan
-            if (d, kind) not in sent and (d, "certain") not in sent]
+    return [(d, kind, cause) for d, kind, cause in plan if (d, kind) not in sent and (d, "certain") not in sent]
 
 
 def ping_message(deputy: str, kind: str, cause: str, poll_id: str, off_names: tuple[str, ...]) -> dict:
@@ -140,10 +142,11 @@ def ping_message(deputy: str, kind: str, cause: str, poll_id: str, off_names: tu
     if kind == "possible":
         who = " ja ".join(off_names)
         pron = "Jos hän ei pääse" if len(off_names) == 1 else "Jos he eivät pääse"
-        text += (f"{POSSIBLE}: {who}. {pron}, kutsu tulee sinulle. "
-                 "Jos et pääse, vastaa yllä olevaan kyselyyn.")
+        text += f"{POSSIBLE}: {who}. {pron}, kutsu tulee sinulle. Jos et pääse, vastaa yllä olevaan kyselyyn."
     else:
         text += "Pääsetkö sinä? Vastaa yllä olevaan kyselyyn."
-    return {"content": text,
-            "message_reference": {"message_id": poll_id, "fail_if_not_exists": False},
-            "allowed_mentions": {"parse": [], "users": [deputy], "replied_user": False}}
+    return {
+        "content": text,
+        "message_reference": {"message_id": poll_id, "fail_if_not_exists": False},
+        "allowed_mentions": {"parse": [], "users": [deputy], "replied_user": False},
+    }

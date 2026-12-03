@@ -18,9 +18,7 @@ from __future__ import annotations
 import json
 import re
 
-_CASE_NO = re.compile(
-    r"(?<![\d/])(\d{1,5}/\d{2}\.\d{2}\.\d{2}/\d{4})(?![\d/])|\b(KIRDno-\d{4}-\d+)\b"
-)
+_CASE_NO = re.compile(r"(?<![\d/])(\d{1,5}/\d{2}\.\d{2}\.\d{2}/\d{4})(?![\d/])|\b(KIRDno-\d{4}-\d+)\b")
 
 
 def extract_case_no(text: str | None) -> str | None:

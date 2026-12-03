@@ -40,10 +40,14 @@ _OUTCOMES: list[tuple[str, re.Pattern]] = [
     ("palautettu", re.compile(r"palautt\w* asian|palautt\w* valmisteluun|återremitt", re.I)),
     ("pöydälle", re.compile(r"pöydälle|bordlä", re.I)),
     ("muutettuna", re.compile(r"muutoksin|muutettuna|seuraavin lisäyksin|lisäyksin|med ändring", re.I)),
-    ("hyväksytty ehdotuksen mukaan", re.compile(
-        r"(?:päätös)?ehdotuksen mukaisesti|hyväksy\w* (?:päätös)?ehdotuksen|enligt förslaget|"
-        r"godkän\w* förslaget|päätti yksimielisesti ehdotuksen|merkitsi \w* ?tiedoksi|antecknade",
-        re.I)),
+    (
+        "hyväksytty ehdotuksen mukaan",
+        re.compile(
+            r"(?:päätös)?ehdotuksen mukaisesti|hyväksy\w* (?:päätös)?ehdotuksen|enligt förslaget|"
+            r"godkän\w* förslaget|päätti yksimielisesti ehdotuksen|merkitsi \w* ?tiedoksi|antecknade",
+            re.I,
+        ),
+    ),
 ]
 UNKNOWN_OUTCOME = "tuntematon"
 
@@ -133,8 +137,7 @@ def lost_proposals(item: dict, party: str) -> list[dict]:
         label, kind = (d.get(f"{side}_label") or "").lower(), d.get(f"{side}_kind")
         if kind == "pohjaehdotus":
             continue
-        named = [p for p in proposals if _surname_stem(p.get("proposer"))
-                 and _surname_stem(p.get("proposer")) in label]
+        named = [p for p in proposals if _surname_stem(p.get("proposer")) and _surname_stem(p.get("proposer")) in label]
         if named:
             losers = named
         else:

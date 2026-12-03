@@ -52,8 +52,9 @@ def unknown_slugs(muni, cfg) -> int:
     return sum(1 for slug in cfg.bodies if slug not in known)
 
 
-def follow_up(cfg, discord: Discord, threads: list[dict], *, dry_run: bool, stats: dict,
-              now: datetime.datetime) -> None:
+def follow_up(
+    cfg, discord: Discord, threads: list[dict], *, dry_run: bool, stats: dict, now: datetime.datetime
+) -> None:
     """For the bot's active threads of a body with members: add the attendance poll when it
     is missing (posts made before polls existed) and ping deputies for "En pääse" answers."""
     by_tag = {b.tag: b for b in cfg.bodies.values() if b.polls and b.tag}
@@ -100,12 +101,13 @@ def deputy_pings(body: BodyConfig, no: set[str], sent: set[tuple[str, str]], pol
     """The replies to send for the poll's "En pääse" voters `no`, leaving out those `sent`."""
     absent = [m for m in body.members if m in no]
     if body.deputies:
-        plan = attendance.plan_ordered(absent, body.deputies, no & set(body.deputies),
-                                       len(body.deputies_off_discord))
+        plan = attendance.plan_ordered(absent, body.deputies, no & set(body.deputies), len(body.deputies_off_discord))
     else:
         plan = attendance.plan_personal(absent, body.deputy_of)
-    return [attendance.ping_message(deputy, kind, cause, poll_id, body.deputies_off_discord)
-            for deputy, kind, cause in attendance.todo(plan, sent)]
+    return [
+        attendance.ping_message(deputy, kind, cause, poll_id, body.deputies_off_discord)
+        for deputy, kind, cause in attendance.todo(plan, sent)
+    ]
 
 
 def _count_error(stats: dict, e: Exception) -> None:
@@ -176,9 +178,18 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
         return 1
     found, crawl_lines = new
 
-    stats = {"uusia": len(found), "postattu": 0, "jo_olemassa": 0, "tagi_puuttuu": 0,
-             "ei_seurattu": 0, "tuntematon_slug": unknown_slugs(muni, cfg), "virheita": 0,
-             "kyselyt": 0, "varapingit": 0, "crawl_varoituksia": crawl_lines}
+    stats = {
+        "uusia": len(found),
+        "postattu": 0,
+        "jo_olemassa": 0,
+        "tagi_puuttuu": 0,
+        "ei_seurattu": 0,
+        "tuntematon_slug": unknown_slugs(muni, cfg),
+        "virheita": 0,
+        "kyselyt": 0,
+        "varapingit": 0,
+        "crawl_varoituksia": crawl_lines,
+    }
     threads: list[dict] | None = None
     existing: set[tuple] | None = None
     if discord is not None:
@@ -190,8 +201,16 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
         # By loose name or by tag + date (render.thread_keys), so hand-made threads count too.
         existing = set().union(*(render.thread_keys(t["name"], t["tags"]) for t in threads))
 
-    r = _Run(cfg=cfg, muni=muni, idx=build_index(muni), discord=discord, existing=existing,
-             dry_run=args.dry_run, stats=stats, now=_now())
+    r = _Run(
+        cfg=cfg,
+        muni=muni,
+        idx=build_index(muni),
+        discord=discord,
+        existing=existing,
+        dry_run=args.dry_run,
+        stats=stats,
+        now=_now(),
+    )
     for f in found:
         _post(r, f)
 
@@ -255,10 +274,20 @@ def _post(r: _Run, f: dict) -> None:
         keys = render.post_keys(name, body.tag, f["meeting"]["date"])
         msg = render.message(brief, body.mode, body.members)
         if r.dry_run:
-            print(json.dumps({"name": name, "tag": body.tag, "message": msg,
-                              "embed_chars": render.embed_chars(msg), "poll": body.polls,
-                              "thread_exists": None if r.existing is None else bool(keys & r.existing)},
-                             ensure_ascii=False, indent=2))
+            print(
+                json.dumps(
+                    {
+                        "name": name,
+                        "tag": body.tag,
+                        "message": msg,
+                        "embed_chars": render.embed_chars(msg),
+                        "poll": body.polls,
+                        "thread_exists": None if r.existing is None else bool(keys & r.existing),
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
             return
         assert r.discord is not None and r.existing is not None  # a real run has a client
         if keys & r.existing:
@@ -281,8 +310,9 @@ def main(argv: list[str] | None = None) -> int:
     p_run = sub.add_parser("run", help="post new agendas")
     p_run.add_argument("--dry-run", action="store_true", help="print payloads, post nothing (local only)")
     p_run.add_argument("--config", default=None, help="local config JSON instead of BOT_CONFIG")
-    p_run.add_argument("--meeting", default=None,
-                       help="post (or with --dry-run, print) this on-disk meeting; for testing")
+    p_run.add_argument(
+        "--meeting", default=None, help="post (or with --dry-run, print) this on-disk meeting; for testing"
+    )
     p_run.add_argument("--since", default=None, help="ISO date (default: today)")
     p_polls = sub.add_parser("polls", help="attendance polls and deputy pings only (no crawl)")
     p_polls.add_argument("--dry-run", action="store_true", help="print replies, send nothing (local only)")

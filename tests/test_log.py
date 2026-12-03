@@ -34,11 +34,14 @@ SECRET = "Salainen testiotsikko 123456789012345678"
 def _capture(fn, env: dict, *args, **kwargs) -> tuple[int, str]:
     out = io.StringIO()
     # Never let a test reach the live portal.
-    with mock.patch.dict("os.environ", env, clear=True), \
-         mock.patch.object(botmain, "upcoming_meetings", return_value=[]), \
-         mock.patch.object(botmain, "Fetcher", lambda **kw: object()), \
-         mock.patch.object(botmain, "_now", return_value=NOW), \
-         contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+    with (
+        mock.patch.dict("os.environ", env, clear=True),
+        mock.patch.object(botmain, "upcoming_meetings", return_value=[]),
+        mock.patch.object(botmain, "Fetcher", lambda **kw: object()),
+        mock.patch.object(botmain, "_now", return_value=NOW),
+        contextlib.redirect_stdout(out),
+        contextlib.redirect_stderr(out),
+    ):
         code = fn(*args, **kwargs)
     return code, out.getvalue()
 
@@ -67,21 +70,25 @@ class LogTest(unittest.TestCase):
             log.error("ConnectionError")
             log.error("DiscordError", 403)
             log.error(SECRET)
-        self.assertEqual(err.getvalue().splitlines(),
-                         ["virhe=ConnectionError", "virhe=DiscordError status=403", "virhe=Error"])
+        self.assertEqual(
+            err.getvalue().splitlines(), ["virhe=ConnectionError", "virhe=DiscordError status=403", "virhe=Error"]
+        )
 
 
 class GuardTest(unittest.TestCase):
     ARGS = types.SimpleNamespace(dry_run=False, config=None)
 
     def test_polls_dry_run_refused_in_ci(self):
-        code, text = _capture(botmain.polls, {"CI": "true", "BOT_CONFIG": CFG},
-                              types.SimpleNamespace(dry_run=True, config=None), discord=FakeDiscord())
+        code, text = _capture(
+            botmain.polls,
+            {"CI": "true", "BOT_CONFIG": CFG},
+            types.SimpleNamespace(dry_run=True, config=None),
+            discord=FakeDiscord(),
+        )
         self.assertEqual((code, text), (2, "virhe=DryRunInCI\n"))
 
     def test_tags_refused_in_ci(self):
-        code, text = _capture(botmain.tags, {"CI": "true", "BOT_CONFIG": CFG}, self.ARGS,
-                              discord=FakeDiscord())
+        code, text = _capture(botmain.tags, {"CI": "true", "BOT_CONFIG": CFG}, self.ARGS, discord=FakeDiscord())
         self.assertEqual((code, text), (2, "virhe=TagsInCI\n"))
 
     def test_bad_config_and_missing_token(self):
@@ -94,10 +101,12 @@ class GuardTest(unittest.TestCase):
 
     def test_missing_token_stops_before_the_crawl(self):
         args = types.SimpleNamespace(dry_run=False, config=None, meeting=None, since=None)
-        with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True), \
-             mock.patch.object(botmain, "upcoming_meetings") as crawl_mock, \
-             mock.patch.object(botmain, "Fetcher") as fetcher_mock, \
-             contextlib.redirect_stderr(io.StringIO()):
+        with (
+            mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True),
+            mock.patch.object(botmain, "upcoming_meetings") as crawl_mock,
+            mock.patch.object(botmain, "Fetcher") as fetcher_mock,
+            contextlib.redirect_stderr(io.StringIO()),
+        ):
             self.assertEqual(botmain.run(args), 2)
         crawl_mock.assert_not_called()
         fetcher_mock.assert_not_called()
@@ -108,8 +117,9 @@ class GuardTest(unittest.TestCase):
                 raise DiscordError(502)
 
         code, text = _capture(botmain.polls, {"BOT_CONFIG": CFG}, self.ARGS, discord=NoMe())
-        self.assertEqual((code, text.splitlines()),
-                         (1, ["virhe=DiscordError status=502", "kyselyt=0 varapingit=0 virheita=1"]))
+        self.assertEqual(
+            (code, text.splitlines()), (1, ["virhe=DiscordError status=502", "kyselyt=0 varapingit=0 virheita=1"])
+        )
 
     def test_thread_listing_error_logs_status_only(self):
         class Forbidden(FakeDiscord):
@@ -164,18 +174,25 @@ class CrawlOutputTest(unittest.TestCase):
             root = Path(tmp)
             (root / muni.slug / "meetings").mkdir(parents=True)
             (root / muni.slug / "bodies.json").write_text(json.dumps([{"id": "77", "name": "Testilautakunta"}]))
-            fetcher = NotPublished404Fetcher({
-                "page=meetings&id=77": ("<title>Testilautakunta | x</title>"
-                                        "<a href='DREQUEST.PHP?page=meeting&id=400'>"),
-                "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
-            })
+            fetcher = NotPublished404Fetcher(
+                {
+                    "page=meetings&id=77": (
+                        "<title>Testilautakunta | x</title><a href='DREQUEST.PHP?page=meeting&id=400'>"
+                    ),
+                    "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
+                }
+            )
             fetcher.cache_dir = root / "cache"
             args = types.SimpleNamespace(dry_run=dry_run, config=None, meeting=None, since="2026-09-29")
             out = io.StringIO()
-            with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok"}, clear=True), \
-                 mock.patch.object(crawl, "DATA_ROOT", root), mock.patch.object(upcoming, "DATA_ROOT", root), \
-                 mock.patch.object(botmain, "followed_body_ids", return_value=["77"]), \
-                 contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+            with (
+                mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok"}, clear=True),
+                mock.patch.object(crawl, "DATA_ROOT", root),
+                mock.patch.object(upcoming, "DATA_ROOT", root),
+                mock.patch.object(botmain, "followed_body_ids", return_value=["77"]),
+                contextlib.redirect_stdout(out),
+                contextlib.redirect_stderr(out),
+            ):
                 botmain.run(args, discord=FakeDiscord(), fetcher=fetcher)
             # The crawl did run and wrote the meeting: the warning came from real code.
             self.assertTrue((root / muni.slug / "meetings" / "testilautakunta" / "400.json").exists())
@@ -186,9 +203,11 @@ class FollowUpErrorTest(unittest.TestCase):
     """A failure in one thread is counted, logged by type, and the other threads still run."""
 
     def test_exception_message_never_reaches_log(self):
-        threads = [_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
-                   _thread("t2", "Kunnanhallituksen kokous 9.12.2026", KH_TAG),
-                   _thread("t3", "Kunnanhallituksen kokous 10.12.2026", KH_TAG)]
+        threads = [
+            _thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
+            _thread("t2", "Kunnanhallituksen kokous 9.12.2026", KH_TAG),
+            _thread("t3", "Kunnanhallituksen kokous 10.12.2026", KH_TAG),
+        ]
 
         class Flaky(FakeDiscord):
             def messages(self, channel_id, max_pages=20):
@@ -198,11 +217,12 @@ class FollowUpErrorTest(unittest.TestCase):
                     raise DiscordError(500)
                 return [_poll_msg("p3")]
 
-        code, text = _capture(botmain.polls, {"BOT_CONFIG": CFG}, GuardTest.ARGS,
-                              discord=Flaky(threads=threads))
+        code, text = _capture(botmain.polls, {"BOT_CONFIG": CFG}, GuardTest.ARGS, discord=Flaky(threads=threads))
         self.assertEqual(code, 1)
-        self.assertEqual(text.splitlines(), ["virhe=RuntimeError", "virhe=DiscordError status=500",
-                                             "kyselyt=0 varapingit=0 virheita=2"])
+        self.assertEqual(
+            text.splitlines(),
+            ["virhe=RuntimeError", "virhe=DiscordError status=500", "kyselyt=0 varapingit=0 virheita=2"],
+        )
         _assert_clean(self, text)
 
     def test_tags_prints_locally(self):

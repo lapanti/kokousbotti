@@ -11,14 +11,21 @@ from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "sync-data.sh"
 # A throwaway repository: none of the user's git config (signing, hooks) applies to it.
-GIT_ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull,
-           "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid",
-           "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
+GIT_ENV = {
+    **os.environ,
+    "GIT_CONFIG_GLOBAL": os.devnull,
+    "GIT_CONFIG_SYSTEM": os.devnull,
+    "GIT_AUTHOR_NAME": "t",
+    "GIT_AUTHOR_EMAIL": "t@example.invalid",
+    "GIT_COMMITTER_NAME": "t",
+    "GIT_COMMITTER_EMAIL": "t@example.invalid",
+}
 
 
 def _git(*args: str, cwd: Path) -> str:
-    return subprocess.run(["git", *args], cwd=cwd, env=GIT_ENV, check=True,
-                          capture_output=True, text=True).stdout.strip()
+    return subprocess.run(
+        ["git", *args], cwd=cwd, env=GIT_ENV, check=True, capture_output=True, text=True
+    ).stdout.strip()
 
 
 @unittest.skipUnless(shutil.which("git") and shutil.which("bash"), "needs git and bash")
@@ -46,8 +53,12 @@ class SyncDataTest(unittest.TestCase):
         _git("push", "-q", "origin", "main", cwd=self.kp)
 
     def _sync(self, muni: str = "testikunta") -> subprocess.CompletedProcess:
-        return subprocess.run(["bash", str(self.bot / "scripts" / "sync-data.sh"), str(self.kp), muni],
-                              env=GIT_ENV, capture_output=True, text=True)
+        return subprocess.run(
+            ["bash", str(self.bot / "scripts" / "sync-data.sh"), str(self.kp), muni],
+            env=GIT_ENV,
+            capture_output=True,
+            text=True,
+        )
 
     def test_copies_without_rosters_and_records_the_ref(self):
         self._push()

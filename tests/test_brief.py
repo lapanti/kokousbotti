@@ -74,19 +74,24 @@ class InitiativeTest(unittest.TestCase):
     EMPTY: ClassVar[dict] = {"ref": None, "proposer": "…", "party": None, "name": None}
 
     def test_parsed_initiative(self):
-        self.assertTrue(is_initiative({"title": "Valtuustoaloite 17/2026: X",
-                                       "initiative": {"ref": "17/2026", "party": "vihr"}}))
+        self.assertTrue(
+            is_initiative({"title": "Valtuustoaloite 17/2026: X", "initiative": {"ref": "17/2026", "party": "vihr"}})
+        )
 
     def test_listing_and_permit_dropped(self):
-        for title in ("Vireillä olevat valtuustoaloitteet",
-                      "Kunnanvaltuuston kokouksessa jätetyt valtuustoaloitteet",
-                      "Aloittamisoikeuden hakeminen erillisenä toimenpiteenä",
-                      "Porkkalan lukion aloituspaikkojen hyväksyminen"):
+        for title in (
+            "Vireillä olevat valtuustoaloitteet",
+            "Kunnanvaltuuston kokouksessa jätetyt valtuustoaloitteet",
+            "Aloittamisoikeuden hakeminen erillisenä toimenpiteenä",
+            "Porkkalan lukion aloituspaikkojen hyväksyminen",
+        ):
             self.assertFalse(is_initiative({"title": title, "initiative": self.EMPTY}), title)
 
     def test_unparsed_single_initiative_kept(self):
-        for title in ("Nuorisovaltuuston aloite nuorten kesätyömahdollisuuksista",
-                      "Valtuustoaloite nro 17/2022: Pitkä hiihtolatu Kirkkonummelle"):
+        for title in (
+            "Nuorisovaltuuston aloite nuorten kesätyömahdollisuuksista",
+            "Valtuustoaloite nro 17/2022: Pitkä hiihtolatu Kirkkonummelle",
+        ):
             self.assertTrue(is_initiative({"title": title, "initiative": self.EMPTY}), title)
 
     def test_none(self):
@@ -96,27 +101,63 @@ class InitiativeTest(unittest.TestCase):
 class LostProposalTest(unittest.TestCase):
     def _item(self, label, kind="vastaehdotus", winner="jaa", proposals=None):
         side = "ei" if winner == "jaa" else "jaa"
-        return {"proposals": proposals if proposals is not None else [
-                    {"proposer": "Maija Meikäläinen", "party": "vihr", "kind": "vastaehdotus"}],
-                "votes": [{"direction": {"winner": winner, f"{side}_label": label, f"{side}_kind": kind,
-                                         f"{winner}_kind": "pohjaehdotus"}}]}
+        return {
+            "proposals": proposals
+            if proposals is not None
+            else [{"proposer": "Maija Meikäläinen", "party": "vihr", "kind": "vastaehdotus"}],
+            "votes": [
+                {
+                    "direction": {
+                        "winner": winner,
+                        f"{side}_label": label,
+                        f"{side}_kind": kind,
+                        f"{winner}_kind": "pohjaehdotus",
+                    }
+                }
+            ],
+        }
 
     def test_named_in_label(self):
         lost = lost_proposals(self._item("Maija Meikäläisen vastaehdotusta"), "vihr")
         self.assertEqual([r["proposer"] for r in lost], ["Maija Meikäläinen"])
 
     def test_other_partys_proposal_lost(self):
-        item = self._item("Erik Ekholmin vastaehdotusta", proposals=[
-            {"proposer": "Maija Meikäläinen", "party": "vihr", "kind": "vastaehdotus"},
-            {"proposer": "Erik Ekholm", "party": "rkp", "kind": "vastaehdotus"}])
+        item = self._item(
+            "Erik Ekholmin vastaehdotusta",
+            proposals=[
+                {"proposer": "Maija Meikäläinen", "party": "vihr", "kind": "vastaehdotus"},
+                {"proposer": "Erik Ekholm", "party": "rkp", "kind": "vastaehdotus"},
+            ],
+        )
         self.assertEqual(lost_proposals(item, "vihr"), [])
 
     def test_unnamed_label_needs_sole_proposer_party(self):
-        self.assertEqual(len(lost_proposals(self._item("asian jatkokäsittelyä", "jatkokasittely", proposals=[
-            {"proposer": "Teemu Testaaja", "party": "vihr", "kind": "palautusehdotus"}]), "vihr")), 1)
-        self.assertEqual(lost_proposals(self._item("vastaehdotusta", proposals=[
-            {"proposer": "A B", "party": "vihr", "kind": "vastaehdotus"},
-            {"proposer": "C D", "party": "kok", "kind": "vastaehdotus"}]), "vihr"), [])
+        self.assertEqual(
+            len(
+                lost_proposals(
+                    self._item(
+                        "asian jatkokäsittelyä",
+                        "jatkokasittely",
+                        proposals=[{"proposer": "Teemu Testaaja", "party": "vihr", "kind": "palautusehdotus"}],
+                    ),
+                    "vihr",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            lost_proposals(
+                self._item(
+                    "vastaehdotusta",
+                    proposals=[
+                        {"proposer": "A B", "party": "vihr", "kind": "vastaehdotus"},
+                        {"proposer": "C D", "party": "kok", "kind": "vastaehdotus"},
+                    ],
+                ),
+                "vihr",
+            ),
+            [],
+        )
 
     def test_base_proposal_side_or_no_winner_is_not_a_loss(self):
         self.assertEqual(lost_proposals(self._item("Maija Meikäläisen x", kind="pohjaehdotus"), "vihr"), [])
@@ -135,27 +176,51 @@ class ThemeTest(unittest.TestCase):
 def _entry(mid, date, item, doctype="Pöytäkirja", body="Kunnanhallitus", slug="kunnanhallitus"):
     from bot.related import _title_tokens
 
-    return {"meeting_id": mid, "body": body, "body_slug": slug, "date": date, "doctype": doctype,
-            "item": item, "tokens": _title_tokens(item.get("title"))}
+    return {
+        "meeting_id": mid,
+        "body": body,
+        "body_slug": slug,
+        "date": date,
+        "doctype": doctype,
+        "item": item,
+        "tokens": _title_tokens(item.get("title")),
+    }
 
 
 def _vote(jaa, ei, suspect=False):
-    return {"totals": {"jaa": 1, "ei": 1, "tyhja": 0}, "parties": {"jaa": jaa, "ei": ei, "tyhja": {}},
-            "suspect": suspect}
+    return {
+        "totals": {"jaa": 1, "ei": 1, "tyhja": 0},
+        "parties": {"jaa": jaa, "ei": ei, "tyhja": {}},
+        "suspect": suspect,
+    }
 
 
 class RelatedTest(unittest.TestCase):
     def setUp(self):
         self.idx = Index()
-        old = {"id": "1-5", "title": "Koulukuljetusten periaatteet", "case_no": "5/12.00.01/2025",
-               "url": "u1", "decision": "Kunnanhallitus päätti yksimielisesti palauttaa asian",
-               "votes": [_vote({"vihr": 2}, {"kok": 3})]}
-        similar = {"id": "2-3", "title": "Nuorisopalvelut kohdeavustukset 2025", "url": "u2",
-                   "decision": "päätti päätösehdotuksen mukaisesti", "votes": []}
-        later = {"id": "9-1", "title": "Koulukuljetusten periaatteet", "case_no": "5/12.00.01/2025",
-                 "url": "u9", "votes": []}
-        for e in (_entry("1", "2025-05-01", old), _entry("2", "2025-06-01", similar),
-                  _entry("9", "2027-01-01", later)):
+        old = {
+            "id": "1-5",
+            "title": "Koulukuljetusten periaatteet",
+            "case_no": "5/12.00.01/2025",
+            "url": "u1",
+            "decision": "Kunnanhallitus päätti yksimielisesti palauttaa asian",
+            "votes": [_vote({"vihr": 2}, {"kok": 3})],
+        }
+        similar = {
+            "id": "2-3",
+            "title": "Nuorisopalvelut kohdeavustukset 2025",
+            "url": "u2",
+            "decision": "päätti päätösehdotuksen mukaisesti",
+            "votes": [],
+        }
+        later = {
+            "id": "9-1",
+            "title": "Koulukuljetusten periaatteet",
+            "case_no": "5/12.00.01/2025",
+            "url": "u9",
+            "votes": [],
+        }
+        for e in (_entry("1", "2025-05-01", old), _entry("2", "2025-06-01", similar), _entry("9", "2027-01-01", later)):
             self.idx.entries.append(e)
             if e["item"].get("case_no"):
                 self.idx.by_case.setdefault(e["item"]["case_no"], []).append(e)
@@ -215,8 +280,10 @@ class FakeFetcher(Fetcher):
 
 
 def _meeting_page(doctype: str, date: str, mid: str) -> str:
-    return (f"<html><head><title>Testilautakunta {doctype} {date} klo 17:00 | Dynasty</title>"
-            f"</head><body><a href='DREQUEST.PHP?page=meetingitem&id={mid}-1'>Asia</a></body></html>")
+    return (
+        f"<html><head><title>Testilautakunta {doctype} {date} klo 17:00 | Dynasty</title>"
+        f"</head><body><a href='DREQUEST.PHP?page=meetingitem&id={mid}-1'>Asia</a></body></html>"
+    )
 
 
 class UpcomingTest(unittest.TestCase):
@@ -227,19 +294,30 @@ class UpcomingTest(unittest.TestCase):
             (root / muni.slug / "meetings" / "testilautakunta").mkdir(parents=True)
             (root / muni.slug / "bodies.json").write_text(json.dumps([{"id": "77", "name": "Testilautakunta"}]))
             # 300 is on disk and upcoming; 200 is past and not on disk (must not be crawled).
-            on_disk = {"id": "300", "body": "Testilautakunta", "doctype": "Esityslista",
-                       "date": "2026-10-01", "items": []}
+            on_disk = {
+                "id": "300",
+                "body": "Testilautakunta",
+                "doctype": "Esityslista",
+                "date": "2026-10-01",
+                "items": [],
+            }
             (root / muni.slug / "meetings" / "testilautakunta" / "300.json").write_text(json.dumps(on_disk))
-            fetcher = FakeFetcher({
-                "page=meetings&id=77": ("<title>Testilautakunta | x</title>"
-                                        "<a href='DREQUEST.PHP?page=meeting&id=400'>"
-                                        "<a href='DREQUEST.PHP?page=meeting&id=300'>"
-                                        "<a href='DREQUEST.PHP?page=meeting&id=200'>"),
-                "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
-                "page=meetingitem&id=400-1": ("<html><title>Asia</title><body>Testilautakunta 08.10.2026 § 1 "
-                                              "604/12.05.02/2026 Päätösehdotus x</body></html>"),
-                "page=meeting&id=200": _meeting_page("Pöytäkirja", "01.09.2026", "200"),
-            })
+            fetcher = FakeFetcher(
+                {
+                    "page=meetings&id=77": (
+                        "<title>Testilautakunta | x</title>"
+                        "<a href='DREQUEST.PHP?page=meeting&id=400'>"
+                        "<a href='DREQUEST.PHP?page=meeting&id=300'>"
+                        "<a href='DREQUEST.PHP?page=meeting&id=200'>"
+                    ),
+                    "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
+                    "page=meetingitem&id=400-1": (
+                        "<html><title>Asia</title><body>Testilautakunta 08.10.2026 § 1 "
+                        "604/12.05.02/2026 Päätösehdotus x</body></html>"
+                    ),
+                    "page=meeting&id=200": _meeting_page("Pöytäkirja", "01.09.2026", "200"),
+                }
+            )
             fetcher.cache_dir = root / "cache"
             with mock.patch.object(crawl, "DATA_ROOT", root), mock.patch.object(upcoming, "DATA_ROOT", root):
                 found = upcoming.upcoming_meetings(muni, fetcher, "2026-09-29")

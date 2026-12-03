@@ -93,15 +93,23 @@ def parse(raw: str) -> Config:
             if not all(i.isdigit() for i in [*members, *deputy_of.values(), *deputies]):
                 raise ConfigError("members and deputies must be numeric Discord user ids")
             bodies[slug] = BodyConfig(
-                tag=str(b["tag"]) if b.get("tag") else None, mode=mode, members=tuple(members),
-                thread_name=b.get("thread_name"), deputy_of=deputy_of, deputies=deputies,
-                deputies_off_discord=tuple(str(n) for n in b.get("deputies_off_discord", [])))
-        return Config(municipality=str(data["municipality"]), guild_id=str(data["guild_id"]),
-                      forum_id=str(data["forum_id"]), focus=str(data["focus"]), bodies=bodies)
+                tag=str(b["tag"]) if b.get("tag") else None,
+                mode=mode,
+                members=tuple(members),
+                thread_name=b.get("thread_name"),
+                deputy_of=deputy_of,
+                deputies=deputies,
+                deputies_off_discord=tuple(str(n) for n in b.get("deputies_off_discord", [])),
+            )
+        return Config(
+            municipality=str(data["municipality"]),
+            guild_id=str(data["guild_id"]),
+            forum_id=str(data["forum_id"]),
+            focus=str(data["focus"]),
+            bodies=bodies,
+        )
     except (KeyError, TypeError, AttributeError):
-        raise ConfigError(
-            "BOT_CONFIG is missing municipality, guild_id, forum_id, focus or bodies"
-        ) from None
+        raise ConfigError("BOT_CONFIG is missing municipality, guild_id, forum_id, focus or bodies") from None
 
 
 def from_env(path: str | None = None) -> Config:

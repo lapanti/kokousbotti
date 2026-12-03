@@ -53,9 +53,11 @@ class RequestTest(unittest.TestCase):
         self.assertEqual(session.headers["Authorization"], "Bot tok-secret-value")
 
     def test_429_waits_retry_after_capped(self):
-        client, session = _client(FakeResponse(429, {"retry_after": 2.5}),
-                                  FakeResponse(429, {"retry_after": 999}),
-                                  FakeResponse(200, {"id": "1"}))
+        client, session = _client(
+            FakeResponse(429, {"retry_after": 2.5}),
+            FakeResponse(429, {"retry_after": 999}),
+            FakeResponse(200, {"id": "1"}),
+        )
         self.assertEqual(client.me(), "1")
         self.assertEqual([c.args[0] for c in self.sleep.call_args_list], [2.5, 30])
         self.assertEqual(len(session.calls), 3)
@@ -66,8 +68,9 @@ class RequestTest(unittest.TestCase):
         self.sleep.assert_called_once_with(1.0)
 
     def test_429_with_odd_json_waits_one_second(self):
-        client, _ = _client(FakeResponse(429, ["x"]), FakeResponse(429, {"retry_after": None}),
-                            FakeResponse(200, {"id": "1"}))
+        client, _ = _client(
+            FakeResponse(429, ["x"]), FakeResponse(429, {"retry_after": None}), FakeResponse(200, {"id": "1"})
+        )
         client.me()
         self.assertEqual([c.args[0] for c in self.sleep.call_args_list], [1.0, 1.0])
 
@@ -94,17 +97,22 @@ class RequestTest(unittest.TestCase):
 
 class ListingTest(unittest.TestCase):
     def test_threads_keeps_this_forums_active_and_archived(self):
-        active = {"threads": [
-            {"id": 1, "name": "a", "parent_id": FORUM, "applied_tags": ["5"], "owner_id": 7},
-            {"id": 2, "name": "other forum", "parent_id": "1"},
-        ]}
+        active = {
+            "threads": [
+                {"id": 1, "name": "a", "parent_id": FORUM, "applied_tags": ["5"], "owner_id": 7},
+                {"id": 2, "name": "other forum", "parent_id": "1"},
+            ]
+        }
         archived = {"threads": [{"id": 3, "name": "b", "owner_id": 7}]}
         client, session = _client(FakeResponse(200, active), FakeResponse(200, archived))
         out = client.threads("900000000000000001", FORUM)
-        self.assertEqual(out, [
-            {"id": "1", "name": "a", "tags": ["5"], "owner_id": "7", "active": True},
-            {"id": "3", "name": "b", "tags": [], "owner_id": "7", "active": False},
-        ])
+        self.assertEqual(
+            out,
+            [
+                {"id": "1", "name": "a", "tags": ["5"], "owner_id": "7", "active": True},
+                {"id": "3", "name": "b", "tags": [], "owner_id": "7", "active": False},
+            ],
+        )
         self.assertEqual(session.calls[1][2]["params"], {"limit": 100})
 
     def test_messages_page_from_the_starter_and_sort_newest_first(self):
@@ -134,8 +142,7 @@ class ListingTest(unittest.TestCase):
     def test_create_forum_post(self):
         client, session = _client(FakeResponse(201, {"id": 42}))
         self.assertEqual(client.create_forum_post(FORUM, "n", {"content": "c"}, "5"), "42")
-        self.assertEqual(session.calls[0][2]["json"],
-                         {"name": "n", "message": {"content": "c"}, "applied_tags": ["5"]})
+        self.assertEqual(session.calls[0][2]["json"], {"name": "n", "message": {"content": "c"}, "applied_tags": ["5"]})
 
 
 if __name__ == "__main__":

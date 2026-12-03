@@ -16,20 +16,30 @@ from bot import __main__ as botmain
 from bot import attendance as at
 from tests.test_bot import FakeDiscord
 
-L, R, S = "101", "102", "103"           # council members
-V1, V2, V3 = "201", "202", "203"        # ordered deputies on Discord
-M, D = "301", "401"                     # member with a personal deputy
+L, R, S = "101", "102", "103"  # council members
+V1, V2, V3 = "201", "202", "203"  # ordered deputies on Discord
+M, D = "301", "401"  # member with a personal deputy
 KH_TAG, KV_TAG = "901", "902"
 NOW = datetime.datetime(2026, 12, 3, 10, tzinfo=datetime.UTC)
 
-CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "vihr", "guild_id": "1", "forum_id": "2",
-    "bodies": {
-        "kunnanhallitus": {"tag": KH_TAG, "mode": "full", "members": [{"id": M, "deputy": D}]},
-        "kunnanvaltuusto": {"tag": KV_TAG, "mode": "full", "members": [L, R, S],
-                            "deputies": [V1, V2, V3], "deputies_off_discord": ["Veera Väisänen"]},
-    },
-})
+CFG = json.dumps(
+    {
+        "municipality": "kirkkonummi",
+        "focus": "vihr",
+        "guild_id": "1",
+        "forum_id": "2",
+        "bodies": {
+            "kunnanhallitus": {"tag": KH_TAG, "mode": "full", "members": [{"id": M, "deputy": D}]},
+            "kunnanvaltuusto": {
+                "tag": KV_TAG,
+                "mode": "full",
+                "members": [L, R, S],
+                "deputies": [V1, V2, V3],
+                "deputies_off_discord": ["Veera Väisänen"],
+            },
+        },
+    }
+)
 
 
 class OrderedPlanTest(unittest.TestCase):
@@ -46,8 +56,7 @@ class OrderedPlanTest(unittest.TestCase):
         self.assertEqual(self.plan([L, R]), [(V1, "certain", R), (V2, "possible", L)])
 
     def test_certain_deputy_declines_passes_seat_on(self):
-        self.assertEqual(self.plan([L, R], [V1]),
-                         [(V1, "certain", R), (V2, "certain", V1), (V3, "possible", L)])
+        self.assertEqual(self.plan([L, R], [V1]), [(V1, "certain", R), (V2, "certain", V1), (V3, "possible", L)])
 
     def test_none_absent(self):
         self.assertEqual(self.plan([]), [])
@@ -68,8 +77,9 @@ class PingTest(unittest.TestCase):
 
     def test_message_notifies_deputy_only_and_replies_to_poll(self):
         msg = at.ping_message(D, "certain", M, "555", ())
-        self.assertEqual(msg["content"], f"<@{D}>, <@{M}> ei pääse kokoukseen. "
-                                         "Pääsetkö sinä? Vastaa yllä olevaan kyselyyn.")
+        self.assertEqual(
+            msg["content"], f"<@{D}>, <@{M}> ei pääse kokoukseen. Pääsetkö sinä? Vastaa yllä olevaan kyselyyn."
+        )
         self.assertEqual(msg["allowed_mentions"], {"parse": [], "users": [D], "replied_user": False})
         self.assertEqual(msg["message_reference"]["message_id"], "555")
         possible = at.ping_message(V1, "possible", L, "555", ("Veera Väisänen",))["content"]
@@ -77,11 +87,19 @@ class PingTest(unittest.TestCase):
 
     def test_sent_pings_read_back(self):
         bot = "7"
-        msgs = [{"author": {"id": bot}, "message_reference": {"message_id": "555"},
-                 "content": at.ping_message(V1, "possible", L, "555", ("X",))["content"]},
-                {"author": {"id": bot}, "message_reference": {"message_id": "555"},
-                 "content": at.ping_message(D, "certain", M, "555", ())["content"]},
-                {"author": {"id": "8"}, "message_reference": {"message_id": "555"}, "content": f"<@{V2}>"}]
+        msgs = [
+            {
+                "author": {"id": bot},
+                "message_reference": {"message_id": "555"},
+                "content": at.ping_message(V1, "possible", L, "555", ("X",))["content"],
+            },
+            {
+                "author": {"id": bot},
+                "message_reference": {"message_id": "555"},
+                "content": at.ping_message(D, "certain", M, "555", ())["content"],
+            },
+            {"author": {"id": "8"}, "message_reference": {"message_id": "555"}, "content": f"<@{V2}>"},
+        ]
         self.assertEqual(at.sent_pings(msgs, bot, "555"), {(V1, "possible"), (D, "certain")})
 
 
@@ -94,8 +112,10 @@ class PollTest(unittest.TestCase):
     def test_payload(self):
         p = at.poll_message("2026-12-08", NOW)["poll"]
         self.assertEqual(p["question"]["text"], "Varsinaiset jäsenet: pääsettekö kokoukseen?")
-        self.assertEqual([(a["poll_media"]["emoji"]["name"], a["poll_media"]["text"]) for a in p["answers"]],
-                         [("👍", "Pääsen"), ("😢", "En pääse")])
+        self.assertEqual(
+            [(a["poll_media"]["emoji"]["name"], a["poll_media"]["text"]) for a in p["answers"]],
+            [("👍", "Pääsen"), ("😢", "En pääse")],
+        )
 
     def test_name_date(self):
         self.assertEqual(at.name_date("Kunnanvaltuuston kokous 7.12.2026"), "2026-12-07")
@@ -103,10 +123,18 @@ class PollTest(unittest.TestCase):
 
 
 def _poll_msg(mid, bot=FakeDiscord.BOT):
-    return {"id": mid, "author": {"id": bot},
-            "poll": {"question": {"text": at.QUESTION}, "expiry": "2026-12-08T10:00:00Z",
-                     "answers": [{"answer_id": 1, "poll_media": {"text": at.YES}},
-                                 {"answer_id": 2, "poll_media": {"text": at.NO}}]}}
+    return {
+        "id": mid,
+        "author": {"id": bot},
+        "poll": {
+            "question": {"text": at.QUESTION},
+            "expiry": "2026-12-08T10:00:00Z",
+            "answers": [
+                {"answer_id": 1, "poll_media": {"text": at.YES}},
+                {"answer_id": 2, "poll_media": {"text": at.NO}},
+            ],
+        },
+    }
 
 
 def _thread(tid, name, tag, owner=FakeDiscord.BOT):
@@ -115,35 +143,40 @@ def _thread(tid, name, tag, owner=FakeDiscord.BOT):
 
 def _polls(discord):
     out = io.StringIO()
-    with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok", "CI": "true"}), \
-         mock.patch.object(botmain, "_now", return_value=NOW), \
-         contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+    with (
+        mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok", "CI": "true"}),
+        mock.patch.object(botmain, "_now", return_value=NOW),
+        contextlib.redirect_stdout(out),
+        contextlib.redirect_stderr(out),
+    ):
         code = botmain.polls(types.SimpleNamespace(dry_run=False, config=None), discord=discord)
     return code, out.getvalue()
 
 
 class FollowUpTest(unittest.TestCase):
     def test_pings_and_does_not_repeat(self):
-        threads = [_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
-                   _thread("t2", "Kunnanvaltuuston kokous 7.12.2026", KV_TAG),
-                   _thread("t3", "Hallitus 9.12.", KH_TAG, owner="someone"),  # hand-made: ignored
-                   _thread("t4", "Kunnanhallituksen kokous 10.12.2026", KH_TAG)]  # no poll yet
+        threads = [
+            _thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
+            _thread("t2", "Kunnanvaltuuston kokous 7.12.2026", KV_TAG),
+            _thread("t3", "Hallitus 9.12.", KH_TAG, owner="someone"),  # hand-made: ignored
+            _thread("t4", "Kunnanhallituksen kokous 10.12.2026", KH_TAG),
+        ]  # no poll yet
         msgs = {"t1": [_poll_msg("p1")], "t2": [_poll_msg("p2")], "t3": [], "t4": []}
         voters = {("t1", "p1", 2): [M, "555"], ("t2", "p2", 2): [L, R, V1]}
         discord = FakeDiscord(threads=threads, messages=msgs, voters=voters)
         code, log = _polls(discord)
         self.assertEqual(code, 0)
         replies = [(c, b["content"].split(",")[0]) for c, b in discord.sent if "content" in b]
-        self.assertEqual(replies, [("t1", f"<@{D}>"),
-                                   ("t2", f"<@{V1}>"), ("t2", f"<@{V2}>"), ("t2", f"<@{V3}>")])
+        self.assertEqual(replies, [("t1", f"<@{D}>"), ("t2", f"<@{V1}>"), ("t2", f"<@{V2}>"), ("t2", f"<@{V3}>")])
         self.assertEqual([c for c, b in discord.sent if "poll" in b], ["t4"])
         self.assertEqual(log.strip(), "kyselyt=1 varapingit=4 virheita=0")
         self.assertIsNone(re.search(r"\d{3,}", log))
 
         # The replies are now in the threads: a second pass sends nothing new.
         for c, b in discord.sent:
-            discord.messages_.setdefault(c, []).insert(0, {
-                "author": {"id": FakeDiscord.BOT}, **b, **({"id": "pX"} if "poll" in b else {})})
+            discord.messages_.setdefault(c, []).insert(
+                0, {"author": {"id": FakeDiscord.BOT}, **b, **({"id": "pX"} if "poll" in b else {})}
+            )
         if "t4" in discord.messages_:
             discord.messages_["t4"][0].update(_poll_msg("p4"))
         discord.sent.clear()
@@ -156,9 +189,11 @@ class ThreadScopeTest(unittest.TestCase):
     def test_archived_future_thread_pinged_past_meeting_skipped(self):
         archived = {**_thread("t5", "Kunnanhallituksen kokous 8.12.2026", KH_TAG), "active": False}
         past = _thread("t6", "Kunnanhallituksen kokous 2.12.2026", KH_TAG)
-        discord = FakeDiscord(threads=[archived, past],
-                              messages={"t5": [_poll_msg("p5")], "t6": [_poll_msg("p6")]},
-                              voters={("t5", "p5", 2): [M], ("t6", "p6", 2): [M]})
+        discord = FakeDiscord(
+            threads=[archived, past],
+            messages={"t5": [_poll_msg("p5")], "t6": [_poll_msg("p6")]},
+            voters={("t5", "p5", 2): [M], ("t6", "p6", 2): [M]},
+        )
         _, log = _polls(discord)
         self.assertEqual([c for c, _ in discord.sent], ["t5"])
         self.assertEqual(log.strip(), "kyselyt=0 varapingit=1 virheita=0")
