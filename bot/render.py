@@ -230,6 +230,15 @@ def _size(text: str) -> int:
     return len(text.encode("utf-16-le")) // 2
 
 
+def _truncate(text: str, budget: int) -> str:
+    """`text` cut to `budget` as `_size` counts it, ending in "…". Slicing by characters alone
+    could overrun: an astral character such as 🔸 is one character but two units."""
+    out = text[: max(budget - 1, 0)]
+    while out and _size(out) > budget - 1:
+        out = out[:-1]
+    return out + "…"
+
+
 def fit(items: list[dict], budget: int) -> str:
     """Agenda-order item lines within `budget` characters, shedding detail lowest-signal first."""
     body = list(items)
@@ -253,7 +262,7 @@ def fit(items: list[dict], budget: int) -> str:
         else:
             victim = next((i for i in order if i["id"] not in dropped), None)
             if victim is None:
-                return text[: budget - 1] + "…"
+                return _truncate(text, budget)
             dropped.add(victim["id"])
         text = render()
     return text
