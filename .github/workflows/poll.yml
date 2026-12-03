@@ -4,7 +4,8 @@ name: poll
 # commit step below prints nothing about what it commits.
 on:
   schedule:
-    - cron: "0 3,8,12,16 * * *"
+    - cron: "0 3,8,12,16 * * *"  # crawl new agendas, then the poll follow-up
+    - cron: "30 * * * *"         # poll follow-up only: attendance polls and deputy pings
   workflow_dispatch:
 
 permissions:
@@ -29,7 +30,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet -r requirements.txt
-      - run: python -m bot run
+      - run: python -m bot ${{ github.event.schedule == '30 * * * *' && 'polls' || 'run' }}
         env:
           PYTHONPATH: kuntapaatokset
           # The decision history lives in this repository's data/: kuntapaatokset reads it from
@@ -39,7 +40,7 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
       # Also after a failed run: meetings crawled before the failure are history worth keeping.
       - name: commit new meetings
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && github.event.schedule != '30 * * * *' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

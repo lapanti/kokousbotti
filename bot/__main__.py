@@ -25,7 +25,7 @@ from kuntapaatokset.crawl import DATA_ROOT, _slug
 from kuntapaatokset.http import Fetcher
 from kuntapaatokset.show import find_meeting
 
-from . import log, render
+from . import attendance, log, render
 from .brief import analyze_meeting
 from .config import ConfigError, from_env
 from .discord import Discord, DiscordError
@@ -45,6 +45,81 @@ def unknown_slugs(muni, cfg) -> int:
     """Configured slugs that match no body: a typo would otherwise never be polled, silently."""
     known = {_slug(b["name"]) for b in _bodies(muni)}
     return sum(1 for slug in cfg.bodies if slug not in known)
+
+
+def follow_up(cfg, discord: Discord, threads: list[dict], *, dry_run: bool, stats: dict,
+              now: datetime.datetime) -> None:
+    """For the bot's active threads of a body with members: add the attendance poll when it
+    is missing (posts made before polls existed) and ping deputies for "En pääse" answers."""
+    by_tag = {b.tag: b for b in cfg.bodies.values() if b.polls and b.tag}
+    bot_id = discord.me()
+    today = now.astimezone(attendance.HELSINKI).date().isoformat()
+    for t in threads:
+        body = next((by_tag[tag] for tag in t["tags"] if tag in by_tag), None)
+        if body is None or not t.get("active") or t.get("owner_id") != bot_id:
+            continue
+        try:
+            msgs = discord.messages(t["id"])
+            poll = attendance.find_poll(msgs, bot_id)
+            if poll is None:
+                date = attendance.name_date(t["name"])
+                if date and date >= today:
+                    if dry_run:
+                        print(json.dumps({"thread": t["name"], "poll": True}, ensure_ascii=False))
+                    else:
+                        discord.send(t["id"], attendance.poll_message(date, now))
+                    stats["kyselyt"] += 1
+                continue
+            no_id = attendance.no_answer_id(poll)
+            if no_id is None or not attendance.poll_open(poll, now):
+                continue
+            no = set(discord.poll_voters(t["id"], poll["id"], no_id))
+            absent = [m for m in body.members if m in no]
+            if body.deputies:
+                plan = attendance.plan_ordered(absent, body.deputies, no & set(body.deputies),
+                                               len(body.deputies_off_discord))
+            else:
+                plan = attendance.plan_personal(absent, body.deputy_of)
+            for deputy, kind, cause in attendance.todo(plan, attendance.sent_pings(msgs, bot_id, poll["id"])):
+                msg = attendance.ping_message(deputy, kind, cause, poll["id"], body.deputies_off_discord)
+                if dry_run:
+                    print(json.dumps({"thread": t["name"], "reply": msg}, ensure_ascii=False))
+                else:
+                    discord.send(t["id"], msg)
+                stats["varapingit"] += 1
+        except DiscordError as e:
+            stats["virheita"] += 1
+            log.error("DiscordError", e.status)
+        except Exception as e:  # noqa: BLE001 — logged by type only, the log is public
+            stats["virheita"] += 1
+            log.error(type(e).__name__)
+
+
+def polls(args, *, discord: Discord | None = None) -> int:
+    """Only the poll follow-up: cheap enough to run every hour, crawls nothing."""
+    if args.dry_run and os.environ.get("CI"):
+        log.error("DryRunInCI")
+        return 2
+    try:
+        cfg = from_env(args.config)
+    except ConfigError:
+        log.error("ConfigError")
+        return 2
+    token = os.environ.get("DISCORD_BOT_TOKEN")
+    if not token and discord is None:
+        log.error("TokenMissing")
+        return 2
+    discord = discord or Discord(token)
+    stats = {"kyselyt": 0, "varapingit": 0, "virheita": 0}
+    try:
+        threads = discord.threads(cfg.guild_id, cfg.forum_id)
+    except DiscordError as e:
+        log.error("DiscordError", e.status)
+        return 1
+    follow_up(cfg, discord, threads, dry_run=args.dry_run, stats=stats,
+              now=datetime.datetime.now(datetime.timezone.utc))
+    log.counts(**stats)
+    return 1 if stats["virheita"] else 0
 
 
 def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None) -> int:
@@ -73,8 +148,11 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
                  and f["body_slug"] in cfg.bodies]
 
     stats = {"uusia": len(found), "postattu": 0, "jo_olemassa": 0, "tagi_puuttuu": 0,
-             "ei_seurattu": 0, "tuntematon_slug": unknown_slugs(muni, cfg), "virheita": 0}
+             "ei_seurattu": 0, "tuntematon_slug": unknown_slugs(muni, cfg), "virheita": 0,
+             "kyselyt": 0, "varapingit": 0}
     idx = build_index(muni)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    threads: list[dict] | None = None
 
     # A dry run reads the forum too when a token is at hand, so it shows what a real run skips.
     token = os.environ.get("DISCORD_BOT_TOKEN")
@@ -87,7 +165,8 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
         try:
             # By loose name or by tag + date (render.thread_keys), so hand-made threads count too.
             existing = set()
-            for t in discord.threads(cfg.guild_id, cfg.forum_id):
+            threads = discord.threads(cfg.guild_id, cfg.forum_id)
+            for t in threads:
                 existing |= render.thread_keys(t["name"], t["tags"])
         except DiscordError as e:
             log.error("DiscordError", e.status)
@@ -108,22 +187,30 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
             msg = render.message(brief, body.mode, body.members)
             if args.dry_run:
                 print(json.dumps({"name": name, "tag": body.tag, "message": msg,
-                                  "embed_chars": render.embed_chars(msg),
+                                  "embed_chars": render.embed_chars(msg), "poll": body.polls,
                                   "thread_exists": None if existing is None else bool(keys & existing)},
                                  ensure_ascii=False, indent=2))
                 continue
             if keys & existing:
                 stats["jo_olemassa"] += 1
                 continue
-            discord.create_forum_post(cfg.forum_id, name, msg, body.tag)
+            thread_id = discord.create_forum_post(cfg.forum_id, name, msg, body.tag)
             existing |= keys
             stats["postattu"] += 1
+            if body.polls:
+                # If this fails, the next run's follow-up adds the poll to the thread.
+                discord.send(thread_id, attendance.poll_message(f["meeting"]["date"], now))
+                stats["kyselyt"] += 1
         except DiscordError as e:
             stats["virheita"] += 1
             log.error("DiscordError", e.status)
         except Exception as e:  # noqa: BLE001 — logged by type only, the log is public
             stats["virheita"] += 1
             log.error(type(e).__name__)
+
+    if discord is not None and threads is not None:
+        # Threads posted in this run are not in `threads`; they already have their poll.
+        follow_up(cfg, discord, threads, dry_run=args.dry_run, stats=stats, now=now)
 
     log.counts(**stats)
     failed = stats["virheita"] or stats["tagi_puuttuu"] or stats["tuntematon_slug"]
@@ -139,13 +226,16 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--meeting", default=None,
                        help="post (or with --dry-run, print) this on-disk meeting; for testing")
     p_run.add_argument("--since", default=None, help="ISO date (default: today)")
+    p_polls = sub.add_parser("polls", help="attendance polls and deputy pings only (no crawl)")
+    p_polls.add_argument("--dry-run", action="store_true", help="print replies, send nothing (local only)")
+    p_polls.add_argument("--config", default=None, help="local config JSON instead of BOT_CONFIG")
     p_tags = sub.add_parser("tags", help="list the forum's tag names and ids (local only)")
     p_tags.add_argument("--config", default=None, help="local config JSON instead of BOT_CONFIG")
     args = parser.parse_args(argv)
     # Last line of defence for the public log: a traceback would print exception messages,
     # and a requests error's message carries the URL with the guild or forum id in it.
     try:
-        return tags(args) if args.command == "tags" else run(args)
+        return {"tags": tags, "polls": polls, "run": run}[args.command](args)
     except Exception as e:  # noqa: BLE001
         log.error(type(e).__name__)
         return 1

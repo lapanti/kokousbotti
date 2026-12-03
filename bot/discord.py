@@ -16,6 +16,11 @@ USER_AGENT = "DiscordBot (https://github.com/lapanti/kokousbotti, 1.0)"
 MAX_ATTEMPTS = 4
 
 
+def _thread(t: dict, *, active: bool) -> dict:
+    return {"id": str(t.get("id")), "name": t.get("name"), "tags": t.get("applied_tags") or [],
+            "owner_id": str(t.get("owner_id")), "active": active}
+
+
 class DiscordError(Exception):
     def __init__(self, status: int):
         super().__init__(f"Discord HTTP {status}")
@@ -54,12 +59,36 @@ class Discord:
         active = self._request("GET", f"/guilds/{guild_id}/threads/active")
         for t in active.get("threads", []):
             if t.get("parent_id") == forum_id:
-                out.append({"name": t.get("name"), "tags": t.get("applied_tags") or []})
+                out.append(_thread(t, active=True))
         archived = self._request("GET", f"/channels/{forum_id}/threads/archived/public",
                                  params={"limit": 100})
         for t in archived.get("threads", []):
-            out.append({"name": t.get("name"), "tags": t.get("applied_tags") or []})
+            out.append(_thread(t, active=False))
         return out
+
+    def me(self) -> str:
+        """The bot's own user id."""
+        return str(self._request("GET", "/users/@me")["id"])
+
+    def messages(self, channel_id: str, limit: int = 100) -> list[dict]:
+        """The channel's newest messages (a forum thread is a channel), newest first."""
+        return self._request("GET", f"/channels/{channel_id}/messages", params={"limit": limit})
+
+    def send(self, channel_id: str, body: dict) -> str:
+        """Post a message (`content`, `poll`, `message_reference`, `allowed_mentions`, …)."""
+        return str(self._request("POST", f"/channels/{channel_id}/messages", json=body).get("id"))
+
+    def poll_voters(self, channel_id: str, message_id: str, answer_id: int) -> list[str]:
+        """User ids that chose `answer_id` in the poll on `message_id`."""
+        out, after = [], None
+        while True:
+            params = {"limit": 100, **({"after": after} if after else {})}
+            page = self._request("GET", f"/channels/{channel_id}/polls/{message_id}/answers/{answer_id}",
+                                 params=params).get("users", [])
+            out += [str(u["id"]) for u in page]
+            if len(page) < 100:
+                return out
+            after = page[-1]["id"]
 
     def forum_tags(self, forum_id: str) -> list[dict]:
         """The forum's available tags as `{id, name}` — for filling in the config locally."""

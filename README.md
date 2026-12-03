@@ -86,6 +86,24 @@ Threads, Read Message History. Botti käyttää vain REST-rajapintaa; gatewayta 
 Katso `bot/config.py` ja `config.example.json`. `municipality` on kuntapaatokset-konfiguraation
 slug, `focus` puoluekoodi, ja `bodies`-avaimet ovat kuntapaatokset-datan toimielinkansioiden nimet.
 
+### Läsnäolokysely
+
+`full`-toimielimen postauksen perään botti lähettää kyselyn "Varsinaiset jäsenet: pääsettekö
+kokoukseen?" (👍 Pääsen / 😢 En pääse), joka on auki kokouspäivän klo 12:een. Kun varsinainen
+jäsen vastaa *En pääse*, botti pingaa varajäsenen vastauksena kyselyyn: "@varajäsen, @jäsen ei pääse
+kokoukseen. Pääsetkö sinä? Vastaa yllä olevaan kyselyyn." Sama varajäsen pingataan vain kerran.
+
+- Henkilökohtainen varajäsen: `"members": [{"id": "<jäsen>", "deputy": "<varajäsen>"}, …]`.
+- Valtuusto: `"deputies": [<Discordissa olevat varavaltuutetut järjestyksessä>]` ja
+  `"deputies_off_discord": ["<nimi>"]` niistä, jotka ovat listalla ennen heitä mutta eivät
+  Discordissa. Jos *En pääse* -vastauksia on N, Discord-varavaltuutetuista N − (Discordin ulkopuoliset)
+  kutsutaan varmasti ja seuraava ehkä ("Kutsu menee ensin: …"). Varavaltuutetun oma *En pääse*
+  siirtää paikan seuraavalle; jos hänellä ei ollut varmaa paikkaa, Discordin ulkopuolinen ei pääse
+  ja ehkä-kutsuttu saa varman kutsun.
+
+`python -m bot polls` tekee vain kyselyt ja pingaukset (CI ajaa sen kerran tunnissa); `run` tekee
+ne uusien postausten jälkeen.
+
 ## GitHub Actions
 
 Secretit: `BOT_CONFIG` (konfiguraatio yhdellä rivillä) ja `DISCORD_BOT_TOKEN`. Loki on julkinen, joten
