@@ -183,7 +183,7 @@ class RenderTest(unittest.TestCase):
     def test_thread_keys_read_dates_in_free_names(self):
         T = "55"
         for name, want in (("Hallitus 30.11.", (30, 11)), ("Lautakunta ti 19.11.", (19, 11)),
-                           ("Kunnanvaltuusto 7.12.2026", (7, 12)), ("Sivin kokous 12.11", (12, 11)),
+                           ("Kunnanvaltuusto 7.12.2026", (7, 12)), ("Sivistys 12.11", (12, 11)),
                            ("Hallitus 28.9", (28, 9)), ("Ryhmän kokous 06.09.2026", (6, 9))):
             dates = {(k[2], k[3]) for k in render.thread_keys(name, [T]) if k[0] == "tag"}
             self.assertEqual(dates, {want}, name)
@@ -275,9 +275,9 @@ class RunTest(unittest.TestCase):
         found = [_found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501"),
                  _found("kunnanhallitus", "Kunnanhallitus", "2026-10-12", "502"),
                  _found("kunnanhallitus", "Kunnanhallitus", "2026-10-19", "503")]
-        discord = FakeDiscord(tagged=[("Hallitus 5.10.", [TAG]),          # same tag and date: exists
-                                      ("Tekninen 12.10.", ["999"]),     # other body's tag: not it
-                                      ("Hallitus 19.10", [TAG])])         # no trailing dot
+        discord = FakeDiscord(tagged=[("Hallitus 5.10.", [TAG]),      # same tag and date: exists
+                                      ("Tekninen 12.10.", ["999"]),  # other body's tag: not it
+                                      ("Hallitus 19.10", [TAG])])      # no trailing dot
         _, log = self._run(discord, found)
         self.assertEqual([p[0] for p in discord.posts], ["Kunnanhallituksen kokous 12.10.2026"])
         self.assertIn("jo_olemassa=2", log)
