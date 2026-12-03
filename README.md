@@ -203,7 +203,9 @@ sivun otsake. Osioista löytyy numero noin puolelle niistä kohdista, joille kok
 pip install -r requirements-dev.txt
 PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 ruff check bot tests
+ruff format --check bot tests
 MYPYPATH=../kuntapaatokset mypy
+shellcheck scripts/*.sh
 ```
 
 Testit eivät tarvitse verkkoa eivätkä Discord-tokenia. Discord-asiakas ja HTTP-haku korvataan

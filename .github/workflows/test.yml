@@ -44,6 +44,7 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install --quiet -r requirements-dev.txt
       - run: ruff check bot tests
+      - run: ruff format --check bot tests
       - run: shellcheck scripts/*.sh
       - run: mypy
         env:
