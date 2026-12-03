@@ -9,14 +9,17 @@ the attendance poll.
 
 | Intent | Command |
 |---|---|
-| Install | `pip install -r requirements.txt` (plus a `../kuntapaatokset` checkout on `PYTHONPATH`) |
-| Tests | `PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests` |
+| Install | `pip install -r requirements-dev.txt` (plus a `../kuntapaatokset` checkout on `PYTHONPATH`) |
+| Tests | `PYTHONPATH=../kuntapaatokset KUNTAPAATOKSET_DATA=data python -m unittest discover -s tests` |
+| Lint | `ruff check bot tests` |
+| Types | `MYPYPATH=../kuntapaatokset mypy` |
 | Preview a post | `python -m bot run --dry-run --config <config> --meeting <id>` |
 | Forum tags | `python -m bot tags --config <config>` |
 | Refresh history | `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>` |
 
 CI (`.github/workflows/poll.yml`) runs `python -m bot run` four times a day and `polls` hourly, then
-commits newly crawled meetings as `chore(data): meetings crawled <date>`.
+commits newly crawled meetings as `chore(data): meetings crawled <date>`. `test.yml` runs lint,
+types and tests on every pull request and push to `main`.
 
 ## Rules
 
@@ -31,7 +34,8 @@ commits newly crawled meetings as `chore(data): meetings crawled <date>`.
 - Vote figures stay raw JAA/EI/TYHJÄ counts. The bot never infers who was "for" something.
 - Output is deterministic: no LLM calls, no guessing. Post and poll copy is Finnish.
 - `data/` is derived from public minutes; change it via CI or `sync-data.sh`, not by hand.
-- Run the tests before every commit.
+- Run the tests, `ruff check` and `mypy` before every commit. The tests read `data/`, so set
+  `KUNTAPAATOKSET_DATA=data` (a kuntapaatokset checkout carries no data of its own).
 
 ## Git
 
