@@ -6,6 +6,16 @@
   "url": "https://example.invalid/meeting/9001",
   "items": [
     {
+      "id": "9001-4",
+      "ordinal": "4",
+      "title": "Valtuustoaloite 3/2026: Testikadun liikenneturvallisuus",
+      "case_no": "77/10.00.00/2026",
+      "url": "https://example.invalid/item/9001-4",
+      "decision": "Kunnanhallitus merkitsi aloitteen tiedoksi.",
+      "initiative": {"ref": "3/2026", "proposer": "Maija Meikäläinen", "party": "vihr", "name": "Maija Meikäläinen"},
+      "votes": []
+    },
+    {
       "id": "9001-5",
       "ordinal": "5",
       "title": "Testikadun liikennejärjestelyt",
