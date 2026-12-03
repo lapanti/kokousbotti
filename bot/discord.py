@@ -10,6 +10,7 @@ content, and the Actions log is public.
 from __future__ import annotations
 
 import time
+from typing import Any
 
 import requests
 
@@ -37,7 +38,7 @@ class Discord:
             "User-Agent": USER_AGENT,
         })
 
-    def _request(self, method: str, path: str, **kwargs) -> dict | list:
+    def _request(self, method: str, path: str, **kwargs) -> Any:  # decoded JSON: a dict or a list
         for _ in range(MAX_ATTEMPTS):
             resp = self._session.request(method, API + path, timeout=30, **kwargs)
             if resp.status_code == 429:
@@ -75,7 +76,8 @@ class Discord:
     def messages(self, channel_id: str, max_pages: int = 20) -> list[dict]:
         """A thread's messages after its starter, newest first. Read from the start, so the
         poll (the second message) is found however long the discussion grows."""
-        out, after = [], channel_id  # a forum thread's id is its starter message's id
+        out: list[dict] = []
+        after = channel_id  # a forum thread's id is its starter message's id
         for _ in range(max_pages):
             page = self._request("GET", f"/channels/{channel_id}/messages",
                                  params={"after": after, "limit": 100})

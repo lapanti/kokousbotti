@@ -9,11 +9,13 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from typing import ClassVar
 from unittest import mock
 
 from kuntapaatokset import config, crawl
-from bot.brief import _alignment, _theme, euro_amounts, is_initiative
+
 from bot import upcoming
+from bot.brief import _alignment, _theme, euro_amounts, is_initiative
 from bot.caseno import case_no_of, extract_case_no
 from bot.related import Index, classify_outcome, is_routine, lost_proposals, related_items
 
@@ -67,7 +69,7 @@ class EuroTest(unittest.TestCase):
 
 
 class InitiativeTest(unittest.TestCase):
-    EMPTY = {"ref": None, "proposer": "…", "party": None, "name": None}
+    EMPTY: ClassVar[dict] = {"ref": None, "proposer": "…", "party": None, "name": None}
 
     def test_parsed_initiative(self):
         self.assertTrue(is_initiative({"title": "Valtuustoaloite 17/2026: X",

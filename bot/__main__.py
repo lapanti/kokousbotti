@@ -100,6 +100,14 @@ def follow_up(cfg, discord: Discord, threads: list[dict], *, dry_run: bool, stat
             log.error(type(e).__name__)
 
 
+def _client(discord: Discord | None) -> Discord | None:
+    """The injected client (tests), else one for DISCORD_BOT_TOKEN, else None."""
+    if discord is not None:
+        return discord
+    token = os.environ.get("DISCORD_BOT_TOKEN")
+    return Discord(token) if token else None
+
+
 def polls(args, *, discord: Discord | None = None) -> int:
     """Only the poll follow-up: cheap enough to run every hour, crawls nothing."""
     if args.dry_run and os.environ.get("CI"):
@@ -110,11 +118,10 @@ def polls(args, *, discord: Discord | None = None) -> int:
     except ConfigError:
         log.error("ConfigError")
         return 2
-    token = os.environ.get("DISCORD_BOT_TOKEN")
-    if not token and discord is None:
+    discord = _client(discord)
+    if discord is None:
         log.error("TokenMissing")
         return 2
-    discord = discord or Discord(token)
     stats = {"kyselyt": 0, "varapingit": 0, "virheita": 0}
     try:
         threads = discord.threads(cfg.guild_id, cfg.forum_id)
@@ -122,7 +129,7 @@ def polls(args, *, discord: Discord | None = None) -> int:
         log.error("DiscordError", e.status)
         return 1
     follow_up(cfg, discord, threads, dry_run=args.dry_run, stats=stats,
-              now=datetime.datetime.now(datetime.timezone.utc))
+              now=datetime.datetime.now(datetime.UTC))
     log.counts(**stats)
     return 1 if stats["virheita"] else 0
 
@@ -144,7 +151,7 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
             log.error("MeetingNotOnDisk")
             return 1
         path, meeting = hit
-        found = [{"body_slug": path.parent.name, "meeting": meeting}]
+        found: list[dict] = [{"body_slug": path.parent.name, "meeting": meeting}]
     else:
         since = args.since or datetime.date.today().isoformat()
         fetcher = fetcher or Fetcher(cache_dir=tempfile.mkdtemp(prefix="kokousbotti-"))
@@ -156,17 +163,16 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
              "ei_seurattu": 0, "tuntematon_slug": unknown_slugs(muni, cfg), "virheita": 0,
              "kyselyt": 0, "varapingit": 0}
     idx = build_index(muni)
-    now = datetime.datetime.now(datetime.timezone.utc)
+    now = datetime.datetime.now(datetime.UTC)
     threads: list[dict] | None = None
 
     # A dry run reads the forum too when a token is at hand, so it shows what a real run skips.
-    token = os.environ.get("DISCORD_BOT_TOKEN")
+    discord = _client(discord)
+    if discord is None and not args.dry_run:
+        log.error("TokenMissing")
+        return 2
     existing: set[tuple] | None = None
-    if not args.dry_run or token or discord is not None:
-        if not token and discord is None:
-            log.error("TokenMissing")
-            return 2
-        discord = discord or Discord(token)
+    if discord is not None:
         try:
             # By loose name or by tag + date (render.thread_keys), so hand-made threads count too.
             existing = set()
@@ -196,6 +202,7 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
                                   "thread_exists": None if existing is None else bool(keys & existing)},
                                  ensure_ascii=False, indent=2))
                 continue
+            assert discord is not None and existing is not None  # a real run has a client
             if keys & existing:
                 stats["jo_olemassa"] += 1
                 continue
@@ -257,11 +264,10 @@ def tags(args, *, discord: Discord | None = None) -> int:
     except ConfigError:
         log.error("ConfigError")
         return 2
-    token = os.environ.get("DISCORD_BOT_TOKEN")
-    if not token and discord is None:
+    discord = _client(discord)
+    if discord is None:
         log.error("TokenMissing")
         return 2
-    discord = discord or Discord(token)
     try:
         for t in discord.forum_tags(cfg.forum_id):
             print(f"{t['id']}  {t['name']}")

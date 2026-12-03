@@ -20,7 +20,7 @@ L, R, S = "101", "102", "103"           # council members
 V1, V2, V3 = "201", "202", "203"        # ordered deputies on Discord
 M, D = "301", "401"                     # member with a personal deputy
 KH_TAG, KV_TAG = "901", "902"
-NOW = datetime.datetime(2026, 12, 3, 10, tzinfo=datetime.timezone.utc)
+NOW = datetime.datetime(2026, 12, 3, 10, tzinfo=datetime.UTC)
 
 CFG = json.dumps({
     "municipality": "kirkkonummi", "focus": "vihr", "guild_id": "1", "forum_id": "2",

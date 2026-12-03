@@ -55,7 +55,7 @@ def weekday(iso: str) -> str:
 def eur(value: float) -> str:
     if value >= 1_000_000:
         return f"{value / 1_000_000:.1f}".rstrip("0").rstrip(".").replace(".", ",") + " M€"
-    return f"{int(round(value)):,}".replace(",", " ") + " €"
+    return f"{round(value):,}".replace(",", " ") + " €"
 
 
 def _clean(title: str | None, limit: int = TITLE_MAX) -> str:
@@ -277,7 +277,7 @@ def full_message(brief: dict, members: tuple[str, ...]) -> dict:
         DESCRIPTION_MAX,
         EMBEDS_TOTAL_MAX - SAFETY - len(title) - len("Tausta") - _size(background) - _size(FOOTER),
     )
-    embeds = [{"title": title, "description": fit(brief.get("items") or [], budget)}]
+    embeds: list[dict] = [{"title": title, "description": fit(brief.get("items") or [], budget)}]
     if background:
         embeds.append({"title": "Tausta", "description": background, "footer": {"text": FOOTER}})
     else:

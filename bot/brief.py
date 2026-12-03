@@ -31,6 +31,7 @@ from kuntapaatokset.analysis import MIN_AGREE_N, _side
 from kuntapaatokset.config import Municipality
 from kuntapaatokset.issues import classify_theme, norm_party
 from kuntapaatokset.parse import parse_dissents
+
 from .caseno import case_no_of
 from .related import Index, build_index, is_routine, lost_proposals, related_items
 
