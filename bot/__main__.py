@@ -56,19 +56,22 @@ def follow_up(cfg, discord: Discord, threads: list[dict], *, dry_run: bool, stat
     today = now.astimezone(attendance.HELSINKI).date().isoformat()
     for t in threads:
         body = next((by_tag[tag] for tag in t["tags"] if tag in by_tag), None)
-        if body is None or not t.get("active") or t.get("owner_id") != bot_id:
+        if body is None or t.get("owner_id") != bot_id:
+            continue
+        # Archived threads too: Discord archives a quiet thread after a few days, and a reply
+        # reopens it. A meeting already past needs nothing more.
+        date = attendance.name_date(t["name"])
+        if not date or date < today:
             continue
         try:
             msgs = discord.messages(t["id"])
             poll = attendance.find_poll(msgs, bot_id)
             if poll is None:
-                date = attendance.name_date(t["name"])
-                if date and date >= today:
-                    if dry_run:
-                        print(json.dumps({"thread": t["name"], "poll": True}, ensure_ascii=False))
-                    else:
-                        discord.send(t["id"], attendance.poll_message(date, now))
-                    stats["kyselyt"] += 1
+                if dry_run:
+                    print(json.dumps({"thread": t["name"], "poll": True}, ensure_ascii=False))
+                else:
+                    discord.send(t["id"], attendance.poll_message(date, now))
+                stats["kyselyt"] += 1
                 continue
             no_id = attendance.no_answer_id(poll)
             if no_id is None or not attendance.poll_open(poll, now):

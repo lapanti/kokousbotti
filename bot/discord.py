@@ -70,9 +70,20 @@ class Discord:
         """The bot's own user id."""
         return str(self._request("GET", "/users/@me")["id"])
 
-    def messages(self, channel_id: str, limit: int = 100) -> list[dict]:
-        """The channel's newest messages (a forum thread is a channel), newest first."""
-        return self._request("GET", f"/channels/{channel_id}/messages", params={"limit": limit})
+    def messages(self, channel_id: str, max_pages: int = 20) -> list[dict]:
+        """A thread's messages after its starter, newest first. Read from the start, so the
+        poll (the second message) is found however long the discussion grows."""
+        out, after = [], channel_id  # a forum thread's id is its starter message's id
+        for _ in range(max_pages):
+            page = self._request("GET", f"/channels/{channel_id}/messages",
+                                 params={"after": after, "limit": 100})
+            if not page:
+                break
+            out += page
+            after = str(max(int(m["id"]) for m in page))
+            if len(page) < 100:
+                break
+        return sorted(out, key=lambda m: int(m["id"]), reverse=True)
 
     def send(self, channel_id: str, body: dict) -> str:
         """Post a message (`content`, `poll`, `message_reference`, `allowed_mentions`, …)."""

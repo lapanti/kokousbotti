@@ -152,5 +152,39 @@ class FollowUpTest(unittest.TestCase):
         self.assertEqual(log.strip(), "kyselyt=0 varapingit=0 virheita=0")
 
 
+class ThreadScopeTest(unittest.TestCase):
+    _polls = FollowUpTest._polls
+
+    def test_archived_future_thread_pinged_past_meeting_skipped(self):
+        archived = {**_thread("t5", "Kunnanhallituksen kokous 8.12.2026", KH_TAG), "active": False}
+        past = _thread("t6", "Kunnanhallituksen kokous 2.12.2026", KH_TAG)
+        discord = FakeDiscord(threads=[archived, past],
+                              messages={"t5": [_poll_msg("p5")], "t6": [_poll_msg("p6")]},
+                              voters={("t5", "p5", 2): [M], ("t6", "p6", 2): [M]})
+        _, log = self._polls(discord)
+        self.assertEqual([c for c, _ in discord.sent], ["t5"])
+        self.assertEqual(log.strip(), "kyselyt=0 varapingit=1 virheita=0")
+
+
+class MessagesTest(unittest.TestCase):
+    def test_reads_whole_thread_from_start(self):
+        from bot.discord import Discord
+
+        msgs = [{"id": str(1000 + i)} for i in range(1, 251)]  # 250 after the starter (id 1000)
+        calls = []
+
+        def fake_request(method, path, params=None, **kw):
+            calls.append(params["after"])
+            after = int(params["after"])
+            return sorted([m for m in msgs if int(m["id"]) > after], key=lambda m: int(m["id"]))[:100]
+
+        d = Discord("tok")
+        d._request = fake_request
+        out = d.messages("1000")
+        self.assertEqual(len(out), 250)
+        self.assertEqual(out[0]["id"], "1250")  # newest first
+        self.assertEqual(calls, ["1000", "1100", "1200"])
+
+
 if __name__ == "__main__":
     unittest.main()
