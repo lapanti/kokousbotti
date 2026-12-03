@@ -45,21 +45,21 @@ class Discord:
             return resp.json() if resp.content else {}
         raise DiscordError(429)
 
-    def thread_names(self, guild_id: str, forum_id: str) -> set[str]:
-        """Names of the forum's active threads and its most recent archived ones.
+    def threads(self, guild_id: str, forum_id: str) -> list[dict]:
+        """The forum's active threads and its most recent archived ones, as `{name, tags}`.
 
         Posts are made for meetings dated today or later, so a thread that already covers one
         is at most a few weeks old: the first archived page (100 threads) is enough."""
-        names = set()
+        out = []
         active = self._request("GET", f"/guilds/{guild_id}/threads/active")
         for t in active.get("threads", []):
             if t.get("parent_id") == forum_id:
-                names.add(t.get("name"))
+                out.append({"name": t.get("name"), "tags": t.get("applied_tags") or []})
         archived = self._request("GET", f"/channels/{forum_id}/threads/archived/public",
                                  params={"limit": 100})
         for t in archived.get("threads", []):
-            names.add(t.get("name"))
-        return names
+            out.append({"name": t.get("name"), "tags": t.get("applied_tags") or []})
+        return out
 
     def forum_tags(self, forum_id: str) -> list[dict]:
         """The forum's available tags as `{id, name}` — for filling in the config locally."""
