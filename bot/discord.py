@@ -43,8 +43,9 @@ class Discord:
             resp = self._session.request(method, API + path, timeout=30, **kwargs)
             if resp.status_code == 429:
                 try:
-                    wait = float(resp.json().get("retry_after", 1))
-                except ValueError:
+                    body = resp.json()
+                    wait = float(body.get("retry_after", 1)) if isinstance(body, dict) else 1.0
+                except (ValueError, TypeError):  # not JSON, or retry_after not a number
                     wait = 1.0
                 time.sleep(min(wait, 30))
                 continue

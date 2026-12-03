@@ -65,6 +65,12 @@ class RequestTest(unittest.TestCase):
         client.me()
         self.sleep.assert_called_once_with(1.0)
 
+    def test_429_with_odd_json_waits_one_second(self):
+        client, _ = _client(FakeResponse(429, ["x"]), FakeResponse(429, {"retry_after": None}),
+                            FakeResponse(200, {"id": "1"}))
+        client.me()
+        self.assertEqual([c.args[0] for c in self.sleep.call_args_list], [1.0, 1.0])
+
     def test_429_exhausted(self):
         client, session = _client(*[FakeResponse(429, {"retry_after": 0})] * dmod.MAX_ATTEMPTS)
         with self.assertRaises(DiscordError) as cm:
