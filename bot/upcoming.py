@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """New meetings of the followed bodies, crawled through the public kuntapaatokset package.
 
 Built for a fresh CI runner: `run` gives the Fetcher an empty temporary cache, so every page

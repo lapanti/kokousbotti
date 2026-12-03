@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Open a Discord forum post for every new agenda of a followed body.
 
     python -m bot run                      # CI: needs BOT_CONFIG and DISCORD_BOT_TOKEN

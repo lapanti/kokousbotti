@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 # Copy one municipality's decision history from a kuntapaatokset checkout into data/<muni>/.
 #
 #   scripts/sync-data.sh <kuntapaatokset checkout> <municipality slug>

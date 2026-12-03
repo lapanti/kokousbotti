@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Turn a kuntapaatokset brief into one Discord forum post.
 
 The whole brief fits in the starter message. Discord caps it at 2000 characters of `content`

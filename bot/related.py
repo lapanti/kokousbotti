@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Earlier handlings of an agenda item, from the crawled record. Offline.
 
 Two match kinds, kept apart so a reader can weigh them:

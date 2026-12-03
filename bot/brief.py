@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Deterministic pre-meeting brief for one agenda. Offline.
 
 Feeds the Discord meeting-thread bot (`python -m bot run --dry-run --meeting <id>` prints

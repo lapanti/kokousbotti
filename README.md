@@ -220,4 +220,18 @@ testeissä valeoliolla.
 
 ## Lisenssi
 
-AGPL-3.0-or-later, ks. `LICENSE`.
+Copyright © 2026 Lauri Lavanti. Lisenssi on [GNU AGPL 3.0 tai uudempi](LICENSE)
+(`AGPL-3.0-or-later`), ja sitä täydentää kreditointiehto, joka on kirjattu tiedostoon [NOTICE](NOTICE).
+
+Käytännössä:
+
+- Koodia saa käyttää, muokata ja jakaa vapaasti, myös omassa ryhmässä tai järjestössä.
+- **Muokattu versio pitää julkaista samalla lisenssillä avoimena lähdekoodina.** Tämä koskee myös
+  sitä, joka ajaa muokattua bottia palveluna muille (esim. Discord-palvelimella) jakamatta itse
+  ohjelmaa. AGPL:n 13. kohdan mukaan sen käyttäjille on silloin tarjottava lähdekoodi.
+- **Tekijä pitää kreditoida.** Jokaisessa kopiossa ja muokatussa versiossa on säilytettävä
+  tekijänoikeusmerkinnät, `NOTICE`-tiedosto ja maininta "kokousbotti by Lauri Lavanti
+  (https://github.com/lapanti/kokousbotti)" näkyvällä paikalla, esim. README:ssä. Kreditointiehto
+  on AGPL:n 7(b)-kohdan mukainen lisäehto.
+- `data/`-kansion aineisto on johdettu kunnan julkisista asiakirjoista, eikä edellä mainittu
+  tekijänoikeus koske sitä.

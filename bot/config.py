@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Bot configuration, read from the BOT_CONFIG environment variable (a GitHub secret).
 
 Nothing deployment-specific lives in this repository: which municipality, which party, which

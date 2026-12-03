@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Minimal Discord REST client: list a forum's threads, create a forum post.
 
 REST only, no gateway: the bot runs for a minute on a schedule and never listens for events.

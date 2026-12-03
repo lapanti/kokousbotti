@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Case numbers (diaarinumero): the portal's own identity for a case across its handlings.
 
 The item header names the case as "<Body> DD.MM.YYYY § N 604/12.05.02/2026" (number /

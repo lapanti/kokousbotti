@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """The bot's only output channel.
 
 This repository is public, and so are its Actions logs. Everything printed here is readable

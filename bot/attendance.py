@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Lauri Lavanti. See NOTICE for the attribution term.
 """Attendance poll and deputy pings.
 
 After a post for a body with members, the bot adds a poll to the thread: "Varsinaiset jäsenet:
