@@ -9,16 +9,25 @@ from __future__ import annotations
 import contextlib
 import datetime
 import io
+import json
 import re
+import sys
+import tempfile
 import types
 import unittest
+from pathlib import Path
 from unittest import mock
 
+import requests
+from kuntapaatokset import config as kconfig
+from kuntapaatokset import crawl
+
 from bot import __main__ as botmain
-from bot import log
+from bot import log, upcoming
 from bot.discord import DiscordError
 from tests.test_attendance import CFG, KH_TAG, NOW, _poll_msg, _thread
 from tests.test_bot import FakeDiscord
+from tests.test_brief import FakeFetcher, _meeting_page
 
 SECRET = "Salainen testiotsikko 123456789012345678"
 
@@ -92,6 +101,60 @@ class GuardTest(unittest.TestCase):
 
         code, text = _capture(botmain.polls, {"BOT_CONFIG": CFG}, self.ARGS, discord=Forbidden())
         self.assertEqual((code, text), (1, "virhe=DiscordError status=403\n"))
+
+
+class MutedTest(unittest.TestCase):
+    def test_counts_lines_and_keeps_nothing(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+            with log.muted() as sink:
+                print(SECRET, file=sys.stderr)
+                print("a\nb")
+                sys.stderr.write("no newline")
+        self.assertEqual(out.getvalue(), "")
+        self.assertEqual((sink.lines, sink.total), (3, 4))
+
+
+class NotPublished404Fetcher(FakeFetcher):
+    """The agenda lists an item whose page 404s: kuntapaatokset prints a warning with the
+    item id and the portal URL."""
+
+    def get(self, url: str, *, force: bool = False) -> str:
+        if "meetingitem" in url:
+            resp = requests.Response()
+            resp.status_code, resp.url = 404, url
+            raise requests.HTTPError(response=resp)
+        return super().get(url, force=force)
+
+
+class CrawlOutputTest(unittest.TestCase):
+    """The real crawl's own print()s stay out of the log; only their count is shown."""
+
+    def test_crawl_warning_is_counted_not_shown(self):
+        muni = kconfig.load("kirkkonummi")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / muni.slug / "meetings").mkdir(parents=True)
+            (root / muni.slug / "bodies.json").write_text(json.dumps([{"id": "77", "name": "Testilautakunta"}]))
+            fetcher = NotPublished404Fetcher({
+                "page=meetings&id=77": ("<title>Testilautakunta | x</title>"
+                                        "<a href='DREQUEST.PHP?page=meeting&id=400'>"),
+                "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
+            })
+            fetcher.cache_dir = root / "cache"
+            args = types.SimpleNamespace(dry_run=False, config=None, meeting=None, since="2026-09-29")
+            out = io.StringIO()
+            with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok"}, clear=True), \
+                 mock.patch.object(crawl, "DATA_ROOT", root), mock.patch.object(upcoming, "DATA_ROOT", root), \
+                 mock.patch.object(botmain, "followed_body_ids", return_value=["77"]), \
+                 contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+                botmain.run(args, discord=FakeDiscord(), fetcher=fetcher)
+            # The crawl did run and wrote the meeting: the warning came from real code.
+            self.assertTrue((root / muni.slug / "meetings" / "testilautakunta" / "400.json").exists())
+        text = out.getvalue()
+        self.assertIn("crawl_varoituksia=1", text)
+        for leak in ("WARNING", "400-1", "DREQUEST", "http"):
+            self.assertNotIn(leak, text)
 
 
 class FollowUpErrorTest(unittest.TestCase):

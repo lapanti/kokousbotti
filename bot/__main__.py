@@ -152,16 +152,20 @@ def run(args, *, discord: Discord | None = None, fetcher: Fetcher | None = None)
             return 1
         path, meeting = hit
         found: list[dict] = [{"body_slug": path.parent.name, "meeting": meeting}]
+        crawl_lines = 0
     else:
         since = args.since or datetime.date.today().isoformat()
         fetcher = fetcher or Fetcher(cache_dir=tempfile.mkdtemp(prefix="kokousbotti-"))
-        found = upcoming_meetings(muni, fetcher, since, body_ids=followed_body_ids(muni, cfg))
+        # The crawl's own warnings carry ids, URLs and names: counted, never shown.
+        with log.muted() as crawl_output:
+            found = upcoming_meetings(muni, fetcher, since, body_ids=followed_body_ids(muni, cfg))
+        crawl_lines = crawl_output.total
         found = [f for f in found if f["meeting"].get("doctype") == "Esityslista"
                  and f["body_slug"] in cfg.bodies]
 
     stats = {"uusia": len(found), "postattu": 0, "jo_olemassa": 0, "tagi_puuttuu": 0,
              "ei_seurattu": 0, "tuntematon_slug": unknown_slugs(muni, cfg), "virheita": 0,
-             "kyselyt": 0, "varapingit": 0}
+             "kyselyt": 0, "varapingit": 0, "crawl_varoituksia": crawl_lines}
     idx = build_index(muni)
     now = datetime.datetime.now(datetime.UTC)
     threads: list[dict] | None = None
