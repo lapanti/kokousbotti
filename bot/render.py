@@ -16,17 +16,15 @@ from __future__ import annotations
 
 import re
 
+from .brief import THEME_MIN_N, THEME_VOTED_SHARE  # one definition of "often goes to a vote"
+
 CONTENT_MAX = 2000
 DESCRIPTION_MAX = 4096
 EMBEDS_TOTAL_MAX = 6000
 SAFETY = 50  # headroom for Discord's own counting of multi-byte characters
 TITLE_MAX = 90
 BIG_AMOUNT = 100_000
-# A theme "often goes to a vote" at this share of its items this term, out of at least
-# THEME_MIN_N (the same thresholds as brief.py's contested heuristic).
-THEME_VOTED_SHARE = 0.15
-THEME_MIN_N = 5
-MARK = "🔸"
+MARK = "🔸"  # outside the BMP: two UTF-16 units, so `_size` counts it twice
 
 WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"]
 
@@ -192,12 +190,18 @@ def _background(brief: dict) -> str:
     return "\n".join(lines)
 
 
+def _size(text: str) -> int:
+    """Length as Discord may count it: UTF-16 code units, so 🔸 and other astral emoji are 2."""
+    return len(text.encode("utf-16-le")) // 2
+
+
 def fit(items: list[dict], budget: int) -> str:
     """Agenda-order item lines within `budget` characters, shedding detail lowest-signal first."""
     body = list(items)
     level = {i["id"]: 0 if i.get("routine") else 3 for i in body}
     dropped: set[str] = set()
-    # Shed order: routine items first, then lowest priority, later before earlier on a tie.
+    # Detail is shed first (routine items have none). Then items drop: routine ones first,
+    # then lowest priority, later before earlier on a tie.
     order = sorted(body, key=lambda i: (not i.get("routine"), priority(i), -int(i["ordinal"] or 0)))
 
     def render() -> str:
@@ -207,7 +211,7 @@ def fit(items: list[dict], budget: int) -> str:
         return "\n".join(lines)
 
     text = render()
-    while len(text) > budget:
+    while _size(text) > budget:
         victim = next((i for i in order if i["id"] not in dropped and level[i["id"]] > 0), None)
         if victim:
             level[victim["id"]] -= 1
@@ -236,7 +240,7 @@ def full_message(brief: dict, members: tuple[str, ...]) -> dict:
     # Everything counts toward the 6000 total: both titles, both descriptions, the footer.
     budget = min(
         DESCRIPTION_MAX,
-        EMBEDS_TOTAL_MAX - SAFETY - len(title) - len("Tausta") - len(background) - len(FOOTER),
+        EMBEDS_TOTAL_MAX - SAFETY - len(title) - len("Tausta") - _size(background) - _size(FOOTER),
     )
     embeds = [{"title": title, "description": fit(brief.get("items") or [], budget)}]
     if background:
@@ -258,6 +262,6 @@ def message(brief: dict, mode: str, members: tuple[str, ...]) -> dict:
 def embed_chars(msg: dict) -> int:
     total = 0
     for e in msg.get("embeds") or []:
-        total += len(e.get("title", "")) + len(e.get("description", ""))
-        total += len((e.get("footer") or {}).get("text", ""))
+        total += _size(e.get("title", "")) + _size(e.get("description", ""))
+        total += _size((e.get("footer") or {}).get("text", ""))
     return total
