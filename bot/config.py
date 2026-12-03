@@ -21,6 +21,14 @@ party code (as kuntapaatokset normalises it) whose same-side shares the brief sh
 Only listed bodies are followed. `mode` is `full` (the focus party sits on the body: its
 members are mentioned) or `short` (no representation: nobody is mentioned); the post is
 otherwise the same.
+
+Attendance poll: a `full` body with members gets a poll after its post. A member is a user id,
+or `{"id": "…", "deputy": "<user id>"}` to have the personal deputy (henkilökohtainen
+varajäsen) pinged when the member answers "En pääse". A council-style body whose deputies come
+in order instead lists them:
+
+    "deputies": ["<user id>", …],            # the group's deputies on Discord, in order
+    "deputies_off_discord": ["<name>", …]     # deputies ahead of them who are not on Discord
 """
 
 from __future__ import annotations
@@ -42,6 +50,13 @@ class BodyConfig:
     mode: str
     members: tuple[str, ...] = ()
     thread_name: str | None = None  # e.g. "Kuntakehityslautakunnan kokous"; date is appended
+    deputy_of: dict[str, str] = field(default_factory=dict)  # member id -> personal deputy id
+    deputies: tuple[str, ...] = ()  # ordered deputies (council), on Discord
+    deputies_off_discord: tuple[str, ...] = ()  # ordered deputies ahead of them, not on Discord
+
+    @property
+    def polls(self) -> bool:
+        return self.mode == "full" and bool(self.members)
 
 
 @dataclass(frozen=True)
@@ -64,11 +79,21 @@ def parse(raw: str) -> Config:
             mode = b.get("mode", "full")
             if mode not in MODES:
                 raise ConfigError(f"mode must be one of {MODES}")
-            members = tuple(str(m) for m in b.get("members", []))
-            if not all(m.isdigit() for m in members):
-                raise ConfigError("members must be numeric Discord user ids")
-            bodies[slug] = BodyConfig(tag=str(b["tag"]) if b.get("tag") else None, mode=mode,
-                                      members=members, thread_name=b.get("thread_name"))
+            members, deputy_of = [], {}
+            for m in b.get("members", []):
+                if isinstance(m, dict):
+                    members.append(str(m["id"]))
+                    if m.get("deputy"):
+                        deputy_of[str(m["id"])] = str(m["deputy"])
+                else:
+                    members.append(str(m))
+            deputies = tuple(str(d) for d in b.get("deputies", []))
+            if not all(i.isdigit() for i in [*members, *deputy_of.values(), *deputies]):
+                raise ConfigError("members and deputies must be numeric Discord user ids")
+            bodies[slug] = BodyConfig(
+                tag=str(b["tag"]) if b.get("tag") else None, mode=mode, members=tuple(members),
+                thread_name=b.get("thread_name"), deputy_of=deputy_of, deputies=deputies,
+                deputies_off_discord=tuple(str(n) for n in b.get("deputies_off_discord", [])))
         return Config(municipality=str(data["municipality"]), guild_id=str(data["guild_id"]),
                       forum_id=str(data["forum_id"]), focus=str(data["focus"]), bodies=bodies)
     except (KeyError, TypeError, AttributeError):

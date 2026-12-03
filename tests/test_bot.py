@@ -206,13 +206,30 @@ class ConfigTest(unittest.TestCase):
 
 
 class FakeDiscord:
-    def __init__(self, existing=(), tagged=()):
-        self.threads_ = [{"name": n, "tags": []} for n in existing] + [
-            {"name": n, "tags": list(tags)} for n, tags in tagged]
-        self.posts = []
+    BOT = "700000000000000001"
+
+    def __init__(self, existing=(), tagged=(), threads=(), messages=None, voters=None):
+        self.threads_ = [{"name": n, "tags": [], "active": False} for n in existing] + [
+            {"name": n, "tags": list(tags), "active": False} for n, tags in tagged] + list(threads)
+        self.messages_ = messages or {}
+        self.voters = voters or {}
+        self.posts, self.sent = [], []
 
     def threads(self, guild_id, forum_id):
         return list(self.threads_)
+
+    def me(self):
+        return self.BOT
+
+    def messages(self, channel_id, limit=100):
+        return list(self.messages_.get(channel_id, []))
+
+    def send(self, channel_id, body):
+        self.sent.append((channel_id, body))
+        return f"m{len(self.sent)}"
+
+    def poll_voters(self, channel_id, message_id, answer_id):
+        return list(self.voters.get((channel_id, message_id, answer_id), []))
 
     def create_forum_post(self, forum_id, name, message, tag):
         self.posts.append((name, message, tag))
