@@ -31,8 +31,9 @@ MARK = "🔸"
 WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"]
 
 FOOTER = (
-    "Automaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat raakoja: JAA:n merkitys "
-    "riippuu äänestysjärjestyksestä."
+    "🔸 = asiasta äänestetty tai eriävä mielipide aiemmin, vähintään 100 000 € tai usein "
+    "äänestetty aihepiiri. Automaattinen koonti kuntapaatokset-datasta. Äänestysluvut ovat "
+    "raakoja: JAA:n merkitys riippuu äänestysjärjestyksestä."
 )
 
 
