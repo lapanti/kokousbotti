@@ -172,20 +172,12 @@ def reasons(item: dict) -> tuple[list[str], list[str]]:
 def item_line(item: dict, level: int) -> str:
     """One agenda item at a detail level: 3 every note, 2 attention reasons, 1 the first
     reason, 0 the title alone. The 🔸 stays at every level."""
-    attention, context = reasons(item)
+    # Routine items (laillisuus, tarkastajat, …): the title is all there is to say.
+    attention, context = ([], []) if item.get("routine") else reasons(item)
     mark = f"{MARK} " if attention else ""
     line = f"{mark}**§{item['ordinal']}** " + _link(_clean(item.get("title")), item.get("url"))
     notes = (attention + context) if level >= 3 else attention if level == 2 else attention[:1] if level == 1 else []
     return line + "".join(f"\n  ↳ {n}" for n in notes)
-
-
-def _routine_line(items: list[dict]) -> str | None:
-    routine = [i for i in items if i.get("routine")]
-    if not routine:
-        return None
-    return "Rutiiniasiat: " + ", ".join(
-        _link(f"§{i['ordinal']}", i.get("url")) for i in routine
-    )
 
 
 def _background(brief: dict) -> str:
@@ -201,17 +193,14 @@ def _background(brief: dict) -> str:
 
 def fit(items: list[dict], budget: int) -> str:
     """Agenda-order item lines within `budget` characters, shedding detail lowest-signal first."""
-    body = [i for i in items if not i.get("routine")]
-    level = {i["id"]: 3 for i in body}
+    body = list(items)
+    level = {i["id"]: 0 if i.get("routine") else 3 for i in body}
     dropped: set[str] = set()
-    # Shed order: lowest priority first, later items before earlier ones on a tie.
-    order = sorted(body, key=lambda i: (priority(i), -int(i["ordinal"] or 0)))
+    # Shed order: routine items first, then lowest priority, later before earlier on a tie.
+    order = sorted(body, key=lambda i: (not i.get("routine"), priority(i), -int(i["ordinal"] or 0)))
 
     def render() -> str:
         lines = [item_line(i, level[i["id"]]) for i in body if i["id"] not in dropped]
-        routine = _routine_line(items)
-        if routine:
-            lines.append(routine)
         if dropped:
             lines.append(f"+{len(dropped)} pykälää esityslistalla")
         return "\n".join(lines)
