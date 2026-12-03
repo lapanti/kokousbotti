@@ -165,6 +165,35 @@ def _initiative_row(e: dict) -> dict:
     }
 
 
+def _dissents(idx: Index, item: dict, history: list[dict]) -> list[dict]:
+    """Eriävät mielipiteet in the same-case handlings of `history`."""
+    out = []
+    for h in history:
+        if h["match"] != "case_no":
+            continue
+        for e in idx.by_case.get(item.get("case_no") or "", []):
+            if e["item"].get("url") == h["url"]:
+                text = " ".join(str(v) for v in (e["item"].get("sections") or {}).values())
+                out += [{"date": h["date"], "body": h["body"], "url": h["url"], "parties": d["parties"]}
+                        for d in parse_dissents(text)]
+    return out
+
+
+def _focus_lost(idx: Index, item: dict, meeting: dict, focus: str) -> list[dict]:
+    """The focus party's proposals that lost a roll call in an earlier handling of the same
+    case (any earlier one, not just the newest few in `history`), newest first."""
+    if not item.get("case_no"):
+        return []
+    date = meeting.get("date") or ""
+    out = []
+    for e in idx.by_case.get(item["case_no"], []):
+        if e["date"] >= date or e["doctype"] != "Pöytäkirja" or e["meeting_id"] == meeting.get("id"):
+            continue
+        out += [{"date": e["date"], "body": e["body"], "url": e["item"].get("url"), **lost}
+                for lost in lost_proposals(e["item"], focus)]
+    return sorted(out, key=lambda r: r["date"], reverse=True)
+
+
 def analyze_meeting(
     muni: Municipality,
     meeting: dict,
@@ -193,27 +222,8 @@ def analyze_meeting(
         stats = theme_stats.get(theme, {"n": 0, "voted": 0})
         history = related_items(idx, item, meeting)
         amounts = euro_amounts(_item_text(item))
-        dissents = []
-        for h in history:
-            if h["match"] != "case_no":
-                continue
-            for e in idx.by_case.get(item.get("case_no") or "", []):
-                if e["item"].get("url") == h["url"]:
-                    text = " ".join(str(v) for v in (e["item"].get("sections") or {}).values())
-                    for d in parse_dissents(text):
-                        dissents.append({"date": h["date"], "body": h["body"], "url": h["url"],
-                                         "parties": d["parties"]})
-        # The focus party's proposals that lost a roll call in an earlier handling of the same
-        # case (any earlier one, not just the newest few in `history`), newest first.
-        focus_lost = []
-        if item.get("case_no") and not routine:
-            for e in idx.by_case.get(item["case_no"], []):
-                if e["date"] >= date or e["doctype"] != "Pöytäkirja" or e["meeting_id"] == meeting.get("id"):
-                    continue
-                for lost in lost_proposals(e["item"], focus):
-                    focus_lost.append({"date": e["date"], "body": e["body"], "url": e["item"].get("url"),
-                                       **lost})
-            focus_lost.sort(key=lambda r: r["date"], reverse=True)
+        dissents = _dissents(idx, item, history)
+        focus_lost = [] if routine else _focus_lost(idx, item, meeting, focus)
         often_voted = stats["n"] >= THEME_MIN_N and stats["voted"] / stats["n"] >= THEME_VOTED_SHARE
         contested = not routine and (any(h["votes"] for h in history) or bool(dissents) or often_voted)
         if not routine:

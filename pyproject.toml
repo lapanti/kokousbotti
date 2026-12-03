@@ -5,8 +5,9 @@ target-version = "py312"
 line-length = 120
 
 [tool.ruff.lint]
-# pycodestyle, pyflakes, isort, bugbear, pyupgrade, blind except, ruff's own rules.
-select = ["E", "F", "W", "I", "B", "UP", "BLE", "RUF"]
+# pycodestyle, pyflakes, isort, bugbear, pyupgrade, blind except, ruff's own rules, and
+# pylint's limits on branches (12) and statements (50) per function.
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "RUF", "PLR0912", "PLR0915"]
 ignore = [
     "RUF001",  # the no-break spaces and en dashes in the Finnish copy are intentional
 ]
