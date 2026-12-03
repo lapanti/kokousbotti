@@ -11,8 +11,9 @@ from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "sync-data.sh"
 # A throwaway repository: none of the user's git config (signing, hooks) applies to it.
+# Inherited GIT_DIR or GIT_INDEX_FILE (a git hook sets them) would point it at the real repository.
 GIT_ENV = {
-    **os.environ,
+    **{k: v for k, v in os.environ.items() if not k.startswith("GIT_")},
     "GIT_CONFIG_GLOBAL": os.devnull,
     "GIT_CONFIG_SYSTEM": os.devnull,
     "GIT_AUTHOR_NAME": "t",

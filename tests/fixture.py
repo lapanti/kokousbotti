@@ -1,9 +1,11 @@
 """Point every test at the made-up data set in tests/fixtures/data, never at the real data/.
 
 The real data/ is rewritten by CI four times a day, and a kuntapaatokset checkout carries none,
-so tests that read it would pass or fail with the data. Import this module before anything
-from bot or kuntapaatokset: it sets KUNTAPAATOKSET_DATA for modules not yet imported, and
-rebinds DATA_ROOT in those already imported (each `from .crawl import DATA_ROOT` is a copy).
+so tests that read it would pass or fail with the data. Every test module that reaches the
+data imports this one; where in its imports does not matter. Importing it sets
+KUNTAPAATOKSET_DATA for modules not yet imported and rebinds DATA_ROOT in those already
+imported (each `from .crawl import DATA_ROOT` is a copy). Discovery imports every test module
+before running any test, and test_bot.FixtureDataTest checks the result.
 """
 
 from __future__ import annotations
