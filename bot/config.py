@@ -49,7 +49,7 @@ class BodyConfig:
     tag: str | None
     mode: str
     members: tuple[str, ...] = ()
-    thread_name: str | None = None  # e.g. "Kuntakehityslautakunnan kokous"; date is appended
+    thread_name: str | None = None  # e.g. "Ympäristölautakunnan kokous"; date is appended
     deputy_of: dict[str, str] = field(default_factory=dict)  # member id -> personal deputy id
     deputies: tuple[str, ...] = ()  # ordered deputies (council), on Discord
     deputies_off_discord: tuple[str, ...] = ()  # ordered deputies ahead of them, not on Discord

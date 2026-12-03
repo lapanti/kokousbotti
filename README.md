@@ -141,7 +141,7 @@ pitää antaa.
 ### Tuplapostausten esto
 
 Botti ei pidä tilatiedostoa. Kokousta pidetään jo postattuna, jos forumissa on ketju, jolla on
-toimielimen tägi ja jonka nimessä on kokouksen päivä (esim. käsin tehty `KH 5.10.`), tai ketju,
+toimielimen tägi ja jonka nimessä on kokouksen päivä (esim. käsin tehty `Hallitus 5.10.`), tai ketju,
 jonka nimi on sama kuin botin antama (kirjainkoko, vuosiluku ja etunollat ohitetaan). Ihmisten
 itse avaamat ketjut lasketaan siis mukaan. Kuivaharjoituksen `thread_exists`-kenttä kertoo,
 löytyykö ketju jo, kun token on asetettu.

@@ -23,7 +23,7 @@ KH_TAG, KV_TAG = "901", "902"
 NOW = datetime.datetime(2026, 12, 3, 10, tzinfo=datetime.timezone.utc)
 
 CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "vihr", "guild_id": "1", "forum_id": "2",
+    "municipality": "kirkkonummi", "focus": "kesk", "guild_id": "1", "forum_id": "2",
     "bodies": {
         "kunnanhallitus": {"tag": KH_TAG, "mode": "full", "members": [{"id": M, "deputy": D}]},
         "kunnanvaltuusto": {"tag": KV_TAG, "mode": "full", "members": [L, R, S],
@@ -99,7 +99,7 @@ class PollTest(unittest.TestCase):
 
     def test_name_date(self):
         self.assertEqual(at.name_date("Kunnanvaltuuston kokous 7.12.2026"), "2026-12-07")
-        self.assertIsNone(at.name_date("Kh 30.11."))
+        self.assertIsNone(at.name_date("Hallitus 30.11."))
 
 
 def _poll_msg(mid, bot=FakeDiscord.BOT):
@@ -126,7 +126,7 @@ class FollowUpTest(unittest.TestCase):
     def test_pings_and_does_not_repeat(self):
         threads = [_thread("t1", "Kunnanhallituksen kokous 8.12.2026", KH_TAG),
                    _thread("t2", "Kunnanvaltuuston kokous 7.12.2026", KV_TAG),
-                   _thread("t3", "Kh 9.12.", KH_TAG, owner="someone"),      # hand-made: ignored
+                   _thread("t3", "Hallitus 9.12.", KH_TAG, owner="someone"),      # hand-made: ignored
                    _thread("t4", "Kunnanhallituksen kokous 10.12.2026", KH_TAG)]  # no poll yet
         msgs = {"t1": [_poll_msg("p1")], "t2": [_poll_msg("p2")], "t3": [], "t4": []}
         voters = {("t1", "p1", 2): [M, "555"], ("t2", "p2", 2): [L, R, V1]}

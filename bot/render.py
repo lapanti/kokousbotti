@@ -112,7 +112,7 @@ _DAY_MONTH = re.compile(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?!\d)")
 
 def thread_keys(name: str | None, tags: list[str]) -> set[tuple]:
     """What an existing forum thread covers: its loose name, and (tag, day, month) for every
-    date in the name. Hand-made threads are named freely ("KH 5.10.", "Lautakunta ti 6.10.",
+    date in the name. Hand-made threads are named freely ("Hallitus 5.10.", "Lautakunta ti 6.10.",
     "Kunnanvaltuusto 12.10.2026"), but carry the body's tag and the meeting date."""
     keys: set[tuple] = {("name", dedupe_key(name))}
     for d, m in _DAY_MONTH.findall(name or ""):

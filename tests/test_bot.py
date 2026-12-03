@@ -22,7 +22,7 @@ TAG = "223456789012345678"
 SECRET_TITLE = "Salainen testiotsikko Masalan hoivakoti"
 
 CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "vihr",
+    "municipality": "kirkkonummi", "focus": "kesk",
     "guild_id": "900000000000000001", "forum_id": "900000000000000002",
     "bodies": {
         "kunnanhallitus": {"tag": TAG, "mode": "full", "members": [MEMBER]},
@@ -43,7 +43,7 @@ def _item(n: int, **kw) -> dict:
             "outcome": "palautettu", "match": "case_no",
             "votes": [{"totals": {"jaa": 30, "ei": 20, "tyhja": 1}, "suspect": n == 4}],
         }] * 3,
-        "dissents": [{"date": "2026-05-01", "body": "Kunnanvaltuusto", "url": "u", "parties": ["vihr"]}],
+        "dissents": [{"date": "2026-05-01", "body": "Kunnanvaltuusto", "url": "u", "parties": ["kesk"]}],
     }
     base.update(kw)
     return base
@@ -55,11 +55,11 @@ def _brief(n_items: int) -> dict:
         "meeting": {"id": "1", "body": "Kunnanhallitus", "body_slug": "kunnanhallitus",
                     "date": "2026-10-05", "doctype": "Esityslista", "url": "https://example.invalid/m"},
         "items": items,
-        "alignment": {"focus": "vihr", "roll_calls": 29, "suspect_excluded": 1, "rows": [
+        "alignment": {"focus": "kesk", "roll_calls": 29, "suspect_excluded": 1, "rows": [
             {"party": "vas", "same": 10, "total": 11, "rate": 0.909, "low_n": False},
             {"party": "kd", "same": 1, "total": 2, "rate": 0.5, "low_n": True},
         ]},
-        "initiatives": [{"ref": "1/2026", "party": "vihr", "date": "2026-01-01", "title": "Aloite",
+        "initiatives": [{"ref": "1/2026", "party": "kesk", "date": "2026-01-01", "title": "Aloite",
                          "url": "https://example.invalid/a", "match": "case_no"}],
     }
 
@@ -111,18 +111,18 @@ class RenderTest(unittest.TestCase):
         attention, context = render.reasons(_item(2))
         self.assertEqual(attention[0], "Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026): "
                                        "JAA 30 / EI 20 / TYHJÄ 1")
-        self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, vihr)")
+        self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, kesk)")
         self.assertEqual(context, ["Käsitelty aiemmin (Kunnanvaltuusto 1.5.2026: palautettu), yhteensä 3 kertaa"])
         self.assertTrue(render.item_line(_item(2), 0).startswith(render.MARK))
 
     def test_focus_lost_first_with_own_mark(self):
         item = _item(2, focus_lost=[
-            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "x"},
-            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "x"},
-            {"date": "2026-09-01", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "y"}])
+            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
+            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "x"},
+            {"date": "2026-09-01", "body": "Kunnanhallitus", "proposer": "Maija Meikäläinen", "label": "y"}])
         attention, _ = render.reasons(item)
         self.assertEqual(attention[0], "Ehdotuksemme hävisi äänestyksessä (Kunnanhallitus 5.10.2026: "
-                                       "Sanni Jäppinen), lisäksi kerran aiemmin")
+                                       "Maija Meikäläinen), lisäksi kerran aiemmin")
         self.assertTrue(render.item_line(item, 0).startswith(render.LOST_MARK))
         self.assertIn(render.LOST_MARK, render.FOOTER)
 
@@ -158,8 +158,8 @@ class RenderTest(unittest.TestCase):
 
     def test_thread_name(self):
         self.assertEqual(render.thread_name(_brief(2)), "Kunnanhallituksen kokous 5.10.2026")
-        self.assertEqual(render.thread_name(_brief(2), "Kuntakehityslautakunnan kokous"),
-                         "Kuntakehityslautakunnan kokous 5.10.2026")
+        self.assertEqual(render.thread_name(_brief(2), "Ympäristölautakunnan kokous"),
+                         "Ympäristölautakunnan kokous 5.10.2026")
 
     def test_genitive(self):
         cases = {
@@ -174,20 +174,20 @@ class RenderTest(unittest.TestCase):
             self.assertEqual(render.genitive(body), want, body)
 
     def test_dedupe_key_is_loose(self):
-        key = render.dedupe_key("Kuntakehityslautakunnan kokous 6.10.2026")
-        for variant in ("kuntakehityslautakunnan kokous 6.10.", "Kuntakehityslautakunnan  kokous 06.10.2026",
-                        "Kuntakehityslautakunnan kokous 6.10"):
+        key = render.dedupe_key("Ympäristölautakunnan kokous 6.10.2026")
+        for variant in ("ympäristölautakunnan kokous 6.10.", "Ympäristölautakunnan  kokous 06.10.2026",
+                        "Ympäristölautakunnan kokous 6.10"):
             self.assertEqual(render.dedupe_key(variant), key, variant)
-        self.assertNotEqual(render.dedupe_key("Kuntakehityslautakunnan kokous 7.10.2026"), key)
+        self.assertNotEqual(render.dedupe_key("Ympäristölautakunnan kokous 7.10.2026"), key)
 
     def test_thread_keys_read_dates_in_free_names(self):
         T = "55"
-        for name, want in (("Kh 30.11.", (30, 11)), ("Kuntakehitys to 19.11.", (19, 11)),
+        for name, want in (("Hallitus 30.11.", (30, 11)), ("Lautakunta ti 19.11.", (19, 11)),
                            ("Kunnanvaltuusto 7.12.2026", (7, 12)), ("Sivin kokous 12.11", (12, 11)),
-                           ("Kh 28.9", (28, 9)), ("Valtuustoryhmän kokous 06.09.2026", (6, 9))):
+                           ("Hallitus 28.9", (28, 9)), ("Ryhmän kokous 06.09.2026", (6, 9))):
             dates = {(k[2], k[3]) for k in render.thread_keys(name, [T]) if k[0] == "tag"}
             self.assertEqual(dates, {want}, name)
-        self.assertEqual({k for k in render.thread_keys("Kh 30.11.", []) if k[0] == "tag"}, set())
+        self.assertEqual({k for k in render.thread_keys("Hallitus 30.11.", []) if k[0] == "tag"}, set())
         self.assertTrue(render.post_keys("Kunnanvaltuuston kokous 7.12.2026", T, "2026-12-07")
                         & render.thread_keys("Kunnanvaltuusto 7.12.2026", [T]))
 
@@ -275,9 +275,9 @@ class RunTest(unittest.TestCase):
         found = [_found("kunnanhallitus", "Kunnanhallitus", "2026-10-05", "501"),
                  _found("kunnanhallitus", "Kunnanhallitus", "2026-10-12", "502"),
                  _found("kunnanhallitus", "Kunnanhallitus", "2026-10-19", "503")]
-        discord = FakeDiscord(tagged=[("Kh 5.10.", [TAG]),          # same tag and date: exists
-                                      ("Topa 12.10.", ["999"]),     # other body's tag: not it
-                                      ("Kh 19.10", [TAG])])         # no trailing dot
+        discord = FakeDiscord(tagged=[("Hallitus 5.10.", [TAG]),          # same tag and date: exists
+                                      ("Tekninen 12.10.", ["999"]),     # other body's tag: not it
+                                      ("Hallitus 19.10", [TAG])])         # no trailing dot
         _, log = self._run(discord, found)
         self.assertEqual([p[0] for p in discord.posts], ["Kunnanhallituksen kokous 12.10.2026"])
         self.assertIn("jo_olemassa=2", log)

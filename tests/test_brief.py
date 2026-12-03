@@ -71,7 +71,7 @@ class InitiativeTest(unittest.TestCase):
 
     def test_parsed_initiative(self):
         self.assertTrue(is_initiative({"title": "Valtuustoaloite 17/2026: X",
-                                       "initiative": {"ref": "17/2026", "party": "vihr"}}))
+                                       "initiative": {"ref": "17/2026", "party": "kesk"}}))
 
     def test_listing_and_permit_dropped(self):
         for title in ("Vireillä olevat valtuustoaloitteet",
@@ -93,32 +93,32 @@ class LostProposalTest(unittest.TestCase):
     def _item(self, label, kind="vastaehdotus", winner="jaa", proposals=None):
         side = "ei" if winner == "jaa" else "jaa"
         return {"proposals": proposals if proposals is not None else [
-                    {"proposer": "Sanni Jäppinen", "party": "vihr", "kind": "vastaehdotus"}],
+                    {"proposer": "Maija Meikäläinen", "party": "kesk", "kind": "vastaehdotus"}],
                 "votes": [{"direction": {"winner": winner, f"{side}_label": label, f"{side}_kind": kind,
                                          f"{winner}_kind": "pohjaehdotus"}}]}
 
     def test_named_in_label(self):
-        lost = lost_proposals(self._item("Sanni Jäppisen vastaehdotusta"), "vihr")
-        self.assertEqual([r["proposer"] for r in lost], ["Sanni Jäppinen"])
+        lost = lost_proposals(self._item("Maija Meikäläisen vastaehdotusta"), "kesk")
+        self.assertEqual([r["proposer"] for r in lost], ["Maija Meikäläinen"])
 
     def test_other_partys_proposal_lost(self):
-        item = self._item("Tony Björkin vastaehdotusta", proposals=[
-            {"proposer": "Sanni Jäppinen", "party": "vihr", "kind": "vastaehdotus"},
-            {"proposer": "Tony Björk", "party": "rkp", "kind": "vastaehdotus"}])
-        self.assertEqual(lost_proposals(item, "vihr"), [])
+        item = self._item("Erik Ekholmin vastaehdotusta", proposals=[
+            {"proposer": "Maija Meikäläinen", "party": "kesk", "kind": "vastaehdotus"},
+            {"proposer": "Erik Ekholm", "party": "rkp", "kind": "vastaehdotus"}])
+        self.assertEqual(lost_proposals(item, "kesk"), [])
 
     def test_unnamed_label_needs_sole_proposer_party(self):
         self.assertEqual(len(lost_proposals(self._item("asian jatkokäsittelyä", "jatkokasittely", proposals=[
-            {"proposer": "Ronja Karkinen", "party": "vihr", "kind": "palautusehdotus"}]), "vihr")), 1)
+            {"proposer": "Teemu Testaaja", "party": "kesk", "kind": "palautusehdotus"}]), "kesk")), 1)
         self.assertEqual(lost_proposals(self._item("vastaehdotusta", proposals=[
-            {"proposer": "A B", "party": "vihr", "kind": "vastaehdotus"},
-            {"proposer": "C D", "party": "kok", "kind": "vastaehdotus"}]), "vihr"), [])
+            {"proposer": "A B", "party": "kesk", "kind": "vastaehdotus"},
+            {"proposer": "C D", "party": "kok", "kind": "vastaehdotus"}]), "kesk"), [])
 
     def test_base_proposal_side_or_no_winner_is_not_a_loss(self):
-        self.assertEqual(lost_proposals(self._item("Sanni Jäppisen x", kind="pohjaehdotus"), "vihr"), [])
-        item = self._item("Sanni Jäppisen vastaehdotusta")
+        self.assertEqual(lost_proposals(self._item("Maija Meikäläisen x", kind="pohjaehdotus"), "kesk"), [])
+        item = self._item("Maija Meikäläisen vastaehdotusta")
         item["votes"][0]["direction"]["winner"] = None
-        self.assertEqual(lost_proposals(item, "vihr"), [])
+        self.assertEqual(lost_proposals(item, "kesk"), [])
 
 
 class ThemeTest(unittest.TestCase):
@@ -145,7 +145,7 @@ class RelatedTest(unittest.TestCase):
         self.idx = Index()
         old = {"id": "1-5", "title": "Koulukuljetusten periaatteet", "case_no": "5/12.00.01/2025",
                "url": "u1", "decision": "Kunnanhallitus päätti yksimielisesti palauttaa asian",
-               "votes": [_vote({"vihr": 2}, {"kok": 3})]}
+               "votes": [_vote({"kesk": 2}, {"kok": 3})]}
         similar = {"id": "2-3", "title": "Nuorisopalvelut kohdeavustukset 2025", "url": "u2",
                    "decision": "päätti päätösehdotuksen mukaisesti", "votes": []}
         later = {"id": "9-1", "title": "Koulukuljetusten periaatteet", "case_no": "5/12.00.01/2025",
@@ -177,11 +177,11 @@ class RelatedTest(unittest.TestCase):
 class AlignmentTest(unittest.TestCase):
     def test_same_side_and_suspect(self):
         entries = [
-            _entry("1", "2025-09-01", {"votes": [_vote({"vihr": 2, "sdp": 3}, {"kok": 4})]}),
-            _entry("2", "2025-10-01", {"votes": [_vote({"vihr": 2}, {"sdp": 3, "kok": 4})]}),
-            _entry("3", "2025-11-01", {"votes": [_vote({"vihr": 2}, {"sdp": 3}, suspect=True)]}),
+            _entry("1", "2025-09-01", {"votes": [_vote({"kesk": 2, "sdp": 3}, {"kok": 4})]}),
+            _entry("2", "2025-10-01", {"votes": [_vote({"kesk": 2}, {"sdp": 3, "kok": 4})]}),
+            _entry("3", "2025-11-01", {"votes": [_vote({"kesk": 2}, {"sdp": 3}, suspect=True)]}),
         ]
-        out = _alignment(entries, "vihr")
+        out = _alignment(entries, "kesk")
         self.assertEqual(out["roll_calls"], 3)
         self.assertEqual(out["suspect_excluded"], 1)
         rows = {r["party"]: r for r in out["rows"]}

@@ -109,7 +109,7 @@ _SIDE_KIND = {
 
 def _surname_stem(name: str | None) -> str:
     """The first letters of a surname, which survive the genitive in a vote label:
-    Lavanti -> "Lavannin muutosehdotusta", Jäppinen -> "Sanni Jäppisen vastaehdotusta"."""
+    Laaksonen -> "Laaksosen muutosehdotusta", Meikäläinen -> "Maija Meikäläisen vastaehdotusta"."""
     last = (name or "").split()[-1:] or [""]
     return last[0][:5].lower() if len(last[0]) >= 4 else ""
 
