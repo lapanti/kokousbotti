@@ -6,10 +6,12 @@ briiffin [kuntapaatokset](https://github.com/lapanti/kuntapaatokset)-datasta. Ku
 palvelin ja toimielimet tulevat kaikki konfiguraatiosta; repossa ei ole mitään yhden kunnan tai
 ryhmän omaa.
 
-- **`full`-tila** (seurattavalla puolueella on edustus): jäsentägit, pykälälista, aiemmat käsittelyt,
-  suurin mainittu €-summa, teeman äänestysosuus, `kiistanalainen?`-heuristiikka, same-side-osuudet ja
-  aloitteet.
-- **`short`-tila** (ei edustusta): enintään 5 painavinta pykälää, ei tägejä eikä embedejä.
+- Postaus: toimielin ja päivä, linkki esityslistaan, `Varsinaiset jäsenet:` -tägit, pykälälista ja
+  tausta. Pykälän alla kerrotaan selkokielellä, miksi siihen kannattaa katsoa: asiasta on äänestetty,
+  siitä on jätetty eriävä mielipide, siinä mainitaan vähintään 100 000 €, tai aihepiiristä äänestetään
+  usein. Tällaiset pykälät saavat 🔸:n. Taustassa ovat same-side-osuudet luettelona.
+- **`full`-tila** (seurattavalla puolueella on edustus) tägää jäsenet, **`short`-tila** (ei edustusta)
+  ei tägää ketään. Muuten postaukset ovat samanlaiset.
 - Toimielin ilman tägiä ei saa postausta; ajo päättyy virheeseen `tagi_puuttuu`.
 
 Äänestysluvut ovat raakoja JAA/EI/TYHJÄ-lukuja. Botti ei koskaan tulkitse, kuka oli "puolesta".
