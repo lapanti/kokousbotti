@@ -7,7 +7,6 @@ Run: PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 from __future__ import annotations
 
 import contextlib
-import datetime
 import io
 import json
 import re
@@ -34,13 +33,12 @@ SECRET = "Salainen testiotsikko 123456789012345678"
 
 def _capture(fn, env: dict, *args, **kwargs) -> tuple[int, str]:
     out = io.StringIO()
-    # run() crawls before it checks the token: never let a test reach the live portal.
+    # Never let a test reach the live portal.
     with mock.patch.dict("os.environ", env, clear=True), \
          mock.patch.object(botmain, "upcoming_meetings", return_value=[]), \
          mock.patch.object(botmain, "Fetcher", lambda **kw: object()), \
-         mock.patch.object(botmain.datetime, "datetime", wraps=datetime.datetime) as dt, \
+         mock.patch.object(botmain, "_now", return_value=NOW), \
          contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-        dt.now.return_value = NOW
         code = fn(*args, **kwargs)
     return code, out.getvalue()
 
@@ -94,6 +92,25 @@ class GuardTest(unittest.TestCase):
             code, text = _capture(fn, {"BOT_CONFIG": CFG}, args)
             self.assertEqual((code, text), (2, "virhe=TokenMissing\n"), fn.__name__)
 
+    def test_missing_token_stops_before_the_crawl(self):
+        args = types.SimpleNamespace(dry_run=False, config=None, meeting=None, since=None)
+        with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG}, clear=True), \
+             mock.patch.object(botmain, "upcoming_meetings") as crawl_mock, \
+             mock.patch.object(botmain, "Fetcher") as fetcher_mock, \
+             contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(botmain.run(args), 2)
+        crawl_mock.assert_not_called()
+        fetcher_mock.assert_not_called()
+
+    def test_identity_error_still_logs_the_counts(self):
+        class NoMe(FakeDiscord):
+            def me(self):
+                raise DiscordError(502)
+
+        code, text = _capture(botmain.polls, {"BOT_CONFIG": CFG}, self.ARGS, discord=NoMe())
+        self.assertEqual((code, text.splitlines()),
+                         (1, ["virhe=DiscordError status=502", "kyselyt=0 varapingit=0 virheita=1"]))
+
     def test_thread_listing_error_logs_status_only(self):
         class Forbidden(FakeDiscord):
             def threads(self, guild_id, forum_id):
@@ -131,6 +148,17 @@ class CrawlOutputTest(unittest.TestCase):
     """The real crawl's own print()s stay out of the log; only their count is shown."""
 
     def test_crawl_warning_is_counted_not_shown(self):
+        text = self._crawl(dry_run=False)
+        self.assertIn("crawl_varoituksia=1", text)
+        for leak in ("WARNING", "400-1", "DREQUEST", "http"):
+            self.assertNotIn(leak, text)
+
+    def test_local_dry_run_shows_crawl_warnings(self):
+        text = self._crawl(dry_run=True)
+        self.assertIn("WARNING 400-1", text)
+        self.assertIn("crawl_varoituksia=0", text)
+
+    def _crawl(self, *, dry_run: bool) -> str:
         muni = kconfig.load("kirkkonummi")
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -142,7 +170,7 @@ class CrawlOutputTest(unittest.TestCase):
                 "page=meeting&id=400": _meeting_page("Esityslista", "08.10.2026", "400"),
             })
             fetcher.cache_dir = root / "cache"
-            args = types.SimpleNamespace(dry_run=False, config=None, meeting=None, since="2026-09-29")
+            args = types.SimpleNamespace(dry_run=dry_run, config=None, meeting=None, since="2026-09-29")
             out = io.StringIO()
             with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok"}, clear=True), \
                  mock.patch.object(crawl, "DATA_ROOT", root), mock.patch.object(upcoming, "DATA_ROOT", root), \
@@ -151,10 +179,7 @@ class CrawlOutputTest(unittest.TestCase):
                 botmain.run(args, discord=FakeDiscord(), fetcher=fetcher)
             # The crawl did run and wrote the meeting: the warning came from real code.
             self.assertTrue((root / muni.slug / "meetings" / "testilautakunta" / "400.json").exists())
-        text = out.getvalue()
-        self.assertIn("crawl_varoituksia=1", text)
-        for leak in ("WARNING", "400-1", "DREQUEST", "http"):
-            self.assertNotIn(leak, text)
+        return out.getvalue()
 
 
 class FollowUpErrorTest(unittest.TestCase):
@@ -166,7 +191,7 @@ class FollowUpErrorTest(unittest.TestCase):
                    _thread("t3", "Kunnanhallituksen kokous 10.12.2026", KH_TAG)]
 
         class Flaky(FakeDiscord):
-            def messages(self, channel_id, limit=100):
+            def messages(self, channel_id, max_pages=20):
                 if channel_id == "t1":
                     raise RuntimeError(SECRET)
                 if channel_id == "t2":

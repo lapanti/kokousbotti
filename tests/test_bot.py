@@ -6,6 +6,7 @@ Run: PYTHONPATH=../kuntapaatokset python -m unittest discover -s tests
 from __future__ import annotations
 
 import contextlib
+import inspect
 import io
 import json
 import re
@@ -16,6 +17,7 @@ from unittest import mock
 from bot import __main__ as botmain
 from bot import render
 from bot.config import ConfigError, parse
+from bot.discord import Discord
 from tests import fixture
 
 MEMBER = "123456789012345678"
@@ -255,7 +257,7 @@ class FakeDiscord:
     def me(self):
         return self.BOT
 
-    def messages(self, channel_id, limit=100):
+    def messages(self, channel_id, max_pages=20):
         return list(self.messages_.get(channel_id, []))
 
     def send(self, channel_id, body):
@@ -268,6 +270,20 @@ class FakeDiscord:
     def create_forum_post(self, forum_id, name, message, tag):
         self.posts.append((name, message, tag))
         return "1"
+
+    def forum_tags(self, forum_id):
+        return []
+
+
+class FakeDiscordTest(unittest.TestCase):
+    def test_matches_the_real_client(self):
+        """A fake that drifts from bot.discord.Discord would let tests pass on calls that fail."""
+        public = [n for n in vars(Discord) if not n.startswith("_")]
+        self.assertTrue(public)
+        for name in public:
+            want = [p.name for p in inspect.signature(getattr(Discord, name)).parameters.values()]
+            got = [p.name for p in inspect.signature(getattr(FakeDiscord, name)).parameters.values()]
+            self.assertEqual(got, want, name)
 
 
 def _found(slug, body, date, mid):

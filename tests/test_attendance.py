@@ -117,9 +117,8 @@ class FollowUpTest(unittest.TestCase):
     def _polls(self, discord):
         out = io.StringIO()
         with mock.patch.dict("os.environ", {"BOT_CONFIG": CFG, "DISCORD_BOT_TOKEN": "tok", "CI": "true"}), \
-             mock.patch.object(botmain.datetime, "datetime", wraps=datetime.datetime) as dt, \
+             mock.patch.object(botmain, "_now", return_value=NOW), \
              contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-            dt.now.return_value = NOW
             code = botmain.polls(types.SimpleNamespace(dry_run=False, config=None), discord=discord)
         return code, out.getvalue()
 
