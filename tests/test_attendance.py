@@ -23,7 +23,7 @@ KH_TAG, KV_TAG = "901", "902"
 NOW = datetime.datetime(2026, 12, 3, 10, tzinfo=datetime.timezone.utc)
 
 CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "kesk", "guild_id": "1", "forum_id": "2",
+    "municipality": "kirkkonummi", "focus": "vihr", "guild_id": "1", "forum_id": "2",
     "bodies": {
         "kunnanhallitus": {"tag": KH_TAG, "mode": "full", "members": [{"id": M, "deputy": D}]},
         "kunnanvaltuusto": {"tag": KV_TAG, "mode": "full", "members": [L, R, S],

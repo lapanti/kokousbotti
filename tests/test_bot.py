@@ -22,7 +22,7 @@ TAG = "223456789012345678"
 SECRET_TITLE = "Salainen testiotsikko Masalan hoivakoti"
 
 CFG = json.dumps({
-    "municipality": "kirkkonummi", "focus": "kesk",
+    "municipality": "kirkkonummi", "focus": "vihr",
     "guild_id": "900000000000000001", "forum_id": "900000000000000002",
     "bodies": {
         "kunnanhallitus": {"tag": TAG, "mode": "full", "members": [MEMBER]},
@@ -43,7 +43,7 @@ def _item(n: int, **kw) -> dict:
             "outcome": "palautettu", "match": "case_no",
             "votes": [{"totals": {"jaa": 30, "ei": 20, "tyhja": 1}, "suspect": n == 4}],
         }] * 3,
-        "dissents": [{"date": "2026-05-01", "body": "Kunnanvaltuusto", "url": "u", "parties": ["kesk"]}],
+        "dissents": [{"date": "2026-05-01", "body": "Kunnanvaltuusto", "url": "u", "parties": ["vihr"]}],
     }
     base.update(kw)
     return base
@@ -55,11 +55,11 @@ def _brief(n_items: int) -> dict:
         "meeting": {"id": "1", "body": "Kunnanhallitus", "body_slug": "kunnanhallitus",
                     "date": "2026-10-05", "doctype": "Esityslista", "url": "https://example.invalid/m"},
         "items": items,
-        "alignment": {"focus": "kesk", "roll_calls": 29, "suspect_excluded": 1, "rows": [
+        "alignment": {"focus": "vihr", "roll_calls": 29, "suspect_excluded": 1, "rows": [
             {"party": "vas", "same": 10, "total": 11, "rate": 0.909, "low_n": False},
             {"party": "kd", "same": 1, "total": 2, "rate": 0.5, "low_n": True},
         ]},
-        "initiatives": [{"ref": "1/2026", "party": "kesk", "date": "2026-01-01", "title": "Aloite",
+        "initiatives": [{"ref": "1/2026", "party": "vihr", "date": "2026-01-01", "title": "Aloite",
                          "url": "https://example.invalid/a", "match": "case_no"}],
     }
 
@@ -111,7 +111,7 @@ class RenderTest(unittest.TestCase):
         attention, context = render.reasons(_item(2))
         self.assertEqual(attention[0], "Asiasta äänestettiin aiemmin (Kunnanvaltuusto 1.5.2026): "
                                        "JAA 30 / EI 20 / TYHJÄ 1")
-        self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, kesk)")
+        self.assertEqual(attention[1], "Eriävä mielipide aiemmin (Kunnanvaltuusto 1.5.2026, vihr)")
         self.assertEqual(context, ["Käsitelty aiemmin (Kunnanvaltuusto 1.5.2026: palautettu), yhteensä 3 kertaa"])
         self.assertTrue(render.item_line(_item(2), 0).startswith(render.MARK))
 
