@@ -1,0 +1,399 @@
+{
+  "title": "Kunnanvaltuusto Esityslista 07.12.2026 klo 18:00 -  Kirkkonummen kunnantalo, Kirkkonummi-sali | Dynasty tietopalvelu : Kirkkonummen kunta",
+  "body": "Kunnanvaltuusto",
+  "doctype": "Esityslista",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "20262454-1",
+      "ordinal": "1",
+      "title": "Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-1",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Puheenjohtaja toteaa kokouksen laillisesti kokoonkutsutuksi ja päätösvaltaiseksi",
+        "selostus": "Kunnanvaltuuston kokouskutsu on julkaistu kunnan verkkosivulla 2.12.2026. Samana päivänä kutsu on toimitettu valtuutetuille ja varavaltuutetuille"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-2",
+      "ordinal": "2",
+      "title": "Pöytäkirjan tarkastus ja tarkastajien valinta",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-2",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Kunnanvaltuusto päättää valita kaksi pöytäkirjantarkastajaa tarkastamaan tämän kokouksen pöytäkirjan"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-3",
+      "ordinal": "3",
+      "title": "Masalan osayleiskaavaa (piir.nro 3486) koskevan kunnanvaltuuston 19.6.2023 (47 §) päätöksen asiavirheen korjaaminen hallintolain 8 luvun 50 §:n sekä kaavan (piir.nro 3534) saattaminen lainvoimaiseksi korkeim...",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-3",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 1\n1 3534_Masala_OYK_kaavakartta_A0 (pdf 38.44 mb) 2\n2 3534 Masala_selostus_su_hyväksyminen_ kh_26.10.2026 (pdf 8.41 mb) 3\n3 3534_Masala_oyk_liitteet_1-2 (pdf 10.66 mb) 4\n4 3534_Masala_oyk_liitteet_3-14 (pdf 10.22 mb) 5\n5 Vastineet_su (pdf 851.80 kb) 6\n6 Masalan osayleiskaavan ilmastovaikutusten arviointi - Loppuraportti 6.5.2022 (pdf 3.15 mb) 7\n7 Masala_liikenneselvitys_31.3.2021 (pdf 1.93 mb) 8\n8 Kaavatalousarviointi_Masala_Raportti (pdf 2.37 mb)",
+        "oheismateriaali": "Otsikko\n1 Hallintolaki 8 luku 50 § (pdf 45.43 kb)\n2 Pöytäkirja, kunnanvaltuusto 19.6.2023 § 47 (pdf 277.40 kb) Kokousasian teksti Masalan osayleiskaavaa (piir.nro 3486) koskevan kunnanvaltuuston 19.6.2023 (47 §) päätöksen asiavirheen korjaaminen hallintolain 8 luvun 50 §:n sekä kaavan (piir.nro 3534) saattaminen lainvoimaiseksi korkeimman hallinto-oikeuden päätöksen 24.6.2025 (1449/2025) ja AKL 37 §:n mukaisesti Kunnanvaltuusto 07.12.2026 1643/10.02.02/2019",
+        "paatosehdotus": "Kunnanvaltuusto päättää hyväksyä Masalan osayleiskaavan (piir.nro 3486) asiavirheen korjaamisen hallintolain 50 §:n mukaisesti. Masalan osayleiskaavan uusi piirustusnumero on 3534 ja sen päiväys on 22.6.2026",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "3534_Masala_OYK_kaavakartta_A0",
+          "size": "pdf 38.44 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-150421.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 2",
+          "title": "3534 Masala_selostus_su_hyväksyminen_ kh_26.10.2026",
+          "size": "pdf 8.41 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-150633.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 3",
+          "title": "3534_Masala_oyk_liitteet_1-2",
+          "size": "pdf 10.66 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-150422.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 4",
+          "title": "3534_Masala_oyk_liitteet_3-14",
+          "size": "pdf 10.22 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-150423.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 5",
+          "title": "Vastineet_su",
+          "size": "pdf 851.80 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-150562.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 6",
+          "title": "Masalan osayleiskaavan ilmastovaikutusten arviointi - Loppuraportti 6.5.2022",
+          "size": "pdf 3.15 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-149825.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 7",
+          "title": "Masala_liikenneselvitys_31.3.2021",
+          "size": "pdf 1.93 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-149826.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 8",
+          "title": "Kaavatalousarviointi_Masala_Raportti",
+          "size": "pdf 2.37 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-149828.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 1",
+          "title": "Hallintolaki 8 luku 50 §",
+          "size": "pdf 45.43 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-149830.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 2",
+          "title": "Pöytäkirja, kunnanvaltuusto 19.6.2023 § 47",
+          "size": "pdf 277.40 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-3-149824.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-4",
+      "ordinal": "4",
+      "title": "Päivitetyn kuntastrategian 2027-2030 hyväksyminen",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-4",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 9\n1 Kirkkonummen Kuntastrategia 2027_2030_2.12.2026 (pdf 5.31 mb) Kokousasian teksti Päivitetyn kuntastrategian 2027-2030 hyväksyminen Kunnanvaltuusto 07.12.2026 365/00.01.03/2026",
+        "paatosehdotus": "Kunnanvaltuusto päättää hyväksyä liitteenä olevan päivitetyn kuntastrategian vuosille 2027-2030",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "Kirkkonummen Kuntastrategia 2027_2030_2.12.2026",
+          "size": "pdf 5.31 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-4-152812.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-5",
+      "ordinal": "5",
+      "title": "Toimitilapalvelujen lautakunnan lisäämäärärahaesitys, talonrakentamishankkeiden investointiohjelma",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-5",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Kunnanvaltuusto päättää myöntää toimitilapalvelujen lautakunnan talousarvioon investointiosaan (talonrakennushankkeiden investoinnit yhteensä) lisämäärärahan 500 000 euroa",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-6",
+      "ordinal": "6",
+      "title": "Lisämäärärahaesitys, yhteiset palvelut, vuoden 2026 rahoituskulut, Gesterbyn koulukeskus Wigge",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-6",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Kunnanvaltuusto päättää 1 myöntää vuoden 2026 talousarvion rahoituskuluihin 492 647,58 euron lisämäärärahan Gesterbyn koulukeskus Wiggen rakennusaikaisiin rahoituskustannuksiin; ja 2 merkitä tiedoksi, että rakennusaikaisesta rahoituskustannuksesta vuosille 2022–2025 kohdistuva 2 022 922,85 euroa oikaistaan edellisten tilikausien yli-/alijäämän kautta, eikä oikaisulla ole vaikutusta vuoden 2026 tilikauden tulokseen",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-7",
+      "ordinal": "7",
+      "title": "Kestävän kuntatalouden ohjelman seurantaraportti",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-7",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 10\n1 KKO seurantaraportti 11-2026 (pdf 9.60 mb)\n1 Strategisen kehittämisen suunnitelma (pdf 265.60 kb)\n2_Kuntatalous monen muuttujan summa 2025_Kuntaliiton kestävän kasvun ohjelma (pdf 4.09 mb)",
+        "oheismateriaali": "Otsikko\n1 Kestävän kuntatalouden ohjelma_2025_10_06 (kv) (pdf 1.98 mb)\n2\n3\n4\n_FCG_Kestävän kasvun kuntavertailu (pdf 961.54 kb) Kokousasian teksti Kestävän kuntatalouden ohjelman seurantaraportti Kunnanvaltuusto 07.12.2026 143/00.01.05/2025",
+        "paatosehdotus": "Kunnanvaltuusto päättää merkitä kestävän kuntatalouden ohjelman seurantaraportin tiedoksi. Seurantaraportissa esitellyt skenaariot ja ehdotetut uudet toimenpiteet käsitellään ja tuodaan erikseen päätettäviksi hallintosäännön mukaisesti toimielimiin",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "KKO seurantaraportti 11-2026",
+          "size": "pdf 9.60 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-7-152668.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 1",
+          "title": "Kestävän kuntatalouden ohjelma_2025_10_06 (kv)",
+          "size": "pdf 1.98 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-7-132015.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 2",
+          "title": "Liite 1 Strategisen kehittämisen suunnitelma",
+          "size": "pdf 265.60 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-7-124958.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 3",
+          "title": "Liite 2_Kuntatalous monen muuttujan summa 2025_Kuntaliiton kestävän kasvun ohjelma",
+          "size": "pdf 4.09 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-7-120899.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 4",
+          "title": "Oheismateriaali_FCG_Kestävän kasvun kuntavertailu",
+          "size": "pdf 961.54 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-7-120898.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-8",
+      "ordinal": "8",
+      "title": "HSL:n perussopimuksen muuttaminen; Nurmijärven kunnan liittyminen Helsingin seudun liikenne -kuntayhtymän jäseneksi 1.1.2029 alkaen",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-8",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 11\n1 Helsingin seudun liikenne -kuntayhtymän perussopimus 1.1.2029 alkaen (luonnos) (pdf 240.34 kb)",
+        "oheismateriaali": "Otsikko\n1 HSL:n hallituksen pöytäkirjanote 27.10.2026 § 120 Nurmijärven kunnan liittyminen Helsingin seudun liikenne -kuntayhtymän jäseneksi 1.1.2029 alkaen (pdf 122.37 kb) Kokousasian teksti HSL:n perussopimuksen muuttaminen; Nurmijärven kunnan liittyminen Helsingin seudun liikenne -kuntayhtymän jäseneksi 1.1.2029 alkaen Kunnanvaltuusto 07.12.2026 803/08.01.00/2026",
+        "paatosehdotus": "Kunnanvaltuusto päättää 1 hyväksyä liitteenä olevan HSL:n muutetun perussopimuksen 2 esittää HSL:lle, että perussopimuksen kohtia 12 ja 16 tarkistetaan siten, että huomioidaan kehyskuntien yhteenlaskettu asukasmäärä sekä kuntien kuntaosuudet",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "Helsingin seudun liikenne -kuntayhtymän perussopimus 1.1.2029 alkaen (luonnos)",
+          "size": "pdf 240.34 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-8-151357.PDF"
+        },
+        {
+          "group": "oheismateriaali",
+          "prefix": "Oheismateriaali 1",
+          "title": "HSL:n hallituksen pöytäkirjanote 27.10.2026 § 120 Nurmijärven kunnan liittyminen Helsingin seudun liikenne -kuntayhtymän jäseneksi 1.1.2029 alkaen",
+          "size": "pdf 122.37 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-8-151092.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-9",
+      "ordinal": "9",
+      "title": "Vastaus valtuustoaloitteeseen 11⁄2024: Kulttuuriperinteen käytänteet kouluissa",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-9",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 12\n1 Valtuustoaloite 11-2024, allekirjoituksilla - Kulttuuriperinteen käytänteet kouluissa (pdf 1.03 mb) Kokousasian teksti Vastaus valtuustoaloitteeseen 11/2024: Kulttuuriperinteen käytänteet kouluissa Kunnanvaltuusto 07.12.2026 947/12.00.00/2024",
+        "paatosehdotus": "Kunnanvaltuusto päättää pitää selostusosan mukaisen vastauksen valtuustoaloitteeseen 11/2024: Kulttuuriperinteen käytänteet kouluissa riittävänä ja aloitetta loppuun käsiteltynä",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>",
+        "selostus": "Valtuustoaloitteen vastaukseen on tehty täsmennyksiä sivistys- ja hyvinvointilautakunnassa käydyn keskustelun perusteella. Taustaa Opetushallitus on antanut 19.9.2022 ohjeen (OPH-3903-2022) uskonnon ja omantunnon vapautta koskevien säännösten huomioon ottamisesta esi- ja perusopetuksessa sekä ohjeen uskonnon ja elämänkatsomustiedon opetuksen järjestämisestä sekä yhteisistä juhlista ja uskonnollisista tilaisuuksista lukioissa. Ohjeet perustuvat perustuslain (731/1999), perusopetuslain (628/1998), lukiolain (714/2018) sekä niitä koskevien perustuslakivaliokunnan ja eduskunnan apulaisoikeusasiamiehen linjausten soveltamiseen koulujen toiminnassa. Kirkkonummella Opetushallituksen ohjetta on täsmennetty 12.6.2025 laaditulla ohjeella Uskonnollisuus Kirkkonummen perusopetuksessa. Lukioissa noudatetaan Opetushallituksen lukioita koskevaa ohjeistusta sekä opetuksen järjestäjän linjauksia. Jokaisen koulun rehtori vastaa ohjeen toimeenpanosta sekä siitä, että koulun toiminta toteutuu valtakunnallisten säädösten ja paikallisten linjausten mukaisesti. Kulttuuriperinteet ja uskonnollisesti viitteellisten tilaisuuksien järjestäminen Opetushallituksen ohjeiden mukaan kouluissa järjestetään perinteisiä yhteisiä juhlia, kuten joulujuhlia, kevätjuhlia ja itsenäisyyspäivän juhlia. Nämä ovat perusopetusasetuksen (852/1998) 3 §:n 5 momentissa tarkoitettuja koulun yhteisiä tapahtumia, jotka ovat kaikille oppilaille tarkoitettuja (EOAK/2186/2018). Nämä juhlat eivät voi olla uskonnollisia tilaisuuksia, eikä niille järjestetä vaihtoehtoisia tilaisuuksia. Vastaavia periaatteita sovelletaan Opetushallituksen lukioita koskevan ohjeen mukaisesti myös lukiokoulutuksen yhteisiin juhliin ja tapahtumiin. Perustuslakivaliokunta on katsonut, että koulun yhteisiin juhliin voi sisältyä yksittäisiä uskontoon viittaavia elementtejä osana suomalaista kulttuuriperinnettä ilman, että tilaisuutta pidetään uskonnon harjoittamisena (PeVM 10/2002 vp, PeVM 2/2014 vp ja PeVM 16/2021 vp). Opetushallituksen ohjeen mukaan tarkkaa rajaa uskontoon viittaavien elementtien määrälle ei voida määrittää, vaan arviointi tehdään juhlan kokonaisuuden perusteella. Opetushallituksen ohjeen mukaan opetuksen järjestäjät ja koulut päättävät tarkemmin yhteisten juhlatilaisuuksien sisällöstä. Kirkkonummella yhteiset juhlat ovat kaikille oppilaille ja opiskelijoille tarkoitettuja koulun yhteisiä tilaisuuksia. Juhliin voi sisältyä joitakin uskontoon viittaavia elementtejä, kuten yksi virsi, joulukuvaelma tai tiernapojat. Tämä koskee myös muita kuin kristinuskon piirteitä. Tällaisia yhteisiä juhlia ei pidetä uskonnollisina tilaisuuksina eikä niille järjestetä vaihtoehtoista ohjelmaa. Uskonnolliset tilaisuudet ja vaihtoehtoisen toiminnan järjestämisen periaatteet Opetushallituksen ohjeiden mukaan opetuksen järjestäjä päättää, järjestetäänkö perusopetuksen tai lukiokoulutuksen yhteydessä uskonnollisia tilaisuuksia tai toimituksia, kuten jumalanpalveluksia, uskonnollisia päivänavauksia tai muuta sisällöltään uskonnollista toimintaa. Opetuksen järjestäjä voi myös päättää, ettei tällaisia tilaisuuksia järjestetä koulun työaikana lainkaan esimerkiksi silloin, kun tilat, henkilöstöresurssit tai muut käytännön järjestelyt eivät mahdollista niiden ja niille vaihtoehtoisen toiminnan toteuttamista ohjeiden edellyttämällä tavalla. Mikäli tällaisia tilaisuuksia järjestetään, niihin osallistuminen on vapaaehtoista eikä ketään voida velvoittaa osallistumaan. Uskonnolliset tilaisuudet tulee järjestää erillään muusta toiminnasta. Perustuslakivaliokunnan kannanoton (PeVM 2/2014 vp) sekä Opetushallituksen ohjeiden mukaan uskonnollisten tilaisuuksien yhteydessä tulee lähtökohtaisesti järjestää vaihtoehtoista toimintaa. Vaihtoehtoisen toiminnan tulee olla uskonnollista sisältöä lukuun ottamatta luonteeltaan ja tavoitteiltaan mahdollisimman samankaltaista kuin varsinainen tilaisuus, eikä osallistumisesta tai osallistumatta jättämisestä saa aiheutua oppilaalle leimautumista tai muita haitallisia seurauksia. Kirkkonummella vaihtoehtoista toimintaa järjestetään uskonnollisiksi katsottavien tilaisuuksien yhteydessä. Tällaisia tilaisuuksia voivat olla esimerkiksi jumalanpalvelukset, hartaudet, uskonnolliset päivänavaukset sekä pääsiäistapahtuma. Perusopetuksessa huoltaja ilmoittaa, osallistuuko oppilas uskonnolliseen tilaisuuteen vai sille järjestettävään vaihtoehtoiseen toimintaan. Lukiokoulutuksessa opiskelija päättää itse osallistumisestaan. Koulu vastaa vaihtoehtoisen toiminnan järjestämisestä. Kirkkonummella seurakunnan kanssa tehtävä yhteistyö perustuu opetuksen järjestäjän, koulujen ja seurakunnan väliseen vuoropuheluun sekä yhdessä sovittuihin toimintatapoihin. Suomenkielisen opetuksen ja seurakunnan kanssa tehtävä yhteistyö kuvataan tarkemmin seurakunnan ja suomenkielisen perusopetuksen välisen yhteistyön toimintasuunnitelmassa. Seurakunta lähettää suomenkielisille kouluille huhtikuussa yhteisen vuosisuunnitelman tulevalle lukuvuodelle. Tämän lisäksi seurakunta vastaa kouluilta tuleviin pyyntöihin mahdollisuuksien mukaan. Ruotsinkielisen opetuksen ja seurakunnan kanssa tehtävästä yhteistyöstä, sen sisällöistä ja käytännön järjestelyistä sovitaan vuosittain tai tarpeen mukaan paikallisesti koulun ja seurakunnan välillä. Ruotsinkielisen opetuksen ja seurakunnan välisestä yhteistyöstä laaditaan toimintasuunnitelma lukuvuoden 2026–2027 aikana. Suomenkielisessä opetuksessa järjestetään kerran lukuvuodessa seurakunnan edustajien kanssa yhteinen arvioiva keskustelu, jonka perusteella tarvittaessa päivitetään yhteistyön toimintasuunnitelmaa. Kouluyhteistyön pääasiallinen paikka on ensisijaisesti koulujen ja seurakuntien toimitilat sekä erikseen sovitut ulkopaikat. Ruotsinkielisessä opetuksessa yhteistyön toteutumista arvioidaan ja kehitetään säännöllisesti osana koulujen ja yhteistyötahojen välistä yhteistyötä. Kouluyhteistyötä voidaan toteuttaa koulujen, seurakunnan tai muiden erikseen sovittujen tilojen ja toimintaympäristöjen puitteissa. Tiedottaminen Eduskunnan apulaisoikeusasiamiehen mukaan opetuksen järjestäjän tulee suunnitella katsomuksiin liittyvä toiminta siten, että toiminnan luonne on selvä oppilaille, opiskelijoille, huoltajille, henkilöstölle ja yhteistyökumppaneille. Tilaisuuksista ja tapahtumista tiedotettaessa tulee kiinnittää huomiota siihen, että oppilaat, opiskelijat ja huoltajat voivat ymmärtää, onko kyse perusopetuksen tai lukiokoulutuksen katsomusaineiden opetuksesta, uskonnollisesta tilaisuudesta vai muusta tilaisuudesta (EOAK/3017/2019). Opetushallituksen ohjeiden mukaan huoltajille tulee tiedottaa järjestettävistä tapahtumista ja niiden luonteesta riittävän ajoissa. Lukiokoulutuksessa vastaavat tiedot annetaan opiskelijoille. Uskonnolliset tilaisuudet tulee nimetä siten, että niiden uskonnollinen luonne käy selkeästi ilmi. Esimerkiksi joulukirkkoa ei tule kutsua lukukauden päättäjäisjuhlaksi tai koulun joulujuhlaksi. Huoltajille ja opiskelijoille tulee antaa riittävät tiedot myös vaihtoehtoisesta toiminnasta, jotta he voivat tehdä osallistumista koskevan päätöksen (EOAK/2186/2018). Kirkkonummella koulut tiedottavat huoltajille ja opiskelijoille etukäteen mahdollisista uskonnollisista tilaisuuksista sekä niiden vaihtoehtoisesta toiminnasta. Tiedottamisessa kuvataan tilaisuuden luonne ja keskeinen sisältö. Oppilaan osallistuminen ja yksilölliset järjestelyt Opetushallituksen ohjeen mukaan huoltaja päättää perusopetuksen oppilaan osallistumisesta uskonnollisiin tilaisuuksiin tai niille järjestettävään vaihtoehtoiseen toimintaan. Huoltaja voi ilmoittaa valinnastaan tapauskohtaisesti tai toistaiseksi, ja ilmoitusta voidaan myöhemmin muuttaa. Lukiokoulutuksessa opiskelija päättää osallistumisestaan itse. Eduskunnan apulaisoikeusasiamies on korostanut kodin ja koulun välisen yhteistyön merkitystä sekä sitä, että vakaumukseen liittyviin ristiriitatilanteisiin tulee suhtautua kunnioittavasti ja etsiä tilanteeseen soveltuvia ratkaisuja (EOAK/1609/2019; EOAK/1417/2019). Apulaisoikeusasiamiehen mukaan esimerkiksi musiikkiluokkien kristillisiin tai muihin uskonnollisiin perinteisiin liittyvien konserttien toteuttamisessa tulee tehdä yhteistyötä oppilaiden ja huoltajien kanssa. Oppilailla, opiskelijoilla ja huoltajilla tulee olla mahdollisuus tuoda esiin mahdolliset maailmankatsomukselliset ongelmat, joita konserttiin osallistumisesta tai siihen valmistautumisesta voi aiheutua. Näihin tilanteisiin tulee etsiä paikallisesti, tarvittaessa koulu- tai luokkakohtaisesti, tilanteeseen soveltuvia ratkaisuja. Oppilaita ja opiskelijoita ei saa pakottaa tai painostaa toimimaan vakaumuksensa vastaisesti, esimerkiksi osallistumaan virsien laulamiseen (EOAK/1609/2019; EOAK/1417/2019). Opetushallituksen ohjeiden mukaan yhteisiin juhliin sisältyville yksittäisille uskonnollisille elementeille ei tarvitse järjestää erillistä vaihtoehtoista ohjelmaa. Kirkkonummella voidaan kuitenkin tarvittaessa sopia yksilöllisistä järjestelyistä yhteistyössä huoltajan tai opiskelijan kanssa. Järjestelyt toteutetaan hienotunteisesti siten, ettei oppilas leimaudu eikä hänen turvallisuutensa tai yhdenvertainen kohtelunsa vaarannu. Korvaavaa toimintaa yksittäsille uskonnollisille elementeille ei tarvitse järjestää. Vastauksen yhteenveto Opetushallituksen ohjeistus (OPH-3903-2022), voimassa oleva lainsäädäntö sekä perustuslakivaliokunnan ja eduskunnan apulaisoikeusasiamiehen linjaukset määrittelevät kulttuuriperinteen, yhteisten juhlatilaisuuksien, uskonnollisten tilaisuuksien, vaihtoehtoisen toiminnan ja tiedottamisen periaatteet esi- ja perusopetuksessa sekä lukiokoulutuksessa. Kirkkonummi on täsmentänyt näitä periaatteita ohjeessa Uskonnollisuus Kirkkonummen perusopetuksessa (12.6.2025). Ohjeen tavoitteena on varmistaa, että toimintatavat ovat yhdenmukaiset kaikissa kunnan kouluissa ja että oppilaiden yhdenvertaisuus, uskonnonvapaus, huoltajien tiedonsaanti sekä kulttuuriperinnön vaaliminen toteutuvat lainsäädännön ja valtakunnallisten ohjeiden mukaisesti. Koulujen yhteisiin juhliin voi sisältyä yksittäisiä uskontoon viittaavia elementtejä osana suomalaista kulttuuriperintöä, mutta uskonnolliset tilaisuudet tulee järjestää erillään ja niille on tarjottava vaihtoehtoista toimintaa. Huoltajille ja opiskelijoille tulee tiedottaa tilaisuuksien luonteesta riittävän ajoissa, ja perusopetuksen oppilaan huoltajalla on oikeus päättää oppilaan osallistumisesta uskonnollisiin tilaisuuksiin. Lukiokoulutuksen opiskelija päättää osallistumisestaan itse. Kirkkonummen kouluissa noudatetaan näitä valtakunnallisia linjauksia sekä huolehditaan yhdenvertaisesta kohtelusta, riittävästä tiedottamisesta ja yhteistyöstä oppilaiden, opiskelijoiden ja huoltajien kanssa"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "Valtuustoaloite 11-2024, allekirjoituksilla - Kulttuuriperinteen käytänteet kouluissa",
+          "size": "pdf 1.03 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-9-117513.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": [],
+      "initiative": {
+        "ref": "11/2024",
+        "proposer": "uustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Åström",
+        "party": null,
+        "name": "Kim Åström"
+      }
+    },
+    {
+      "id": "20262454-10",
+      "ordinal": "10",
+      "title": "Vastaus valtuustoaloitteeseen 17⁄2026: Tekoälyopastus työnhakuun",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-10",
+      "decision": null,
+      "sections": {
+        "liitteet": "Numero Otsikko 13\n1 Valtuustoaloite - fullmäktigemotion 17-2026, allekirjoituksineen (pdf 1.59 mb) 14\n2 ERIÄVÄ MIELIPIDE_Mait Mihhells (pdf 65.95 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 17/2026: Tekoälyopastus työnhakuun Kunnanvaltuusto 07.12.2026 768/07.03.00/2026",
+        "paatosehdotus": "Kunnanvaltusto päättää pitää seuraavan vastauksen valtuustoaloitteeseen 17/2026: \"Tekoälyopastus työnhakuun” riittävänä ja aloitetta loppuun käsiteltynä: Nykyisellään työhön- ja uravalmennuksissa sekä CV- ja työnhakuvalmennuksissa on tekoälyopastusta tarvittaessa osana muuta valmennussisältöä. Myös esimerkiksi työvoimakoulutuksissa on yhä useammin tekoälyosuuksia. Valmisteilla on myös hankinta tekoälypohjaisesta työnhaun tuesta. Keväällä 2027 Tieke (Tietoyhteiskunnan Kehittämiskeskus ry) toteuttaa Microsoftin rahoittamana datakeskuspaikkakunnille työnhakijoille suunnattuja ”Tekoälytaitoa työelämään ja yrittäjyyteen”-toteutuksia, työllisyysalueen osalta Vihtiin ja Kirkkonummeen erilliset ryhmät. Toteutukset näillä näkymin helmikuusta toukokuuhun 2027. Asiakasohjaus alkanut marraskuussa 2026. Käytännössä tämä voisi toimia osaltaan toivotun pilotin asemassa ja hankkeesta voisi saada tarvittavaa kokemuspohjaa mahdollisen jatkuvan toiminnan arvioimiseksi",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [
+        {
+          "group": "liite",
+          "prefix": "Liite 1",
+          "title": "Valtuustoaloite - fullmäktigemotion 17-2026, allekirjoituksineen",
+          "size": "pdf 1.59 mb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-10-150618.PDF"
+        },
+        {
+          "group": "liite",
+          "prefix": "Liite 2",
+          "title": "ERIÄVÄ MIELIPIDE_Mait Mihhells",
+          "size": "pdf 65.95 kb",
+          "url": "https://kirkkonummi.oncloudos.com/kokous/20262454-10-152189.PDF"
+        }
+      ],
+      "votes": [],
+      "proposals": [],
+      "initiative": {
+        "ref": "17/2026",
+        "proposer": "n kunnanhallitukselle valmisteltavaksi.   Selostus   Vihreä valtuustoryhmä / Lauri Lavanti",
+        "party": "vihr",
+        "name": "Lauri Lavanti"
+      }
+    },
+    {
+      "id": "20262454-11",
+      "ordinal": "11",
+      "title": "Kunnanvaltuuston vuoden 2027 kokousaikataulun muuttaminen",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-11",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Kunnanvaltuusto päättää kokoontua vuonna 2027 seuraavan mukaisesti: 1.2. 15.3. 12.4. 13.-14.5. Valtuuston talousarvioseminaari 17.5. Tilinpäätös, Henkilöstökertomus 14.6. Osavuosikatsaus I 6.9. 25.10. Osavuosikatsaus II 15.11. Veroprosentit 13.12. Talousarvio 2028",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-12",
+      "ordinal": "12",
+      "title": "Sidonnaisuusilmoitukset",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-12",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Kunnanvaltuusto päättää merkitä sidonnaisuusrekisterin tiedoksi",
+        "kasittely": "<Aloita käsittelyn kuvaus tästä>",
+        "selostus": "Sidonnaisuusrekisteri on luettavissa osoitteessa: www.kirkkonummi.fi -> Kunta -> Päätöksenteko ja organisaatio -> Poliittinen päätöksenteko -> Kirkkonummen kunnan lakisääteinen sidonnaisuusrekisteri"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": []
+    },
+    {
+      "id": "20262454-13",
+      "ordinal": "13",
+      "title": "Kunnanvaltuuston kokouksessa jätetyt valtuustoaloitteet",
+      "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20262454-13",
+      "decision": null,
+      "sections": {
+        "paatosehdotus": "Puheenjohtaja toteaa kokouksessa tehdyt aloitteet",
+        "selostus": "Kikkonummen kunnan hallintosäännön 147 §:n mukaan valtuustoryhmällä ja valtuutetulla on oikeus tehdä kirjallisia aloitteita kunnan toimintaa ja hallintoa koskevissa asioissa. Ohjeet valtuustoaloitteen jättämiseen kokousjärjestelmässä (CM3:ssa): Lisää aloite tämän asian alle ”vastaehdotuksena” viimeistään kokousta edeltävänä perjantaina klo 16.00. Kirjoita aloitteen otsikko vastaehdotuksen otsikkokenttään ja lisää varsinainen aloite liitetiedostona. Muut valtuutetut voivat allekirjoittaa aloitteen kannattamalla aloitetta järjestelmässä ennen kokouksen päättymistä. Määräajan jälkeen lisättyä aloitetta ei voida merkitä kyseisessä kokouksessa jätetyksi. Tällöin aloite tulee lisätä järjestelmään uudelleen ennen seuraavaa valtuuston kokousta"
+      },
+      "lang": "fi",
+      "text_encoding": "ok",
+      "attachments": [],
+      "votes": [],
+      "proposals": [],
+      "initiative": {
+        "ref": null,
+        "proposer": "7 §:n mukaan valtuustoryhmällä ja valtuutetulla on oikeus tehdä kirjallisia aloitteita kun",
+        "party": null,
+        "name": null
+      }
+    }
+  ],
+  "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meeting&id=20262454",
+  "id": "20262454"
+}
