@@ -115,6 +115,17 @@ class RenderTest(unittest.TestCase):
         self.assertEqual(context, ["Käsitelty aiemmin (Kunnanvaltuusto 1.5.2026: palautettu), yhteensä 3 kertaa"])
         self.assertTrue(render.item_line(_item(2), 0).startswith(render.MARK))
 
+    def test_focus_lost_first_with_own_mark(self):
+        item = _item(2, focus_lost=[
+            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "x"},
+            {"date": "2026-10-05", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "x"},
+            {"date": "2026-09-01", "body": "Kunnanhallitus", "proposer": "Sanni Jäppinen", "label": "y"}])
+        attention, _ = render.reasons(item)
+        self.assertEqual(attention[0], "Ehdotuksemme hävisi äänestyksessä (Kunnanhallitus 5.10.2026: "
+                                       "Sanni Jäppinen), lisäksi kerran aiemmin")
+        self.assertTrue(render.item_line(item, 0).startswith(render.LOST_MARK))
+        self.assertIn(render.LOST_MARK, render.FOOTER)
+
     def test_title_match_without_vote_is_silent(self):
         item = _item(2, dissents=[], max_amount=None, theme_n=0,
                      history=[{"date": "2026-05-01", "body": "Kunnanhallitus", "match": "title",

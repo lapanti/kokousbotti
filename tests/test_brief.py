@@ -15,7 +15,7 @@ from kuntapaatokset import config, crawl
 from bot.brief import _alignment, _theme, euro_amounts, is_initiative
 from bot import upcoming
 from bot.caseno import case_no_of, extract_case_no
-from bot.related import Index, classify_outcome, is_routine, related_items
+from bot.related import Index, classify_outcome, is_routine, lost_proposals, related_items
 
 
 class CaseNoTest(unittest.TestCase):
@@ -87,6 +87,38 @@ class InitiativeTest(unittest.TestCase):
 
     def test_none(self):
         self.assertFalse(is_initiative({"title": "Valtuustoaloite 1/2026"}))
+
+
+class LostProposalTest(unittest.TestCase):
+    def _item(self, label, kind="vastaehdotus", winner="jaa", proposals=None):
+        side = "ei" if winner == "jaa" else "jaa"
+        return {"proposals": proposals if proposals is not None else [
+                    {"proposer": "Sanni Jäppinen", "party": "vihr", "kind": "vastaehdotus"}],
+                "votes": [{"direction": {"winner": winner, f"{side}_label": label, f"{side}_kind": kind,
+                                         f"{winner}_kind": "pohjaehdotus"}}]}
+
+    def test_named_in_label(self):
+        lost = lost_proposals(self._item("Sanni Jäppisen vastaehdotusta"), "vihr")
+        self.assertEqual([r["proposer"] for r in lost], ["Sanni Jäppinen"])
+
+    def test_other_partys_proposal_lost(self):
+        item = self._item("Tony Björkin vastaehdotusta", proposals=[
+            {"proposer": "Sanni Jäppinen", "party": "vihr", "kind": "vastaehdotus"},
+            {"proposer": "Tony Björk", "party": "rkp", "kind": "vastaehdotus"}])
+        self.assertEqual(lost_proposals(item, "vihr"), [])
+
+    def test_unnamed_label_needs_sole_proposer_party(self):
+        self.assertEqual(len(lost_proposals(self._item("asian jatkokäsittelyä", "jatkokasittely", proposals=[
+            {"proposer": "Ronja Karkinen", "party": "vihr", "kind": "palautusehdotus"}]), "vihr")), 1)
+        self.assertEqual(lost_proposals(self._item("vastaehdotusta", proposals=[
+            {"proposer": "A B", "party": "vihr", "kind": "vastaehdotus"},
+            {"proposer": "C D", "party": "kok", "kind": "vastaehdotus"}]), "vihr"), [])
+
+    def test_base_proposal_side_or_no_winner_is_not_a_loss(self):
+        self.assertEqual(lost_proposals(self._item("Sanni Jäppisen x", kind="pohjaehdotus"), "vihr"), [])
+        item = self._item("Sanni Jäppisen vastaehdotusta")
+        item["votes"][0]["direction"]["winner"] = None
+        self.assertEqual(lost_proposals(item, "vihr"), [])
 
 
 class ThemeTest(unittest.TestCase):

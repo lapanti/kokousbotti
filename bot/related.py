@@ -97,6 +97,53 @@ def build_index(muni: Municipality) -> Index:
     return idx
 
 
+# A proposal's kind (item["proposals"]) against the kind of the vote side it can be
+# (vote["direction"]["<side>_kind"]).
+_SIDE_KIND = {
+    "vastaehdotus": "vastaehdotus",
+    "palautusehdotus": "jatkokasittely",
+    "poydallepanoehdotus": "jatkokasittely",
+    "evastysehdotus": "evastys",
+}
+
+
+def _surname_stem(name: str | None) -> str:
+    """The first letters of a surname, which survive the genitive in a vote label:
+    Lavanti -> "Lavannin muutosehdotusta", Jäppinen -> "Sanni Jäppisen vastaehdotusta"."""
+    last = (name or "").split()[-1:] or [""]
+    return last[0][:5].lower() if len(last[0]) >= 4 else ""
+
+
+def lost_proposals(item: dict, party: str) -> list[dict]:
+    """`party`'s proposals in `item` that lost a roll call, as `{proposer, label}`.
+
+    The losing side comes from the parser's vote direction (`winner`), never from raw JAA/EI
+    totals. A proposal is matched to the losing side by its proposer's surname in the side's
+    label, or, when the label names no proposer, by kind when `party` made every proposal of
+    that kind."""
+    proposals = item.get("proposals") or []
+    out = []
+    for vote in item.get("votes") or []:
+        d = vote.get("direction") or {}
+        if vote.get("suspect") or d.get("winner") not in ("jaa", "ei"):
+            continue
+        side = "ei" if d["winner"] == "jaa" else "jaa"
+        label, kind = (d.get(f"{side}_label") or "").lower(), d.get(f"{side}_kind")
+        if kind == "pohjaehdotus":
+            continue
+        named = [p for p in proposals if _surname_stem(p.get("proposer"))
+                 and _surname_stem(p.get("proposer")) in label]
+        if named:
+            losers = named
+        else:
+            same_kind = [p for p in proposals if _SIDE_KIND.get(p.get("kind")) == kind]
+            losers = same_kind if same_kind and all(p.get("party") == party for p in same_kind) else []
+        for p in losers:
+            if p.get("party") == party:
+                out.append({"proposer": p.get("proposer"), "label": d.get(f"{side}_label")})
+    return out
+
+
 def history_row(entry: dict, match: str) -> dict:
     item = entry["item"]
     votes = [
