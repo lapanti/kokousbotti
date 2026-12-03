@@ -71,7 +71,15 @@ class RenderTest(unittest.TestCase):
             self.assertLessEqual(len(msg["content"]), render.CONTENT_MAX)
             self.assertLessEqual(render.embed_chars(msg), render.EMBEDS_TOTAL_MAX)
             for e in msg["embeds"]:
-                self.assertLessEqual(len(e["description"]), render.DESCRIPTION_MAX)
+                self.assertLessEqual(render._size(e["description"]), render.DESCRIPTION_MAX)
+
+    def test_marks_counted_as_two(self):
+        self.assertEqual(render._size(render.MARK), 2)
+        # Every item marked: the description must still fit when 🔸 counts double.
+        brief = _brief(80)
+        desc = render.full_message(brief, ())["embeds"][0]["description"]
+        self.assertGreater(desc.count(render.MARK), 10)
+        self.assertLessEqual(render._size(desc), render.DESCRIPTION_MAX)
 
     def test_overflow_sheds_detail_then_items(self):
         msg = render.full_message(_brief(60), (MEMBER,))
