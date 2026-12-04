@@ -88,6 +88,10 @@ Kokouksen id on kuntapaatokset-datan kokous-id, esim. tiedostonimi kansiossa
 tai -palvelin. Botti ei postaa samaa kokousta kahdesti, joten testipostaus oikeaan forumiin estäisi
 myöhemmin varsinaisen postauksen.
 
+Paluuarvot: 0 = onnistui, 1 = ajo epäonnistui (Discord-virhe, kokousta ei levyllä, laskureissa
+virheitä), 2 = asetusvirhe (konfiguraatio, puuttuva `DISCORD_BOT_TOKEN`, `--dry-run` CI:ssä).
+Token tarkistetaan ennen crawlia, joten `run` ilman tokenia ei hae mitään eikä kirjoita `data/`-hakemistoon.
+
 ### 5. Oman kunnan data
 
 Korvaa repon mukana tuleva data oman kuntasi historialla (ks. [Data](#data)):
