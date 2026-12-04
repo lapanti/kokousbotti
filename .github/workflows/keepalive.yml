@@ -4,7 +4,7 @@ name: keepalive
 # activity. Re-enabling through the API keeps `poll` running without committing anything.
 on:
   schedule:
-    - cron: "0 6 1 * *"
+    - cron: "23 6 1 * *"
   workflow_dispatch:
 
 permissions:
