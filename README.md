@@ -116,6 +116,8 @@ Ajastus (`.github/workflows/poll.yml`, kellonajat UTC):
 - `run` neljästi päivässä: hakee uudet esityslistat, postaa ne ja committaa haetut kokoukset
   `data/`-kansioon (`chore(data): meetings crawled <päivä>`).
 - `polls` kerran tunnissa: läsnäolokyselyt ja varajäsenten pingaukset. Ei hae mitään.
+- Käsin (Run workflow) tai ulkoisesta ajastimesta `workflow_dispatch`-syötteellä `mode`: `run`
+  (oletus) tai `polls`. GitHubin oma ajastus ei ole käynnistänyt tässä repossa yhtään ajoa.
 - `keepalive.yml` kerran kuussa: GitHub poistaa julkisen repon ajastetut työnkulut käytöstä 60
   päivän hiljaiselon jälkeen, ja keepalive ottaa `poll`-työnkulun uudelleen käyttöön.
 

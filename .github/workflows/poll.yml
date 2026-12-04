@@ -7,7 +7,15 @@ on:
   schedule:
     - cron: "17 3,8,12,16 * * *"  # crawl new agendas, then the poll follow-up
     - cron: "43 * * * *"          # poll follow-up only: attendance polls and deputy pings
+  # Also how an external scheduler starts it: GitHub's own schedule has not fired in this
+  # repository. `mode` picks the same split as the two cron lines above.
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "run = crawl, post and poll follow-up; polls = poll follow-up only"
+        type: choice
+        options: [run, polls]
+        default: run
 
 permissions:
   contents: write  # commits newly crawled meetings back to data/
@@ -36,7 +44,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet -r requirements.txt
-      - run: python -m bot ${{ github.event.schedule == '43 * * * *' && 'polls' || 'run' }}
+      - run: python -m bot ${{ (github.event.schedule == '43 * * * *' || inputs.mode == 'polls') && 'polls' || 'run' }}
         env:
           PYTHONPATH: kuntapaatokset
           # The decision history lives in this repository's data/: kuntapaatokset reads it from
@@ -46,7 +54,7 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
       # Also after a failed run: meetings crawled before the failure are history worth keeping.
       - name: commit new meetings
-        if: ${{ !cancelled() && github.event.schedule != '43 * * * *' }}
+        if: ${{ !cancelled() && github.event.schedule != '43 * * * *' && inputs.mode != 'polls' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
