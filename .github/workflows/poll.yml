@@ -63,3 +63,19 @@ jobs:
             git commit --quiet -m "chore(data): meetings crawled $(date -u +%F)"
             git push --quiet
           fi
+      # Dead man's switch (e.g. healthchecks.io): a success ping, or /fail when a step failed. The
+      # service alerts both on /fail and when no ping arrives, which also catches runs that never
+      # started. The URL is a secret: curl runs without -S so an error never prints it.
+      - name: report to healthcheck
+        if: ${{ !cancelled() }}
+        env:
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$HEALTHCHECK_URL" ]; then
+            echo "healthcheck: not configured"
+            exit 0
+          fi
+          suffix=""
+          [ "$JOB_STATUS" = success ] || suffix=/fail
+          curl -fs -m 10 --retry 3 -o /dev/null "$HEALTHCHECK_URL$suffix" || echo "healthcheck: ping failed"

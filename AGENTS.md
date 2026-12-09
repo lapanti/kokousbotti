@@ -19,8 +19,9 @@ the attendance poll.
 | Refresh history | `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>` (also sets `KUNTAPAATOKSET_REF`) |
 
 CI (`.github/workflows/poll.yml`) runs `python -m bot run` four times a day and `polls` hourly, then
-commits newly crawled meetings as `chore(data): meetings crawled <date>`. `test.yml` runs lint,
-types and tests on every pull request and push to `main`.
+commits newly crawled meetings as `chore(data): meetings crawled <date>`, and last pings the
+`HEALTHCHECK_URL` secret (`/fail` on a failed run) so a dead man's switch alerts on runs that
+never start. `test.yml` runs lint, types and tests on every pull request and push to `main`.
 
 ## Rules
 

@@ -109,6 +109,7 @@ git rm -r data/<vanha kunta>   # jos haluat poistaa mukana tulleen datan
    - `BOT_CONFIG`: konfiguraatio **yhdellä rivillä**. GitHub peittää monirivisen secretin lokista
      rivi kerrallaan, mikä ei ole luotettavaa.
    - `DISCORD_BOT_TOKEN`: botin token.
+   - `HEALTHCHECK_URL` (valinnainen): valvontapalvelun ping-osoite, ks. alla.
 3. Käynnistä `poll`-työnkulku kerran käsin (Run workflow) ja tarkista loki.
 
 Ajastus (`.github/workflows/poll.yml`, kellonajat UTC):
@@ -120,6 +121,14 @@ Ajastus (`.github/workflows/poll.yml`, kellonajat UTC):
   (oletus) tai `polls`. GitHubin oma ajastus ei ole käynnistänyt tässä repossa yhtään ajoa.
 - `keepalive.yml` kerran kuussa: GitHub poistaa julkisen repon ajastetut työnkulut käytöstä 60
   päivän hiljaiselon jälkeen, ja keepalive ottaa `poll`-työnkulun uudelleen käyttöön.
+
+Valvonta: GitHub ilmoittaa epäonnistuneesta ajosta, mutta ei ajosta, joka jäi kokonaan
+käynnistymättä (esim. ulkoisen ajastimen token vanheni). Siksi `poll` lähettää lopuksi pingin
+`HEALTHCHECK_URL`-osoitteeseen: onnistuneesta ajosta osoitteeseen sellaisenaan, epäonnistuneesta
+perään `/fail`. Esimerkiksi [healthchecks.io](https://healthchecks.io):ssa luo tarkistus, jonka
+jakso on 1 tunti ja armonaika 1 tunti (`polls` ajetaan tunneittain), ja kopioi sen ping-osoite
+secretiksi. Palvelu hälyttää sekä `/fail`-pingistä että pingin puuttumisesta. Ilman secretiä
+askel ohitetaan.
 
 Actions-loki on julkisessa repossa julkinen. Botti tulostaa siksi vain lukumääriä ja virhetyyppejä,
 ja `--dry-run` sekä `tags` kieltäytyvät toimimasta CI:ssä.
