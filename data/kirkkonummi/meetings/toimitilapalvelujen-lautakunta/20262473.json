@@ -55,9 +55,18 @@
         {
           "proposer": "Arttu Lankinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "ps"
+          "text": "Lisäys kohtaan 2. \"Kuitenkin eri viranomaisten operatiivinen harjoituskäyttö sallitaan jatkossakin.\"",
+          "source": "introduction",
+          "seconders": [
+            "Pauliina Kaaresvirta-Huhta",
+            "Timo Haapaniemi",
+            "Tarja Siivonen",
+            "Miisa Jeremejew"
+          ],
+          "party": "ps",
+          "unresolved": [
+            "Toni Dostinov"
+          ]
         }
       ]
     },

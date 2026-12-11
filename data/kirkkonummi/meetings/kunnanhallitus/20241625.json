@@ -161,8 +161,12 @@
         {
           "proposer": "Piia Aallonharja",
           "kind": "palautusehdotus",
-          "text": "Palautetaan takaisin valmisteluun. Kunta ei vuokraa kiinteistöä vaan jatkaa c-salkussa olevien kiinteistöjen, kuin myös Volskodin myymistä. Palautuksen aikana valmistellaan suunnitelma Volskodin myymisestä. Palautusehdotusta kannattivat Matti Kaurila ja Anneli Granström",
+          "text": "Palautetaan takaisin valmisteluun. Kunta ei vuokraa kiinteistöä vaan jatkaa c-salkussa olevien kiinteistöjen, kuin myös Volskodin myymistä. Palautuksen aikana valmistellaan suunnitelma Volskodin myymisestä",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Anneli Granström"
+          ],
           "party": "ps"
         }
       ]
@@ -240,8 +244,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Lisäys kohtaan 3, todeta evästyksenä jatkoneuvotteluihin, että - Kirkkonummen maksuosuus ei voi olla nykyistä omistusosuutta suurempi, ja tulee silloinkin rajautua Veikkolan seisakkeen välittömiin toteuttamiskustannuksiin - Kirkkonummen on lopulliseen rakentamis- ja maksuosuuspäätökseen asti voitava milloin tahansa vetäytyä hankkeesta ja sen myötä kaikista tulevista maksusitoumuksista. - kunta ei tässä vaiheessa myönnä lainatakauksia hankeyhtiölle Evästysehdotusta kannattivat Piia Aallonharja, Anneli Granström ja Timo Haapaniemi",
+          "text": "Lisäys kohtaan 3, todeta evästyksenä jatkoneuvotteluihin, että - Kirkkonummen maksuosuus ei voi olla nykyistä omistusosuutta suurempi, ja tulee silloinkin rajautua Veikkolan seisakkeen välittömiin toteuttamiskustannuksiin - Kirkkonummen on lopulliseen rakentamis- ja maksuosuuspäätökseen asti voitava milloin tahansa vetäytyä hankkeesta ja sen myötä kaikista tulevista maksusitoumuksista. - kunta ei tässä vaiheessa myönnä lainatakauksia hankeyhtiölle",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]
@@ -307,7 +316,24 @@
         "ref": "8/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Saara Huhmarniemi",
+          "Markus Myllyniemi",
+          "Emmi Wehka-aho",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Sanni Jäppinen",
+          "Krista Petäjäjärvi",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Irja Bergholm",
+          "Linda Basilier",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Saara Huhmarniemi, Markus Myllyniemi, Emmi Wehka-aho, Reetta Hyvärinen, Anna Kylmänen, Sanni Jäppinen, Krista Petäjäjärv",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Walkers-nuorisokahvilan perustaminen Vastaus valtuustoaloitteeseen 8/2021: Walkers-nuorisokahvilan perustaminen Kirkkonummelle, Kv Kunnanhallitus 22.01.2024 § 7 328/12.05.02/2021",
@@ -331,8 +357,18 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": "Valmistelun aikana selvitetään tarkemmin nuorisokahvilan toiminnan edellytykset ja tarkemmat kustannukset käyttämällä vertailukohtana kuntia, joissa vastaavaa toimintaa jo järjestetään. Kirkkonummen viime vuosien kouluterveyskyselyistä käy ilmi, että nuorten huonovointisuus on kasvussa ja päihteiden käyttö yleistä. Aloitteen vastauksessa esitelty alueellinen ja paikallinen nuorisotyö ei riitä vastaamaan nykyiseen tilanteeseen. Palautusehdotusta kannattivat Sanni Jäppinen, Kati Kaihlaranta, Piia Aallonharja, Timo Haapaniemi, Anna Aintila, Ulf Kjerin, Anneli Granström ja Carl-Johan Kajanti",
+          "text": "Valmistelun aikana selvitetään tarkemmin nuorisokahvilan toiminnan edellytykset ja tarkemmat kustannukset käyttämällä vertailukohtana kuntia, joissa vastaavaa toimintaa jo järjestetään. Kirkkonummen viime vuosien kouluterveyskyselyistä käy ilmi, että nuorten huonovointisuus on kasvussa ja päihteiden käyttö yleistä. Aloitteen vastauksessa esitelty alueellinen ja paikallinen nuorisotyö ei riitä vastaamaan nykyiseen tilanteeseen",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Anna Aintila",
+            "Ulf Kjerin",
+            "Anneli Granström",
+            "Carl-Johan Kajanti"
+          ],
           "party": "vihr"
         }
       ]

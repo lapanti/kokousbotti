@@ -60,7 +60,40 @@
         "ref": "17/2019",
         "proposer": "seuraavan aloitteen:   ”Kunn",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Matti Kaurilan"
+        ],
+        "cosigners": [
+          "Ulla Seppälä",
+          "Mikko Kara",
+          "Antti Salonen",
+          "Marjut Frantsi-Lankia",
+          "Piia Aallonharja",
+          "Pekka M. Sinisalo",
+          "Maarit Orko",
+          "Markus Myllyniemi",
+          "Katarina Helander",
+          "Kati Kettunen",
+          "Raija Vahasalo",
+          "Veikko Vanhamäki",
+          "Kim Åström",
+          "Anni-Mari Syväniemi",
+          "Pekka Oksanen",
+          "Hanna Haikonen",
+          "Ville Salminen",
+          "Petri Ronkainen",
+          "Rita Holopainen",
+          "Miika Engström",
+          "Anna Kylmänen",
+          "Jukka Tammi",
+          "Santtu Vainionpää",
+          "Pekka Rehn"
+        ],
+        "signers_evidence": "Aloitteen olivat Matti Kaurilan lisäksi allekirjoittaneet seuraavat valtuutetut: Ulla Seppälä, Mikko Kara, Antti Salonen, Marjut Frantsi-Lankia, Piia Aallonharja, Pekka M. Sinisalo, Maarit Orko, Markus",
+        "first_signers": [
+          "Matti Kaurila"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko Palvelustrategian mukaiset palvelujen verkoston kehittämisen strategiset linjaukset, aluehallitus 27.5.2024 Vastaus valtuustoaloitteeseen 17/2019: Veikkolan kirjastorakennuksen peruskorjauksen sekä Koskentorin laitaan rakennettavan monitoimitalon hankesuunnitelmasta (kh, kv) Toimitilapalvelujen lautakunta 19.03.2025 § 18 1779/10.03.02.02/2019",

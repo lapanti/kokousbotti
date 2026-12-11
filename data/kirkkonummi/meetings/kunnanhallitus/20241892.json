@@ -79,7 +79,43 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241892-3-117522.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Männikkö",
+          "kind": "vastaehdotus",
+          "text": "Purkamisen kulut liian vähäisiä, vakuus minimi 50 000.-",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Matti Kaurila",
+            "Maija Jäntti",
+            "Anneli Granström",
+            "Saara Huhmarniemi"
+          ],
+          "proposer_written": "Kim Männikön",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Kunnanhallitus päättää, että vuokrasopimukseen lisätään tieto alueen toimimisesta maanläjitysalueena, jolloin vuokralaisen tulee varautua alueella tapahtuviin painumiin. Lisäksi vuokrasopimukseen tulee lisätä tieto siitä, että tulevaisuudessa alue voi rajoittua kunnan maanläjitystoimintaan",
+          "source": "header",
+          "seconders": [
+            "Anna Aintila",
+            "Maija Jäntti",
+            "Kim Männikkö",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Timo Haapaniemi",
+            "Kati Kaihlaranta",
+            "Saara Huhmarniemi",
+            "Ari Harinen"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20241892-4",
@@ -161,8 +197,18 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Uusi päätöspykälä (Kaurila Matti): Kunnanhallitus ohjaa KVA Oy:tä siten, että AK kortteliin toteutettava kerrostalo on senioritalo, joka suunnitellaan huomioiden vanhusten ns. välimuotoiset asumisratkaisut. Lisäysehdotusta kannattivat Maija Jäntti, Anna Aintila, Saara Huhmarniemi, Markus Myllyniemi, Kim Männikkö, Timo Haapaniemi, Piia Aallonharja ja Anneli Granström",
+          "text": "Uusi päätöspykälä (Kaurila Matti): Kunnanhallitus ohjaa KVA Oy:tä siten, että AK kortteliin toteutettava kerrostalo on senioritalo, joka suunnitellaan huomioiden vanhusten ns. välimuotoiset asumisratkaisut",
           "source": "introduction",
+          "seconders": [
+            "Maija Jäntti",
+            "Anna Aintila",
+            "Saara Huhmarniemi",
+            "Markus Myllyniemi",
+            "Kim Männikkö",
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -283,10 +329,42 @@
       ],
       "proposals": [
         {
+          "proposer": "Anna Aintila",
+          "kind": "vastaehdotus",
+          "text": "Lisäys tekstiin Kirkkonummella kotoutuminen onnistuu myös ruotsin kielellä",
+          "source": "header",
+          "seconders": [
+            "Ulf Kjerin",
+            "Kim Männikkö",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Anna Aintilan",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Lisäys kunnanhallituksen päätökseen, uusi kohta: Kunnanhallitus yhtyy elinvoimajaoston tekemiin ja yksimielisesti hyväksymiin evästyksiin",
+          "source": "header",
+          "seconders": [
+            "Maija Jäntti",
+            "Piia Aallonharja",
+            "Kim Männikkö",
+            "Matti Kaurila"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
+        },
+        {
           "proposer": "Anneli Granström",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kotoutumisohjelmassa käsitellään myös vapaaehtoinen paluu",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Matti Kaurila"
+          ],
+          "proposer_written": "Anneli Granströmin",
           "party": "ps"
         }
       ]

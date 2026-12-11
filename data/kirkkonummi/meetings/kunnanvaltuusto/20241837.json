@@ -61,7 +61,81 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241837-3-114155.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Elina Kärkimaa",
+          "kind": "vastaehdotus",
+          "text": "Lisäysehdotus: Hyvinvointisuunnitelmassa on nostettu painopisteeksi aktiiviseen elämäntapaan ja liikkumiseen kannustaminen. Nostetaan tähän jatkossa myös arkiliikunnan merkitys osana hyvinvointia, ja lisätään seurattaviin mittareihin prosenttiosuus lapsista ja nuorista, jotka liikkuvat kävellen tai pyörällä kouluun. Hyvinvoinnin edistäminen arkiliikunnan kautta on tunnustettu kunnan kävelyn ja pyöräilyn kehittämisohjelmassa, ja tämän edistämiseen pyritään myös liikenneturvallisuustyöryhmän työssä. Tavoitteeksi on asetettu, että pyöräilyn kulkumuoto-osuus olisi 11% kirkkonummelaisten tekemistä matkoista vuoteen 2030 (vuonna 2018 osuus oli 6%)",
+          "source": "introduction",
+          "seconders": [
+            "Johanna Fleming",
+            "Ronja Karkinen",
+            "Maarit Orko",
+            "Markus Myllyniemi",
+            "Sanni Jäppinen",
+            "Anna Aintila",
+            "Saara Huhmarniemi",
+            "Kim Åström",
+            "Timo Haapaniemi",
+            "Miisa Jeremejew",
+            "Kari Virtanen",
+            "Arttu Lankinen",
+            "Reetta Hyvärinen",
+            "Liisa Kosonen",
+            "Josephine Frimodig",
+            "Matti Kaurila",
+            "Katja Ylisiurua",
+            "Linda Basilier",
+            "Antti Kilappa",
+            "Tuovi Ronkainen",
+            "Marjut Frantsi-Lankia",
+            "Patrik Lundell",
+            "Tero Suominen",
+            "Jani Ekman"
+          ],
+          "party": "vihr",
+          "proposer_written": "Kärkimaa Elina"
+        },
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "evastysehdotus",
+          "text": "Seuraavaksi laadittavassa hyvinvointisuunnitelmassa vuosille 2026-2029 otetaan huomioon luontoympäristöjen ja lähiluonnon merkitys hyvinvoinnin ja terveyden edistämisessä. Luonnon arvostus korostuu kirkonummelaisille tehdyissä asukaskyselyissä ja sen sisällyttäminen hyvinvointisuunnitelmaan on perusteltua myös kuntastrategian linjausten näkökulmasta",
+          "source": "introduction",
+          "seconders": [
+            "Elina Kärkimaa",
+            "Miisa Jeremejew",
+            "Ronja Karkinen",
+            "Sanni Jäppinen",
+            "Maarit Orko",
+            "Katja Ylisiurua",
+            "Ari Harinen"
+          ],
+          "party": "vihr",
+          "proposer_written": "Hyvärinen Reetta"
+        },
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "palautusehdotus",
+          "text": "Asia tulee palauttaa kunnanvaltuuston uuteen valmisteluun",
+          "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Markus Myllyniemi",
+            "Maarit Orko",
+            "Sanni Jäppinen",
+            "Aku Leijala",
+            "Kim Åström",
+            "Katja Ylisiurua",
+            "Kari Virtanen",
+            "Miisa Jeremejew",
+            "Martin Valtonen",
+            "Linda Basilier",
+            "Elina Kärkimaa",
+            "Johanna Fleming"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241837-4",
@@ -227,9 +301,52 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "ja jäsen Katja Ylisiurua seuravan evästysehdotuksen: Vastaesitys (Kaurila Matti): Kohtaan 1 lisäys Pohjoisen Kirkkonummen kohtaan \"Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2026). Kohtaan 2 poisto \" - Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2027-2028, mikäli alueen liikennejärjestelyt saadaan ratkaistuksi).” Muutosehdotusta kannattivat Ville Salminen, Ulla Seppälä, Piia Aallonharja, Antti Salonen, Aku Leijala, Maarit Orko, Liisa Kosonen, Anna Sahiluoma, Jussi Määttä, Kari Virtanen ja Marjut Frantsi-Lankia. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ehdotti, että asiasta on äänestettävä",
+          "text": "ja jäsen Katja Ylisiurua seuravan evästysehdotuksen",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Kohtaan 1 lisäys Pohjoisen Kirkkonummen kohtaan \"Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2026). Kohtaan 2 poisto \" - Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2027-2028, mikäli alueen liikennejärjestelyt saadaan ratkaistuksi).”",
+          "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Ulla Seppälä",
+            "Piia Aallonharja",
+            "Antti Salonen",
+            "Aku Leijala",
+            "Maarit Orko",
+            "Liisa Kosonen",
+            "Anna Sahiluoma",
+            "Jussi Määttä",
+            "Kari Virtanen",
+            "Marjut Frantsi-Lankia"
+          ],
+          "party": "kok",
+          "proposer_written": "Kaurila Matti"
+        },
+        {
+          "proposer": "Katja Ylisiurua",
+          "kind": "evastysehdotus",
+          "text": "Kaavoituksessa huomioidaan yleis- ja asemakaavoissa kuntalaisten toiveet luonnonmukaisista lähimetsistä",
+          "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Johanna Fleming",
+            "Anna Aintila",
+            "Tuovi Ronkainen",
+            "Sini Felipe",
+            "Maarit Orko",
+            "Miisa Jeremejew",
+            "Elina Kärkimaa",
+            "Marjut Frantsi-Lankia",
+            "Reetta Hyvärinen",
+            "Antti Kilappa"
+          ],
+          "party": "vas",
+          "proposer_written": "Ylisiurua Katja"
         }
       ]
     },
@@ -270,7 +387,18 @@
         "ref": "1/2021",
         "proposer": "niin aamupalan kustannukset tulee huomioida talousarviossa.     Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Outi Saloranta-Eriksson",
+          "Sanni Jäppinen",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Irja Bergholm, Johanna Fleming, Outi Saloranta-Eriksson, Sanni Jäppinen ja varavaltuutettu Nina Bogatenko.",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Maksuton aamupalatarjoilu peruskouluihin Vastaus valtuustoaloitteeseen 1/2021: Maksuton aamupalatarjoilu peruskouluihin / sivistys- ja vapaa-aikapalvelujen toimiala Kunnanvaltuusto 07.10.2024 § 78 317/12.01.03/2021",
@@ -399,7 +527,46 @@
         "ref": "8/2024",
         "proposer": "rkkonummen SDP valtuustoryhmä / Sini Felipe, Tuovi Ronkainen, Ari Harinen ja Tero Suominen",
         "party": "sdp",
-        "name": "Sini Felipe"
+        "name": "Sini Felipe",
+        "first_signers_written": [],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Urho Blom",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Timo Haapaniemi",
+          "Sanni Jäppinen",
+          "Marko Kari",
+          "Ronja Karkinen",
+          "Antti Kilappa",
+          "Jani Kähkönen",
+          "Jerri Kämpe-Hellenius",
+          "Elina Kärkimaa",
+          "Arttu Lankinen",
+          "Aku Leijala",
+          "Markus Myllyniemi",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Noora Piili",
+          "Antti Salonen",
+          "Ville Salminen",
+          "Martin Valtonen",
+          "Katja Ylisiurua",
+          "Matilda Björkqvist",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Miisa Jeremejew",
+          "Irja Tamm"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat lisäksi myös seuraavat valtuutetut / varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Urho Blom, Johanna Fleming, Marjut Frantsi-Lankia, Jo",
+        "first_signers": [
+          "Sini Felipe"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 8-2024 allekirjoituksineen - Kirkkonummen omaishoitajille ilmainen uintimahdollisuus Valtuustoaloite 8/2024: Kirkkonummen omaishoitajille ilmainen uintimahdollisuus Kunnanvaltuusto 07.10.2024 § 84 754/12.04.01/2024",
@@ -430,7 +597,23 @@
         "ref": "9/2024",
         "proposer": "valmisteltavaksi.     Selostus   Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [
+          "Katja Ylisiuruan"
+        ],
+        "cosigners": [
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Markus Myllyniemi",
+          "Irja Tamm"
+        ],
+        "signers_evidence": "Katja Ylisiuruan lisäksi valtuustoaloitteen allekirjoittivat seuraavat valtuutetut / varavaltuutetut: Sini Felipe, Johanna Fleming, Sanni Jäppinen, Ronja Karkinen, Elina Kärkimaa, Markus Myllyniemi ja Irja Tamm.",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 9-2024 allekirjoituksineen - Kirkkonummen taisteltava asunnottomuutta vastaan Valtuustoaloite 9/2024: Kirkkonummen taisteltava asunnottomuutta vastaan Kunnanvaltuusto 07.10.2024 § 85 763/10.04.00/2024",

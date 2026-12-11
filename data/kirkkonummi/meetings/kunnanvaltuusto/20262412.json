@@ -268,9 +268,62 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan kartoista Keskusmetsää halkova aluereitti Killinmäestä pohjoiseen. Keskusmetsän yleissuunnitelma on lausunnolla, eikä reittiä ole näissä suunnitelmissa. Reittiä ei ole asemakaavoitettu ja tulevat liikennejärjestelyt tullaan ratkomaan asemakaavan yhteydessä",
+          "source": "header",
+          "seconders": [
+            "Lauri Lavanti",
+            "Ronja Karkinen",
+            "Maarit Orko",
+            "Johanna Fleming",
+            "Sanni Jäppinen",
+            "Miisa Jeremejew",
+            "Tuovi Ronkainen",
+            "Viveca Lahti",
+            "Jukka Lahti",
+            "Nina Halme",
+            "Lauri Valli",
+            "Noora Kettunen",
+            "Eero Lankia"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
+        },
+        {
+          "proposer": "Marjut Frantsi-Lankia",
+          "kind": "ponsiehdotus",
+          "text": "Pohjoisen Kirkkonummen alueen 2040 kartta (s 16) päivitetään ajan tasalle ja kartta-aluetta laajennetaan kattamaan mm. Eerikinkartanon alue huomioiden tuleva Eerikinkartanon kaava ja alueen hyvät kävelyreitit ja virkistysalueet",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Matti Kaurila",
+            "Heidi Castrén",
+            "Eero Lankia",
+            "Maarit Orko",
+            "Saara Brax",
+            "Ulf Kjerin",
+            "Jukka Lahti",
+            "Kim Åström Miika",
+            "Kari Virtanen"
+          ],
+          "proposer_written": "Marjut Frantsi-Lankian",
+          "party": "kesk"
+        },
+        {
+          "proposer": "Lauri Valli",
+          "kind": "ponsiehdotus",
+          "text": "Valtuusto edellyttää, että Kirkkonummen kunta laatii kävelyn ja pyöräilyn edistämisohjelmalle selkeän vaikuttavuusmittariston, jonka avulla voidaan arvioida ohjelman toteutuneita tuloksia suhteessa käytettyihin taloudellisiin resursseihin. Mittariston tulee mahdollistaa erityisesti kävelyn ja pyöräilyn todellisen määrän, kulkutapaosuuksien sekä eri ikäryhmien liikkumistottumusten kehityksen seuranta. Lisäksi tulee selvittää, missä määrin toteutetut investoinnit ovat lisänneet kävelyä ja pyöräilyä, parantaneet liikenneturvallisuutta tai tuottaneet muita mitattavia hyötyjä. Ohjelman jatkokehittämistä ja uusien investointien toteuttamista tulee porrastaa vaikuttavuusarvioinnista saatujen tulosten perusteella siten, että toimenpiteiden laajuus ja rahoitus suhteutetaan niiden osoitettuun vaikuttavuuteen ja kustannustehokkuuteen. Tavoitteena on varmistaa, että tulevat investoinnit perustuvat",
+          "source": "header",
+          "seconders": [
+            "Jani Kähkönen",
+            "Piia Aallonharja",
+            "Arttu Lankinen",
+            "Anneli Granström",
+            "Sami Ragnell",
+            "Martin Valtonen",
+            "Marko Kari"
+          ],
+          "proposer_written": "Lauri Vallin",
+          "party": "prok"
         }
       ]
     },
@@ -418,7 +471,16 @@
         }
       ],
       "votes": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Sahiluoma",
+          "kind": "palautusehdotus",
+          "text": "kunnanhallitus pyytää asian palauttamista",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262412-8",
@@ -887,23 +949,77 @@
         {
           "proposer": "Lauri Valli",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kirkkonummen kunta asettaa vuosien 2027 ja 2029 kiintiöpakolaisten vastaanottokiintiöksi 0 henkilöä. Kirkkonummen kunta irtisanoo voimassa olevan sopimuksen kiintiöpakolaisten vastaanotosta ja kotoutumisen edistämisestä Uudenmaan elinvoimakeskuksen kanssa, ja valtuuttaa kunnanjohtajan tai hänen määräämänsä viranhaltijan irtisanomaan kiintiöpakolaisten vastaanottosopimuksen. 3.Kunnan maahanmuuttajapalvelut ja kotouttamistoiminnot sopeutetaan vastaamaan tätä päätöstä ja säästötarpeita",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Jani Kähkönen",
+            "Arttu Lankinen",
+            "Piia Aallonharja",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Lauri Vallin",
           "party": "prok"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutetaan kohta yksi: \"Kirkkonummi on valmis vastaanottamaan kiintiöpakolaisista heidät, jotka haluavat kuntaamme muuttaa.\"",
+          "source": "header",
+          "seconders": [
+            "Maarit Orko",
+            "Eero Lankia"
+          ],
+          "proposer_written": "Ronja Karkisen",
           "party": "vihr"
         },
         {
           "proposer": "Tuovi Ronkainen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutetaan kohta 1 niin, että Kirkkonummen kunta varautuu vastaanottamaan vuonna 2027 enintään 20 kiintiöpakolaista",
+          "source": "header",
+          "seconders": [
+            "Noora Kettunen",
+            "Jukka Lahti",
+            "Viveca Lahti",
+            "Nina Halme",
+            "Minna Enqvist",
+            "Edla Niemi",
+            "Anders Adlercreutz",
+            "Nadia Korkman",
+            "Anna Aintila",
+            "Linda Basilier",
+            "Saara Brax",
+            "Lauri Lavanti",
+            "Miisa Jeremejew",
+            "Johanna Fleming",
+            "Minna Hakapää",
+            "Maarit Orko",
+            "Thomas Vasenius",
+            "Sanni Jäppinen",
+            "Fredrik Kock",
+            "Hans Hedberg",
+            "Tero Suominen"
+          ],
+          "proposer_written": "Tuovi Ronkaisen",
           "party": "sdp"
+        },
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuusto edellyttää, että kunnanhallitus tuo valtuustolle viimeistään 30.6.2027 taloudellisen selvityksen kiintiöpakolaisten vastaanottamisen 10 vuoden nettovaikutuksista. Selvityksessä on vertailtava 0 ja 15 henkilön vuosittaisia kiintiöitä huomioiden kaikki palvelukustannukset, valtionkorvaukset, valtionosuudet ja verotulot. Tuloksissa on avattava laskentaperusteet ja tietolähteet tai yksilöitävä puuttuvat tiedot, jos luotettavaa euromääräistä arviota ei voida muodostaa",
+          "source": "header",
+          "seconders": [
+            "Jani Kähkönen",
+            "Arttu Lankinen",
+            "Lauri Valli",
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Marko Kari"
+          ],
+          "proposer_written": "Piia Aallonharjan",
+          "party": "ps"
         }
       ]
     },
@@ -1118,7 +1234,40 @@
         "ref": "16/2026",
         "proposer": "selle valmisteltavaksi.     Selostus   Anneli Granström / Kirkkonummen Perussuomalaiset ry",
         "party": "ps",
-        "name": "Kirkkonummen Perussuomalaiset"
+        "name": "Kirkkonummen Perussuomalaiset",
+        "first_signers_written": [
+          "Anneli Granströmin"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Heidi Castrén",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Minna Hakapää",
+          "Marko Kari",
+          "Ronja Karkinen",
+          "Matti Kaurila",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jani Kähkönen",
+          "Eero Lankia",
+          "Edla Niemi",
+          "Lauri Valli",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström",
+          "Arttu Lankinen",
+          "Linda Basilier",
+          "Kari Virtanen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anneli Granströmin lisäksi Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Heidi Castrén, Miika Engström, Minna Enqvist, Johanna Fleming, Marju",
+        "first_signers": [
+          "Anneli Granström"
+        ]
       }
     },
     {
@@ -1149,7 +1298,49 @@
         "ref": "17/2026",
         "proposer": "kunnanhallitukselle valmisteltavaksi.     Selostus   Vihreä valtuustoryhmä / Lauri Lavanti",
         "party": "vihr",
-        "name": "Lauri Lavanti"
+        "name": "Lauri Lavanti",
+        "first_signers_written": [
+          "Lauri Lavannin"
+        ],
+        "cosigners": [
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Antti Kilappa",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jani Kähkönen",
+          "Jukka Lahti",
+          "Eero Lankia",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Lauri Valli",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Arttu Lankinen",
+          "Linda Basilier",
+          "Kari Virtanen",
+          "Saara Brax"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Lauri Lavannin lisäksi Saara Huhmarniemi, Ronja Karkinen, Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Sofia Björkroth, Urho Blom, Heidi",
+        "first_signers": [
+          "Lauri Lavanti"
+        ]
       }
     },
     {
@@ -1180,7 +1371,29 @@
         "ref": "18/2026",
         "proposer": "en kunnanhallitukselle valmisteltavaksi.     Selostus   SDP:n valtuustoryhmä / Jukka Lahti",
         "party": "sdp",
-        "name": "Jukka Lahti"
+        "name": "Jukka Lahti",
+        "first_signers_written": [
+          "Jukka Lahden"
+        ],
+        "cosigners": [
+          "Johanna Fleming",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Antti Kilappa",
+          "Viveca Lahti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Nina Halme"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Jukka Lahden lisäksi Johanna Fleming, Saara Huhmarniemi, Ronja Karkinen, Noora Kettunen, Antti Kilappa, Jukka Lahti, Viveca Lahti, Edla Niemi",
+        "first_signers": [
+          "Jukka Lahti"
+        ]
       }
     }
   ],

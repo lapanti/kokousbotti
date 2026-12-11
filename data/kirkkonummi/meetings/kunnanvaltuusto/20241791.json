@@ -105,8 +105,29 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "Kohtaan Talouden tasapainotusohjelma-tekstiin \"Toimenpide: Kunnassa laaditaan pitkäntähtäimen talouden tasapainotussuunnitelma\" lisätään tarkennus, että Tasapainotusohjelma käynnistetään välittömästi vuoden 2025 TA:ssa, mikä laaditaan realistisia lukuja käyttäen, parhaaseen saatavana olevaan tietoon perustuen. Evästysehdotusta kannattivat Ville Salminen, Piia Aallonharja, Josephine Frimodig, Linda Basilier, Patrik Lundell, Urho Blom, Jani Kähkönen, Antti Kilappa, Ulf Kjerin, Hans Hedberg, Arttu Lankinen, Jani Ekman, Aku Leijala, Kari Virtanen, Aleksander Polkko, Kim Männikkö, Antti Salonen, Timo Haapaniemi ja Sari Haapasaari",
+          "text": "Kohtaan Talouden tasapainotusohjelma-tekstiin \"Toimenpide: Kunnassa laaditaan pitkäntähtäimen talouden tasapainotussuunnitelma\" lisätään tarkennus, että Tasapainotusohjelma käynnistetään välittömästi vuoden 2025 TA:ssa, mikä laaditaan realistisia lukuja käyttäen, parhaaseen saatavana olevaan tietoon perustuen",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Piia Aallonharja",
+            "Josephine Frimodig",
+            "Linda Basilier",
+            "Patrik Lundell",
+            "Urho Blom",
+            "Jani Kähkönen",
+            "Antti Kilappa",
+            "Ulf Kjerin",
+            "Hans Hedberg",
+            "Arttu Lankinen",
+            "Jani Ekman",
+            "Aku Leijala",
+            "Kari Virtanen",
+            "Aleksander Polkko",
+            "Kim Männikkö",
+            "Antti Salonen",
+            "Timo Haapaniemi",
+            "Sari Haapasaari"
+          ],
           "party": "rkp"
         }
       ]

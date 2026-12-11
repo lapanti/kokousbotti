@@ -90,29 +90,105 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "Evästys: Asuntojen pysäköintijärjestelyt tulee mahdollisuuksien mukaan (tornitaloa lukuun ottamatta) toteuttaa viihtyisästi rakennusten yhteyteen tai niiden alle. Jenny Snellman, Sanni Jäppinen, Ann-Christine Sved, Teemu Kelkka, Hannu Valtanen, Kim Åström ja Aleksander Polkko kannattivat evästystä",
+          "text": "Evästys: Asuntojen pysäköintijärjestelyt tulee mahdollisuuksien mukaan (tornitaloa lukuun ottamatta) toteuttaa viihtyisästi rakennusten yhteyteen tai niiden alle",
           "source": "introduction",
+          "seconders": [
+            "Jenny Snellman",
+            "Sanni Jäppinen",
+            "Ann-Christine Sved",
+            "Teemu Kelkka",
+            "Hannu Valtanen",
+            "Kim Åström",
+            "Aleksander Polkko"
+          ],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "evastysehdotus",
+          "text": "Mikäli mahdollista, niin rakennuksia ei toteuteta tasakattoisina",
+          "source": "introduction",
+          "seconders": [
+            "Jenny Snellman",
+            "Sanni Jäppinen",
+            "Ann-Christine Sved",
+            "Teemu Kelkka",
+            "Hannu Valtanen",
+            "Antti Salonen",
+            "Pekka Jäppinen",
+            "Kim Åström",
+            "Aleksander Polkko"
+          ],
           "party": "rkp"
         },
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Alueen jatkosuunnittelussa asuntojen tarjontaa ja niiden pohjaratkaisuja tulisi kaavamääräyksin suunnata erityisesti perheiden ja voimakkaasti kasvavan senioriväestön tarpeisiin Kim Liljequist, Aleksander Polkko, Jenny Snellman, Antti Salonen, Pekka Jäppinen, Hannu Valtanen, Teemu Kelkka, Sanni Jäppinen, Ann-Christine Sved ja Ronja Karkinen kannattivat evästystä",
+          "text": "Alueen jatkosuunnittelussa asuntojen tarjontaa ja niiden pohjaratkaisuja tulisi kaavamääräyksin suunnata erityisesti perheiden ja voimakkaasti kasvavan senioriväestön tarpeisiin",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Aleksander Polkko",
+            "Jenny Snellman",
+            "Antti Salonen",
+            "Pekka Jäppinen",
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Sanni Jäppinen",
+            "Ann-Christine Sved"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Jatkosuunnittelussa tutkitaan kaava-alueen ja siihen liittyvien alueiden liikenne- ja reittisuunnitelma kävelijöille ja pyörällä liikkuville. Ronja Karkinen, Ann-Christine Sved, Pekka Jäppinen, Antti Salonen, Kim Åström ja Teemu Kelkka kannattivat evästystä",
+          "text": "Jatkosuunnittelussa tutkitaan kaava-alueen ja siihen liittyvien alueiden liikenne- ja reittisuunnitelma kävelijöille ja pyörällä liikkuville",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Ann-Christine Sved",
+            "Pekka Jäppinen",
+            "Antti Salonen",
+            "Kim Åström",
+            "Teemu Kelkka"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Alueen rakennuksia suunnitellaan puurakenteisina ja niitä sekä muuta infrastruktuuria vähäpäästöisenä, kuten vähäpäästöistä betonia ja asfalttia edellyttäen. Kim Liljequist ja Sanni Jäppinen kannattivat evästystä",
+          "text": "Alueen rakennuksia suunnitellaan puurakenteisina ja niitä sekä muuta infrastruktuuria vähäpäästöisenä, kuten vähäpäästöistä betonia ja asfalttia edellyttäen",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Alueen rakennustapaohjeissa tulee mahdollisuuksien mukaan suosia puuta ja muita ilmastoviisaita ratkaisuja",
+          "source": "introduction",
+          "seconders": [
+            "Ann-Christine Sved",
+            "Kim Liljequist",
+            "Antti Salonen",
+            "Hannu Valtanen",
+            "Ronja Karkinen",
+            "Teemu Kelkka"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Kaava-aluetta tarkastellaan vielä siitä näkökulmasta, voisiko joitakin alueella olemassa olevia rakennuksia säilyttää Villa-Hagan lisäksi",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kim Liljequist",
+            "Ann-Christine Sved"
+          ],
           "party": "vihr"
         }
       ]
@@ -298,15 +374,29 @@
         {
           "proposer": "Antti Salonen",
           "kind": "vastaehdotus",
-          "text": "lausuntoon: Kevyenliikeenteen väylä välillä Veikkola - Heparintie tulee lisätä lausuntoon. Tämä on aikaisemminkin esitetty ja on oleellisen tärkeä koululaisten liikkumisen kannalta. Aleksander Polkko, Pekka Jäppinen, Kim Åström, Ronja Karkinen, Hannu Valtanen, Teemu Kelkka, Ann-Christine Sved ja Kim Liljequist kannattivat esitystä",
+          "text": "lausuntoon: Kevyenliikeenteen väylä välillä Veikkola - Heparintie tulee lisätä lausuntoon. Tämä on aikaisemminkin esitetty ja on oleellisen tärkeä koululaisten liikkumisen kannalta",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Pekka Jäppinen",
+            "Kim Åström",
+            "Ronja Karkinen",
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Ann-Christine Sved",
+            "Kim Liljequist"
+          ],
           "party": "pro yl"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "Lisätään lausuntoon, että kunta pyytää ELY-keskusta kehittämään liikennesuoritteen muutoksen arvioimista, jotta ymmärretään paremmin miten esimerkiksi kansalliset ilmastotoimet todennäköisesti vaikuttavat väylien käyttöön tulevaisuudessa. Sanni Jäppinen, Ann-Christine Sved ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "Lisätään lausuntoon, että kunta pyytää ELY-keskusta kehittämään liikennesuoritteen muutoksen arvioimista, jotta ymmärretään paremmin miten esimerkiksi kansalliset ilmastotoimet todennäköisesti vaikuttavat väylien käyttöön tulevaisuudessa",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Ann-Christine Sved"
+          ],
           "party": "vihr"
         }
       ]
@@ -403,7 +493,35 @@
         "ref": "20/2021",
         "proposer": "ka M. Sinisalo, Outi Saloranta Eriksson, Noora Piili, Antti Kilappa ja Anni-Mari Syväniemi",
         "party": null,
-        "name": "Anni-Mari Syväniemi"
+        "name": "Anni-Mari Syväniemi",
+        "first_signers_written": [
+          "Minna Hakapään",
+          "Elina Utriaisen",
+          "Pekka M. Sinisalon",
+          "Outi Saloranta-Erikssonin",
+          "Noora Piilin",
+          "Antti Kilapan",
+          "Anni-Mari Syväniemen"
+        ],
+        "cosigners": [
+          "Patrik Lundell",
+          "Anna-Mari Toikka",
+          "Timo Haapaniemi",
+          "Irja Bergholm",
+          "Marjut Frantsi-Lankia",
+          "Linda Basilier",
+          "Sanni Jäppinen"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Minna Hakapään, Elina Utriaisen, Pekka M. Sinisalon, Outi Saloranta-Erikssonin, Noora Piilin, Antti Kilapan ja Anni-Mari Syväniemen lisäksi seuraavat valtuutetut: Patrik Lundell, Anna-Mari Toikka, Timo Haapaniemi, Irja Bergholm, Marjut Frantsi-Lankia, Linda Basilier, Sanni Jäppinen",
+        "first_signers": [
+          "Minna Hakapää",
+          "Elina Utriainen",
+          "Pekka M. Sinisalo",
+          "Outi Saloranta-Eriksson",
+          "Noora Piili",
+          "Antti Kilappa",
+          "Anni-Mari Syväniemi"
+        ]
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart ja kunnanpuutarhuri Timo Barman etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -428,7 +546,30 @@
         "ref": null,
         "proposer": "Vihreä valtuustoryhmä / Reetta Hyvärinen",
         "party": "vihr",
-        "name": "Reetta Hyvärinen"
+        "name": "Reetta Hyvärinen",
+        "first_signers_written": [
+          "Reetta Hyvärisen"
+        ],
+        "cosigners": [
+          "Johanna Fleming",
+          "Piia Aallonharja",
+          "Kim Åström",
+          "Martin Valtonen",
+          "Kim Liljequist",
+          "Jerri Kämpe-Hellenius",
+          "Josephine Frimodig",
+          "Sanni Jäppinen",
+          "Marjut Frantsi-Lankia",
+          "Liisa Kosonen",
+          "Ronja Karkinen",
+          "Anneli Granström",
+          "Katja Ylisiurua",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Reetta Hyvärisen lisäksi seuraavat valtuutetut: Johanna Fleming, Piia Aallonharja, Kim Åström, Martin Valtonen, Kim Liljequist, Jerri Kämpe-Hellenius, Josephine Frimodi",
+        "first_signers": [
+          "Reetta Hyvärinen"
+        ]
       },
       "sections": {
         "valmistelija": "ympäristöpäällikkö Anu Hynninen ja kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

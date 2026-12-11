@@ -172,8 +172,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus päättää hyväksyä omalta osaltaan liitteenä olevan metsästrategian (luonnoksen) ja esittää kunnanvaltuustolle metsästrategian hyväksymistä ja sen julkaisemista tämän jälkeen viipymättä kunnan verkkosivuilla",
+          "source": "header",
+          "seconders": [
+            "Kim Männikkö",
+            "Ari Harinen"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]

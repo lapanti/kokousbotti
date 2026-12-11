@@ -85,7 +85,23 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231366-3-87272.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Urho Blom",
+          "kind": "vastaehdotus",
+          "text": "Elinvoimajaosto suhtautuu myönteisesti kiinteistön Vetokannas, kiinteistötunnus 257-470-1-89, hankintaan Vantaan kaupungilta. Elinvoimajaosto pitää maanhankintaa tarkoituksenmukaisena. Näin turvataan sekä kuntalaisille että matkailijoille tärkeän, yhtenäisen ja palvelutasoltaan yhdenmukaisen retkeily- ja virkistysalueen säilyttäminen ja alueen matkailupotentiaalin kehittäminen. Elinvoimajaoston näkemyksen mukaan esitetty kauppahinta on korkea. Jaosto edellyttää, että valmistelijat käyvät uuden neuvottelun hinnasta (772 500 euroa) ennen päätöksen viemistä kunnanhallituksen käsittelyyn",
+          "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Ville Salminen",
+            "Reetta Hyvärinen",
+            "Markus Myllyniemi",
+            "Anni-Mari Syväniemi",
+            "Ulf Kjerin"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20231366-4",

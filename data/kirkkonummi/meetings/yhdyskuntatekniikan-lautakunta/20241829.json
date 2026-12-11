@@ -408,44 +408,238 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Vastaavasti sivulle 3, neljäs kappale, toinen lause muotoon ”Kaavoitusohjelma laaditaan nelivuotisjaksolle, joista kaksi ensimmäistä vuotta ovat sitovia. Vuonna 2024 hyväksytään vuosien 2025-2028 ohjelma, ja seuraavan kerran se on käsiteltävänä vuonna 2026” Perustelu: Talousarviokin sisältää TA-vuoden lisäksi kaksivuotisen suunnittelujakson. Siihen verrattuna kaavoitusohjelma on ohjausdokumenttina pitkävaikutteisempi. Säilytetään siis kaavoitusohjelma nelivuotisena kuten aiemminkin",
+          "source": "header",
+          "seconders": [
+            "Kim Liljequist",
+            "Hannu Valtanen",
+            "Tarja Ketola"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "”ohjelman toteuttamiskoriin” => ”kaavoitusohjelmaan”. Vastaava muutos kaavoitusaloitevastauksiin ts. odotuskori-termi poistetaan ja toteutuskori=kaavoitusohjelma",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Toinen kappale ensimmäinen lause ja toinen lause muotoon: ”Ilmaston muutoksen hillintätoimenpiteet ovat haastavia ja valveutuneena kuntana Kirkkonummi haluaa osaltaan esimerkiksi eheyttää yhdyskuntarakennetta sijoittamalla uudet asunnot, palvelut ja työpaikat pääosin hyvän joukkoliikenteen sekä olemassa olevien teknisten verkostojen vaikutusalueelle. Näin edistämme rakentamisen ja liikkumisen hiilijalanjäljen vähentämistä.” Perustelu: Talousarviossa on linjattu, että 90% asuntotuotannosta sijoitetaan hyvän saavutettavuuden alueelle, ei 100%. Joukkoliikenteen palvelutaso on suuressa osassa kuntaa tyydyttävää tai heikkoa. Toinen lause: Alkuperäinen sanamuoto on banaali/yksinkertaistava. Vähähiilinen elämäntapa on paljon muutakin kuin joukkoliikenteen läheisyys, ja vähähiilisesti voi elää myös ilman joukkoliikennettä",
+          "source": "header",
+          "seconders": [
+            "Antti Salonen",
+            "Hannu Valtanen",
+            "Kim Liljequist"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "”Kaavoitusohjelman keskeinen sisältö”-kohdan kahden ensimmäisen lauseen tilalle: ”Kunnan tavoitteena on luoda viihtyisä, turvallinen, luonnonläheinen ja pientalovaltainen ympäristö kaikenikäisille asukkailleen. Kehitämme kunnan keskustataajamia pienkaupunkimaisesti. Veto- ja pitovoimatekijöinämme ovat omaleimaiset kylät ja alueet, joiden oma identiteetti on vahva” Perustelu: Kuntastrategia, suora lainaus. Alkuperäinen ilmaisu on tähän nähden ristiriitainen ja vanhentunut",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Viimeinen kappale muotoon: ”Mikäli kunta päättää vuoden 2024 aikana junavarikon sijoittamisesta Kirkkonummelle, varaudutaan hankkeen toteuttamiseen.” Perustelu: Mahdollisen varikkoratkaisun kaavoitustarve arvioidaan ja päätetään erikseen, kun sijainti on tiedossa",
+          "source": "header",
+          "seconders": [
+            "Hannu Valtanen",
+            "Antti Salonen"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Sundsbergin osayleiskaava: Hankekorttiin termimuutos ”pikkukaupunki”=>”asuinalue” (esiintyy kahdesti kertaa)",
+          "source": "header",
+          "seconders": [
+            "Hannu Valtanen"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Hankekortti, toinen sarake, alin kappale, ensimmäinen lause muotoon: ”Veikkolan asemanseudun maankäytön lähtökohtana on sen osoittaminen osayleiskaavassa riittävän tehokkaasti toteutettavana asumisen-, palvelujen ja työpaikkojen alueena.” Perustelu: Tarkennus korostaa YTL evästyskeskustelussa linjattua tavoitetta, että mahdollisen asemaseudun asuinalueen yhteyteen on myös saatava palveluja",
+          "source": "header",
+          "seconders": [
+            "Antti Salonen",
+            "Hannu Valtanen"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Johdanto (s 16) toinen kappale ensimmäinen lause muotoon: ”Ajoneuvoliikenne tuottaa hiilidioksidipäästöistä tuntuvan osan, joskin liikenteen sähköistymisen ansiosta päästöt laskevat” Perustelu: Tämä on faktaa, ja muutos etenee kaavoituksen aikaperspektiiviin nähden nopeasti. Suomessa sähkö on lisäksi erityisen vähähiilistä, joten päästöalenema on merkittävä",
+          "source": "header",
+          "seconders": [
+            "Hannu Valtanen"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Asemakaavahankkeet, Keskusta, Kirkkolaakson kauppakeskus, lykkäys: Kirkkolaakson kauppakeskus: Aloitus vuosille 2027-28. Perustelu: Keskustan kaavoitus ja rakennusvolyymi on muutenkin valtava (mm Tallinmäki, Villa Hagan puisto, Vesitorninmäki, Juhlakallio). Kasvu ylittää strategiatavoitteen ja palveluverkko ei kestä. Tämä hanke ei ole akuutti eikä kaavataloudellisesti vahva",
+          "source": "header",
+          "seconders": [
+            "Ronja Karkinen",
+            "Tarja Ketola"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         },
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kirkkolaakson kauppakeskus: Kirkkolaakson kauppakeskuksen hanketta edistetään siten, että painopiste on kauppakeskuksen kehittämisessä, ja huolehditaan siitä, että syntyvä asuintuotanto on maltillista, eikä olennaisesti kilpaile alueen muun tarjonnan kanssa. Huolehditaan myös kaavataloudesta",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Asemakaavahankkeet: Jorvas, Kvis lykkäys: Jorvas, Kvis aloitus vuosille 2027-28. Perustelu: Ei kiireellinen, syö keskusmetsää",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Asemakaavahankkeet: Masala, Masalan Asemaseutu, lykkäys: Hankkeen aloituksen lykkäys vuosille 2027-2028. Perustelu: Alue kasvusta ylikuormittunut. Kerrostalorakentamista on muutenkin palveluverkkoselvityksen suosituksiin ja kuntastrategian tavoitteisiin nähden liikaa",
+          "source": "header",
+          "seconders": [
+            "Kim Liljequist"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Asemakaavahankkeet: Sundsberg, Sarvvikinranta, lykkäys: hankkeen aloitus vuosille 2027-2028. Perustelu: Hanke ei ole kiireellinen ja iso asukasmäärä tukeutuisi Masalan ylikuormittuneeseen palveluverkkoon. Alueen jalostusarvo kasvanee odottaessa",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Muutetaan hankekortissa tavoiteosassa \"erityisryhmien asumista” => ”senioriasumista”. Perustelu: Kaava on evästetty nimenomaan senioriasumiseen. Laadukkaille senioriasunnoille muodostuu suuri kysyntä, ja tämä ei erityisesti kuormita kunnan palveluverkkoa",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Killinmäen hankekortti: pientaloasumista: Hankekortin toinen kappale, ensimmäinen lause muotoon ”Tavoitteena on toteuttaa metsäinen pientaloalue Vanhan Rantatien ja mahdollisen kehämäisen yhteyden varrelle”. Perustelu: Implikaatiot kerrostalorakentamisesta pois, ei sovi alueelle",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Jorvaksenkolmion hankekortti, ei asuinrakentamista: Poistetaan hankekortista kohdasta ”hankkeen strategisuus” viimeinen lause ”Mikäli alueelle toteutetaan uutta asuinrakentamista, edistää se kunnan MAL-tavoitteiden toteutumista.” Perustelu: Alue ei ole asuinalueena houkutteleva. Kaavoitusohjelma on jo MAL-tavoitteisiin nähden liian laaja",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         },
         {
           "proposer": "Hannu Valtanen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Lautakunta edellyttää, että kunta ohjeistaa WSP Finland Oy:tä tutustumaan viranhaltijapäätöksessä esitettyä laajemmin esille tuotuun tietoon varikkovaihtoehtojen sijaintipaikoista ja suhtautumaan kriittisesti usein tarkoitushakuisesti tehtyihin selvityksiin varikkovaihtoehdoista. Tätä tietoa löytyy mm. Uudenmaan maakuntakaavan käsittelyn yhteydessä sekä oikeusprosesseista Helsingin HO:n ja KHO:n käsiteltyä maakuntakaavasta tehtyjä valituksia",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Hannu Valtasen",
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Pohjois-Kirkkonummen osayleiskaavan laadinnassa selvitetään mahdollisuutta jakaa hajarakennuspaikkoja, jotta liittyminen keskitettyyn vesihuoltoon tulisi teknistaloudellisesti mahdolliseksi kiinteistöjen omistajien kustantamana ilman kunnan vesiliikelaitoksen ylimääräisiä kustannuksia. Lisäksi selvitetään mahdollisuus syntyvien kaksiasuntoisten asuinrakennusten (paritalojen) toteuttamiseen yksiasuntoisina omakotitaloina. Alueen/lähialueiden maanomistajia on kohdeltava tasapuolisesti",
+          "source": "header",
+          "seconders": [
+            "Kim Åström"
+          ],
+          "proposer_written": "Kim Liljequistin",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "evastysehdotus",
+          "text": "Kantvikin koulun hankekortti: Supistetaan aluerajaus koulukortteliin ja sen välittömiin katualueisiin ja poistetaan hankekortista asuntomerkintä. (Kouluhanke on kiireellinen. Kaavassa tulee keskittyä koulun toteuttamisedellytyksiin ja minimoida työmäärä, osalliset ja valitusriskit. Olemassa olevien kaavojen toteaminen koulualueen ulkopuolella on tässä yhteydessä tarpeetonta. Mitään asuinrakentamista ei tule sisällyttää mm. valitusriskien välttämiseksi.)",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan Killinmäki kaavoitusohjelmasta. Asemakaava-alueen ympärillä on nykyiseillään useita asemakaava-alueita, jotka ovat rakentumassa ja Killinmäen uudistamisen tarvetta olisi tätä myötä vielä harkittava",
+          "source": "header",
+          "seconders": [
+            "Tarja Ketola"
+          ],
+          "proposer_written": "Ronja Karkisen",
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan Pippurniemi kaavoitusohjelmasta. Alue on kaukana olemassa olevassa olevasta asutuksesta ja mahdollistaa vähän uutta asumista, ja sen rakentumista tulisi harkita vielä tarkemmin Kantvikin osayleiskaavan valmistumisen jälkeen",
+          "source": "header",
+          "seconders": [
+            "Tarja Ketola"
+          ],
+          "proposer_written": "Ronja Karkisen",
           "party": "vihr"
         },
         {
           "proposer": "Antti Salonen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Veikkolanportin asemakaava lisätään kaavoitusohjelmaan. Perustelu: Liittymän järjestelyjen kehittäminen on tärkeää koko alueen kannalta. Tiesuunnitelman vahvistaminen ja alueen kehittäminen edellyttää lainvoimaista kaavaa. Tämän hankkeen toteuttaminen, vaikka on osa Pohjois-Kirkkonummen Liikennekäytävän osayleiskaavaa, ei ole riippuvainen Länsiradan toteutumisesta",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Antti Salosen",
           "party": "pro yl"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Veikkolanportin asemakaava: Kaavan aloitus vuosille 2027-2028 kun tiesuunnitelma sen mahdollistaa",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
         }
       ]
     },
@@ -842,8 +1036,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "kohtaan 1.1.8: Lausuntotahot: Luettelo muotoon: RAMS 2020 alaluokat M2 ja M3- ympäristönsuojeluyksikkö, kaavoitus- ja liikennejärjestelmäpalvelut sekä sivistys- ja vapaa-aika palvelut. RAMS 2020 alaluokat M4, M5 - kaavoitus- ja liikennejärjestelmäpalvelut RAMS 2020 alaluokka M1 ja pääluokka S kaavoitus- ja liikennejärjestelmäpalvelut, kunnallistekniikkapalvelut sekä sivistys- ja vapaa-aikapalvelut. Kim Liljequist kannatti Åströmin muutosesitystä",
+          "text": "kohtaan 1.1.8: Lausuntotahot: Luettelo muotoon: RAMS 2020 alaluokat M2 ja M3- ympäristönsuojeluyksikkö, kaavoitus- ja liikennejärjestelmäpalvelut sekä sivistys- ja vapaa-aika palvelut. RAMS 2020 alaluokat M4, M5 - kaavoitus- ja liikennejärjestelmäpalvelut RAMS 2020 alaluokka M1 ja pääluokka S kaavoitus- ja liikennejärjestelmäpalvelut, kunnallistekniikkapalvelut sekä sivistys- ja vapaa-aikapalvelut",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist"
+          ],
           "party": "kok"
         },
         {
@@ -851,6 +1048,7 @@
           "kind": "vastaehdotus",
           "text": "kohtaan 1.2.1 Lähimetsät: 0,3 hehtaarin pienaukkohakkuu tehdään vain tilanteissa, joissa metsässä ei ole kerroksellisuutta",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         }
       ]

@@ -231,15 +231,23 @@
         {
           "proposer": "Anneli Granström",
           "kind": "vastaehdotus",
-          "text": "2. esittää kunnanhallitukselle ja kunnanvaltuustolle, että hanke toteutetaan uudisrakentamisena (hankesuunnitelmassa esitetty vaihtoehto VE1) 3. esittää kunnanhallitukselle ja kunnanvaltuustolle, että se hyväksyy hankkeen investointikustannuksiksi 17 199 000 euroa. Jani Kähkönen kannatti Anneli Granströmin muutosesityksiä",
+          "text": "2. esittää kunnanhallitukselle ja kunnanvaltuustolle, että hanke toteutetaan uudisrakentamisena (hankesuunnitelmassa esitetty vaihtoehto VE1) 3. esittää kunnanhallitukselle ja kunnanvaltuustolle, että se hyväksyy hankkeen investointikustannuksiksi 17 199 000 euroa",
           "source": "introduction",
+          "seconders": [
+            "Jani Kähkönen"
+          ],
           "party": "ps"
         },
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Kohta 5: Toimitilapalveluiden lautakunta päättää toteuttaa Kantvikin koulun väistötilat Kantvikin alueella. Väistötilojen hankintaprosessi tulee käynnistää pikaisesti. Väistötiloihin voitaisiin siirtyä heti kun väistötilat ovat mahdollista alueelle saada. Perustelut: Kantvikin koulun sisäilmaongelmat, oppilaat sekä henkilökunta tulisi saada väistötiloihin mahdollisimman nopeasti. Elina Utriainen, Jani Ekman ja Miisa Jeremejew kannattivat Noora Piilin vastaesitystä",
+          "text": "Kohta 5: Toimitilapalveluiden lautakunta päättää toteuttaa Kantvikin koulun väistötilat Kantvikin alueella. Väistötilojen hankintaprosessi tulee käynnistää pikaisesti. Väistötiloihin voitaisiin siirtyä heti kun väistötilat ovat mahdollista alueelle saada. Perustelut: Kantvikin koulun sisäilmaongelmat, oppilaat sekä henkilökunta tulisi saada väistötiloihin mahdollisimman nopeasti",
           "source": "introduction",
+          "seconders": [
+            "Elina Utriainen",
+            "Jani Ekman",
+            "Miisa Jeremejew"
+          ],
           "party": "pro yl"
         },
         {
@@ -247,6 +255,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "pro yl"
         }
       ]
@@ -262,7 +271,31 @@
         "ref": "26/2021",
         "proposer": "tuksen mukaisesti.   Tiedoksi   Selostus   Martin Honkanen / Kirkkonummen Perussuomalaiset",
         "party": "ps",
-        "name": "Kirkkonummen Perussuomalaiset"
+        "name": "Kirkkonummen Perussuomalaiset",
+        "first_signers_written": [
+          "Martin Honkasen"
+        ],
+        "cosigners": [
+          "Antti Karkola",
+          "Anna Sahiluoma",
+          "Liisa Kosonen",
+          "Kim Åström",
+          "Hannu Valtanen",
+          "Jani Ekman",
+          "Piia Aallonharja",
+          "Riikka Purra",
+          "Johanna Järvinen",
+          "Arttu Lankinen",
+          "Ville Salminen",
+          "Urho Blom",
+          "Jussi Määttä",
+          "Kim Liljequist",
+          "Ronja Karkinen"
+        ],
+        "signers_evidence": "Martin Honkasen lisäksi valtuustoaloitteen allekirjoittivat seuraavat valtuutetut: Antti Karkola, Anna Sahiluoma, Liisa Kosonen, Kim Åström, Hannu Valtanen, Jani Ekman, Piia Aallonharja, Riikka Purra, Jo",
+        "first_signers": [
+          "Martin Honkanen"
+        ]
       },
       "sections": {
         "valmistelija": "toimitilajohtaja Kari Toikka, kuntakehitysjohtaja Anna-Kaisa Kauppinen etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

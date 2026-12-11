@@ -355,15 +355,50 @@
         {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": ", joka on pöytäkirjan liitteenä. Matti Kaurila, Aleksander Polkko, Antti Salonen ja Pekka Jäppinen kannattivat esitystä",
+          "text": ", joka on pöytäkirjan liitteenä",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Antti Salonen"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "koskien metsästrategian kohtaa 1.6",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Antti Salonen"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "LISÄYS metsästrategian kohtaan 1.6: \"Metsähoidossa, sen suunnittelussa ja toteutuksessa käytetään tarvittaessa ulkopuolista asiantuntija-apua.\" Matti Kaurila, Aleksander Polkko, Antti Salonen ja Josephine Frimodig kannattivat lisäystä",
+          "text": "LISÄYS metsästrategian kohtaan 1.6: \"Metsähoidossa, sen suunnittelussa ja toteutuksessa käytetään tarvittaessa ulkopuolista asiantuntija-apua.\"",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Antti Salonen",
+            "Josephine Frimodig"
+          ],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "LISÄYS metsästrategian kohtaan 1.6: \"Ilmastolliset, ekologiset ja sosiaaliset arvoperiaatteet eivät saa kohtuuttomasti rajoittaa ja/tai rasittaa metsien taloudellista käyttöä.\"",
+          "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Josephine Frimodig",
+            "Jenny Snellman"
+          ],
           "party": "rkp"
         },
         {
@@ -371,6 +406,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]
@@ -634,25 +670,43 @@
       ],
       "proposals": [
         {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Muutos, joka korvaa sivun 5 3. ja 4. kappaleen Kirkkonummen subventioaste vuonna 2024 olisi 49,6 %. Vuosina 2025-2026 se olisi noin 46-48 % luokkaa. Subventioasteessa ei luonnollisesti huomioida aiempien vuosien ylijäämää, jota ei tällä suunnitelmakaudella ole esitetty käytettävän. Kirkkonummen kunta katsoo, että TTS-lausunnossa esitetty kuntaosuuden taso on hyväksyttävä, kun subventioaste jää alle 50 %. HSL:n tulee ALOITTAA TALOUDEN TOIMENPITEET JA SOPEUTTAA JA KEHITTÄÄ AJOISSA LINJASTOA, jottei Kirkkonummen kuntaosuudet kasva nykyisestä merkittävästi ja pysytään alle 50 % subventioasteessa MYÖS KESKIPITKÄLLÄ AIKAVÄLILLÄ VUOSINA 2030 JA 2035, JOLLOIN TOIMINTA- JA TALOUSSUUNNITELMASSA ON ESITETTY VUODELLE 2030 KUNNAN RAHOITUSTARPEEKSI 13 MILJ. € SUBVENTIOASTEEN OLLESSA 61,4% JA VUONNA 2035 RAHOITUSTARVE ON 16,1 MILJ. € JA SUBVENTIOASTE 65,6%",
+          "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Kim Liljequist",
+            "Pekka Jäppinen"
+          ],
+          "party": "kok"
+        },
+        {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "Kohta: \"Kunta haluaa nostaa esiin, että tasapainoinen talous tulee nähdä laajemmin koskien myös jäsenkuntien kuntaosuuksia. HSL:n tulee jatkossa huolehtia siitä, että sen kaikkien jäsenkuntien kuntaosuudet pysyvät tasapuolisesti maltillisella ja kyseisen kunnan hyväksymällä tasolla.\" Kohta korvataan: \"Kunta pitää joukkoliikenteen käyttäjämäärien kasvuun panostamista keskeisenä liikenteen ilmastotavoitteiden saavuttamiseksi.\" Sanni Jäppinen kannatti esitystä",
+          "text": "Kohta: \"Kunta haluaa nostaa esiin, että tasapainoinen talous tulee nähdä laajemmin koskien myös jäsenkuntien kuntaosuuksia. HSL:n tulee jatkossa huolehtia siitä, että sen kaikkien jäsenkuntien kuntaosuudet pysyvät tasapuolisesti maltillisella ja kyseisen kunnan hyväksymällä tasolla.\" Kohta korvataan: \"Kunta pitää joukkoliikenteen käyttäjämäärien kasvuun panostamista keskeisenä liikenteen ilmastotavoitteiden saavuttamiseksi.\"",
           "source": "introduction",
+          "seconders": [],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan kohta: \"Kirkkonummen kunta katsoo, että jatkossa tulisi kyetä vastaamaan tehokkaasti kasvavaan kysyntään ja käyttää harkiten panostuksia matkustajamäärien kasvun jatkumiseksi. \"",
+          "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "vastaehdotus",
-          "text": "Muutetaan sivulla 3: Kirkkonummen kunta katsoo, että liityntälinjojen 171-174 päätepysäkkikysymys tulee ratkaista lähemmin yhteistyössä kunnan kanssa. Muotoon: Kirkkonummen kunta katsoo, että liityntälinjojen 171-175 päätepysäkkikysymys tulee ratkaista lähemmin yhteistyössä kunnan kanssa. Ronja Karkinen, Kim Liljequist ja Sanni Jäppinen kannattivat esitystä",
+          "text": "Muutetaan sivulla 3: Kirkkonummen kunta katsoo, että liityntälinjojen 171-174 päätepysäkkikysymys tulee ratkaista lähemmin yhteistyössä kunnan kanssa. Muotoon: Kirkkonummen kunta katsoo, että liityntälinjojen 171-175 päätepysäkkikysymys tulee ratkaista lähemmin yhteistyössä kunnan kanssa",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Kim Liljequist"
+          ],
           "party": "kesk"
-        },
-        {
-          "proposer": "Matti Kaurila",
-          "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
         }
       ]
     },
@@ -768,8 +822,14 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Kylärakenne --> laadukas ja ekologinen kylärakenne Hannu Valtanen, Ronja Karkinen, Teemu Kelkka, Pekka Jäppinen ja Antti Salonen kannattivat esitystä",
+          "text": "Kylärakenne --> laadukas ja ekologinen kylärakenne",
           "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Ronja Karkinen",
+            "Teemu Kelkka",
+            "Pekka Jäppinen"
+          ],
           "party": "vihr"
         }
       ]

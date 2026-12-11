@@ -111,7 +111,40 @@
         "ref": "17/2019",
         "proposer": "seuraavan aloitteen:   ”Kunn",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Matti Kaurilan"
+        ],
+        "cosigners": [
+          "Ulla Seppälä",
+          "Mikko Kara",
+          "Antti Salonen",
+          "Marjut Frantsi-Lankia",
+          "Piia Aallonharja",
+          "Pekka M. Sinisalo",
+          "Maarit Orko",
+          "Markus Myllyniemi",
+          "Katarina Helander",
+          "Kati Kettunen",
+          "Raija Vahasalo",
+          "Veikko Vanhamäki",
+          "Kim Åström",
+          "Anni-Mari Syväniemi",
+          "Pekka Oksanen",
+          "Hanna Haikonen",
+          "Ville Salminen",
+          "Petri Ronkainen",
+          "Rita Holopainen",
+          "Miika Engström",
+          "Anna Kylmänen",
+          "Jukka Tammi",
+          "Santtu Vainionpää",
+          "Pekka Rehn"
+        ],
+        "signers_evidence": "Aloitteen olivat Matti Kaurilan lisäksi allekirjoittaneet seuraavat valtuutetut: Ulla Seppälä, Mikko Kara, Antti Salonen, Marjut Frantsi-Lankia, Piia Aallonharja, Pekka M. Sinisalo, Maarit Orko, Markus",
+        "first_signers": [
+          "Matti Kaurila"
+        ]
       },
       "sections": {
         "valmistelija": "rakennuttajapäällikkö Hanne Nylund etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -126,9 +159,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus päättää evästää jatkosuunnittelua siten, että valtuustoaloitteen (16.12.2019) mukaisista hankesuunnitelmakokonaisuuksista käynnistetään ensi vuoden aikana hankesuunnitelman tasoiset suunnitelmat päätöksiä varten. Monitoimirakennuksen suunnitelmat tehdään yhteistyössä Länsi-uudenmaan hyvinvointialueen kanssa. Evästysehdotusta kannattivat Piia Aallonharja, Kati Kaihlaranta, Anna Sahiluoma ja Anneli Grantröm",
+          "text": "Kunnanhallitus päättää evästää jatkosuunnittelua siten, että valtuustoaloitteen (16.12.2019) mukaisista hankesuunnitelmakokonaisuuksista käynnistetään ensi vuoden aikana hankesuunnitelman tasoiset suunnitelmat päätöksiä varten. Monitoimirakennuksen suunnitelmat tehdään yhteistyössä Länsi-uudenmaan hyvinvointialueen kanssa",
           "source": "introduction",
-          "party": "kok"
+          "seconders": [
+            "Piia Aallonharja",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma"
+          ],
+          "party": "kok",
+          "unresolved": [
+            "Anneli Grantröm"
+          ]
         }
       ]
     },
@@ -153,8 +194,12 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "palautusehdotus",
-          "text": "Palautetaan valmisteluun kokoonpanon tarkastamiseksi. Palautusehdotusta kannattivat Timo Haapaniemi ja Matti Kaurila",
+          "text": "Palautetaan valmisteluun kokoonpanon tarkastamiseksi",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Matti Kaurila"
+          ],
           "party": "kok"
         }
       ]

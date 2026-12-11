@@ -130,9 +130,7 @@
           ],
           "ei": [
             "Harinen Ari",
-            "Kaihlaranta Kati Puheenjohtaja Timo Haapaniemi palasi kokoukseen",
-            "varajäsen Marko Kari poistui kokouksesta pykälän käsittelyn",
-            "päätöksenteon jälkeen klo 17.38"
+            "Kaihlaranta Kati"
           ],
           "tyhja": [],
           "totals": {
@@ -140,6 +138,17 @@
             "ei": 2,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Kaihlaranta Kati Puheenjohtaja Timo Haapaniemi palasi kokoukseen",
+                "varajäsen Marko Kari poistui kokouksesta pykälän käsittelyn",
+                "päätöksenteon jälkeen klo 17.38"
+              ],
+              "to": "Kaihlaranta Kati"
+            }
+          ],
           "parties": {
             "jaa": {
               "tuntematon": 1,
@@ -151,7 +160,7 @@
             },
             "ei": {
               "sdp": 1,
-              "tuntematon": 3
+              "vas": 1
             },
             "tyhja": {}
           },
@@ -165,16 +174,18 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Ari Harisen muutosehdotusta äänestävät EI — annettiin 11 JAA ja 2 EI ääntä."
-          },
-          "suspect": true
+          }
         }
       ],
       "proposals": [
         {
           "proposer": "Ari Harinen",
           "kind": "vastaehdotus",
-          "text": "ehdotuksen: Kunta ei myy LähiTapiola Yhteiskuntakiinteistöt Suomi Ky:n 100 %:sesti omistamalle k eskinäiselle kiinteistöosakeyhtiölle (Kiinteistö Oy Kirkkonummen Jokiniitty) 1. kunnanosan korttelin 413 tontin nro 5, pinta-alaltaan noin 17918 m2 (määräala kiinteistöstä 257-418-1-258) sekä 1. kunnanosan korttelin 440 tontin nro 1 (kiinteistötunnus 257-4 18-1-259), pinta-alaltaan noin 4647 m2 . Muutosehdotusta kannatti Kati Kaihlaranta. Muutosehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kunta ei myy LähiTapiola Yhteiskuntakiinteistöt Suomi Ky:n 100 %:sesti omistamalle k eskinäiselle kiinteistöosakeyhtiölle (Kiinteistö Oy Kirkkonummen Jokiniitty) 1. kunnanosan korttelin 413 tontin nro 5, pinta-alaltaan noin 17918 m2 (määräala kiinteistöstä 257-418-1-258) sekä 1. kunnanosan korttelin 440 tontin nro 1 (kiinteistötunnus 257-4 18-1-259), pinta-alaltaan noin 4647 m2",
           "source": "introduction",
+          "seconders": [
+            "Kati Kaihlaranta"
+          ],
           "party": "sdp"
         }
       ]
@@ -267,8 +278,14 @@
         {
           "proposer": "Josephine Frimodig",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää että uusien asuinalueiden osalta tulee ensisijaisesti tarkastella alueella olemassa olevien teiden käyttöä j a vasta toissijaisesti uusien kalliiden tieliikenteen yhteystarpeita. esim. vastineen 11.4 hengessä. Tievaraus voi jäädä mutta ensisijaisesti pitäisi kehittää jo olemassa olevia teitä . Evästysehdotusta kannattivat Matti Kaurila, Carl-Johan Kajanti, Timo Haapaniemi ja Anna Sahiluoma",
+          "text": "Kunnanhallitus evästää että uusien asuinalueiden osalta tulee ensisijaisesti tarkastella alueella olemassa olevien teiden käyttöä j a vasta toissijaisesti uusien kalliiden tieliikenteen yhteystarpeita. esim. vastineen 11.4 hengessä. Tievaraus voi jäädä mutta ensisijaisesti pitäisi kehittää jo olemassa olevia teitä",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Carl-Johan Kajanti",
+            "Timo Haapaniemi",
+            "Anna Sahiluoma"
+          ],
           "party": "rkp"
         }
       ]
@@ -318,8 +335,8 @@
           ],
           "tyhja": [],
           "totals": {
-            "jaa": 10,
-            "ei": 3,
+            "jaa": 7,
+            "ei": 6,
             "tyhja": 0
           },
           "parties": {
@@ -338,32 +355,53 @@
             "tyhja": {}
           },
           "direction": {
-            "jaa_label": "asian jatk okäsittelyä",
-            "ei_label": "asian palauttamista",
-            "jaa_kind": "other",
-            "ei_kind": "jatkokasittely",
+            "jaa_label": "pohjaehdotusta ilman evästystä",
+            "ei_label": "evästysehdotuksen lisäämistä",
+            "jaa_kind": "pohjaehdotus",
+            "ei_kind": "evastys",
             "kind": "procedural_substantive",
             "rationale": "Puheenjohtaja julisti kesku stelun päättyneeksi ja totesi että Saara Huhmarniemi on jättänyt seuraavan palautusehdotuksen: P alautetaan valmisteluun.",
             "winner": null,
             "source": "parsed",
-            "evidence": "ne jotka kannattavat asian jatk okäsittelyä äänestävät JAA, ja ne jotka kannattavat asian palauttamista äänestävät EI — annettiin 10 JAA ja 3 EI ääntä."
+            "evidence": "ne jotka kannattavat pohjaehdotusta ilman evästystä äänestävät JAA, ja ne jotka kannattavat evästysehdotuksen lisäämistä äänestävät EI — annettiin 7 JAA ja 6 EI ääntä."
           },
-          "suspect": true
+          "suspect": true,
+          "count_mismatch": {
+            "names": {
+              "jaa": 7,
+              "ei": 5,
+              "tyhja": 0
+            },
+            "totals": {
+              "jaa": 7,
+              "ei": 6,
+              "tyhja": 0
+            }
+          }
         }
       ],
       "proposals": [
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": "P alautetaan valmisteluun. Kaavan laadinnan lähtökohtana olleiden innovatiivisten ekologisten ratkaisujen tulisi käydä ilmi jo maankäyttösopimuksesta. Osallistumis- ja arviointisuunnitelman (8.11.2018) mukaan: \" Alueen länsi ‑ ja keskiosassa tavoitteena on mahdollistaa ekologinen, yhteisöllinen ja edistyksellinen asuinalue hyödyntäen viimeisimpiä innovaatioita ja asumisen kokeilul uonteisuutta, kuten ryhmärakentamista sekä asukkaille tarjottavia vaihtoehtoisia, hiilijalanjäljeltään tehokkaita energiaratkaisuja ja liikkumistapoja. \" Kaavan edistämisen keskeisenä perusteena on ollut alueen profiloituminen uudenlaisena ja vetovoimaisena \" ekoälykylänä \" . Palautusehdotusta kannatti Sanni Jäppinen. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja totesi että asiasta on äänestettävä",
+          "text": "P alautetaan valmisteluun. Kaavan laadinnan lähtökohtana olleiden innovatiivisten ekologisten ratkaisujen tulisi käydä ilmi jo maankäyttösopimuksesta. Osallistumis- ja arviointisuunnitelman (8.11.2018) mukaan: \" Alueen länsi ‑ ja keskiosassa tavoitteena on mahdollistaa ekologinen, yhteisöllinen ja edistyksellinen asuinalue hyödyntäen viimeisimpiä innovaatioita ja asumisen kokeilul uonteisuutta, kuten ryhmärakentamista sekä asukkaille tarjottavia vaihtoehtoisia, hiilijalanjäljeltään tehokkaita energiaratkaisuja ja liikkumistapoja. \" Kaavan edistämisen keskeisenä perusteena on ollut alueen profiloituminen uudenlaisena ja vetovoimaisena \" ekoälykylänä \"",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "Evästys: Kaavan länsi- ja keskiosan, nk. \" ekoälykylän \" laadinnan lähtökohtana olleiden innovatiivisten ekologisten ratkaisujen tulee käydä ilmi alueen maankäyttösopimuksesta. (Huhmarniemi Saara) Osallistumis- ja arvioin tisuunnitelman (8.11.2018) mukaan: \" Alueen länsi - ja keskiosassa tavoitteena on mahdollistaa ekologinen, yhteisöllinen ja edistyksellinen asuinalue hyödyntäen viimeisimpiä innovaatioita ja asumisen kokeiluluonteisuutta, kuten ryhmärakentamista sekä asukkai lle tarjottavia vaihtoehtoisia, hiilijalanjäljeltään tehokkaita energiaratkaisuja ja liikkumistapoja. \" Kaavan edistämisen keskeisenä perusteena on ollut alueen profiloituminen uudenlaisena ja vetovoimaisena \" ekoälykylänä \" . Evästysehdotusta kannattivat San ni Jäppinen ja Anna Aintila. Evästysehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että siitä on äänestettävä",
+          "text": "Evästys: Kaavan länsi- ja keskiosan, nk. \" ekoälykylän \" laadinnan lähtökohtana olleiden innovatiivisten ekologisten ratkaisujen tulee käydä ilmi alueen maankäyttösopimuksesta. (Huhmarniemi Saara) Osallistumis- ja arvioin tisuunnitelman (8.11.2018) mukaan: \" Alueen länsi - ja keskiosassa tavoitteena on mahdollistaa ekologinen, yhteisöllinen ja edistyksellinen asuinalue hyödyntäen viimeisimpiä innovaatioita ja asumisen kokeiluluonteisuutta, kuten ryhmärakentamista sekä asukkai lle tarjottavia vaihtoehtoisia, hiilijalanjäljeltään tehokkaita energiaratkaisuja ja liikkumistapoja. \" Kaavan edistämisen keskeisenä perusteena on ollut alueen profiloituminen uudenlaisena ja vetovoimaisena \" ekoälykylänä \"",
           "source": "introduction",
+          "seconders": [
+            "Anna Aintila"
+          ],
+          "unresolved": [
+            "San"
+          ],
           "party": "vihr"
         }
       ]
@@ -435,8 +473,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Uusi päätöskohta Kunnanhallitus päättä, että ko. tontin jatkoluovutusehtojen tulee vastata mahdollisimman hyvin kunnanhallituksen kokouksen pöytäkirjaan 20.5.2019, pykälään 174 kirjattuja valmistelijan esityslistan kohtia, joilla tavoitellaan sitä, että tontille toteutetaan senioriasukkaille sopiva estee tön rakennus. Lisäysehdotusta kannattivat Piia Aallonharja, Timo Haapaniemi, Anneli Granström, Josephine Frimodig, Marjut Frantsi-Lankia, Anna Aintila ja Anna Sahiluoma",
+          "text": "Uusi päätöskohta Kunnanhallitus päättä, että ko. tontin jatkoluovutusehtojen tulee vastata mahdollisimman hyvin kunnanhallituksen kokouksen pöytäkirjaan 20.5.2019, pykälään 174 kirjattuja valmistelijan esityslistan kohtia, joilla tavoitellaan sitä, että tontille toteutetaan senioriasukkaille sopiva estee tön rakennus",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Josephine Frimodig",
+            "Marjut Frantsi-Lankia",
+            "Anna Aintila",
+            "Anna Sahiluoma"
+          ],
           "party": "kok"
         }
       ]
@@ -761,7 +808,19 @@
           }
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Aintila",
+          "kind": "vastaehdotus",
+          "text": "Otto-oikeuden käyttäminen Kunnanhallitus päättää käyttää otto-oikeuttaan viranhaltijapäätöksen §92, joka on päivätty 11.10.2022. Kyseinen sivistys- ja vapaa-aikapalvelujen palvelualueen johtajan päätös tarkoittaisi sitä, että kunnavaltuusto, kunnan korkeimpana päättävänä elimenä, joutuisi jälkijättöisesti päivittämään hallintosääntöä, ilman omaa aktiivista päätöstä asiassa, mm. 64. §:ssä. Kunnanhallitus pyytää seuraavaan kunnanhallituksen kokoukseen selvitystä hallintojohtajalta siitä, onko tehty viranhaltijapäätös tältä osin hallintosäännön hengen mukainen. Kunnanhallitukselle tuodaan samalla myös uudistuksen pohjana käytetyn, 15-26.8.2022 tehdyn kyselyn tuloksia, konkreettisesti avattuna, sekä laadullisesti (mitä) ja määrällisesti (kuinka moni). Sivun 3 taulukkoa päivitetään palvelalueen hallinnon muilla työntekijämäärillä lisäämällä sarake johtajat ja päälliköt sarakkeiden jälkeen, s",
+          "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Carl-Johan Kajanti"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20221242-18",

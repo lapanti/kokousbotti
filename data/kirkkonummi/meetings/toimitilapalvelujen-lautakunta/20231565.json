@@ -138,6 +138,11 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Noora Piili",
+            "Elina Kärkimaa"
+          ],
           "party": "pro yl"
         },
         {
@@ -145,6 +150,11 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Marko Kari",
+            "Noora Piili"
+          ],
           "party": "vihr"
         },
         {
@@ -152,6 +162,14 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Elina Kärkimaa",
+            "Elina Utriainen",
+            "Marko Kari",
+            "Jani Ekman",
+            "Johanna Järvinen",
+            "Noora Piili"
+          ],
           "party": "vihr"
         }
       ]

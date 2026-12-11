@@ -58,8 +58,16 @@
         {
           "proposer": "Urho Blom",
           "kind": "evastysehdotus",
-          "text": "Kunta laatii periaatteet, joiden pohjalta se jatkossa tukee tai ei tue kuntalaisten liikkumista tai kilpaurheilua mahdollistavia hankkeita. Evästysehdotusta kannattivat Sari Haapasaari, Kim Liljequist, Viveca Lindgren, Kim Åström, Linda Basilier ja Antti Kilappa",
+          "text": "Kunta laatii periaatteet, joiden pohjalta se jatkossa tukee tai ei tue kuntalaisten liikkumista tai kilpaurheilua mahdollistavia hankkeita",
           "source": "introduction",
+          "seconders": [
+            "Sari Haapasaari",
+            "Kim Liljequist",
+            "Viveca Lindgren",
+            "Kim Åström",
+            "Linda Basilier",
+            "Antti Kilappa"
+          ],
           "party": "kok"
         }
       ]
@@ -95,8 +103,12 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Sopimustekstiin lisätään kohta koulujen ja päiväkotien mahdollisuudesta käyttää hallin vuoroja. Lisäysehdotusta kannattivat Sari Haapasaari ja Kim Åström",
+          "text": "Sopimustekstiin lisätään kohta koulujen ja päiväkotien mahdollisuudesta käyttää hallin vuoroja",
           "source": "introduction",
+          "seconders": [
+            "Sari Haapasaari",
+            "Kim Åström"
+          ],
           "party": "vihr"
         }
       ]
@@ -123,8 +135,18 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "korkotasosta: Korko sidotaan referenssikorkoon markkinaehtoisella marginaalilla. Lisäysehdotusta kannattivat Viveca Lindgren, Jani Kähkönen, Sanni Jäppinen, Sari Haapasaari, Martin Valtonen, Antti Kilappa, Ulf Kjerin ja Urho Blom",
+          "text": "korkotasosta: Korko sidotaan referenssikorkoon markkinaehtoisella marginaalilla",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Jani Kähkönen",
+            "Sanni Jäppinen",
+            "Sari Haapasaari",
+            "Martin Valtonen",
+            "Antti Kilappa",
+            "Ulf Kjerin",
+            "Urho Blom"
+          ],
           "party": "kok"
         }
       ]
@@ -151,8 +173,15 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Sovintoesitys, lisäys päätöskohdaksi: Kunta pyrkii pikimmiten ja määrätietoisesti neuvotteluratkaisuun, jolla kanne voidaan perua. Osana sovintoratkaisua kunta voi ottaa omat kulunsa kattaakseen. Lisäkulujen muodostumista vältetään. Lisäysehdotusta kannattivat Viveca Lindgren, Antti Kilappa, Sari Haapasaari, Martin Valtonen ja Ulf Kjerin",
+          "text": "Sovintoesitys, lisäys päätöskohdaksi: Kunta pyrkii pikimmiten ja määrätietoisesti neuvotteluratkaisuun, jolla kanne voidaan perua. Osana sovintoratkaisua kunta voi ottaa omat kulunsa kattaakseen. Lisäkulujen muodostumista vältetään",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Antti Kilappa",
+            "Sari Haapasaari",
+            "Martin Valtonen",
+            "Ulf Kjerin"
+          ],
           "party": "kok"
         }
       ]
@@ -554,24 +583,36 @@
       ],
       "proposals": [
         {
-          "proposer": "Kim Åström",
-          "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
-        },
-        {
           "proposer": "Jani Kähkönen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus päättää 1 ehdottaa kunnanvaltuustolle, että valtuusto ei hyväksy liitteen mukaisessa muodossa Länsirata Oy:tä koskevaa osakassopimusta liitteineen eikä kuntaosakkaiden sitoumusta toisen rakentamisvaiheen rahoittamisesta osakassopimuksen rahoitussitoumus liitteen mukaisesti. 2 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa",
+          "source": "header",
+          "seconders": [
+            "Kim Liljequist",
+            "Martin Valtonen",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Jani Kähkösen",
           "party": "ps"
         },
         {
           "proposer": "Viveca Lindgren",
           "kind": "evastysehdotus",
+          "text": "Kunta pyrkii minimoimaan riskejä neuvottelemalla lisäsopimuksen, joka määrittää tarkat ja lopulliset enimmäismäärät, joidenka yli osakas ei missään tapauksessa joudu suorittamaan yhtiölle, kun lasketaan mukaan kustannusnousu, rahoituskustannukset, ja muut mahdolliset lisäerät",
+          "source": "header",
+          "seconders": [
+            "Urho Blom",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Viveca Lindgrenin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]

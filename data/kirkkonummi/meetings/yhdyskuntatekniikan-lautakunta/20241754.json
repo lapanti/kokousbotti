@@ -110,15 +110,24 @@
         {
           "proposer": "Teemu Kelkka",
           "kind": "evastysehdotus",
-          "text": "Johdanto sivu 4 kappale 2 Muodosta: Kirkkonummella asemakaavat tähtäävät keskuksissa ja asemanseuduilla monipuolisiin palveluihin vaikuttaen liikkumistarpeen vähentämiseen ja kestäviin liikkumistapavalintoihin Muotoon: Kirkkonummella asemakaavat tähtäävät keskuksissa ja asemanseuduilla monipuolisiin palveluihin. Näin liikkumistarve palvelujen perässä vähenee ja mahdollistetaan kestävät liikkumistapavalinnat. Aleksander Polkko ja Kim Åström kannattivat ehdotusta",
+          "text": "Johdanto sivu 4 kappale 2 Muodosta: Kirkkonummella asemakaavat tähtäävät keskuksissa ja asemanseuduilla monipuolisiin palveluihin vaikuttaen liikkumistarpeen vähentämiseen ja kestäviin liikkumistapavalintoihin Muotoon: Kirkkonummella asemakaavat tähtäävät keskuksissa ja asemanseuduilla monipuolisiin palveluihin. Näin liikkumistarve palvelujen perässä vähenee ja mahdollistetaan kestävät liikkumistapavalinnat",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Kim Åström"
+          ],
           "party": "kesk"
         },
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Lausutojen määräajaksi 11.8.2024 Kaavoitusohjelmaan tehdään seuraavat tarkennukset: Yhtenäistetään terminologia: Toteutuskorista=>Kaavoitusohjelma Odotuskori=>Tulevaisuuden hankepotentiaali Käynnissä olevista hankkeista kevyt esittely kaavoitusohjelmaan KEM-arvioista tulevaisuuden hankepotentiaali ja OYK KEM-määrät erilleen (\"muu\", ei vuosilukua) Kaavoitusohjelman pohjalta arvioitava väestönkasvu Hannu Valtanen, Teemu Kelkka ja Aleksander Polkko kannattivat ehdotusta",
+          "text": "Lausutojen määräajaksi 11.8.2024 Kaavoitusohjelmaan tehdään seuraavat tarkennukset: Yhtenäistetään terminologia: Toteutuskorista=>Kaavoitusohjelma Odotuskori=>Tulevaisuuden hankepotentiaali Käynnissä olevista hankkeista kevyt esittely kaavoitusohjelmaan KEM-arvioista tulevaisuuden hankepotentiaali ja OYK KEM-määrät erilleen (\"muu\", ei vuosilukua) Kaavoitusohjelman pohjalta arvioitava väestönkasvu",
           "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Aleksander Polkko"
+          ],
           "party": "kok"
         }
       ]

@@ -286,17 +286,54 @@
       ],
       "proposals": [
         {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "”Lautakunta toteaa, että esitetty ideasuunnitelma ei ole Kirkkonummen Kuntastrategian 2024-2030 mukainen. Kuntastrategian mukaisesti kaavoitamme pientalovaltaisesti luonnonläheisiä, viihtyisiä ja turvallisia asuinalueita. Lautakunta on evästänyt hyväksyessään Sundsbergin osayleiskaavan osallistumis-ja arviointisuunnitelman (OAS), että tavoitteena on viihtyisä, kaupunkimaisesti rakennettu alue Sundsbergintien ja Länsiväylän risteysalueen tuntumassa sekä pientalovaltaisesti rakennetut ympäristöt, jotka tukevat osaltaan palveluiden kehittymistä. Lautakunnan evästys ei tarkoita ideasuunnitelmassa esitetyssä laajuudessa 4-8 kerroksisia kerrostaloja vaan pientaloalueiden tulee evästyksen mukaisesti olla laajempia ja kerrostaloalueiden suppeampia. Lautakunta kiinnittää huomion myös ideasuunnitelman toteutuskustannuksiin mm. esitetyn kanavan sekä Länsiväylän ylittävien uusien siltojen osalta.”",
+          "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Thomas Vasenius",
+            "Sami Ragnell",
+            "Anneli Granström",
+            "Kim Lindström"
+          ],
+          "party": "kok"
+        },
+        {
           "proposer": "Sami Ragnell",
           "kind": "evastysehdotus",
-          "text": "”Evästys jatkokäsittelyyn Sundsbergin aarniometsän suojelualueen lähin tehokkaamman rakentamisen alue (liite 2) toteutetaan maksimissaan nelikerroksisena.” Matti Kaurila, Aleksander Polkko, Thomas Vasenius, Mervi Somervuori, Pinja Pekkarniemi, Kim Lindström ja Anneli Granström kannattivat evästystä. Evästys hyväksyttiin yksimielisesti. Käsittelyn aikana",
+          "text": "”Evästys jatkokäsittelyyn Sundsbergin aarniometsän suojelualueen lähin tehokkaamman rakentamisen alue (liite 2) toteutetaan maksimissaan nelikerroksisena.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Thomas Vasenius",
+            "Mervi Somervuori",
+            "Pinja Pekkarniemi",
+            "Kim Lindström",
+            "Anneli Granström"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Sami Ragnell",
+          "kind": "evastysehdotus",
+          "text": "”tiiviin rakentamisen alueella suositetaan ensisijaisesti kerrostaloissa loft rakentamista.”",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Thomas Vasenius",
+            "Kim Lindström"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Jukka Lahti",
           "kind": "evastysehdotus",
-          "text": "”Metro tai kevyempi raideliikkenne varaus tulisi lisätä suunnitelmiin ja samalla kasvattaa asukasmäärää tavoitetta. Alue nojautuu vahvasti Espoonlahden palveluihin, minkä vuoksi merkittävä joukkoliikenneratkaisu alueiden välille on perusteltu.” Tuovi Ronkainen kannatti evästystä",
+          "text": "”Metro tai kevyempi raideliikkenne varaus tulisi lisätä suunnitelmiin ja samalla kasvattaa asukasmäärää tavoitetta. Alue nojautuu vahvasti Espoonlahden palveluihin, minkä vuoksi merkittävä joukkoliikenneratkaisu alueiden välille on perusteltu.”",
           "source": "introduction",
+          "seconders": [],
           "party": "sdp"
         }
       ]
@@ -387,8 +424,12 @@
         {
           "proposer": "Jukka Lahti",
           "kind": "vastaehdotus",
-          "text": "” Pohjoisen pysäköintialue muutetaan kaikille sallituksi mahdollistaen alueen helpomman virkistyskäytön. Loma-asumisen pysäköinti määrätään tonteilla tapahtuvaksi.” Sami Ragnell ja Kim Lindström kannattivat ehdotusta. Käsittelyn jatkuessa",
+          "text": "” Pohjoisen pysäköintialue muutetaan kaikille sallituksi mahdollistaen alueen helpomman virkistyskäytön. Loma-asumisen pysäköinti määrätään tonteilla tapahtuvaksi.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Kim Lindström"
+          ],
           "party": "sdp"
         },
         {
@@ -396,6 +437,7 @@
           "kind": "palautusehdotus",
           "text": "” Palautuksen aikana pohjoinen pysäköintialue muutetaan yleiseksi pysäköintialueeksi. Loma-asutuksen pysäköinti ratkaistaan tonteilla.” Jukka Lahti veti ehdotuksensa pois ja se korvattiin Matti Kaurilan palautusehdotuksen yhteydessä esitetyllä ehdotuksella. Lautakunta päätti pitää tauon 18.54 – 19.02 Kunnanarkkitehti Tero Luomajärvi poistui kokouksesta klo 18.54. Kaavoitusarkkitehti Seppo Mäkinen poistui kokouksesta klo 19.11 pykälän käsittelyn jälkeen",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

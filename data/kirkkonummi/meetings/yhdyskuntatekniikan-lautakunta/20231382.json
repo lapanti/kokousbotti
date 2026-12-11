@@ -168,8 +168,11 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Kirkkonummen pyöräilyn kehittämisohjelmassa asetetaan tavoitteeksi, että vuoteen 2030 mennessä Kirkkonummella pyöräilyn kulkumuoto-osuus kasvaa 11 prosenttiin. Evästys: tavoitteen edistymistä seurataan liikenneturvallisuustyöryhmässä ja raportoidaan vuosikertomuksessa. Pekka Jäppinen ja Sanni Jäppinen kannattivat ehdotusta. Evästystä kannatettiin yksimielisesti. Kaavoitusarkkitehti Seppo Mäkinen poistui kokouksesta pykälän käsittelyn aikana klo 19.20",
+          "text": "Kirkkonummen pyöräilyn kehittämisohjelmassa asetetaan tavoitteeksi, että vuoteen 2030 mennessä Kirkkonummella pyöräilyn kulkumuoto-osuus kasvaa 11 prosenttiin. Evästys: tavoitteen edistymistä seurataan liikenneturvallisuustyöryhmässä ja raportoidaan vuosikertomuksessa",
           "source": "introduction",
+          "seconders": [
+            "Pekka Jäppinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -316,8 +319,13 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "Lasikaidetta ei rakenneta vaan keksitään jotain muuta näyttävää elementtiä, joka ei ole yhtä altis graffiteille ja likaantumiselle. Sanni Jäppinen, Pekka Jäppinen ja Matti Kaurila kannattivat ehdotusta",
+          "text": "Lasikaidetta ei rakenneta vaan keksitään jotain muuta näyttävää elementtiä, joka ei ole yhtä altis graffiteille ja likaantumiselle",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Pekka Jäppinen",
+            "Matti Kaurila"
+          ],
           "party": "vihr"
         }
       ]
@@ -474,15 +482,23 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Lautakunta päättää, että lautakunnan vastuulla olevissa urakoissa ja mahdollisissa omissa työkoneissa ei edellytetä fossiilittomia polttoaineita tästä johtuvien merkittävien lisäkustannusten vuoksi",
+          "text": "Lautakunta päättää, että lautakunnan vastuulla olevissa urakoissa ja mahdollisissa omissa työkoneissa ei edellytetä fossiilittomia polttoaineita tästä johtuvien merkittävien lisäkustannusten vuoksi. Päätöskohdasta poistetaan seuraava kohta \"ja koneissa tulee käyttää fossiilittomia polttoaineita.\"",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Hannu Valtanen",
+            "Kim Liljequist"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "Lautakunnan vastuulla olevissa urakoissa ei TARJOUSPYYNNÖN EHDOTTOMISSA VAATIMUKSISSA edellytetä fossiilittomia polttoaineita tästä johtuvien lisäkustannusten vuoksi. FOSSIILITTOMAT POLTTOAINEET TULISI SIIRTÄÄ LAATUPISTEYTETTÄVIIN ASIOIHIN (JOSSA MYÖS ESIM. SÄHKÖKONEVAATIMUS ON). Teemu Kelkka ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "Lautakunnan vastuulla olevissa urakoissa ei TARJOUSPYYNNÖN EHDOTTOMISSA VAATIMUKSISSA edellytetä fossiilittomia polttoaineita tästä johtuvien lisäkustannusten vuoksi. FOSSIILITTOMAT POLTTOAINEET TULISI SIIRTÄÄ LAATUPISTEYTETTÄVIIN ASIOIHIN (JOSSA MYÖS ESIM. SÄHKÖKONEVAATIMUS ON)",
           "source": "introduction",
+          "seconders": [
+            "Teemu Kelkka"
+          ],
           "party": "rkp"
         }
       ]

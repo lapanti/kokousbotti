@@ -161,8 +161,11 @@
         {
           "proposer": "Urho Blom",
           "kind": "vastaehdotus",
-          "text": "Pykälän 3. osalta: hankinta on kuntaa sitova ja sopimus voidaan allekirjoittaa odottamatta päätöksen lainvoimaisuutta. Jukka Ylikoski kannatti Urho Blomin muutosehdotusta",
+          "text": "Pykälän 3. osalta: hankinta on kuntaa sitova ja sopimus voidaan allekirjoittaa odottamatta päätöksen lainvoimaisuutta",
           "source": "introduction",
+          "seconders": [
+            "Jukka Ylikoski"
+          ],
           "party": "kok"
         }
       ]

@@ -757,7 +757,25 @@
         "ref": "11/2021",
         "proposer": "Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [
+          "Irja Bergholmin"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Maarit Orko",
+          "Anna-Mari Toikka",
+          "Krista Petäjäjärvi",
+          "Anneli Granström",
+          "Tony Björk",
+          "Markus Myllyniemi",
+          "Minna Hakapää",
+          "Timo Haapaniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Irja Bergholmin lisäksi seuraavat valtuutetut ja varavaltuutetut: Piia Aallonharja, Maarit Orko, Anna-Mari Toikka, Krista Petäjäjärvi, Anneli Granström, Tony Björk, Markus Myllyniemi, Mi",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       }
     },
     {
@@ -792,8 +810,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": "Palautuksen aikana selvitetään mahdollisuudet riippumattoman selvityksen ja toimenpideohjelman laatimiseksi henkilöstön hyvinvoinnin parantamiseksi. Perustelut: Nyt esitetty vastaus valtuustoaloitteen on kuvaus tilanteessa, mutta ei aloitteessa edellytetty toimenpide henkilöstön hyvinvoinnin parantamiseksi. Kirkkonummen kunnan henkilöstön vaihtuvuus on edelleen voimakasta, eikä ole parantunut aloitteen jättämisen ajankohdan jälkeen. Aloitteessa esitetyt toimenpiteet: riippumattoman selvityksen ja toimenpideohjelman laatiminen ovat siis edelleen ajankohtaisia ja perusteltuja. Palautusehdotusta kannatti Markus Myllyniemi. Kunnanhallitus hyväksyi yksimielisesti palautusehdotuksen",
+          "text": "Palautuksen aikana selvitetään mahdollisuudet riippumattoman selvityksen ja toimenpideohjelman laatimiseksi henkilöstön hyvinvoinnin parantamiseksi. Perustelut: Nyt esitetty vastaus valtuustoaloitteen on kuvaus tilanteessa, mutta ei aloitteessa edellytetty toimenpide henkilöstön hyvinvoinnin parantamiseksi. Kirkkonummen kunnan henkilöstön vaihtuvuus on edelleen voimakasta, eikä ole parantunut aloitteen jättämisen ajankohdan jälkeen. Aloitteessa esitetyt toimenpiteet: riippumattoman selvityksen ja toimenpideohjelman laatiminen ovat siis edelleen ajankohtaisia ja perusteltuja",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ],
@@ -801,7 +822,20 @@
         "ref": "17/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Carl-Johan Kajanti",
+          "Irja Bergholm",
+          "Marjut Frantsi-Lankia",
+          "Linda Basilier",
+          "Antti Kilappa",
+          "Outi Saloranta-Eriksson",
+          "Timo Haapaniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Virheän valtuustoryhmän lisäksi seuraavat valtuutetut: Miika Engström, Carl-Johan Kajanti, Irja Bergholm, Marjut Frantsi-Lankia, Linda Basilier, Antti Kilappa, Outi Saloranta-",
+        "first_signers": []
       }
     },
     {

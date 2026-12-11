@@ -149,7 +149,8 @@
             "winner": "ei",
             "source": "parsed",
             "evidence": "ne jotka kannattavat asian jatkokäsittelyä äänestävät JAA, ja ne jotka kannattavat Anna Sahiluoman palautusehdotusta äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -183,8 +184,15 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "palautusehdotus",
-          "text": "Palautetaan Lumo-ohjelma ja Metsäohjeisto valmisteluun niin että iltakoulun evästykset ohjelmien yhteensovittamisesta otetaan paremmin huomioon. Palautusehdotusta kannattivat Matti Kaurila, Ari Harinen, Piia Aallonharja, Anneli Granström ja Timo Haapaniemi. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Palautetaan Lumo-ohjelma ja Metsäohjeisto valmisteluun niin että iltakoulun evästykset ohjelmien yhteensovittamisesta otetaan paremmin huomioon",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Ari Harinen",
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]

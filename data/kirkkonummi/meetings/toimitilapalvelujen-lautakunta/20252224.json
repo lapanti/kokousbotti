@@ -64,8 +64,17 @@
         {
           "proposer": "Pauliina Kaaresvirta-Huhta",
           "kind": "evastysehdotus",
-          "text": "Asiakastyytyväisyyttä tulisi kerätä suoraan myös koulujen oppilailta, iltakäyttäjiltä sekä päiväkotien vanhemmilta kevyin ja helpoin menettelyin. Miisa Jeremejew, Elina Utriainen, Nina Halme, Arttu Lankinen, Lauri Valli, Hannaleena Kuutilo ja Ann-Christine Sved kannattivat Pauliina Kaaresvirta-Huhdan evästystä",
+          "text": "Asiakastyytyväisyyttä tulisi kerätä suoraan myös koulujen oppilailta, iltakäyttäjiltä sekä päiväkotien vanhemmilta kevyin ja helpoin menettelyin",
           "source": "introduction",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Elina Utriainen",
+            "Nina Halme",
+            "Arttu Lankinen",
+            "Lauri Valli",
+            "Hannaleena Kuutilo",
+            "Ann-Christine Sved"
+          ],
           "party": "kok"
         }
       ]

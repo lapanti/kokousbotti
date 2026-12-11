@@ -129,7 +129,21 @@
         "ref": "13/2021",
         "proposer": "Pro Kirkkonummen valtuustoryhmä",
         "party": "prok",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Noora Piili",
+          "Outi Saloranta-Eriksson",
+          "Antti Kilappa",
+          "Anni-Mari Syväniemi",
+          "Elina Utriainen",
+          "Pekka M. Sinisalo",
+          "Minna Hakapää",
+          "Tony Björk",
+          "Piia Aallonharja"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Pro Kirkkonummen valtuustoryhmä / Noora Piili, Outi Saloranta-Eriksson, Antti Kilappa, Anni-Mari Syväniemi, Elina Utriainen, Pekka M. Sinisalo, Minna Haka",
+        "first_signers": []
       }
     },
     {

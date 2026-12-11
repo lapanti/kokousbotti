@@ -130,10 +130,25 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat vastaehdotusta äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Mikael Ljungberg",
+          "kind": "vastaehdotus",
+          "text": "”Oppilaaksiottomäärän ollessa 20 ja 24 välillä voi olla että 19 oppilaan hakiessa luokalle joutuvat he kaikki pettymään koska raja on asetettu ehdottomaan 20 henkeen. Samoin käy mikäli luokalle hakisi 25 oppilasta, jäisi yksi ulkopuolelle liian tiukan rajan takia. Kirkkonummella on kouluja joissa luokilla on huomattavasti vähemmän oppilaita kuin 20. Pienimmät luokkakoot ovat 15 oppilaasta ylöspäin. Yläraja oppilaaksiotossa olisi syytä olla korkeampi kuin 24, jolloin vaihteluväli ei jää liian kapeaksi. Vaihteluväliä luokille haettaessa voi tulla eri vuosina hakijamäärien vaihdellessa ja oppilasmäärien pienentyessä koko kunnassa. Näin ollen 20 oppilaan alaraja on suhteellisesti entistä vaikeampaa saavuttaa. Tällöin kokonainen opinpolku voi katketa, jos yhtä luokkaa ei perusteta oppilaita hakiessa 19. Epävarmuus painotetun opetuksen jatkumisessa aiheuttaa oppilaiden ja heidän vanhempiensa",
+          "source": "introduction",
+          "seconders": [
+            "Joel Främling",
+            "Turkka Sinisalo",
+            "Monika Taimela",
+            "Paula Tuominen"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262441-5",
@@ -194,10 +209,23 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat vastaehdotusta äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Mikael Ljungberg",
+          "kind": "vastaehdotus",
+          "text": "Oppilaaksiottomäärän ollessa 20 ja 24 välillä voi olla että 19 oppilaan hakiessa luokalle joutuvat he kaikki pettymään koska raja on asetettu ehdottomaan 20 henkeen. Samoin käy mikäli luokalle hakisi 25 oppilasta, jäisi yksi ulkopuolelle liian tiukan rajan takia. Kirkkonummella on kouluja joissa luokilla on huomattavasti vähemmän oppilaita kuin 20. Pienimmät luokkakoot ovat 15 oppilaasta ylöspäin. Yläraja oppilaaksiotossa olisi syytä olla korkeampi kuin 24, jolloin vaihteluväli ei jää liian kapeaksi. Vaihteluväliä luokille haettaessa voi tulla eri vuosina hakijamäärien vaihdellessa ja oppilasmäärien pienentyessä koko kunnassa. Näin ollen 20 oppilaan alaraja on suhteellisesti entistä vaikeampaa saavuttaa. Tällöin kokonainen opinpolku voi katketa, jos yhtä luokkaa ei perusteta oppilaita hakiessa 19. Epävarmuus painotetun opetuksen jatkumisessa aiheuttaa oppilaiden ja heidän vanhempiensa l",
+          "source": "introduction",
+          "seconders": [
+            "Turkka Sinisalo",
+            "Paula Tuominen"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262441-6",
@@ -266,15 +294,32 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat vastaehdotusta äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "proposals": [
         {
+          "proposer": "Mikael Ljungberg",
+          "kind": "vastaehdotus",
+          "text": "”Oppilaaksiottomäärän ollessa 20 ja 24 välillä voi olla että 19 oppilaan hakiessa luokalle joutuvat he kaikki pettymään koska raja on asetettu ehdottomaan 20 henkeen. Samoin käy mikäli luokalle hakisi 25 oppilasta, jäisi yksi ulkopuolelle liian tiukan rajan takia. Kirkkonummella on kouluja joissa luokilla on huomattavasti vähemmän oppilaita kuin 20. Pienimmät luokkakoot ovat 15 oppilaasta ylöspäin. Yläraja oppilaaksiotossa olisi syytä olla korkeampi kuin 24, jolloin vaihteluväli ei jää liian kapeaksi. Vaihteluväliä luokille haettaessa voi tulla eri vuosina hakijamäärien vaihdellessa ja oppilasmäärien pienentyessä koko kunnassa. Näin ollen 20 oppilaan alaraja on suhteellisesti entistä vaikeampaa saavuttaa. Tällöin kokonainen opinpolku voi katketa, jos yhtä luokkaa ei perusteta oppilaita hakiessa 19. Epävarmuus painotetun opetuksen jatkumisessa aiheuttaa oppilaiden ja heidän vanhempiensa",
+          "source": "introduction",
+          "seconders": [
+            "Turkka Sinisalo",
+            "Monika Taimela",
+            "Paula Tuominen"
+          ],
+          "party": "kok"
+        },
+        {
           "proposer": "Paula Tuominen",
           "kind": "vastaehdotus",
-          "text": "Painotetun mediataidon opetuksen nimi muutetaan muotoon Painotetun mediataitojen opetus. Muutosesitystä kannattivat Irja Tamm ja Monika Taimela. Muutosesitys hyväksyttiin yksimielisesti. Opetusjohtaja Astrid Kauber poistui kokouksesta pykälän käsittelyn jälkeen klo 18.57",
+          "text": "Painotetun mediataidon opetuksen nimi muutetaan muotoon Painotetun mediataitojen opetus",
           "source": "introduction",
+          "seconders": [
+            "Irja Tamm",
+            "Monika Taimela"
+          ],
           "party": "ps"
         }
       ]

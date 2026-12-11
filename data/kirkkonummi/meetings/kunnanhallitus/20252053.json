@@ -134,7 +134,21 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252053-4-124614.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan sivun 18 MUUTA kohta lausunnosta",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20252053-5",
@@ -384,7 +398,17 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252053-6-119563.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kati Kaihlaranta",
+          "kind": "vastaehdotus",
+          "text": "Ohjelma sivu 11/ 6. Metsienhoidon hallinnollinen prosessi ja osallistaminen ”Metsäalueiden / palstojen luokitukset ovat määräaikaisia ja tuodaan alueittain Yhdyskuntatekniikan lautakunnalle päätettäväksi kerran valtuustokaudessa tai muulloin tarpeen vaatiessa.” Korvataan ”Metsäalueiden / palstojen luokitukset ovat määräaikaisia ja tuodaan alueittain Yhdyskuntatekniikan lautakunnalle arvioitavaksi kerran valtuustokaudessa tai muulloin tarpeen vaatiessa. Valtuusto hyväksyy lautakunnan esittämät muutokset”",
+          "source": "introduction",
+          "seconders": [],
+          "party": "vas",
+          "proposer_written": "Kaihlaranta Kati"
+        }
+      ]
     },
     {
       "id": "20252053-7",

@@ -93,17 +93,53 @@
       ],
       "proposals": [
         {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "Kohtaan Kirkkonummen kuntaosuuksien taso lisätään: HSL:n talous, kuten kuntaosuudetkin, on riippuvainen kuntayhtymään kuuluvien kuntien investointipäätöksistä. Tiettyjen kuntien suurinvestoinnit ovat johtamassa tilanteeseen, jossa tiettyjen kuntien kuntaosuudet ovat nousemassa kestämättömälle tasolle. Siksi kuntaosuuksien määrittelyperusteet /-säännöt tulisivat tarpeen vaatiessa olla tarkasteltavissa/muutettavissa eri kuntien erityispiirteitä huomioiden",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Timo Haapaniemi",
+            "Ulf Kjerin",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Kim Liljequistin",
+          "party": "rkp"
+        },
+        {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kohta Kirkkonummen kuntaosuuksien taso, viimeinen kappale muutetaan: Kirkkonummen kunta kiinnittää huomion myös siihen, että HSL:n toimintamenot, pois lukien infrapalvelut ja operointikustannukset, kohoavat vuoden 2024 ennusteesta talousarvioesitykseen 2025 nähden yli 16 prosentilla. HSL:n tulee aloittaa talouden sopeutustoimenpiteet ja kehittää ajoissa linjastoa, jottei Kirkkonummen kuntaosuudet kasva nykyisestä ja päästään alle 50 % subventioasteeseen myös keskipitkällä aikavälillä vuosina 2030 ja 2035, jolloin toiminta- ja taloussuunnitelmassa on esitetty vuodelle 2030 kunnan rahoitustarpeeksi 11,3 milj. € subventioasteen ollessa 58 % ja vuonna 2035 rahoitustarve on 12,9 milj. € ja subventioaste 60,5 %",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Antti Kilappa",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Markus Myllyniemi",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "HSL:n nykyinen infrakorvausjärjestelmä on epäedullinen erityisesti Kirkkonummen kaltaisten Helsingin seudun ympäryskuntien näkökulmasta. Osana edunvalvontaansa Kirkkonummen tulisi seuraavan TTS-kauden aikana pyrkiä neuvottelemaan muiden HSL:n omistajien kanssa infrakorvausjärjestelmän uudistamisesta suuntaan, joka olisi tasapuolisempi kaikkien jäsenkuntien kannalta",
+          "source": "header",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Matti Kaurila",
+            "Kati Kaihlaranta",
+            "Timo Haapaniemi",
+            "Anna Sahiluoma",
+            "Ulf Kjerin",
+            "Piia Aallonharja",
+            "Kim Liljequist"
+          ],
+          "proposer_written": "Markus Myllyniemen",
           "party": "vihr"
         }
       ]
@@ -155,7 +191,18 @@
         "ref": "1/2021",
         "proposer": "niin aamupalan kustannukset tulee huomioida talousarviossa.     Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Outi Saloranta-Eriksson",
+          "Sanni Jäppinen",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Irja Bergholm, Johanna Fleming, Outi Saloranta-Eriksson, Sanni Jäppinen ja varavaltuutettu Nina Bogatenko.",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Maksuton aamupalatarjoilu peruskouluihin Vastaus valtuustoaloitteeseen 1/2021: Maksuton aamupalatarjoilu peruskouluihin / sivistys- ja vapaa-aikapalvelujen toimiala, Kv Kunnanhallitus 09.09.2024 § 276 317/12.01.03/2021",

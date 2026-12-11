@@ -196,15 +196,57 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Sivu 5, toinen kappale viimeinen lause muutetaan muotoon ” Palvelutason parantuessa Kirkkonummen kunnan subventioaste ei saa nousta yli 50 %.”” Thomas Vasenius, Heidi Castrén, Anneli Granström ja Jessica Dannbäck kannattivat ehdotusta. Kuntakehityksen lautakunta hyväksyi muutosehdotuksen yksimielisesti. ” Sivu 5 kolmas kappale muutetaan muotoon ”Kirkkonummi haluaa tässä yhteydessä muistuttaa, että muutostilanteissa talousennusteet tulee laatia realistisiksi, ja mikäli tapahtuu muutoksia ennusteisiin nähden, tulee tästä välittömästi informoida ennakolta kyseistä kuntaa, jota asia koskee.”” Thomas Vasenius, Heidi Castrén, Jessica Dannbäck ja Anneli Granström kannattivat ehdotusta. Kuntakehityksen lautakunta hyväksyi muutosehdotuksen yksimielisesti. Käsittelyn aikana",
+          "text": "” Sivu 5, toinen kappale viimeinen lause muutetaan muotoon ” Palvelutason parantuessa Kirkkonummen kunnan subventioaste ei saa nousta yli 50 %.””",
           "source": "introduction",
+          "seconders": [
+            "Thomas Vasenius",
+            "Heidi Castrén",
+            "Anneli Granström",
+            "Jessica Dannbäck"
+          ],
           "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "” Lautakunta päättää, että lausuntoon lisätään sopivaan paikkaan seuraava kappale ” Kirkkonummi esittää, että talousarvio vuonna HSL laatii yleissuunnitelmatasoinen Pohjois-Kirkkonummea koskevan joukkoliikennesuunnitelman tilanteeseen, jossa Länsirata on toteutettu ensivaiheessa Histaan ja toisessa vaiheessa Vihtiin sekä kaupunkiradan liikenne on käynnistynyt Kauklahdesta Helsinkiin.”",
+          "source": "introduction",
+          "seconders": [
+            "Jukka Lahti",
+            "Heidi Castrén",
+            "Pinja Pekkarniemi",
+            "Tuovi Ronkainen",
+            "Thomas Vasenius",
+            "Anneli Granström",
+            "Jessica Dannbäck",
+            "Mervi Somervuori"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Pinja Pekkarniemi",
+          "kind": "vastaehdotus",
+          "text": "” Lausuntoa muutetaan: Kunta kannattaa maltillisempaa lipunhintojenkorotusta n. 3,1%. Perustelut: Lippujen hintataso on suoraan joukkoliikenteen saavutettavuuteen vaikuttava tekijä. Korkeammat hinnat eivät yleisesti kata liputta matkustavien osuutta vaan päinvastoin lisäävät ns. pummilla kulkemista. Jatkuvat korotukset myös syövät matkustajamääriä. Toistuvat junakatkokset kiristävät jo nyt matkustajia, ja pahimmillaan vähentävät pysyvästi joukkoliikenteen valitsemista kulkumuodoksi. Joukkoliikenteen hintojen on oltava sellaisia, että sekä matkustaminen että lipun ostaminen ovat kannattava vaihtoehto autoliikenteelle. Kunnan tulee osaltaan tukea joukkoliikenteen käyttöä, eikä HSL taloutta tule tasapainottaa käyttäjillä. Joukkoliikenne on kuntakehitystä, ja kiinteä osa kunnan infraa. Joukkoliikenne mahdollistaa huomattavasti isomman väestönkasvun kuin pelkkä autoliikenne.”",
+          "source": "introduction",
+          "seconders": [
+            "Tuovi Ronkainen",
+            "Jukka Lahti",
+            "Mervi Somervuori"
+          ],
+          "party": "vihr"
         },
         {
           "proposer": "Jukka Lahti",
           "kind": "vastaehdotus",
-          "text": "” Muutetaan ensimmäinen kappale kohdassa, jossa pyydetään mielipidettä tarkastusmaksun korottamiseen. \"Kirkkonummi ei kannata tarkastusmaksun korottamista 130 euroon. On vaikea nähdä muutoksen vaikuttavan liputta matkustamiseen verrattuna aikaisempaan maksuun. Tarkastusmaksun tulisi rankaisuluonteensa vuoksi aina perustua teon moitittavuuteen, ei rankaisijan kassavajeeseen. Tämä rangaistus kohdistuu usein ja toistuvasti vähävaraisiin henkilöihin\"” Tuovi Ronkainen, Pinja Pekkarniemi, Mervi Somervuori, Heidi Castrén ja Thomas Vasenius kannattivat ehdotusta",
+          "text": "” Muutetaan ensimmäinen kappale kohdassa, jossa pyydetään mielipidettä tarkastusmaksun korottamiseen. \"Kirkkonummi ei kannata tarkastusmaksun korottamista 130 euroon. On vaikea nähdä muutoksen vaikuttavan liputta matkustamiseen verrattuna aikaisempaan maksuun. Tarkastusmaksun tulisi rankaisuluonteensa vuoksi aina perustua teon moitittavuuteen, ei rankaisijan kassavajeeseen. Tämä rangaistus kohdistuu usein ja toistuvasti vähävaraisiin henkilöihin\"”",
           "source": "introduction",
+          "seconders": [
+            "Tuovi Ronkainen",
+            "Pinja Pekkarniemi",
+            "Mervi Somervuori",
+            "Heidi Castrén",
+            "Thomas Vasenius"
+          ],
           "party": "sdp"
         }
       ]
@@ -381,8 +423,66 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Poistetaan asiakirjoista seuraava kappale Resurssit (sivu 49) ”Keskeiset resurssit toimenpidekokonaisuuden edistämiseksi ovat toimenpiteessä 1 esitetyt koordinaattorin työpanos (vähintään 0,4 htv) sekä poikkihallinnollisen työryhmän perustaminen. Nämä ovat edellytys muiden toimenpiteiden edistämiseksi. Lisäksi resursseja tarvitaan henkilöstön ja luottamushenkilöiden tiedottamiseen ja mahdolliseen kouluttamiseen. Erilaisiin hankintoihin ja palveluostoihin esitetään noin 30 000 –50 000 euron suuruista vuotuista käyttötalousvarausta.”” Heidi Castrén, Thomas Vasenius, Anneli Granström ja Jessica Dannbäck kannattivat ehdotusta",
+          "text": "” Poistetaan asiakirjoista seuraava kappale Resurssit (sivu 49) ”Keskeiset resurssit toimenpidekokonaisuuden edistämiseksi ovat toimenpiteessä 1 esitetyt koordinaattorin työpanos (vähintään 0,4 htv) sekä poikkihallinnollisen työryhmän perustaminen. Nämä ovat edellytys muiden toimenpiteiden edistämiseksi. Lisäksi resursseja tarvitaan henkilöstön ja luottamushenkilöiden tiedottamiseen ja mahdolliseen kouluttamiseen. Erilaisiin hankintoihin ja palveluostoihin esitetään noin 30 000 –50 000 euron suuruista vuotuista käyttötalousvarausta.””",
           "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Anneli Granström",
+            "Jessica Dannbäck"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "”Poistetaan liiteaineistosta kohdasta Resurssit ja yhteistyö ” a) Varataan uusi henkilöresurssi ja nimetään kuntaan kävelyn ja pyöräilyn edistämisestä vastaava henkilö (koordinaattori), jolle osoitetaan vähintään 0,4 htv työpanos. Koordinaattorin tehtävä on uusi vakanssi, jolla on muitakin liikenneosaamisalueeseen liittyviä tehtäviä. Resurssi on aivan keskeinen koko edistämisohjelman toteuttamisessa ja edistämistyön tavoitteiden onnistumisessa. c) Varataan henkilöstökulujen lisäksi talousarvion käyttötalouspuolelle vähintään 30 000 €/vuosi kävelyn ja pyöräilyn edistämiseen. Resurssitarpeet arvioidaan ja päivitetään vuosittain talousarvioprosessin yhteydessä. Esitetty resurssi ei sisällä investointitarpeita ”Varataan uusi henkilöresurssi ja nimetään kuntaan kävelyn ja pyöräilyn edistämisestä vastaava henkilö (koordinaattori), jolle osoitetaan vähintään 0,4 htv työpanos. Koordinaattorin t",
+          "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Jessica Dannbäck",
+            "Anneli Granström"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "”Poistetaan julkaisuista maininnat läpäisevistä pintaratkaisuista uusilla kaduilla (liiteaineisto, kohta Kävelyn perustaso).”",
+          "source": "introduction",
+          "seconders": [
+            "Thomas Vasenius",
+            "Heidi Castrén",
+            "Anneli Granström",
+            "Pinja Pekkarniemi",
+            "Jessica Dannbäck"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "”Poistetaan Tavoite: Varmistetaan että kävelyn ja pyöräilyn infrastruktuuri pysyy turvallisena, toimivana ja houkuttelevana käyttäjille keliolosuhteista riippumatta (kohta olosuhteet ja ympäristö sekä liiteaineisto Kunnossapidon resursointi ja menetelmien kehitys). Tilalle Varmistetaan, että kävelyn ja pyöräilyn infrastruktuuri pysyy MAHDOLLISIMMAN turvallisena, toimivana ja houkuttelevana myös vaihtelevissa keliolosuhteissa.”",
+          "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Anneli Granström"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "”Lisätään toimenpiteisiin uudeksi kevyenliikenteen yhteydeksi Sjökullantien kevyenliikenteen väylä Lapinkylä - Sjökullan koulun välille.”",
+          "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Jessica Dannbäck",
+            "Thomas Vasenius",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]

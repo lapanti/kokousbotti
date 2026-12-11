@@ -219,8 +219,15 @@
         {
           "proposer": "Ari Harinen",
           "kind": "palautusehdotus",
-          "text": "Asia palautetaan uudelleen valmisteluun niillä evästyksillä joita kunnanhallituksessa virkamiehille osoitettiin. Palautusehdotusta kannattivat Timo Haapaniemi, Markus Myllyniemi, Kati Kaihlaranta, Ulf Kjerin ja Anna Aintila",
+          "text": "Asia palautetaan uudelleen valmisteluun niillä evästyksillä joita kunnanhallituksessa virkamiehille osoitettiin",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Markus Myllyniemi",
+            "Kati Kaihlaranta",
+            "Ulf Kjerin",
+            "Anna Aintila"
+          ],
           "party": "sdp"
         }
       ]
@@ -306,8 +313,26 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan kohdan 4. Lähtökohdat ja Kunnan esittämät tavoitteet Sopimusalueen asemakaavamuutokselle, ensimmäisestä kappaleesta sana \"vähäisesti\"",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Antti Kilappa",
+            "Piia Aallonharja",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Lisäys kohtaan 4. Lähtökohdat ja Kunnan esittämät tavoitteet Sopimusalueen asemakaavamuutokselle (Kaurila Matti) Alueen toteutuksessa tavoitellaan monipuolista asuntotuotantoa, jolloin pientalorakentamista on oltava vähintään ideasuunnitelman mukaisesti ja alueelle suunniteltavat kerrostalot suunnitellaan Ideasuunnitelmassa esitettyä tornitaloa lukuun ottamatta korkeintaan neljä asuinkerroksisina",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]
@@ -470,8 +495,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "4 § Rahaston varojen käyttö Rahaston pääomaa voidaan käyttää kunnanhallituksen päätöksellä Eerikinkartanon kulttuurihistoriallista ympäristöä säilyttäviin toimenpiteisiin ja Eerikinkartanon pihapiiriin kuuluvien rakennusten peruskorjauksiin. Muutosehdotusta kannattivat Markus Myllyniemi, Piia Aallonharja, Timo Haapaniemi, Anneli Granström, Johanna Fleming, Kati Kaihlaranta ja Anna Sahiluoma",
+          "text": "4 § Rahaston varojen käyttö Rahaston pääomaa voidaan käyttää kunnanhallituksen päätöksellä Eerikinkartanon kulttuurihistoriallista ympäristöä säilyttäviin toimenpiteisiin ja Eerikinkartanon pihapiiriin kuuluvien rakennusten peruskorjauksiin",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Johanna Fleming",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma"
+          ],
           "party": "kok"
         }
       ]
@@ -571,8 +605,13 @@
         {
           "proposer": "Carl-Johan Kajanti",
           "kind": "evastysehdotus",
-          "text": "Uuvin pitää aktiivisesti hakea eri alueiden Leader-rahoitusta, kuten on tehty esim. Länsi-Uudellamaalla. Evästysehdotusta kannattivat Markus Myllyniemi, Timo Haapaniemi ja Matti Kaurila",
+          "text": "Uuvin pitää aktiivisesti hakea eri alueiden Leader-rahoitusta, kuten on tehty esim. Länsi-Uudellamaalla",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Timo Haapaniemi",
+            "Matti Kaurila"
+          ],
           "party": "rkp"
         }
       ]

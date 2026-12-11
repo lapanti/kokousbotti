@@ -104,8 +104,14 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "; Kirkkonummella on laadittu ja hyväksytty uusi kulttuuristrategia. Kulttuuri ja taide voi olla osana myös kaupunkitilaa ja vaikuttaa siihen miten asukkaat tilan kokevat ja miten siellä viihtyvät. Hankkeen toteutuksessa soveltuvilla osin toteutetaan prosenttitaiteelle-periaatetta. Evästystä kannattivat Ronja Karkinen, Pekka Jäppinen, Teemu Kelkka ja Kim Liljequist. Evästys hyväksyttiin yksimielisesti",
+          "text": "Kirkkonummella on laadittu ja hyväksytty uusi kulttuuristrategia. Kulttuuri ja taide voi olla osana myös kaupunkitilaa ja vaikuttaa siihen miten asukkaat tilan kokevat ja miten siellä viihtyvät. Hankkeen toteutuksessa soveltuvilla osin toteutetaan prosenttitaiteelle-periaatetta",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Pekka Jäppinen",
+            "Teemu Kelkka",
+            "Kim Liljequist"
+          ],
           "party": "vihr"
         },
         {
@@ -113,6 +119,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -175,51 +182,139 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "; - Kartta kunnan metsäomistuksesta ja asukaskyselyn tulokset mukaan seuraavaan käsittelyyn. Ehdotusta kannattivat Ronja Karkinen, Kim Liljequist, Jenny Snellman, Pekka Jäppinen, Matti Kaurila, Teemu Kelkka ja Josephine Frimodig. Käsittelyn aikana",
+          "text": "- Kartta kunnan metsäomistuksesta ja asukaskyselyn tulokset mukaan seuraavaan käsittelyyn",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Pekka Jäppinen",
+            "Matti Kaurila",
+            "Teemu Kelkka",
+            "Josephine Frimodig"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Hannu Valtanen",
           "kind": "evastysehdotus",
-          "text": "; Esitän, että kokousmateriaaleissa olevaa metsästrategialuonnosta ei yksityiskohtaisesti käsitellä. Asiasta tulee käydä yleiskeskustelu ja evästää kunnan virkahenkilöstö valmistelemaan uusi, nyt esitettyä luonnosta tiiviimpi metsästrategia. Sen ei pidä puuttua yksityiskohtiin, vaan antaa metsäisiin alueisiin liittyvälle päätöksenteolle ja toiminnalle päämäärät ja tavoitteet. Evästystä kannattivat Matti Kaurila, Aleksander Polkko, Kim Liljequist, Jenny Snellman, Pekka Jäppinen ja Josephine Frimodig",
+          "text": "Esitän, että kokousmateriaaleissa olevaa metsästrategialuonnosta ei yksityiskohtaisesti käsitellä. Asiasta tulee käydä yleiskeskustelu ja evästää kunnan virkahenkilöstö valmistelemaan uusi, nyt esitettyä luonnosta tiiviimpi metsästrategia. Sen ei pidä puuttua yksityiskohtiin, vaan antaa metsäisiin alueisiin liittyvälle päätöksenteolle ja toiminnalle päämäärät ja tavoitteet",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Pekka Jäppinen",
+            "Josephine Frimodig"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "evastysehdotus",
-          "text": "; Strategiassa tulee tuoda selkeästi esille kunnan metsäomistus vs metsäpinta-ala kunnassa, jotta saadaan kuva mittakaavasta mitä strategia koskee. Ehdotusta kannattivat Jenny Snellman, Sanni Jäppinen, Ronja Karkinen, Teemu Kelkka, Matti Kaurila ja Hannu Valtanen",
+          "text": "Strategiassa tulee tuoda selkeästi esille kunnan metsäomistus vs metsäpinta-ala kunnassa, jotta saadaan kuva mittakaavasta mitä strategia koskee",
           "source": "introduction",
+          "seconders": [
+            "Jenny Snellman",
+            "Sanni Jäppinen",
+            "Ronja Karkinen",
+            "Teemu Kelkka",
+            "Matti Kaurila",
+            "Hannu Valtanen"
+          ],
           "party": "sdp"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "; Asukas- ja käyttäjätyytyväisyyttä olisi hyvä seurata useammin kuin kymmenen vuoden välein. Ehdotusta kannattivat Sanni Jäppinen, Kim Liljequist, Jenny Snellman ja Josephine Frimodig",
+          "text": "Asukas- ja käyttäjätyytyväisyyttä olisi hyvä seurata useammin kuin kymmenen vuoden välein",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Josephine Frimodig"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Hoitosuunnitelmat esitellään jatkossakin alueittain asukkaille (Keskusta, Masala ja Veikkola.)",
+          "source": "introduction",
+          "seconders": [
+            "Teemu Kelkka",
+            "Sanni Jäppinen"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "evastysehdotus",
+          "text": "Omalta osaltani haluan metsästrategian vastaavan seuraaviin kysymyksiin / käsittelevän seuraavia asioita: 1. Miksi kunta julkaisee metsästrategian? - Esimerkiksi näin:\" Strategia antaa tavoitteellisen ohjeistuksen sille, miten kunnan omistuksessa olevia metsäisiä alueita hoidetaan, käytetään ja hallinnoidaan.\" 2. Kuvaus Kirkkonummen kunnan metsävaroista ja niiden hoidon, käytön ja hallinnan kehikko - Kuvaus kattaa yksityismetsät, valtion metsät ja kunnan metsät (nyt esittelyteksti toteaa, että kunnan omistamia metsiä on 2 700 ha, mutta kunnan metsänhoitosuunnitelman mukaan niitä on 1 321 ha?). - Kuvaus voimassa olevasta ohjaavasta lainsäädännöstä (metsälaki, luonnonsuojelulaki yms.) sekä vapaaehtoisista ohjaustoimista, kuten PEFC- ja FSC-metsäsertifiointi, sekä lyhyt kuvaus näiden ohjausvaikutuksista sekä laajuudesta kunnassa. 3. Mitä metsäisiä alueita metsästrategia koskee? 4. Metsäst",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Hiilitaselaskelmassa olisi hyvä huomioida myös maaperään sitoutuva hiili",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "; Metsien osalta olisi hyvä, jos kunta käyttäisi varovaisuutta ja erityisharkintaa metsiensä suojelussa. Perusteluna on, että kunta pystyy hoitamaan metsiään HINKU-viisaasti ja vastuullisesti ilman suojelupäätöstä/-merkintääkin. Lisäksi mahdollinen suojelumerkintä/-päätös sulkisi pois metsämaan tulevaisuuden käyttömahdollisuuksia, kuten esimerkiksi tiettyjen osien kaavoittamisen asuinkäyttöön/elinkeinoelämälle, tai myymisen yksityishenkilöille/yrityksille. Ehdotusta kannatti Matti Kaurila",
+          "text": "Metsien osalta olisi hyvä, jos kunta käyttäisi varovaisuutta ja erityisharkintaa metsiensä suojelussa. Perusteluna on, että kunta pystyy hoitamaan metsiään HINKU-viisaasti ja vastuullisesti ilman suojelupäätöstä/-merkintääkin. Lisäksi mahdollinen suojelumerkintä/-päätös sulkisi pois metsämaan tulevaisuuden käyttömahdollisuuksia, kuten esimerkiksi tiettyjen osien kaavoittamisen asuinkäyttöön/elinkeinoelämälle, tai myymisen yksityishenkilöille/yrityksille",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila"
+          ],
           "party": "rkp"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "evastysehdotus",
+          "text": "Käytetään metsäluonnon taloudellisissa mittareissa Metso-ohjelman piiriin saatuja alueita",
+          "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
+          "party": "vihr"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "evastysehdotus",
-          "text": "; Esitän vanhan metsästrategian kumoamista vanhentuneena ja uuden metsästrategian viemistä edelleen eteenpäin. Ehdotusta kannatti Aleksander Polkko",
+          "text": "Esitän vanhan metsästrategian kumoamista vanhentuneena ja uuden metsästrategian viemistä edelleen eteenpäin",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko"
+          ],
           "party": "kesk"
         },
         {
           "proposer": "Antti Salonen",
           "kind": "evastysehdotus",
-          "text": "; Onko metsästrategialle tarve? Metsäluonnonhoitosuunnitelma on toimeenpanevampi asiakirja joka on voimassa 2019 -2029. Se on laadittu vanhan strategian pohjalta. Ehdotan, että kumotaan vanha metsästrategia ja ei laadita uutta ennen vuotta 2027. Kunnan metsiä ei voida hoitaa niin kauan kuin vanhastrategia on kumoamatta. Hoidetaan metsät hyväksytyn metsäluonnonhoitosuunnitelman mukaisesti uuden strategian laadintaan ja hyväksyntään asti Tämä päätös tehtävä kunnanvaltuustossa, koska strategian laadinta on kirjattu budjettikirjaan. Ehdotusta ei kannatettu",
+          "text": "Onko metsästrategialle tarve? Metsäluonnonhoitosuunnitelma on toimeenpanevampi asiakirja joka on voimassa 2019 -2029. Se on laadittu vanhan strategian pohjalta. Ehdotan, että kumotaan vanha metsästrategia ja ei laadita uutta ennen vuotta 2027. Kunnan metsiä ei voida hoitaa niin kauan kuin vanhastrategia on kumoamatta. Hoidetaan metsät hyväksytyn metsäluonnonhoitosuunnitelman mukaisesti uuden strategian laadintaan ja hyväksyntään asti Tämä päätös tehtävä kunnanvaltuustossa, koska strategian laadinta on kirjattu budjettikirjaan. Ehdotusta ei kannatettu",
           "source": "introduction",
+          "seconders": [],
           "party": "pro yl"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "evastysehdotus",
+          "text": "Metsästrategiasta ja toimenpideohjelmasta lienee hyvä pitää iltakoulu KH, RYL, YTL. Ehdotusta ei kannatettu",
+          "source": "introduction",
+          "seconders": [],
+          "party": "rkp"
         }
       ]
     },

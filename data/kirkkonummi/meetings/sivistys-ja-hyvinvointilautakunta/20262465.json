@@ -76,8 +76,15 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Palautetaan valmisteluun, ja palautuksen aikana selvitetään 1) muutoksen taloudellinen vaikutus, 2) malli ehdotukseksi siitä, että miten osaviikkoinen joka tarvitsee klo 17 saakka hoitoa - heidän kustannus olisi kohtuullinen 3) tilastotiedot osaviikkoisista toimintaan osallistuvista. Esitystä kannattivat Marko Kari, Paula Oittinen, Tero Suominen, Fredrik Kock ja Anna-Mari Toikka. Sivistys- ja hyvinvointilautakunta hyväksyi vastaesityksen yksimielisesti",
+          "text": "Palautetaan valmisteluun, ja palautuksen aikana selvitetään 1) muutoksen taloudellinen vaikutus, 2) malli ehdotukseksi siitä, että miten osaviikkoinen joka tarvitsee klo 17 saakka hoitoa - heidän kustannus olisi kohtuullinen 3) tilastotiedot osaviikkoisista toimintaan osallistuvista",
           "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Paula Oittinen",
+            "Tero Suominen",
+            "Fredrik Kock",
+            "Anna-Mari Toikka"
+          ],
           "party": "prok"
         }
       ]
@@ -280,7 +287,40 @@
         "ref": "11/2024",
         "proposer": "uustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Åström",
         "party": null,
-        "name": "Kim Åström"
+        "name": "Kim Åström",
+        "first_signers_written": [
+          "Kim Åströmin"
+        ],
+        "cosigners": [
+          "Kari Virtanen",
+          "Matti Kaurila",
+          "Marko Kari",
+          "Urho Blom",
+          "Jani Ekman",
+          "Timo Haapaniemi",
+          "Leena Virkki",
+          "Anna Sahiluoma",
+          "Hannu Valtanen",
+          "Hans Hedberg",
+          "Ulf Kjerin",
+          "Josephine Frimodig",
+          "Anna Aintila",
+          "Stefan Gustafsson",
+          "Carl-Johan Kajanti",
+          "Kim Liljequist",
+          "Martin Valtonen",
+          "Miisa Jeremejew",
+          "Pekka Sinisalo",
+          "Minna Hakapää",
+          "Antti Kilappa",
+          "Noora Piili",
+          "Antti Salonen",
+          "Elina Kärkimaa"
+        ],
+        "signers_evidence": "Kim Åströmin lisäksi valtuustoaloitteen olivat allekirjoittaneet seuraavat valtuutetut: Kari Virtanen, Matti Kaurila, Marko Kari, Urho Blom, Jani Ekman, Timo Haapaniemi, Leena Virkki, Anna Sahiluoma, Hannu Va",
+        "first_signers": [
+          "Kim Åström"
+        ]
       }
     },
     {

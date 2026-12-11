@@ -156,8 +156,14 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää jatkosuunnittelua (Kaurila Matti): Evästys Masalan alueen uuteen päiväkotiin liittyvään hankesuunnitteluun. Hankesuunnittelun päätöksen yhteyteen tuodaan päiväkoti kohtaiset tilastot kolmen viime vuoden ajalta sekä ennusteet lapsimäärien kehityksestä. Hankesuunnittelun yhteydessä tulee tutkia Nissnikun päiväkodin laajentamisen mahdollisuutta yhtenä päiväkoti vaihtoehtona. Evästysehdotusta kannattivat Timo Haapaniemi, Anneli Granström, Piia Aallonharja ja Ari Harinen",
+          "text": "Kunnanhallitus evästää jatkosuunnittelua (Kaurila Matti): Evästys Masalan alueen uuteen päiväkotiin liittyvään hankesuunnitteluun. Hankesuunnittelun päätöksen yhteyteen tuodaan päiväkoti kohtaiset tilastot kolmen viime vuoden ajalta sekä ennusteet lapsimäärien kehityksestä. Hankesuunnittelun yhteydessä tulee tutkia Nissnikun päiväkodin laajentamisen mahdollisuutta yhtenä päiväkoti vaihtoehtona",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Ari Harinen"
+          ],
           "party": "kok"
         }
       ]

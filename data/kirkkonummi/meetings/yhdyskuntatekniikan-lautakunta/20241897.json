@@ -147,6 +147,7 @@
           "kind": "palautusehdotus",
           "text": "Palautetaan valmisteluun ja selvitetään PIMA -maiden laajuus",
           "source": "introduction",
+          "seconders": [],
           "party": "kesk"
         }
       ]

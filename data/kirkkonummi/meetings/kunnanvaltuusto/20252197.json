@@ -173,8 +173,11 @@
         {
           "proposer": "Edla Niemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnallisveroa korotetaan 0,2 prosenttiyksikköä 7,3%iin. Kirkkonummi tavoittelee taloudellista tasapainoa ja vuosittain ylijäämäistä tulosta, jotta kunta pystyy vastaamaan investointeihin liittyvään velkamäärän ja korkokulujen kasvuun. Ylijäämäisen tuloksen saavuttaminen edellyttää veroprosentin maltillista korottamista siten, että peruspalveluiden rahoitus voidaan turvata ilman palvelutason heikentämistä. Kirkkonummen kunnallisveroprosentti on tällä hetkellä alhaisempi kuin KUUMA-kuntien ja Espoon keskimääräinen kunnallisveroprosentti. Ehdotettu 0,2 prosenttiyksikön korotus on maltillinen toimenpide, joka vahvistaa kunnan tulopohjaa ja parantaa talouden kestävyyttä pitkällä aikavälillä. Korotuksen arvioidaan lisäävän kunnan verotuloja noin 2,6 miljoonaa euroa vuodessa",
+          "source": "introduction",
+          "seconders": [
+            "Minna Enqvist"
+          ],
           "party": "vas"
         }
       ]
@@ -290,8 +293,12 @@
         {
           "proposer": "Edla Niemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Valtuusto päättää määrätä seuraavat kiinteistöverolaissa tarkoitetut kiinteistöveroprosentit vuodeksi 2026: yleinen kiinteistöveroprosentti 0,98 % . yleisen kiinteistöveron maa-alueiden kiinteistöveroprosentti 1,40 % vakituiset asuinrakennukset 0,42 % muut asuinrakennukset 1,47 % rakentamaton rakennuspaikka 5,43 % eräiden laitosten veroprosentti (voimalaitokset) 2,00 % yleishyödyllisten yhteisöjen kiinteistöveroprosentti 0,00 % Kirkkonummi tavoittelee taloudellista tasapainoa ja vuosittain ylijäämäistä tulosta, jotta kunta pystyy vastaamaan investointeihin liittyvään velkamäärän ja korkokulujen kasvuun. Maltilliset kiinteistöverojen korotukset tukevat tavoitetta saavuttaa ylijäämäinen tulos ilman kunnan palvelutason heikentämistä. Maapohjan yleinen kiinteistövero, rakennusten yleinen kiinteistövero ja vakituisen asunnon kiinteistövero ovat KUUMA-kuntien ja Espoon keskimääräisiä kiinteis",
+          "source": "introduction",
+          "seconders": [
+            "Minna Enqvist",
+            "Jukka Lahti"
+          ],
           "party": "vas"
         }
       ]
@@ -595,16 +602,83 @@
         {
           "proposer": "Minna Enqvist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Talousarvioon palautetaan viranhaltijoiden alkuperäinen esitys, jonka mukaan määräaikaiset kouluvalmentajat (5 + 1) vakinaistetaan. Viranhaltijoiden esitys tukee kunnan strategisia tavoitteita, lasten ja nuorten hyvinvointia sekä koulujen arjen sujuvuutta. Kouluvalmentajat ovat tärkeä osa varhaista tukea, joka ehkäisee ongelmien kasautumista ja vahvistaa oppilaiden turvallisuuden tunnetta. Kouluvalmentajat tarjoavat matalan kynnyksen tukea ja tarttuvat nopeasti arjen tilanteisiin. He täydentävät opetushenkilöstön ja oppilashuollon työtä merkittävällä tavalla. Koulumaailma on muuttunut ja oppilaiden haasteet moninaistuneet, joten kouluvalmentajien työpanos on nyt entistä tarpeellisempi. Vuoden 2025 oppilaskyselyn mukaan yhä useampi oppilas kokee, että koulussa on aikuinen, jolle voi puhua huolistaan (alakouluissa 78 %, yläkouluissa 56 %). Tämä myönteinen kehitys liittyy kouluvalmentajien",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Minna Enqvistin",
+          "party": "vas"
+        },
+        {
+          "proposer": "Minna Enqvist",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan talousarviotekstistä kirjaus: “Selvitetään ei-lakisääteisistä varhaiskasvatuksen kuraattorien ja psykologien toimista luopumista.” Kirkkonummen tavoitteena on olla lapsiystävällinen ja vahva sivistyskunta, joka edistää kuntalaisten ja työntekijöiden hyvinvointia, terveyttä ja koettua elämänlaatua. Varhaiskasvatuksen kuraattori- ja psykologipalvelut tukevat tätä tavoitetta tarjoamalla lapsille ja perheille tukea ajoissa – silloin, kun pienillä teoilla voidaan vahvistaa hyvinvointia ja ehkäistä ongelmien kasvamista. Valtuuston linjauksen mukaan palvelutuotannon tulee tukea kunnan strategisia tavoitteita ja toimia kustannustehokkaasti. Henkilöstöön kohdistuvia toimenpiteitä tulisi käyttää vain viimesijaisesti. Talousarvioneuvotteluissa esitetty kirjaus on tämän periaatteen kanssa ristiriidassa. Vaikka kyse olisi vasta selvityksestä, sen lähtökohta on henkilöstön vähentämisen mah",
+          "source": "header",
+          "seconders": [
+            "Sini Felipe",
+            "Edla Niemi",
+            "Noora Kettunen",
+            "Tuovi Ronkainen",
+            "Jukka Lahti",
+            "Marjut Frantsi-Lankia",
+            "Tero Suominen",
+            "Eero Lankia"
+          ],
+          "proposer_written": "Minna Enqvistin",
           "party": "vas"
         },
         {
           "proposer": "Tuovi Ronkainen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Talousarvioon vuodelle 2026 lisätään kirjastotalo Fyyrin aukioloaikojen jatkaminen lauantaisin klo 18.00 saakka Kirjastojen merkitys lukutaidolle on kiistaton. Hyvinvointikertomuksessa todetaan, että huoli lasten ja nuorten lukutaidon heikentymisestä ja lukemisen vähentymisestä on kasvanut. Lasten ja nuorten lukemisen ja lukutaidon edistäminen on yksi kirjaston keskeisimpiä tehtäviä. Tutkimusten mukaan hyvä lukutaito edistää elämässä menestymistä ja ehkäisee syrjäytymistä. Lauantain aukioloajan lisäys palvelee lapsia ja lapsiperheitä juuri tässä asiassa ja lisää kaikkien kuntalaisten kirjaston käyttöä. Näin myös kirjaston tapahtumatilojen käyttö on mahdollista klo 15.00 jälkeen. Kustannusvaikutukset katetaan määrärahan lisäyksellä",
+          "source": "header",
+          "seconders": [
+            "Noora Kettunen",
+            "Viveca Lahti",
+            "Minna Enqvist",
+            "Sini Felipe",
+            "Jukka Lahti",
+            "Tero Suominen",
+            "Edla Niemi",
+            "Eero Lankia",
+            "Marjut Frantsi-Lankia"
+          ],
+          "proposer_written": "Tuovi Ronkaisen",
           "party": "sdp"
+        },
+        {
+          "proposer": "Lauri Lavanti",
+          "kind": "ponsiehdotus",
+          "text": "Oppimisen tuen uudistuksen mukaisen koulutasoisen tuen toteutumisen varmistaminen. Vuoden 2027 talousarvion valmistelun yhteydessä selvitetään, miten jatkossa varmistetaan oppimisen tuen uudistuksen mukaisen koulutasoisen tuen toteutuminen",
+          "source": "header",
+          "seconders": [
+            "Urho Blom",
+            "Edla Niemi",
+            "Henri Taussi",
+            "Saara Huhmarniemi",
+            "Miisa Jeremejew",
+            "Miika Engström",
+            "Maarit Orko",
+            "Veera Väisänen",
+            "Antti Kilappa",
+            "Viveca Lindgren",
+            "Kim Åström",
+            "Noora Piili",
+            "Sanni Jäppinen",
+            "Minna Enqvist",
+            "Minna Hakapää",
+            "Noora Kettunen",
+            "Sami Ragnell",
+            "Anna Sahiluoma",
+            "Oona Ylitolonen",
+            "Timo Haapaniemi",
+            "Suvi Tapio",
+            "Marjut Frantsi-Lankia",
+            "Lauri Valli",
+            "Marko Kari",
+            "Sofia Björkroth"
+          ],
+          "proposer_written": "Lauri Lavannin",
+          "party": "vihr"
         }
       ]
     },
@@ -757,7 +831,17 @@
         "ref": "10/2022",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Martin Valtonen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Anna Aintila",
+          "Päätös Kunnanvaltuuto"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat yllä mainittujen lisäksi Martin Valtonen, Johanna Fleming, Katja Ylisiurua, Anna Aintila, Päätös Kunnanvaltuuto toimittaa aloitteen kunnanh",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon (pdf 674.81 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 10/2022: Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon Kunnanvaltuusto 17.11.2025 § 110 610/00.04.02/2022",
@@ -789,7 +873,27 @@
         "ref": "13/2022",
         "proposer": "Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [
+          "Katja Ylisiuruan"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Katja Ylisiuruan lisäksi: Piia Aallonharja, Anneli Granström, Ville Salminen, Tuovi Ronkainen, Sini Felipe, Pekka Oksanen, Tero Suominen, Johanna",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite - fullmäktigemotion 13-2022 (pdf 708.86 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 13/2022: Kilpailutettujen palvelujen henkilöstö-, laatu- ja kustannusvaikutusten arviointi Kunnanvaltuusto 17.11.2025 § 111 1044/00.01.02/2022",

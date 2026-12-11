@@ -257,16 +257,40 @@
         {
           "proposer": "Minna Hakapää",
           "kind": "vastaehdotus",
-          "text": "”Materiaalin havainnekuvat ovat lintuperspektiivistä, mikä ei avaa todellista kuvaa ihmisen näkökulmasta. Jatkokäsittelyssä päätöksen teon tukemiseksi olisi tärkeää saada havainnekuvat myös ihmisperspektiivistä, jossa asukkaat näkevät ja elävät” Mervi Somervuori, Jukka Lahti, Matti Kaurila, Pinja Pekkarniemi, Heidi Castrén kannattivat ehdotusta. Ehdotusta kannatettiin yksimielisesti. Käsittelyn aikana",
+          "text": "”Materiaalin havainnekuvat ovat lintuperspektiivistä, mikä ei avaa todellista kuvaa ihmisen näkökulmasta. Jatkokäsittelyssä päätöksen teon tukemiseksi olisi tärkeää saada havainnekuvat myös ihmisperspektiivistä, jossa asukkaat näkevät ja elävät”",
           "source": "introduction",
+          "seconders": [
+            "Mervi Somervuori",
+            "Jukka Lahti",
+            "Matti Kaurila",
+            "Pinja Pekkarniemi"
+          ],
           "party": "prok"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "”Kuntakehityslautakunta päättää: Muuttaa asemakaava-alueen rakennusten tai sen osan suurimmaksi sallituksi kerroskorkeudeksi viisi. Edellä mainittu päätös ei koske parkkitalon viereistä kerrostalotonttia. Näin varmistetaan paremmin asemakaava-alueen tavoite pikkukaupungista. Näin myös vierekkäin olevien asuinkerrostalojen ja rivitalojen -korttelialueiden korkeuserot tasoittuvat, jolloin kerrostalojen parvekkeista en näe suoraan rivitalojen pihoille. Lisäksi lautakunta päättää vähentää kerrostalokorttelialueiden rakennusoikeutta samassa suhteessa, jonka kautta vähenee myös tarve osoittaa parkkipaikkoja asunnoista kaukana olevista parkkitaloista.” Anneli Granström ja Minna Hakapää kannattivat ehdotusta",
+          "text": "”Kuntakehityslautakunta päättää: Muuttaa asemakaava-alueen rakennusten tai sen osan suurimmaksi sallituksi kerroskorkeudeksi viisi. Edellä mainittu päätös ei koske parkkitalon viereistä kerrostalotonttia. Näin varmistetaan paremmin asemakaava-alueen tavoite pikkukaupungista. Näin myös vierekkäin olevien asuinkerrostalojen ja rivitalojen -korttelialueiden korkeuserot tasoittuvat, jolloin kerrostalojen parvekkeista en näe suoraan rivitalojen pihoille. Lisäksi lautakunta päättää vähentää kerrostalokorttelialueiden rakennusoikeutta samassa suhteessa, jonka kautta vähenee myös tarve osoittaa parkkipaikkoja asunnoista kaukana olevista parkkitaloista.”",
           "source": "introduction",
+          "seconders": [
+            "Anneli Granström",
+            "Minna Hakapää"
+          ],
           "party": "kok"
+        },
+        {
+          "proposer": "Minna Hakapää",
+          "kind": "vastaehdotus",
+          "text": "”Esteettömyys huomioidaan koko kaavan alueella, jotta varmistetaan, että alueella voi liikkua ikäihmiset sekä muut jotka tarvitsevat esteetöntä ympäristöä.”",
+          "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi",
+            "Mervi Somervuori",
+            "Jessica Dannbäck",
+            "Jukka Lahti",
+            "Anneli Granström"
+          ],
+          "party": "prok"
         }
       ]
     },
@@ -477,8 +501,14 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "”Henkilöstösuunnitelma sivu 7 Suunnitellut muutokset toteutetaan siten, että käytämme aktiivisesti useita keinoja, joilla kestävän kasvun edellyttämät henkilöstön osaamisen ja -rakenteiden muutokset toteutetaan henkilöstömäärää lisäämättä. Taloussuunnitelmavuosille 2027 ja 2028 esitetään 64 henkilötyövuotta.” Sami Ragnell, Heidi Castrén, Anneli Granström, Mervi Somervuori kannattivat ehdotusta",
+          "text": "”Henkilöstösuunnitelma sivu 7 Suunnitellut muutokset toteutetaan siten, että käytämme aktiivisesti useita keinoja, joilla kestävän kasvun edellyttämät henkilöstön osaamisen ja -rakenteiden muutokset toteutetaan henkilöstömäärää lisäämättä. Taloussuunnitelmavuosille 2027 ja 2028 esitetään 64 henkilötyövuotta.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Heidi Castrén",
+            "Anneli Granström",
+            "Mervi Somervuori"
+          ],
           "party": "kok"
         }
       ]

@@ -173,8 +173,7 @@
           ],
           "ei": [
             "Kilappa Antti",
-            "Harinen Ari Antti Kilapan muutosehdotus",
-            "Uuden kuntastrategian valmistelu aloitetaan 2023 alkupuolella"
+            "Harinen Ari"
           ],
           "tyhja": [],
           "totals": {
@@ -182,6 +181,16 @@
             "ei": 2,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Harinen Ari Antti Kilapan muutosehdotus",
+                "Uuden kuntastrategian valmistelu aloitetaan 2023 alkupuolella"
+              ],
+              "to": "Harinen Ari"
+            }
+          ],
           "parties": {
             "jaa": {
               "rkp": 3,
@@ -192,7 +201,7 @@
             },
             "ei": {
               "pro yl": 1,
-              "tuntematon": 2
+              "sdp": 1
             },
             "tyhja": {}
           },
@@ -206,8 +215,7 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA ja ne jotka kannattavat lisäysehdotusta äänestävät EI — annettiin 11 JAA ja 2 EI ääntä."
-          },
-          "suspect": true
+          }
         },
         {
           "jaa": [
@@ -625,16 +633,108 @@
         {
           "proposer": "Anneli Granström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Maahanmuuttokoordinaattorin virkaa ei perusteta vaan tehtävät hoidetaan olemassa olevin voimin ja yhteistyössä lähikuntien kanssa",
+          "source": "header",
+          "seconders": [
+            "Riikka Purra",
+            "Arttu Lankinen",
+            "Johanna Järvinen",
+            "Matti Kaurila"
+          ],
+          "proposer_written": "Anneli Granströmin",
+          "party": "ps"
+        },
+        {
+          "proposer": "Anneli Granström",
+          "kind": "vastaehdotus",
+          "text": "Hyte-koordinaattorin virkaa ei perusteta vaan tehtävät hoidetaan olemassa olevin resurssein. Asiaan voidaan palata kun kunnan taloustilanne paranee",
+          "source": "header",
+          "seconders": [
+            "Riikka Purra",
+            "Arttu Lankinen",
+            "Johanna Järvinen"
+          ],
+          "proposer_written": "Anneli Granströmin",
           "party": "ps"
         },
         {
           "proposer": "Marjut Frantsi-Lankia",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ehdotan kotihoidon tuen kuntalisän (ns. Kirkkonummilisä) palauttamista alle 2-vuotiaille 100e/kk",
+          "source": "header",
+          "seconders": [
+            "Ari Harinen",
+            "Antti Salonen",
+            "Liisa Kosonen",
+            "Hannu Valtanen",
+            "Noora Piili",
+            "Matti Kaurila",
+            "Sini Felipe",
+            "Tero Suominen",
+            "Kim Åström",
+            "Marko Kari",
+            "Kari Virtanen",
+            "Anna Sahiluoma",
+            "Riikka Purra",
+            "Jussi Määttä",
+            "Timo Haapaniemi"
+          ],
+          "proposer_written": "Marjut Frantsi-Lankian",
           "party": "kesk"
+        },
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "ponsiehdotus",
+          "text": "Virkahenkilöt tuo selvityksen Nissnikun koulun rakentamisen viivästymisestä toimitilapalveluiden lautakunnalle 15.2.2023 ja kunnanhallitukselle 27.2.2023. Viivästymistä on perusteltu talousarviokäsittelyn yhteydessä urakkamuodon muuttamisella, joka tapahtui vuosi sitten talousarviokäsittelyn yhteydessä. Lisäksi viivästymistä on aiheuttanut henkilöstövaje sekä henkilöstön valmius toteuttaa uutta urakkamuotoa kouluhankkeessa. Vuoden aikana hanke ei ole mennyt eteenpäin yllä olevien syiden vuoksi. Selvityksessä tulee ottaa kantaa aikataulutukseen eri urakkamuodoilla ja mahdolliset lisäresurssi tarpeet, jotta hanke etenee. Hankesuunnitelma on hyväksytty kunnanvaltuustossa 2019",
+          "source": "header",
+          "seconders": [
+            "Noora Piili",
+            "Ari Harinen",
+            "Antti Salonen",
+            "Tero Suominen",
+            "Minna Hakapää"
+          ],
+          "proposer_written": "Antti Kilapan",
+          "party": "pro yl"
+        },
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuusto on päättänyt Nissnikun koulun rakentamisesta yhtä aikaa lukiokampuksen kanssa. Toimitilapalvelujen henkilöstövaihdosten ja resurssipuutteen vuoksi Nissnikun koulun väistötilojen hankinta on viivästynyt. Kunnanvaltuusto edellyttää, että toimitilapalvelujen lautakunta tuo kunnanhallitukselle tammi - helmikuussa selvityksen, sekä väistötilojen että uudisrakennuksen tilanteesta ja aikataulusta sekä keinoista, joilla terveysturvallisten väistötilojen hankintaa voitaisi nopeuttaa",
+          "source": "header",
+          "seconders": [
+            "Riikka Purra",
+            "Anneli Granström",
+            "Johanna Järvinen",
+            "Aleksander Polkko",
+            "Martin Honkanen",
+            "Urho Blom",
+            "Arttu Lankinen",
+            "Kim Åström",
+            "Tony Björk",
+            "Liisa Kosonen",
+            "Hannu Valtanen",
+            "Kari Virtanen",
+            "Linda Basilier",
+            "Ulf Kjerin",
+            "Kim Männikkö",
+            "Marko Kari",
+            "Anna Sahiluoma",
+            "Martin Valtonen",
+            "Kim Liljequist",
+            "Jussi Määttä",
+            "Anna Aintila",
+            "Jenny Mäkinen",
+            "Jani Ekman",
+            "Markus Myllyniemi",
+            "Henri Annila",
+            "Jerri Kämpe-Hellenius",
+            "Minna Hakapää",
+            "Antti Salonen",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
         }
       ]
     },
@@ -764,6 +864,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -779,7 +880,20 @@
         "ref": "17/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Carl-Johan Kajanti",
+          "Irja Bergholm",
+          "Marjut Frantsi-Lankia",
+          "Linda Basilier",
+          "Antti Kilappa",
+          "Outi Saloranta-Eriksson",
+          "Timo Haapaniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Virheän valtuustoryhmän lisäksi seuraavat valtuutetut: Miika Engström, Carl-Johan Kajanti, Irja Bergholm, Marjut Frantsi-Lankia, Linda Basilier, Antti Kilappa, Outi Saloranta-",
+        "first_signers": []
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa yllä olevan vastauksen valtuustoaloitteeseen 17/2021 ja ehdottaa kunnanvaltuustolle, että valtuusto pitää vastausta riittävänä ja aloitetta loppuunkäsiteltynä",
@@ -797,7 +911,26 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20221291-10-53938.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "ponsiehdotus",
+          "text": "Kunta järjestää luottamushenkilöille suunnatun koulutuksen, jossa käydään läpi, mitä on luottamushenkilön epäasiallinen käyttäytyminen työntekijöitä kohtaan ja toimenpiteet, joilla luottamushenkilöt voivat tarvittaessa puuttua havaitsemaansa epäasialliseen käytökseen. Koulutukseen osallistumiseen annetaan vahva suositus, joka velvoittaa kaikkia luottamushenkilöitä. Perustelut: Nyt esitetty vastaus valtuustoaloitteeseen ja siinä esitetyt toimenpiteet ovat arvokkaita ja tarpeellisia, mutta liittyvät lähinnä operatiiviseen työhön. Kuitenkin henkilöstökertomuksen käsittelyn yhteydessä on tullut ilmi, että henkilöstö on raportoinut päättäjien epäasiallisesta käytöksestä viranhaltijoita kohtaan. Asia kävi ilmi myös luottamustoimielimille tehdyissä kyselyissä. Asia ei ole vähäpätöinen, sillä luottamushenkilöt ovat kunnan toiminnan keskiössä: Edustaahan esimerkiksi kunnanhallitus koko työnantaj",
+          "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Maarit Orko",
+            "Jerri Kämpe-Hellenius",
+            "Paula Oittinen",
+            "Elina Kärkimaa",
+            "Anna Aintila",
+            "Henri Annila",
+            "Martin Valtonen",
+            "Jenny Mäkinen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20221291-11",
@@ -810,7 +943,30 @@
         "ref": "1/2022",
         "proposer": "Valtuutettu Kari Virtanen",
         "party": null,
-        "name": "Kari Virtanen"
+        "name": "Kari Virtanen",
+        "first_signers_written": [
+          "Kari Virtasen"
+        ],
+        "cosigners": [
+          "Urho Blom",
+          "Markus Myllyniemi",
+          "Johanna Fleming",
+          "Antti Karkola",
+          "Marko Kari",
+          "Jani Ekman",
+          "Liisa Kosonen",
+          "Elina Kärkimaa",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Ronja Karkinen",
+          "Sanni Jäppinen",
+          "Jussi Määttä",
+          "Anneli Granström"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kari Virtasen lisäksi seuraavat valtuutetut: Urho Blom, Markus Myllyniemi, Johanna Fleming, Antti Karkola, Marko Kari, Jani Ekman, Liisa Kosonen, Elina Kärkimaa, Maa",
+        "first_signers": [
+          "Kari Virtanen"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa yllä olevan vastauksen valtuustoaloitteeseen 1/2022 ja ehdottaa kunnanvaltuustolle, että valtuusto pitää vastausta riittävänä ja aloitetta loppuunkäsiteltynä",

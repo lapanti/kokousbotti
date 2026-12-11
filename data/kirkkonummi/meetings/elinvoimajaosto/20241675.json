@@ -73,8 +73,14 @@
         {
           "proposer": "Ville Salminen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Elinvoimajaosto päättää 1 ehdottaa kunnanhallitukselle, että kunnanhallitus hyväksyy liitteenä olevan ostopalvelusopimuksen yritysneuvontapalveluiden tuottamisesta Kirkkonummen, Siuntion ja Vihdin kesken. Sopimuksen tekeminen edellyttää, että Siuntio ja Vihti omalta osaltaan hyväksyvät sopimuksen. 2 ehdottaa kunnanhallitukselle, että sopimus irtisanotaan 30.9.2024 mennessä, jolloin se päättyy 31.12.2024. 3 ehdottaa kunnanhallitukselle, että kunnanjohtajalle myönnetään oikeus tehdä tarvittaessa teknisluontoisia muutoksia ostosopimukseen. 4 kehottaa virkahenkilöstöä viipymättä käynnistämään valmistelun Kirkkonummen yritysneuvontapalveluiden tuottamisesta 1.1.2025 alkaen sekä samalla selvittämään sopimusosapuolten valmiuden osallistua kyseiseen yhteistoimintaan 2025 eteenpäin esimerkiksi työllisyysalueen yhteisen kehitysyhtiön muodossa 5 tarkastaa pöytäkirjan tämän pykälän osalta kokoukses",
+          "source": "header",
+          "seconders": [
+            "Urho Blom",
+            "Marko Kari",
+            "Jenny Mäkinen"
+          ],
+          "proposer_written": "Ville Salmisen",
           "party": "ps"
         }
       ]

@@ -253,8 +253,13 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Evästys jatkoon: Tonttialueiden vihersuunnitelmissa huomioidaan luonnonmonimuotoisuus. Evästysehdotusta kannattivat Saara Huhmarniemi, Kati Kaihlaranta ja Anna Aintila. Evästysehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Evästys jatkoon: Tonttialueiden vihersuunnitelmissa huomioidaan luonnonmonimuotoisuus",
           "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Kati Kaihlaranta",
+            "Anna Aintila"
+          ],
           "party": "vihr"
         }
       ]
@@ -497,8 +502,15 @@
         {
           "proposer": "Carl-Johan Kajanti",
           "kind": "vastaehdotus",
-          "text": "”Myytävä maa-alue määriteltävä ennen myyntiä ( lohkominen yms.) kunnanvaltuuston evästyksen määrittelemällä tavalla”. Muutosehdotusta kannattivat Timo Haapaniemi, Matti Kaurila, Anneli Granström, Anna Aintila ja Kati Kaihlaranta",
+          "text": "”Myytävä maa-alue määriteltävä ennen myyntiä ( lohkominen yms.) kunnanvaltuuston evästyksen määrittelemällä tavalla”",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Anna Aintila",
+            "Kati Kaihlaranta"
+          ],
           "party": "rkp"
         }
       ]
@@ -600,7 +612,22 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "Kunnanhallituksen evästys yhtiökokousedustajalle (Kaurila Matti): Keskusteltaessa yhtiökokouksessa hankkeen toteutuksesta ja rahoituksesta, on keskustelun yhteydessä tuotava esille kunnanvaltuuston hankkeesta 5.2.2024 tekemä evästys; ”Tänään käsiteltävänä olevan länsiradan osuudet Salo-Hajalan ja Espoo-Histan ensimmäiset osat toteutuessaan eivät saavuta Kirkkonummen Veikkolaa. Kunnanvaltuusto, kunnanhallituksen päätöksen lisäksi evästää neuvottelijamme siitä, että kunta maksaa erikseen päätettävän kuntaosuutensa ratahankkeesta aikaisintaan siinä vaiheessa, kun rata rakennetaan Veikkolan asemalle saakka.” sekä kunnanhallituksen 24.6.2024 tekemä evästys; Kunnanhallitus evästää neuvotteluja varsinaisesta osakassopimuksesta siten, että Kirkkonummen maksuosuus Helsinki Turku radan (Länsirata) rakentamiskustannuksista tulisi rajoittua suuruudeltaan Veikkolan seisakkeen rakentamiskustannuksiin",
+          "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Ulf Kjerin",
+            "Arttu Lankinen"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20252001-13",

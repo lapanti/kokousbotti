@@ -313,7 +313,13 @@
         "ref": "5/2025",
         "proposer": ") valtuustoaloitteen ”Ki",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Tony Björk"
+        ],
+        "first_signers": [
+          "Tony Björk"
+        ]
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -329,29 +335,45 @@
         {
           "proposer": "Sami Ragnell",
           "kind": "vastaehdotus",
-          "text": "” Kirkkonummi ei kiellä vaalimainontaa teiden varsilla kaavoitetulla alueella. Sen sijaan Kirkkonummi, sallii vaalimainonnan ELY-keskuksen valtakunnallisten sääntöjen mukaisesti, viestii ennen vaaleja puolueille ja ehdokkaille ohjeet sekä muistuttaa sääntöjen noudattamisesta.” Pinja Pekkarniemi, Mervi Somervuori, Jessica Dannbäck, Heidi Castrén, Minna Hakapää ja Anneli Granström kannattivat ehdotusta. Ehdotusta ei kannateta yksimielisesti, joten asiasta tulee äänestää",
+          "text": "” Kirkkonummi ei kiellä vaalimainontaa teiden varsilla kaavoitetulla alueella. Sen sijaan Kirkkonummi, sallii vaalimainonnan ELY-keskuksen valtakunnallisten sääntöjen mukaisesti, viestii ennen vaaleja puolueille ja ehdokkaille ohjeet sekä muistuttaa sääntöjen noudattamisesta.”",
           "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi",
+            "Mervi Somervuori",
+            "Jessica Dannbäck",
+            "Heidi Castrén",
+            "Minna Hakapää",
+            "Anneli Granström"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Jukka Lahti",
           "kind": "vastaehdotus",
-          "text": "” Lautakunta päättää pyytää Keskusvaalilautakunnalta lausunnon ulkomainonnan tasapuolisista toteuttamisvaihtoehdoista” Tuovi Ronkainen kannatti ehdotusta",
+          "text": "” Lautakunta päättää pyytää Keskusvaalilautakunnalta lausunnon ulkomainonnan tasapuolisista toteuttamisvaihtoehdoista”",
           "source": "introduction",
+          "seconders": [],
           "party": "sdp"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Lautakunta päättää, että Vaalimainnonnasta laaditaan erillinen ohjeistus” Mervi Somervuori ja Pinja Pekkarniemi kannattivat ehdotusta",
+          "text": "” Lautakunta päättää, että Vaalimainnonnasta laaditaan erillinen ohjeistus”",
           "source": "introduction",
+          "seconders": [
+            "Mervi Somervuori",
+            "Pinja Pekkarniemi"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Thomas Vasenius",
           "kind": "vastaehdotus",
-          "text": "”Kunta kieltää mainonnan kunnan omistamalla kaavoitetulla katualueella, mutta ei kunnan muilla alueilla.” Matti Kaurila kannatti ehdotusta",
+          "text": "”Kunta kieltää mainonnan kunnan omistamalla kaavoitetulla katualueella, mutta ei kunnan muilla alueilla.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila"
+          ],
           "party": "rkp"
         }
       ]
@@ -391,7 +413,11 @@
         "ref": "10/2024",
         "proposer": "valtuutettujen Kim Liljequistin ja Martin Valtosen tekemän valtuustoaloi",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [],
+        "signers_evidence": "Aloitteen allekirjoittivat aloitteentekijöiden lisäksi useat kunnanvaltuutetut, ja oheismateriaalina lautakunnalle toimitetaan kopio alkuperäisestä, allekirjoitetusta aloittee",
+        "first_signers": []
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -499,8 +525,15 @@
         {
           "proposer": "Jukka Lahti",
           "kind": "vastaehdotus",
-          "text": "”Lautakunta päättää hyväksyä oikaisuvaatimuksen ja palauttaa kunnossapitoavustuksen uudelleen valmistetavaksi. Lautakunta toteaa puuttuneen asiakirjan allekirjoituksen tuleen ajallaan allekirjoitetuksi. Tieto oli siirtynyt käsittelyyn virheellisesti. Lautakunta toteaa, että päätös tuen myöntämisestä voidaan tehdä oikaisuvaatimuksessa annetuin tiedon.” Thomas Vasenius, Sami Ragnell, Heidi Castrén, Tuovi Ronkainen, Jessica Dannbäck kannattivat ehdotusta",
+          "text": "”Lautakunta päättää hyväksyä oikaisuvaatimuksen ja palauttaa kunnossapitoavustuksen uudelleen valmistetavaksi. Lautakunta toteaa puuttuneen asiakirjan allekirjoituksen tuleen ajallaan allekirjoitetuksi. Tieto oli siirtynyt käsittelyyn virheellisesti. Lautakunta toteaa, että päätös tuen myöntämisestä voidaan tehdä oikaisuvaatimuksessa annetuin tiedon.”",
           "source": "introduction",
+          "seconders": [
+            "Thomas Vasenius",
+            "Sami Ragnell",
+            "Heidi Castrén",
+            "Tuovi Ronkainen",
+            "Jessica Dannbäck"
+          ],
           "party": "sdp"
         }
       ]
@@ -556,8 +589,16 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "”Lautakunta evästää infrapalveluita tekemään selvityksen siitä, miten kunnassa voidaan hyötykäyttää rakentamistoimenpiteistä ylijääviä maamassoja mm. pääväylien meluntorjunnassa meluvallein. Toivomuksena on, että selvitys tuodaan tiedoksi lautakunnalle kevään aikana. Esimerkiksi kunnan talousarviossa on ensi vuodelle varattu määrärahoja Impivaaran- ja Männistöntien perusparantamista varten. Työmailta syntyvää ylijäämämaata voisi olla mahdollista käyttää hyödyksi mm. nykyisen VT1 eteläisen melusuojauksen jatkona idänsuuntaan, aina Turun suunalta tulevan rampin melusuojauksena.” Heidi Castrén, Sami Ragnell, Thomas Vasenius, Pinja Pekkarniemi, Anneli Granström, Mervi Somervuori kannattivat evästystä. Lautakunta hyväksyi evästyksen yksimielisesti",
+          "text": "”Lautakunta evästää infrapalveluita tekemään selvityksen siitä, miten kunnassa voidaan hyötykäyttää rakentamistoimenpiteistä ylijääviä maamassoja mm. pääväylien meluntorjunnassa meluvallein. Toivomuksena on, että selvitys tuodaan tiedoksi lautakunnalle kevään aikana. Esimerkiksi kunnan talousarviossa on ensi vuodelle varattu määrärahoja Impivaaran- ja Männistöntien perusparantamista varten. Työmailta syntyvää ylijäämämaata voisi olla mahdollista käyttää hyödyksi mm. nykyisen VT1 eteläisen melusuojauksen jatkona idänsuuntaan, aina Turun suunalta tulevan rampin melusuojauksena.”",
           "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Sami Ragnell",
+            "Thomas Vasenius",
+            "Pinja Pekkarniemi",
+            "Anneli Granström",
+            "Mervi Somervuori"
+          ],
           "party": "kok"
         }
       ]

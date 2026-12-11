@@ -137,10 +137,7 @@
             "Frantsi-Lankia Marjut",
             "Granström Anneli",
             "Aallonharja Piia",
-            "Aintila Anna Jatkokäsittelyn aikana jäsen Marjut Frantsi-Lankia teki seuraavan muutosehdotuksen: Esitän",
-            "että sopimusta ei hyväksytä",
-            "koska kunnan asukkaille koituvat hyödyt ovat haittoja pienemmät",
-            "toiminnasta aiheutuu väestölle kohtuutonta haittaa tässä paikassa"
+            "Aintila Anna"
           ],
           "tyhja": [],
           "totals": {
@@ -148,6 +145,18 @@
             "ei": 6,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Aintila Anna Jatkokäsittelyn aikana jäsen Marjut Frantsi-Lankia teki seuraavan muutosehdotuksen: Esitän",
+                "että sopimusta ei hyväksytä",
+                "koska kunnan asukkaille koituvat hyödyt ovat haittoja pienemmät",
+                "toiminnasta aiheutuu väestölle kohtuutonta haittaa tässä paikassa"
+              ],
+              "to": "Aintila Anna"
+            }
+          ],
           "parties": {
             "jaa": {
               "pro yl": 1,
@@ -160,7 +169,7 @@
               "kok": 2,
               "kesk": 1,
               "ps": 2,
-              "tuntematon": 4
+              "rkp": 1
             },
             "tyhja": {}
           },
@@ -174,8 +183,7 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat asian jatkokäsittelyä äänestävät JAA, ja ne jotka kannattavat palautusehdotusta äänestävät EI — annettiin 7 JAA ja 6 EI ääntä."
-          },
-          "suspect": true
+          }
         },
         {
           "jaa": [
@@ -222,22 +230,33 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Frantsi-Lankian muutosehdotusta äänestävät EI — annettiin 7 JAA ja 6 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "proposals": [
         {
           "proposer": "Anna Sahiluoma",
           "kind": "palautusehdotus",
-          "text": "Kunnanhallitus palauttaa esityksen valmisteluun toisen sijoituspaikan löytämiseksi kaavoituksen keinoin. Vuokra-aika on pitkä. Veikkolan alue kehittyy 15 vuodessa. Toiminnan luonteen takia toiminnalle tulisi etsiä vaihtoehtoinen sijainti kauempana asutuksesta, jolloin yrittäjälläkin on mahdollisuus kehittää toimintaa pitkällä tähtäimellä. Palautusehdotusta kannattivat Piia Aallonharja, Marjut Frantsi-Lankia ja Kim Åström. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kunnanhallitus palauttaa esityksen valmisteluun toisen sijoituspaikan löytämiseksi kaavoituksen keinoin. Vuokra-aika on pitkä. Veikkolan alue kehittyy 15 vuodessa. Toiminnan luonteen takia toiminnalle tulisi etsiä vaihtoehtoinen sijainti kauempana asutuksesta, jolloin yrittäjälläkin on mahdollisuus kehittää toimintaa pitkällä tähtäimellä",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Marjut Frantsi-Lankia",
+            "Kim Åström"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Marjut Frantsi-Lankia",
           "kind": "vastaehdotus",
-          "text": "Esitän, että sopimusta ei hyväksytä, koska kunnan asukkaille koituvat hyödyt ovat haittoja pienemmät ja toiminnasta aiheutuu väestölle kohtuutonta haittaa tässä paikassa. Muutosehdotusta kannattivat Piia Aallonharja, Kim Åström ja Anna Sahiluoma. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Esitän, että sopimusta ei hyväksytä, koska kunnan asukkaille koituvat hyödyt ovat haittoja pienemmät ja toiminnasta aiheutuu väestölle kohtuutonta haittaa tässä paikassa",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Kim Åström",
+            "Anna Sahiluoma"
+          ],
           "party": "kesk"
         }
       ]
@@ -272,7 +291,21 @@
         "ref": "9/2021",
         "proposer": "Valtuutettu Ulf Kjerin, rkp",
         "party": "rkp",
-        "name": "Ulf Kjerin"
+        "name": "Ulf Kjerin",
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Rita Holopainen",
+          "Tony Björk",
+          "Eja Björkqvist",
+          "Linda Basilier",
+          "Carl-Johan Kajanti",
+          "Siv Ahlberg"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat myös Miika Engström, Rita Holopainen, Tony Björk, Eja Björkqvist, Linda Basilier, Carl-Johan Kajanti ja varavaltuutettu Siv A",
+        "first_signers": [
+          "Ulf Kjerin"
+        ]
       }
     },
     {

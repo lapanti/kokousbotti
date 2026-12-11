@@ -168,7 +168,19 @@
       "paatos_labels": 2,
       "attachments": [],
       "votes": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "päätösehdotukseen: 1. Velvoitetaan tuomaan CGI-raportin ja muun sopeutustarpeen pohjalta johdetun toimenpideohjelman yhteisten palveluiden organisoimiseksi 2023 KH kokoukseen 26.9, jossa yhteydessä käsitellään myös yhteisten palveluiden talousarvioesitys (1. käsittelykerta). 2. Talousarviota koskevan valmisteluprosessin ja talouden hallinnan läpinäkyvyyden parantamiseksi, tulisi toimialojen ja -elinten kunnan talousarvioesityksissä tai erillisissä liitetiedoissa eritellä kaikki kustannuserät alle miljoonan euron osatekijöihin. 3. Kunnanhallitus evästää kaikkia toimielimiä: Mikäli toimielin katsoo, ettei sen talousarviosesityksen kunnollinen tai riittävä käsittely ole mahdollista yhdessä kokouksessa, voi toimielin järjestää 2. lautakuntakäsittelyn 21.10.2022 mennessä. 4. Taloussuunnittelun osana esitetään talousarviokirjaan tehtäväksi toimialakohtainen henkilötyövuosisuunnitelma vuodelle",
+          "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Anna Sahiluoma"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20221214-8",
@@ -204,6 +216,7 @@
           "kind": "vastaehdotus",
           "text": "muistutuksen vastineeseen. \" Alue ei kuulu suunnittelualueeseen. Ely-keskus vastaa tiealueen puuston karsimisesta. Kunnasta ollaan yhteydessä Ely-keskukseen.\"",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

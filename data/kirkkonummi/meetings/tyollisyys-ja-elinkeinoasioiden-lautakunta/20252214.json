@@ -105,8 +105,11 @@
         {
           "proposer": "Mait Mihhels",
           "kind": "vastaehdotus",
-          "text": null,
+          "text": "Työsuhteen vähimmäiskesto on 10 kuukautta",
           "source": "introduction",
+          "seconders": [
+            "Marko Suoknuuti"
+          ],
           "party": "ps"
         }
       ]

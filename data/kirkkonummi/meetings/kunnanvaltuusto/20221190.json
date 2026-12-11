@@ -171,6 +171,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "pro yl"
         }
       ]
@@ -287,9 +288,57 @@
         {
           "proposer": "Minna Hakapää",
           "kind": "palautusehdotus",
-          "text": "dotuksen: Valtuustoaloite palautetaan, jonka aikana selvitetään toteuttamis kustannukset noin kilometrin mittaiseen esteettömän reitin toteuttamiseen. Palautusehdotusta kannattivat: Hans Hedberg, Johanna Fleming, Noora Piili, Martin Honkanen, Martin Valto nen, Anna Aintila, Katja Ylisiurua, Tony Björk, Josephine Frimodig, Antti Salonen, Ulf Kjerin, Anna Sahiluoma, Ari Harinen, Tero Suominen, Patrik Lundell, Sini Felipe, Kim Liljequist, Kari Virtanen, Henri Annila, Markus Myllyniemi, Jani Ekman, Leena Virkki , Tuovi Ronkainen ja Antti Kilappa. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja totesi, että siitä on äänestettävä",
+          "text": "dotuksen: Valtuustoaloite palautetaan, jonka aikana selvitetään toteuttamis kustannukset noin kilometrin mittaiseen esteettömän reitin toteuttamiseen",
           "source": "introduction",
-          "party": "pro yl"
+          "seconders": [
+            "Hans Hedberg",
+            "Johanna Fleming",
+            "Noora Piili",
+            "Martin Honkanen",
+            "Anna Aintila",
+            "Katja Ylisiurua",
+            "Tony Björk",
+            "Josephine Frimodig",
+            "Antti Salonen",
+            "Ulf Kjerin",
+            "Anna Sahiluoma",
+            "Ari Harinen",
+            "Tero Suominen",
+            "Patrik Lundell",
+            "Sini Felipe",
+            "Kim Liljequist",
+            "Kari Virtanen",
+            "Henri Annila",
+            "Markus Myllyniemi",
+            "Jani Ekman",
+            "Leena Virkki",
+            "Tuovi Ronkainen",
+            "Antti Kilappa"
+          ],
+          "party": "pro yl",
+          "unresolved": [
+            "Martin Valto"
+          ]
+        },
+        {
+          "proposer": "Katja Ylisiurua",
+          "kind": "evastysehdotus",
+          "text": "Vammais- ja vanhusneuvosto tulisi ottaa mukaan esteettömän reitin suunnitteluun",
+          "source": "introduction",
+          "seconders": [
+            "Johanna Fleming",
+            "Sini Felipe",
+            "Martin Valtonen",
+            "Kari Virtanen",
+            "Henri Annila",
+            "Martin Honkanen",
+            "Tuovi Ronkainen",
+            "Leena Virkki",
+            "Ulf Kjerin",
+            "Tony Björk",
+            "Minna Hakapää"
+          ],
+          "party": "vas"
         }
       ]
     },
@@ -304,7 +353,16 @@
         "ref": "10/2020",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Markus Myllyniemi",
+          "Veikko Vanhamäki",
+          "Irja Bergholm",
+          "Johanna Fleming"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet seuraavat valtuutetut: Markus Myllyniemi, Vihreä valtuustoryhmä, Veikko Vanhamäki, Irja Bergholm ja Johanna Fleming . Päätös Kunn",
+        "first_signers": []
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus ehdottaa, että Kirkkonummen kunta liittyy oikeusministeriön Sano ei korruptiolle- kampanjaan ja antaa yllä olevan selvityksen vastauksena valtuustoaloitteeseen ja esittää kunnanvaltuustolle, että se pitää annetun vastauksen riittävänä ja aloitetta täten loppuunkäsiteltynä",
@@ -334,7 +392,8 @@
           "jaa": [
             "Annila Henri",
             "Salminen Ville",
-            "Seppälä Ulla Sahiluoma Anna",
+            "Seppälä Ulla",
+            "Sahiluoma Anna",
             "Kajanti Carl-Johan",
             "Salonen Antti",
             "Åström Kim",
@@ -356,7 +415,8 @@
             "Virtanen Kari",
             "Aallonharja Piia",
             "Kari Marko",
-            "Kilappa Antti Järvinen Johanna",
+            "Kilappa Antti",
+            "Järvinen Johanna",
             "Männikkö Kim"
           ],
           "ei": [
@@ -385,14 +445,37 @@
             "Suominen Tero"
           ],
           "tyhja": [],
+          "totals": {
+            "jaa": 28,
+            "ei": 23,
+            "tyhja": 0
+          },
+          "totals_ei_unlabelled": true,
+          "names_split": [
+            {
+              "outcome": "jaa",
+              "from": "Seppälä Ulla Sahiluoma Anna",
+              "to": [
+                "Seppälä Ulla",
+                "Sahiluoma Anna"
+              ]
+            },
+            {
+              "outcome": "jaa",
+              "from": "Kilappa Antti Järvinen Johanna",
+              "to": [
+                "Kilappa Antti",
+                "Järvinen Johanna"
+              ]
+            }
+          ],
           "parties": {
             "jaa": {
               "vihr": 4,
-              "ps": 6,
-              "tuntematon": 2,
+              "ps": 7,
+              "kok": 10,
               "rkp": 3,
-              "pro yl": 3,
-              "kok": 8
+              "pro yl": 4
             },
             "ei": {
               "rkp": 9,
@@ -422,7 +505,20 @@
         "ref": "2/2022",
         "proposer": "Valtuutettu Jerri Kämpe-Hellenius",
         "party": null,
-        "name": "Jerri Kämpe-Hellenius"
+        "name": "Jerri Kämpe-Hellenius",
+        "first_signers_written": [
+          "Jerri Kämpe-Helleniuksen"
+        ],
+        "cosigners": [
+          "Katja Ylisiurua",
+          "Carl-Johan Kajanti",
+          "Jukka Ylikoski",
+          "Johanna Flem"
+        ],
+        "signers_evidence": "Aloitteen oli Jerri Kämpe-Helleniuksen lisäksi allekirjoittaneet seuraavat valtuutetut: Katja Ylisiurua, Carl-Johan Kajanti, Jukka Ylikoski, Johanna Flem ing, Josephine Frimodig, Jani Ekman, Liisa Kosonen, Ma",
+        "first_signers": [
+          "Jerri Kämpe-Hellenius"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus esittää kunnanvaltuustolle, että se pitää laadittua vastausta valtuustoaloitteeseen 2/2022 riittävänä ja aloitetta loppuun käsiteltynä. Kirkkonummen tulee tutustua Vaasan malliin",
@@ -444,8 +540,23 @@
         {
           "proposer": "Jerri Kämpe-Hellenius",
           "kind": "palautusehdotus",
-          "text": "Aloitteen mukaisesti aloitteeseen palataan kun on esittää Va a san malli ja sen kokemukset. Palautusehdotusta kannattivat Sini Felipe, Marjut Frantsi-Lankia, Patrik Lundell, Tony Björk, Josephine Frimodig, Ulf Kjerin, Ari Harinen, Jani Ekman, Katja Ylisiurua, Johanna Fleming, Tero Suominen, Tuovi Ronkainen ja Markus Myllyniemi. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja totesi että asiasta on äänestettävä",
+          "text": "Aloitteen mukaisesti aloitteeseen palataan kun on esittää Va a san malli ja sen kokemukset",
           "source": "introduction",
+          "seconders": [
+            "Sini Felipe",
+            "Marjut Frantsi-Lankia",
+            "Patrik Lundell",
+            "Tony Björk",
+            "Josephine Frimodig",
+            "Ulf Kjerin",
+            "Ari Harinen",
+            "Jani Ekman",
+            "Katja Ylisiurua",
+            "Johanna Fleming",
+            "Tero Suominen",
+            "Tuovi Ronkainen",
+            "Markus Myllyniemi"
+          ],
           "party": "rkp"
         }
       ]
@@ -564,7 +675,21 @@
         "ref": "11/2022",
         "proposer": "ä, ensimmäisinä allekirjoittajina Kim Liljequist, Josephine Frimodig ja Carl-Johan Kajanti",
         "party": "rkp",
-        "name": "Carl-Johan Kajanti"
+        "name": "Carl-Johan Kajanti",
+        "first_signers_written": [
+          "Kim Liljequist",
+          "Josephine Frimodig",
+          "Carl-Johan Kajanti"
+        ],
+        "cosigners": [
+          "Katja Ylis"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat: Kim Liljequist, Josephine Frimodig, Carl-Johan Kajanti, Katja Ylis iurua, Elina Kärkimaa, Timo Haapaniemi, Anna Sahiluom",
+        "first_signers": [
+          "Kim Liljequist",
+          "Josephine Frimodig",
+          "Carl-Johan Kajanti"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 11-2022 Kirkkonummen kunnan tulee heti vähentää energiankulutustaan nopeilla ja kustannustehokkailla ratkaisuilla Valtuustoaloite 11/2022: Kirkkonummen kunnan tulee heti vähentää energiankulutustaan nopeilla ja kustannustehokkailla ratkaisuilla Kunnanvaltuusto 05.09.2022 § 72 950/10.03.02.03/2022 RKP valtuustoryhmä, ensimmäisinä allekirjoittajina Kim Liljequist, Josephine Frimodig ja Carl-Johan Kajanti jättivät kunnanvaltuuston kokouksessa 5.9.2022 seuraavan aloitteen: \" Niin korona kuin Venäjän sotakin ovat johtaneet tilanteeseen, jossa sekä polttoaineiden että sähkön hinnat ovat nousseet huomattavasti lyhyehköllä ajanjaksolla. On vahvoja indikaattoreita siitä, että nämä hinnat myös jatkavat nousuaan tai ainakin pysyvät hyvin korkeina tulevaisuudessa. Sähköyhtiöt uusivat tänä päivänä sähkösopimuksia monin verroin korkeampaan hinta an kuin ennen, ja HSL varautuu kalliimpiin polttoaineiden hintoihin. Kyseessä on tilanne, joka heijastuu suoraan niihin kuntaosuuksiin, joita HSL:n jäsenten tulee maksaa. Lisäksi valmisteilla on, että sähkökriisin sattuessa tehdään hallittuja lyhyitä katko ksia sähkönjakeluun talven aikana. Yhdistettynä korkeaan inflaatioon tämä johtaa siihen, että kaupunkeja ja kuntia uhkaavat suuret talouskriisit, joihin sisältyy äkkinäisiä hintasokkeja ja karkaavia sähkön hintoja. Kuntien tulee ymmärtää, että nyt on hyvä aika selvittää ja tehdä päätöksiä vastatoimista, jotta ne voisivat mahdollisimman nopeasti turvata taloutensa mahdollisimman hyvin. Tämä koskee myös Kirkkonummen kuntaa. On tullut tietoon, että vuonna 2022 energian kustannukset ylittävät budjetoidut vara t ainakin 650 000 €:ll a. Tämä on liikaa kunnalle, jolla on edessään merkittävät säästötoimet. Me allekirjoittaneet kysymme, onko summan pakko kasvaa niin suureksi (tai jopa suuremmaksi), vai olisiko toimenpiteitä, joiden avulla voisi saavuttaa yksinkerta isia ja nopeita säästöjä? Lisäksi olisi tärkeää ja esimerkillistä, että kunta osallistuisi sähkönsäästötalkoisiin, joita suunnitellaan maanlaajuisiksi vuodelle 2022. Siksi me allekirjoittaneet kehotamme Kirkkonummen kuntaa välittömästi aloittamaan selvity ksen mahdollisuuksista vähentää sähkön ja fossiilisten polttoaineiden kulutusta sekä kriittisesti tarkastelemaan riskienhallintaansa näiden taloudellisten riskien osalta. Tulisi keskittyä löytämään yksinkertaisia ja järkeviä innovatiivisia ratkaisuja, joid en toteuttaminen olisi nopeaa ja kustannustehokasta *. Kirkkonummen tulisi kantaa kortensa kekoon sähkönsäästötalkoissa. Kirkkonummella 25.8.2022 Kim Liljequist (SFP), Josephine Frimodig (SFP), Carl-Johan Kajanti (SFP) * = muutama esimerkki: täytyykö kannettavien tietokoneiden / pöytätietokoneiden oheislaitteineen aina olla latauksessa, vai voisiko kuvitella, että ne eivät olisi kytkettyinä sähköverkkoon ollessaan valmiustilassa tai sammutettuina? Voisiko kuvitella raken nusten sisälämpötilojen alentamista 1-2 asteella tai uimahallin veden lämpötilaa tilapäisesti? Voisiko katuvalaistusta aikaoptimoida tai vähentää paikoitellen? \" Aloitteen allekirjoittivat: Kim Liljequist, Josephine Frimodig, Carl-Johan Kajanti, Katja Ylis iurua, Elina Kärkimaa, Timo Haapaniemi, Anna Sahiluoma, Leena Virkki, Marko Kari, Liisa Kosonen, Kim Åström, Kari Virtanen, Jani Ekman, Urho Blom, Ulf Kjerin, Hans Hedberg, Anna Aintila, Stefan Gustafsson, Henri Annila, Marjut Frantsi-Lankia, Minna Hakapää , Antti Kilappa, Johanna Fleming, Paula Oittinen, Maarit Orko, Piia Aallonharja, Ville Salminen, Jussi Määttä, Tony Björk, Kim Männikkö, Martin Valtonen, Markus Myllyniemi, Anna Presnukhina, Patrik Lundell, Tuovi Ronkainen, Sini Felipe, Tero Suominen, Ari Harinen, Ronja Karkinen ja Krista Petäjäjärvi",
@@ -594,7 +719,30 @@
         "ref": "12/2022",
         "proposer": "Markus Myllyniemi",
         "party": null,
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Leena Virkki",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Kari Virtanen",
+          "Kim Åström",
+          "Timo Haapaniemi",
+          "Jani Ekman",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Kim Liljequist",
+          "Martin Valton"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Vihreän valtuustoryhmän Markus Myl lyniemen lisäksi: Reetta Hyvärinen, Katja Ylisiurua, Johanna Fleming, Leena Virkki, Marko Kari, Liisa Kosonen, Kari Virtanen, Kim Åström,",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 12-2022 Kirkkonummen liittyminen mukaan Pidä Saaristo Siistinä ryn Mahanpuruja muovista -kampanjaan Valtuustoaloite 12/2022: Kirkkonummen liittyminen mukaan Pidä Saaristo Siistinä ry:n Mahanpuruja muovista -kampanjaan Kunnanvaltuusto 05.09.2022 § 73 958/00.04.02/2022 Markus Myllyniemi jätti kunnanvaltuuston kokouksessa 5.9.2022 seuraavan aloitteen: \" Roskaantuminen ja mikromuovi ovat uusimpia ongelmia, jotka uhkaavat suomalaisia vesistöjä ja Itämerta. Muoviroska päätyy järviin ja mereen erityisen helposti huleveden mukana, joka johdetaan lähes kaikkialla suoraan puhdistamatta lähimpään vesistöön. Mikromuovien vaikutuksia kala- ja muihin eliölajeihin ei vielä täysin tunneta, mutta niiden tiedetään ainakin nostavan eläinten stressitasoja, kulkeutuvan ylöspäin ravintoketjussa aina ihmisiin asti ja imevän itseensä haitta-aineita ympäristössä. Monet merieläimet voivat myös takertua, tukehtua ja nälkiintyä muoviroskan vuoksi, kun sen kappaleet täyttävät niiden mahalaukun ja suoliston. Muoviroskan vesistökuormituk sen vähentämiseksi Pidä Saaristo Siistinä ry. on käynnistänyt Mahanpuruja muovista -viestintäkampanjan, jonka tavoitteena on vähentää muoviroskaamisen määrää \"nudging\"-tekniikkaa ja positiivista vaikuttamista hyödyntäen. Kampanjassa hulevesikaivot, roskapi steet ja tuhkikset tehdään entistä näkyvämmäksi hyödyntäen hauskoja värejä, tarroja ja kylttejä. Tästä paras esimerkki ovat kaivonkansien ympärille suunnitellut kalakuvat, joissa kaivo on kalan suu, jonne roskat joutuvat hulevesien mukana. Mahanpuruja muo vista -kampanja on saanut rahoitusta ympäristöministeriöltä, minkä ansiosta siihen osallistuminen aiheuttaa kunnille vain muutaman tuhannen euron kustannukset. Viestintäkampanjassa mukana ovat yhteensä 16 kuntaa ja kaupunkia ympäri Suomen mukaan lukien Esp oo, Helsinki, Kauniainen, Vantaa ja Vihti. Me allekirjoittaneet esitämme, että Kirkkonummen kunta osallistuu Mahanpuruja muovista -viestintäkampanjaan vuodesta 2023 alkaen. Markus Myllyniemi \" Aloitteen allekirjoittivat Vihreän valtuustoryhmän Markus Myl lyniemen lisäksi: Reetta Hyvärinen, Katja Ylisiurua, Johanna Fleming, Leena Virkki, Marko Kari, Liisa Kosonen, Kari Virtanen, Kim Åström, Timo Haapaniemi, Jani Ekman, Tuovi Ronkainen, Sini Felipe, Antti Kilappa, Minna Hakapää, Kim Liljequist, Martin Valton en, Tony Björk, Josephine Frimodig, Anna Aintila, Ulf Kjerin, Urho Blom, Ville Salminen ja Krista Petäjäjärvi",

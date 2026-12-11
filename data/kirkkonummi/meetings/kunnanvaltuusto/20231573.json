@@ -290,7 +290,47 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231573-5-99459.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ville Salminen",
+          "kind": "vastaehdotus",
+          "text": "Lisäys 30 000 euroa budjettiin. Kohdennetaan 30 000 € sivulla 47 mainittuihin sivistystoimen ja sivulla 54 mainittuihin suomenkielisten opetuspalveluiden ja sivulla 62 mainittuihin ruotsinkielisten opetuspalveluiden toimintaympäristön muutoksista johtuviin toimenpiteisiin, toimialan katsomiin kohteisiin, huomioiden kuntalaisille tehtävän hyvinvointi- ja turvallisuuskyselyn tulokset",
+          "source": "header",
+          "seconders": [
+            "Arttu Lankinen",
+            "Johanna Järvinen",
+            "Jani Kähkönen",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Ulf Kjerin",
+            "Kim Liljequist",
+            "Anneli Granström",
+            "Kari Virtanen",
+            "Jani Ekman",
+            "Kim Åström",
+            "Patrik Lundell",
+            "Marko Kari",
+            "Jussi Määttä",
+            "Hannu Valtanen",
+            "Urho Blom",
+            "Matti Kaurila"
+          ],
+          "proposer_written": "Ville Salmisen",
+          "party": "ps"
+        },
+        {
+          "proposer": "Katja Ylisiurua",
+          "kind": "vastaehdotus",
+          "text": "s. 69 toiseksi viimeinen rivi ja s. 74 viimeinen kappale Poistetaan maininnat siitä, että puunmyyntituloilla katetaan vähintään metsien hoidon kustannukset",
+          "source": "header",
+          "seconders": [
+            "Minna Hakapää",
+            "Anna Aintila"
+          ],
+          "proposer_written": "Katja Ylisiuruan",
+          "party": "vas"
+        }
+      ]
     },
     {
       "id": "20231573-6",

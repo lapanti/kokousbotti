@@ -55,7 +55,21 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "evastysehdotus",
+          "text": "Pyritään tiivistämään hankinta-aikataulua niin, että kilpailutusvaihe päättyy maaliskuussa ja käyttöönotto alkaa huhtikuussa. Tuotantokäytön aloitusta pyritään myös aientamaan syksyyn 2025",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Ulf Kjerin",
+            "Piia Aallonharja"
+          ],
+          "party": "kok",
+          "proposer_written": "Haapaniemi Timo"
+        }
+      ]
     },
     {
       "id": "20251946-4",
@@ -226,8 +240,16 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "palautusehdotus",
-          "text": "Lumo-ohjelma palautus (Kjerin Ulf): Lumo-ohjelma on laaja kokonaisuus ja edustaa uutta ajattelua. Luottamushenkilöiden tiedot sen sisällöstä on hyvin vaihteleva. Ehdotan, että Lumo-ohjelma palautetaan jatkovalmisteluun ja palautuksen aikana järjestetään kunnanhallituksen jäsenille iltakoulun. Tavoitteena että ohjelma käsitellään samassa kunnanvaltuuston kokouksessa metsäohjelman kanssa vielä tämän valtuustokauden aikana. Palautusehdotusta kannattivat Matti Kaurila, Timo Haapaniemi, Anna Aintila, Ari Harinen, Piia Aallonharja ja Carl-Johan Kajanti. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Lumo-ohjelma palautus (Kjerin Ulf): Lumo-ohjelma on laaja kokonaisuus ja edustaa uutta ajattelua. Luottamushenkilöiden tiedot sen sisällöstä on hyvin vaihteleva. Ehdotan, että Lumo-ohjelma palautetaan jatkovalmisteluun ja palautuksen aikana järjestetään kunnanhallituksen jäsenille iltakoulun. Tavoitteena että ohjelma käsitellään samassa kunnanvaltuuston kokouksessa metsäohjelman kanssa vielä tämän valtuustokauden aikana",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Timo Haapaniemi",
+            "Anna Aintila",
+            "Ari Harinen",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti"
+          ],
           "party": "rkp"
         },
         {
@@ -235,6 +257,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]
@@ -364,7 +387,39 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20251946-8-119310.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Tehtaan rakentamisen ja toiminnan arvioidaan lisäävän kantatie 51:n liikennemääriä merkittävästi. Sekä tehtaan rakentamisesta että toiminnasta aiheutuvalla liikennemäärän kasvulla on kielteisiä vaikutuksia liikenneturvallisuuteen. Lisääntyvä raskas liikenne lisää riskejä liikenneonnettomuuksille, erityisesti Satamatiellä, mutta myös kantatie 51:llä Karjaan ja Kirkkonummen välillä, mikä jo nykytilanteessa on onnettomuuksille altis. Kirkkonummi kiirehtii Kantatielle 51 tarvittavia toimenpiteitä",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Timo Haapaniemi",
+            "Kati Kaihlaranta",
+            "Antti Kilappa",
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "Lisätään lausuntoon maininta valtatien 51 kehittämishankkeiden kiirehtimisestä liikenteen sujuvuuden ja turvallisuuden takaamiseksi Kirkkonummella",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Kati Kaihlaranta",
+            "Ulf Kjerin",
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20251946-9",

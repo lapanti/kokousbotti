@@ -87,8 +87,15 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "Lisätään s. 37 tavoitteeseen \"liikunnallisen elämäntavan edistäminen\" toimenpide \"Kannustetaan koulumatkojen kulkemiseen jalan tai pyörällä.\" ja toteutuksen arviointiin \"Kävellen ja pyöräillen kouluun liikkuvien osuus.\" Lisäysehdotusta kannattivat Sanni Jäppinen, Sari Haapasaari, Kim Åström, Viveca Lindgren ja Antti Kilappa",
+          "text": "Lisätään s. 37 tavoitteeseen \"liikunnallisen elämäntavan edistäminen\" toimenpide \"Kannustetaan koulumatkojen kulkemiseen jalan tai pyörällä.\" ja toteutuksen arviointiin \"Kävellen ja pyöräillen kouluun liikkuvien osuus.\"",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Sari Haapasaari",
+            "Kim Åström",
+            "Viveca Lindgren",
+            "Antti Kilappa"
+          ],
           "party": "vihr"
         }
       ]
@@ -552,7 +559,40 @@
         "ref": "4/2026",
         "proposer": "i päätösehdotuksen mukaisesti.   Selostus   Kunnanhallituksen puheenjohtaja Anna Sahiluoma",
         "party": null,
-        "name": "Anna Sahiluoma"
+        "name": "Anna Sahiluoma",
+        "first_signers_written": [
+          "Anna Sahiluoman"
+        ],
+        "cosigners": [
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Marjut Frantsi-Lankia",
+          "Timo Haapaniemi",
+          "Minna Hakapää",
+          "Hans Hedberg",
+          "Sanni Jäppinen",
+          "Antti Kilappa",
+          "Maiju Kiukas",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Eero Lankia",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Sami Ragnell",
+          "Suvi Tapio",
+          "Henri Taussi",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Anna Sahiluoman lisäksi valtuustoaloitteen allekirjoittivat Urho Blom, Heidi Castrén, Jani Ekman, Miika Engström, Marjut Frantsi-Lankia, Timo Haapaniemi, Minna Hakapää, Hans Hedber",
+        "first_signers": [
+          "Anna Sahiluoma"
+        ]
       }
     },
     {

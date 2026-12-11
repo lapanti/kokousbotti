@@ -124,8 +124,13 @@
         {
           "proposer": "Piia Aallonharja",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus päättää 1 hyväksyä liitteenä olevan ostopalvelusopimuksen yritysneuvontapalveluiden tuottamisesta Kirkkonummen, Siuntion ja Vihdin kesken. Sopimuksen tekeminen edellyttää, että Siuntio ja Vihti omalta osaltaan hyväksyvät sopimuksen. 2 että sopimus irtisanotaan 30.9.2024 mennessä, jolloin se päättyy 31.12.2024. 3 että kunnanjohtajalle myönnetään oikeus tehdä tarvittaessa teknisluontoisia muutoksia ostosopimukseen. 4 kehottaa virkahenkilöstöä viipymättä käynnistämään valmistelun Kirkkonummen yritysneuvontapalveluiden tuottamisesta 1.1.2025 alkaen sekä samalla selvittämään sopimusosapuolten valmiuden osallistua kyseiseen yhteistoimintaan 2025 eteenpäin esimerkiksi työllisyysalueen yhteisen kehitysyhtiön muodossa 5 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa",
+          "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Anna Sahiluoma",
+            "Anneli Granström"
+          ],
           "party": "ps"
         }
       ]
@@ -179,23 +184,101 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ehdotan seuraavat muutokset kuntastrategiaan: sivu 3 metropolialueen halutuin ja elinvoimaisin kunta. (ei pikkukaupunki) sivu 6 kolmannen kappaleen lisäyksenä, Kirkkonummella maaseutuelinkeinot ovat elinvoimaisia ja edistämme ruoan lähituotantoa. viimeinen kappale kuuluu seuraavasti: Vahvistamme yhteistyöverkostoja muiden kuntien, elinkeinoelämän sekä kolmannen sektorin kanssa. sivu 7 otsikko Metropolialueen halutuin, virein ja elinvoimaisin kunta. (ei pikkukaupunki) toinen kappale: Kasvamme suunnitelmallisesti ja hallitusti. Kaavoitamme pientalovaltaisesti luonnonläheisiä, viihtyisiä ja turvallisia asuinalueita. Palvelutarjontamme vastaa kasvavan ja ikääntyvän väestön tarpeisiin. Kuudes kappale: lisätään merellisyyden jälkeen järvet",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Anna Aintila",
+            "Kim Männikkö",
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Ulf Kjerinin",
           "party": "rkp"
         },
         {
           "proposer": "Timo Haapaniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Sivu 10: Vapaa-ajan asuntojen kehitys SEN SIJAAN Pientaloasuntojen määrän kehitys",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Anneli Granström",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
+        },
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Sivu 10: Verotulot asukasta kohti SEN JÄLKEEN UUSI KOHTA Yhteisöverotulojen kehitys",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Kim Männikkö",
+            "Anneli Granström",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Timo Haapaniemen",
           "party": "kok"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
+          "text": "Kirkkonummi 700 vuotta sivistystä -kartan Valtatie 1 kyltti moottoritien oikean reunaan ja kyltin teksti VEIKKOLA >",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anna Sahiluoma",
+            "Markus Myllyniemi",
+            "Anneli Granström",
+            "Anna Aintila"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "Valtuutetaan viranhaltijat tekemään s. 9 karttaan kokouksessa esille tuodut tarkoituksenmukaiset muutokset. Esimerkiksi koulut, puolustusvoimat ja hyvinvointikeskus",
+          "source": "header",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Piia Aallonharja",
+            "Kati Kaihlaranta",
+            "Timo Haapaniemi",
+            "Anna Aintila",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
+        },
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan sivulta 11 sana Toimintapaohjeet",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Ari Harinen"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
+        },
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "vastaehdotus",
           "text": null,
           "source": "order",
-          "party": "kok"
+          "seconders": [],
+          "party": "pro yl"
         }
       ]
     },

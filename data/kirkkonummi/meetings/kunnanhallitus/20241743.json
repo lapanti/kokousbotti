@@ -75,8 +75,12 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Messualueelle ei tulisi suunnitella talotyyppejä, joiden kehittäminen markkinaehtoisesti on haastavaa. Evästysehdotusta kannattivat Timo Haapaniemi ja Anneli Granström. Kunnanhallituksen jäsenet esittivät kysymyksiä ja lisäselvityspyyntöjä seuraavaa 10.6.2024 kunnanhallituksen käsittelyä varten",
+          "text": "Messualueelle ei tulisi suunnitella talotyyppejä, joiden kehittäminen markkinaehtoisesti on haastavaa",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]

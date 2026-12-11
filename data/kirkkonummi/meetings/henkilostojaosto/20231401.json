@@ -97,8 +97,14 @@
         {
           "proposer": "Anita Forssén",
           "kind": "vastaehdotus",
-          "text": "päätösehdotukseen: Vinkkipalkkio maksetaan kuuden kuukauden tai sen pidemmistä määräaikaisuuksista ja vakituisista rekrytoinneista. Lisäystä kannattivat Ville Salminen, Jyki Grönlund, Anna-Mari Toikka ja Tarja Siivonen",
+          "text": "päätösehdotukseen: Vinkkipalkkio maksetaan kuuden kuukauden tai sen pidemmistä määräaikaisuuksista ja vakituisista rekrytoinneista",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Jyki Grönlund",
+            "Anna-Mari Toikka",
+            "Tarja Siivonen"
+          ],
           "party": "rkp"
         }
       ]
@@ -125,8 +131,15 @@
         {
           "proposer": "Anita Forssén",
           "kind": "evastysehdotus",
-          "text": "Rekrytointilisän vaikuttavuutta selvitetään ja raportoidaan vuosittain henkilöstöjaostolle. Rekrytointipalkkioon oikeuttavat tehtävät tarkistetaan vuosittain yhteistoimintaryhmässä ja henkilöstöjaostossa. Evästystä kannattivat Ville Salminen, Anna-Mari Toikka, Kati Kaihlaranta, Jyki Grönlund ja Tarja Siivonen",
+          "text": "Rekrytointilisän vaikuttavuutta selvitetään ja raportoidaan vuosittain henkilöstöjaostolle. Rekrytointipalkkioon oikeuttavat tehtävät tarkistetaan vuosittain yhteistoimintaryhmässä ja henkilöstöjaostossa",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Anna-Mari Toikka",
+            "Kati Kaihlaranta",
+            "Jyki Grönlund",
+            "Tarja Siivonen"
+          ],
           "party": "rkp"
         }
       ]

@@ -117,7 +117,20 @@
         "ref": "17/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Carl-Johan Kajanti",
+          "Irja Bergholm",
+          "Marjut Frantsi-Lankia",
+          "Linda Basilier",
+          "Antti Kilappa",
+          "Outi Saloranta-Eriksson",
+          "Timo Haapaniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Virheän valtuustoryhmän lisäksi seuraavat valtuutetut: Miika Engström, Carl-Johan Kajanti, Irja Bergholm, Marjut Frantsi-Lankia, Linda Basilier, Antti Kilappa, Outi Saloranta-",
+        "first_signers": []
       },
       "sections": {
         "paatos": "Henkilöstöjaosto päätti ehdotuksen mukaisesti",

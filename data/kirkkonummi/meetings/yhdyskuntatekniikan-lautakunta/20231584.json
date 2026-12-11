@@ -49,7 +49,21 @@
         "ref": "3/2016",
         "proposer": "ä hetkellä kovin valoisat.         Selostus   Antti Kilappa ensimmäisenä allekirjoittajana",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Antti Kilappa"
+        ],
+        "cosigners": [
+          "Ari Harinen",
+          "Anders Adlercreutz",
+          "Raija Vahasalo",
+          "Johanna Isomäki-Reik",
+          "Pekka Sinisalo"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet myös seuraavat valtuutetut: Ari Harinen, Anders Adlercreutz, Raija Vahasalo, Johanna Isomäki-Reik ja Pekka Sinisalo. Vastaus valtuustoaloitteese",
+        "first_signers": [
+          "Antti Kilappa"
+        ]
       },
       "sections": {
         "valmistelija": "Yhdyskuntatekniikan johtaja Anna-Kaisa Kauppinen, elinvoimapäällikkö Susanna Hyvärinen, kunnanarkkitehti Tero Luomajärvi, asemakaavapäällikkö Simon Store, kunnangeodeetti Otso Kärkkäinen, maankäyttöinsinööri Aija Aunio, etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -65,22 +79,43 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "Evästys: Kantvikin osayleiskaavan alue on hyvin potentiaalinen asuntomessualue. Se voisi tehokkaalla ja laadukkaalla puurakentamisella olla viihtyisä, vehreä ja merellinen alue, mikä hyvillä lähipalveluilla ja saaristotyyppisellä luontoa kunnioittavalla ilmeellä ja uusiutuvalla energialla houkuttelisi asukkaita vauvasta vaariin. Alueen houkuttelevuutta parannetaan panostamalla mm. esteettömyyteen, hyviin kulkuyhteyksiin sekä asuntojen ja omakotitalojen + tonttien riittävän isoon kokoon. Aleksander Polkko, Ronja Karkinen, Kim Åström, Tarja Ketola, Jenny Snellman, Teemu Kelkka ja Hannu Valtanen kannattivat ehdotusta",
+          "text": "Evästys: Kantvikin osayleiskaavan alue on hyvin potentiaalinen asuntomessualue. Se voisi tehokkaalla ja laadukkaalla puurakentamisella olla viihtyisä, vehreä ja merellinen alue, mikä hyvillä lähipalveluilla ja saaristotyyppisellä luontoa kunnioittavalla ilmeellä ja uusiutuvalla energialla houkuttelisi asukkaita vauvasta vaariin. Alueen houkuttelevuutta parannetaan panostamalla mm. esteettömyyteen, hyviin kulkuyhteyksiin sekä asuntojen ja omakotitalojen + tonttien riittävän isoon kokoon",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Ronja Karkinen",
+            "Kim Åström",
+            "Tarja Ketola",
+            "Jenny Snellman",
+            "Teemu Kelkka"
+          ],
           "party": "rkp"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Huolehditaan sopimuksissa, suunnittelussa sekä asuntojen koon suhteen siitä, että varmistetaan rakennusten rakentuminen ja menekki. Tarja Ketola, Kim Åström, Kim Liljequist, Jenny Snellman, Hannu Valtanen ja Aku Leijala kannattivat ehdotusta",
+          "text": "Huolehditaan sopimuksissa, suunnittelussa sekä asuntojen koon suhteen siitä, että varmistetaan rakennusten rakentuminen ja menekki",
           "source": "introduction",
+          "seconders": [
+            "Tarja Ketola",
+            "Kim Åström",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Hannu Valtanen",
+            "Aku Leijala"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "evastysehdotus",
-          "text": "On harkittava onko Asuntomessut enää tätä päivää, konsepti on jo melko iäkäs.Tarvitseeko Kirkkonummi tunnettuutta Asuntomessujen kautta vai voidaanko tavoite saavuttaa muutenkin, esimerkiksi järjestämällä jonkin esillä ollevan alueen suunnittelukilpailu. Elämme melko epävakaita aikoja maailmanlaajuisesti eivätkä kuntataloudenkaan näkymät ole tällä hetkellä kovin valoisat. Hannu Valtanen, Tarja Ketola ja Teemu Kelkka kannattivat esitystä",
+          "text": "On harkittava onko Asuntomessut enää tätä päivää, konsepti on jo melko iäkäs.Tarvitseeko Kirkkonummi tunnettuutta Asuntomessujen kautta vai voidaanko tavoite saavuttaa muutenkin, esimerkiksi järjestämällä jonkin esillä ollevan alueen suunnittelukilpailu. Elämme melko epävakaita aikoja maailmanlaajuisesti eivätkä kuntataloudenkaan näkymät ole tällä hetkellä kovin valoisat",
           "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Tarja Ketola",
+            "Teemu Kelkka"
+          ],
           "party": "sdp"
         }
       ]
@@ -145,6 +180,7 @@
           "kind": "vastaehdotus",
           "text": "Yhdyskuntatekniikan lautakunta hyväksyy korvausvaatimuksen. Hyväksytään ne kulut koknaisuudessaan, mistä hakijalla on esittää tositteet. Esitys raukesi kannattamattomana",
           "source": "introduction",
+          "seconders": [],
           "party": "ps"
         }
       ]

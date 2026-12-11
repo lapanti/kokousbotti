@@ -388,6 +388,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         },
         {
@@ -395,6 +396,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kesk"
         }
       ]
@@ -423,7 +425,41 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241871-7-116136.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Tuovi Ronkainen",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuusto esittää valmistelutoiveena sivistystoimen hallinto- ja kehittämispalveluihin (vrt s. 44-45), että käyttösuunnitelmiin lisätään hanke, jolla kehitetään perusopetuksen vuosiluokkien 7-9 oppilaiden osallisuutta, yhteistä tekemistä yhteisön hyväksi ja lisätään hyvinvointia kouluyhteisössä. Toiminnan rahoitus osoitetaan olemassa olevasta talousarviosta",
+          "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Tero Suominen",
+            "Sini Felipe",
+            "Timo Haapaniemi",
+            "Kari Virtanen",
+            "Matti Kaurila",
+            "Marjut Frantsi-Lankia",
+            "Marko Kari",
+            "Ulla Seppälä",
+            "Kim Åström",
+            "Antti Kilappa",
+            "Jussi Määttä",
+            "Antti Salonen",
+            "Minna Hakapää",
+            "Noora Piili",
+            "Urho Blom",
+            "Leena Virkki",
+            "Ulf Kjerin",
+            "Kati Kaihlaranta",
+            "Aleksander Polkko",
+            "Martin Valtonen"
+          ],
+          "party": "sdp",
+          "unresolved": [
+            "Jan Ekman"
+          ]
+        }
+      ]
     },
     {
       "id": "20241871-8",
@@ -484,7 +520,8 @@
             "Felipe Sini",
             "Granström Anneli",
             "Björk Tony",
-            "Harinen Ari Polkko Aleksander",
+            "Harinen Ari",
+            "Polkko Aleksander",
             "Hedberg Hans",
             "Gustafsson Stefan",
             "Tamm Irja",
@@ -536,12 +573,21 @@
             "ei": 16,
             "tyhja": 0
           },
+          "names_split": [
+            {
+              "outcome": "jaa",
+              "from": "Harinen Ari Polkko Aleksander",
+              "to": [
+                "Harinen Ari",
+                "Polkko Aleksander"
+              ]
+            }
+          ],
           "parties": {
             "jaa": {
-              "sdp": 4,
-              "ps": 4,
+              "sdp": 5,
+              "ps": 5,
               "rkp": 8,
-              "tuntematon": 1,
               "vihr": 7,
               "pro yl": 4,
               "vas": 1,
@@ -565,8 +611,7 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Jani Ekmanin muutosehdotusta äänestävät EI — annettiin 31 JAA ja 16 EI ääntä."
-          },
-          "suspect": true
+          }
         },
         {
           "jaa": [
@@ -713,8 +758,19 @@
         {
           "proposer": "Jani Ekman",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan seuraava teksti: \", jotka eivät ole ostaneet tai vuokranneet kunnalta tonttia viimeisen viiden vuoden aikana tonttihaun päättymispäivästä laskettuna ja joilla ei ole voimassa olevaa tonttivarausta. Mikäli tontteja jää ensimmäisen hakukierroksen jälkeen jakamatta, on myös niillä mahdollisuus ostaa tontteja, jotka ovat ostaneet kunnalta tontteja viimeisen viiden vuoden aikana.\" Perustelut: Ehto, jonka mukaan tontteja eivät voi hakea henkilöt, jotka ovat ostaneet tai vuokranneet kunnalta tontin viimeisen viiden vuoden aikana, on ongelmallinen mm. seuraavista syistä: 1) Kirkkonummen kunta ei ole pitkään aikaan luovuttanut tontteja. Tilanne olisi eri, jos tontteja luovutettaisiin valtuuston päättämällä tavalla noin 50kpl vuodessa. 2) Rajoitus koskee vain pientä ryhmää (41 henkilöä), joten heidän mahdollisuutensa osallistua arvontaan ovat tarpeettomasti ja epätasapuolisesti rajatut",
+          "source": "header",
+          "seconders": [
+            "Aku Leijala",
+            "Ville Salminen",
+            "Jussi Määttä",
+            "Matti Kaurila",
+            "Marko Kari",
+            "Hannu Valtanen",
+            "Ulla Seppälä",
+            "Kari Virtanen"
+          ],
+          "proposer_written": "Jani Ekmanin",
           "party": "kok"
         }
       ]

@@ -191,7 +191,52 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231435-5-89684.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Elina Kärkimaa",
+          "kind": "ponsiehdotus",
+          "text": "HR:n tulisi keskustella mahdollisimman monen lähtijän kanssa, ja kaivaa lisätietoja lähdön syistä. Lähtijöillä on korvaamattoman tärkeää tietoa, jota on hyödynnettävä anonyyminä toiminnan kehittämisessä",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Paula Oittinen",
+            "Sini Felipe",
+            "Maarit Orko",
+            "Jani Ekman",
+            "Tuovi Ronkainen",
+            "Kari Virtanen",
+            "Hannu Valtanen",
+            "Leena Virkki",
+            "Katja Ylisiurua",
+            "Ulla Seppälä",
+            "Mikko Elfving",
+            "Sari Haapasaari",
+            "Johanna Fleming",
+            "Aku Leijala",
+            "Carl-Johan Kajanti",
+            "Anna Sahiluoma",
+            "Kim Liljequist",
+            "Nina Bogatenko",
+            "Patrik Lundell",
+            "Ulf Kjerin",
+            "Urho Blom",
+            "Jenny Mäkinen",
+            "Martin Valtonen",
+            "Linda Basilier",
+            "Kim Åström",
+            "Antti Kilappa",
+            "Timo Haapaniemi",
+            "Ari Harinen",
+            "Tony Björk",
+            "Reetta Hyvärinen"
+          ],
+          "proposer_written": "Elina Kärkimaan",
+          "party": "vihr",
+          "unresolved": [
+            "Saara Huhmarniem"
+          ]
+        }
+      ]
     },
     {
       "id": "20231435-6",
@@ -271,7 +316,21 @@
         "ref": "13/2021",
         "proposer": "Pro Kirkkonummen valtuustoryhmä",
         "party": "prok",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Noora Piili",
+          "Outi Saloranta-Eriksson",
+          "Antti Kilappa",
+          "Anni-Mari Syväniemi",
+          "Elina Utriainen",
+          "Pekka M. Sinisalo",
+          "Minna Hakapää",
+          "Tony Björk",
+          "Piia Aallonharja"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Pro Kirkkonummen valtuustoryhmä / Noora Piili, Outi Saloranta-Eriksson, Antti Kilappa, Anni-Mari Syväniemi, Elina Utriainen, Pekka M. Sinisalo, Minna Haka",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 13/2021: Sisäisen tarkastajan palkkaaminen kuntaan Vastaus valtuustoaloitteeseen 13/2021: Sisäisen tarkastajan palkkaaminen kuntaan Kunnanvaltuusto 22.05.2023 § 43 504/02.02.01/2021",
@@ -290,7 +349,40 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231435-9-50779.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Antti Salonen",
+          "kind": "ponsiehdotus",
+          "text": "Sisäisen tarkastajan kartoitus kunnan organisaatiosta tai mahdollinen ulkopuolelta palkkaaminen tulee olla selvitettynä vuoden 2024 budjetin käsittelyyn mennessä",
+          "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Aku Leijala",
+            "Aleksander Polkko",
+            "Antti Kilappa",
+            "Ari Harinen",
+            "Katja Ylisiurua",
+            "Patrik Lundell",
+            "Kim Åström",
+            "Mikko Elfving",
+            "Hannu Valtanen",
+            "Pekka Sinisalo",
+            "Kari Virtanen",
+            "Ville Salminen",
+            "Kim Liljequist",
+            "Ulf Kjerin",
+            "Martin Valtonen",
+            "Ulla Seppälä",
+            "Tuovi Ronkainen",
+            "Jani Ekman",
+            "Sari Haapasaari",
+            "Linda Basilier",
+            "Jerri Kämpe-Hellenius",
+            "Tony Björk"
+          ],
+          "party": "pro yl"
+        }
+      ]
     }
   ],
   "id": "20231435",

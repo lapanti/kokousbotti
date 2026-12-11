@@ -152,7 +152,19 @@
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaehdotusta äänestävät JAA ja ne, jotka kannattavat Ronja Karkisen muutosesitystä äänestävät EI — annettiin 8 JAA ja 5 EI ääntä."
           },
-          "suspect": true
+          "suspect": true,
+          "count_mismatch": {
+            "names": {
+              "jaa": 7,
+              "ei": 5,
+              "tyhja": 0
+            },
+            "totals": {
+              "jaa": 8,
+              "ei": 5,
+              "tyhja": 0
+            }
+          }
         }
       ],
       "sections": {
@@ -192,15 +204,65 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kestävän talouskasvun päätösehdotus nro 3. koskien kiinteistöveroa muutetaan muotoon: \"Kiinteistöveron nostamisesta / sen tulevasta tasosta ei tehdä linjausta vielä, vaan todetaan tämän olevan mahdollisuus ja lisätään mahdollisiin toimenpiteisiin vuoden 2025 budjettineuvotteluihin. Jos niissä päädytään nostamaan kiinteistöveroa, niin otetaan samalla myös kantaa korotuksen suuruuteen.\"",
+          "source": "header",
+          "seconders": [
+            "Ulf Kjerin",
+            "Martin Valtonen",
+            "Kim Åström",
+            "Urho Blom",
+            "Viveca Lindgren",
+            "Jani Kähkönen",
+            "Ronja Karkinen",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Lisäys 1. kohdan 1. kappaleen loppuun “Osana jatkuvaa talouden tasapainottamistyötä reagoimme tarvittaessa muuttuneisiin talouden reunaehtoihin myös talousarviovuosien aikana.”",
+          "source": "header",
+          "seconders": [
+            "Martin Valtonen",
+            "Jani Kähkönen",
+            "Kim Liljequist",
+            "Urho Blom",
+            "Ulf Kjerin",
+            "Viveca Lindgren",
+            "Sari Haapasaari",
+            "Ronja Karkinen",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Urho Blom",
+          "kind": "vastaehdotus",
+          "text": "Lisäys, linjaus 6. Lisäys hankintojen tehostamisesta, uusi periaatelinjaus (6.).: Kunnanhallitus on kokouksessaan 9.6.2025 Vuoden 2026 talousarvion laadintakehyksen käsittelyssä (Kunnanhallitus 9.6.2025 § 222) päättänyt, että \"Kunnan hankintoja tehostetaan noin 1 MEUR:illa / annum.\" Osana Kestävän kuntatalouden ohjelmaa linjataan, että kunnan hankintojen tehostaminen käynnistetään viipymättä. Tarvittaessa voidaan hyödyntää ulkopuolista asiantuntemusta ja osaamista",
+          "source": "header",
+          "seconders": [
+            "Martin Valtonen",
+            "Ulf Kjerin",
+            "Jani Kähkönen",
+            "Kim Liljequist",
+            "Viveca Lindgren",
+            "Kim Åström"
+          ],
+          "proposer_written": "Urho Blomin",
+          "party": "kok"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan linjauksista maininta yhteistoimintaneuvotteluista",
+          "source": "header",
+          "seconders": [
+            "Sini Felipe"
+          ],
+          "proposer_written": "Ronja Karkisen",
           "party": "vihr"
         }
       ]
@@ -331,7 +393,21 @@
         "ref": "9/2024",
         "proposer": "e valmisteltavaksi.   Selostus   Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [],
+        "cosigners": [
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Markus Myllyniemi",
+          "Irja Tamm"
+        ],
+        "signers_evidence": "valtuustoaloitteen allekirjoittivat seuraavat valtuutetut / varavaltuutetut: Sini Felipe, Johanna Fleming, Sanni Jäppinen, Ronja Karkinen, Elina Kärkimaa, Markus Myllyniemi ja Irja Tamm. Navi",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite 9-2024 allekirjoituksineen - Kirkkonummen taisteltava asunnottomuutta vastaan (pdf 1.09 mb) Kokousasian teksti Vastaus valtuustoaloitteeseen 9/2024: Kirkkonummen taisteltava asunnottomuutta vastaan, Kv Kunnanhallitus 29.09.2025 § 310 763/10.04.00/2024",

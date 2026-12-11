@@ -266,16 +266,55 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kaavan jatkosuunnittelussa huomioidaan kaavan käynnistämisen tavoitteet",
+          "source": "header",
+          "seconders": [
+            "Elina Kärkimaa",
+            "Maarit Orko",
+            "Saara Huhmarniemi",
+            "Anna-Mari Toikka",
+            "Miisa Jeremejew",
+            "Johanna Fleming",
+            "Kati Kaihlaranta",
+            "Ronja Karkinen"
+          ],
+          "proposer_written": "Sanni Jäppisen",
           "party": "vihr"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
+          "text": "Jatkosuunnittelussa asemakaavoituksen tavoitteena on kuntastrategian mukainen pientalovaltainen asuinalue",
+          "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Saara Brax",
+            "Jani Ekman",
+            "Jukka Ylikoski",
+            "Aku Leijala",
+            "Hannu Valtanen",
+            "Urho Blom",
+            "Marko Kari",
+            "Kim Åström",
+            "Kari Virtanen",
+            "Ulla Seppälä",
+            "Piia Aallonharja",
+            "Jani Kähkönen",
+            "Maija Jäntti",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Jussi Määttä",
+            "Arttu Lankinen",
+            "Marjut Frantsi-Lankia",
+            "Martin Valtonen",
+            "Jerri Kämpe-Hellenius",
+            "Antti Salonen",
+            "Antti Kilappa",
+            "Ulf Kjerin",
+            "Anna Aintila"
+          ],
+          "party": "kok",
+          "proposer_written": "Kaurila Matti"
         }
       ]
     },
@@ -290,7 +329,32 @@
         "ref": "4/2023",
         "proposer": "Vihreiden valtuustoryhmän puheenjohtaja Markus Myllyniemi",
         "party": "vihr",
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [
+          "Markus Myllyniemen"
+        ],
+        "cosigners": [
+          "Anna-Mari Toikka",
+          "Maarit Orko",
+          "Paula Oittinen",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Krista Petäjäjärvi",
+          "Kim Liljequist",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Josephine Frimodig",
+          "Jenny Mäkinen",
+          "Aku Leijala"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Markus Myllyniemen lisäksi seuraavat valtuutetut ja varavaltuutetut: Anna-Mari Toikka, Maarit Orko, Paula Oittinen, Irja Kekkonen, Ronja Karkinen, Miisa Jeremejew, Sanni Jäppinen, Katja Yli",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus esittää kunnanvaltuustolle alla olevan vastauksen valtuustoaloitteeseen 4/2023: Vieraslajien torjuntaan keskittyneiden nuorten kesätyöpaikkojen luomiseksi ja, että valtuusto pitää vastausta riittävänä ja aloitetta loppuun käsiteltynä",
@@ -304,8 +368,24 @@
         {
           "proposer": "Maarit Orko",
           "kind": "evastysehdotus",
-          "text": "Evästys: Vuoden 2026 talousarviota laadittaessa tulee pohtia kuinka monta nuorta kesätyöntekijää tuolla 10 000€ summalla saisimme palkattua vieraslajien kitkentään valvotusti. Evästysehdotusta kannattivat Sanni Jäppinen, Johanna Fleming, Miisa Jeremejew, Saara Huhmarniemi, Anna-Mari Toikka, Elina Kärkimaa, Ronja Karkinen, Anna Aintila, Tuovi Ronkainen, Matti Kaurila, Patrik Lundell, Marjut Frantsi-Lankia, Kati Kaihlaranta ja Martin Valtonen",
+          "text": "Evästys: Vuoden 2026 talousarviota laadittaessa tulee pohtia kuinka monta nuorta kesätyöntekijää tuolla 10 000€ summalla saisimme palkattua vieraslajien kitkentään valvotusti",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Johanna Fleming",
+            "Miisa Jeremejew",
+            "Saara Huhmarniemi",
+            "Anna-Mari Toikka",
+            "Elina Kärkimaa",
+            "Ronja Karkinen",
+            "Anna Aintila",
+            "Tuovi Ronkainen",
+            "Matti Kaurila",
+            "Patrik Lundell",
+            "Marjut Frantsi-Lankia",
+            "Kati Kaihlaranta",
+            "Martin Valtonen"
+          ],
           "party": "vihr"
         }
       ]
@@ -385,7 +465,24 @@
         "ref": "2/2025",
         "proposer": "een kunnanhallitukselle valmisteltavaksi.     Selostus   SDP:n Kirkkonummen valtuustoryhmä",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Tuovi Ronkaisen",
+          "Sini Felipen",
+          "Ari Harisen",
+          "Tero Suomisen"
+        ],
+        "cosigners": [
+          "Nina Bogatenko",
+          "Navigointi Edellinen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Tuovi Ronkaisen, Sini Felipen, Ari Harisen ja Tero Suomisen lisäksi Nina Bogatenko, Navigointi Edellinen asia | Seuraava asia Muutoksenhakuohje Kokousasia PDF-muodossa",
+        "first_signers": [
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Ari Harinen",
+          "Tero Suominen"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 4 Valtuustoaloite: Kirkkonummen kunnan ja Omnian yhteistyön tiivistäminen Valtuustoaloite 2/2025: Kirkkonummen kunnan ja Omnian yhteistyön tiivistäminen Kunnanvaltuusto 03.03.2025 § 26 200/00.04.02/2025",
@@ -416,7 +513,25 @@
         "ref": "3/2025",
         "proposer": "litukselle valmisteltavaksi.   Selostus   Keskustan valtuustoryhmä / Marjut Frantsi-Lankia",
         "party": "kesk",
-        "name": "Marjut Frantsi-Lankia"
+        "name": "Marjut Frantsi-Lankia",
+        "first_signers_written": [
+          "Marjut Frantsi-Lankian"
+        ],
+        "cosigners": [
+          "Sini Felipe",
+          "Jukka Ylikoski",
+          "Anna Aintila",
+          "Antti Salonen",
+          "Johanna Fleming",
+          "Matti Kaurila",
+          "Miisa Jeremejew",
+          "Anna-Mari Toikka",
+          "Kati Kaihlaranta"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Marjut Frantsi-Lankian lisäksi Sini Felipe, Jukka Ylikoski, Anna Aintila, Antti Salonen, Johanna Fleming, Matti Kaurila, Miisa Jeremejew, Anna-Mari Toi",
+        "first_signers": [
+          "Marjut Frantsi-Lankia"
+        ]
       },
       "sections": {
         "paatos": "Kunnanvaltuusto lähettää valtuustoaloitteen kunnanhallitukselle valmisteltavaksi",
@@ -438,7 +553,16 @@
         "ref": "4/2025",
         "proposer": "anhallitukselle valmisteltavaksi.     Selostus   Vihreä valtuustoryhmä / Saara Huhmarniemi",
         "party": "vihr",
-        "name": "Saara Huhmarniemi"
+        "name": "Saara Huhmarniemi",
+        "first_signers_written": [],
+        "cosigners": [
+          "Matti Kaurila",
+          "Stefan Gustafsson"
+        ],
+        "signers_evidence": "valtuustoaloitteen allekirjoittivat myös Matti Kaurila ja Stefan Gustafsson. Navigointi Edellinen asia | Seuraava asia Muutoksenhakuohje Kokous",
+        "first_signers": [
+          "Saara Huhmarniemi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Uusi uimaranta Kantvikin alueelle Valtuustoaloite 4/2025: Uusi uimaranta Kantvikin alueelle; Båtvikin rannan avaaminen kuntalaisten käyttöön Kunnanvaltuusto 03.03.2025 § 28 216/10.03.01.04/2025",

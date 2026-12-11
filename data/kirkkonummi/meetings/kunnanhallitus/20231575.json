@@ -89,8 +89,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Lisäys lausunnon Yhteenveto kohdan alkuun \"Kyseessä on Kirkkonummen kunnalle elinkeinopoliittinen hanke, joka myös edistää kirkkonummelaisten asukkaiden virkistysmahdollisuuksia parantamalla kentän toimivuutta. Lähiaikoina on käynnistymässä alueen lähettyvillä rakentamishankkeita, kuten Datakeskus ja Sarvikinportin kunnallistekniikan rakentaminen, joista syntyviä puhtaita ylijäämämassoja voidaan mahdollisesti hyödyntää näin lähellä sijaitsevan golfkentän perusparannushankkeessa. YVA-menettelyn tarpeellisuuteen on Uudenmaan ELY-keskus paras asiantuntija ottamaan kantaa.\" Lisäysehdotusta kannattivat Timo Haapaniemi, Piia Aallonharja, Anneli Granström, Carl-Johan Kajanti, Antti Kilappa, Josephine Frimodig ja Anna Aintila",
+          "text": "Lisäys lausunnon Yhteenveto kohdan alkuun \"Kyseessä on Kirkkonummen kunnalle elinkeinopoliittinen hanke, joka myös edistää kirkkonummelaisten asukkaiden virkistysmahdollisuuksia parantamalla kentän toimivuutta. Lähiaikoina on käynnistymässä alueen lähettyvillä rakentamishankkeita, kuten Datakeskus ja Sarvikinportin kunnallistekniikan rakentaminen, joista syntyviä puhtaita ylijäämämassoja voidaan mahdollisesti hyödyntää näin lähellä sijaitsevan golfkentän perusparannushankkeessa. YVA-menettelyn tarpeellisuuteen on Uudenmaan ELY-keskus paras asiantuntija ottamaan kantaa.\"",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Carl-Johan Kajanti",
+            "Antti Kilappa",
+            "Josephine Frimodig",
+            "Anna Aintila"
+          ],
           "party": "kok"
         }
       ]
@@ -154,8 +163,44 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutos sivu 2, \"myös vaihtoehto\" sanojen tilalle sanat: ensisijaisena vaihtoehtona ... ELI LAUSE KUULUU NÄIN: Kirkkonummen kunta pitää erittäin tärkeänä, että suunnittelun lähtökohtana arvioidaan ensisijaisena vaihtoehtona kolmen (nelikaistatie 100 km/h) vaikutukset ympäristöön",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Muutos ja yhden virkkeen poisto sivu 2, neljännen kappaleen loppu NÄIN: Hankkeella saattaa olla vaikutusta Pedersinportin asemakaavan sisältöön, minkä seurauksena kunta odottaa alustavia suunnitelmia uusista liittymäjärjestelyistä. Suunnittelussa on varauduttava katuyhteyden toteuttamiseen Bro-Kolsarin suunnasta",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Lisäys sivu 5: Neljännen sivun neljännen kappaleen (... Lisäksi vireillä on muitakin kaavahankkeita.) jälkeen lisäkappale: Suunniteltu Kirkkonummen aseman läntinen alikulku lisää kt 51 liikenteelle vaihtoehtoisia kulkureittejä Pedersinportin liittymän suunnasta kuntakeskukseen ja on lisäksi omiaan vähentämään ruuhkautuvaa liikennettä Kirkkonummenportin liittymässä. Tämä korostaa myös Pedersinportin liittymän toteutuksen tärkeyttä ja vaikutusta liikenneturvallisuuteen",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Timo Haapaniemen",
           "party": "kok"
         }
       ]
@@ -294,7 +339,22 @@
         "ref": "8/2019",
         "proposer": "Kirkkonummen Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Sanni Jäppinen",
+          "Krista Petäjäjärvi",
+          "Saara Huhmarniemi",
+          "Maarit Orko",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Matti Kaurila",
+          "Timo Haapaniemi",
+          "Ville Salminen",
+          "Pekka M. Sinisalo"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet seuraavat valtuutetut ja varavaltuutetut: Sanni Jäppinen, Krista Petäjäjärvi, Saara Huhmarniemi, Maarit Orko, Reetta Hyvärinen, Anna Kylmänen, Matti Kaurila, Timo",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Oheisaineisto_Esimerkkejä kaupunkien merellisistä strategioista ja suunnitelmista Vastaus valtuustoaloitteeseen 8/2019: Kirkkonummelle merellinen strategia, kv Kunnanhallitus 20.11.2023 § 398 753/10.03.01.02/2023",
@@ -327,7 +387,35 @@
         "ref": "20/2021",
         "proposer": "ka M. Sinisalo, Outi Saloranta Eriksson, Noora Piili, Antti Kilappa ja Anni-Mari Syväniemi",
         "party": null,
-        "name": "Anni-Mari Syväniemi"
+        "name": "Anni-Mari Syväniemi",
+        "first_signers_written": [
+          "Minna Hakapään",
+          "Elina Utriaisen",
+          "Pekka M. Sinisalon",
+          "Outi Saloranta-Erikssonin",
+          "Noora Piilin",
+          "Antti Kilapan",
+          "Anni-Mari Syväniemen"
+        ],
+        "cosigners": [
+          "Patrik Lundell",
+          "Anna-Mari Toikka",
+          "Timo Haapaniemi",
+          "Irja Bergholm",
+          "Marjut Frantsi-Lankia",
+          "Linda Basilier",
+          "Sanni Jäppinen"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Minna Hakapään, Elina Utriaisen, Pekka M. Sinisalon, Outi Saloranta-Erikssonin, Noora Piilin, Antti Kilapan ja Anni-Mari Syväniemen lisäksi seuraavat valtuutetut: Patrik Lundell, Anna-Mari Toikka, Timo Haapaniemi, Irja Bergholm, Marjut Frantsi-Lankia, Linda Basilier, Sanni Jäppinen",
+        "first_signers": [
+          "Minna Hakapää",
+          "Elina Utriainen",
+          "Pekka M. Sinisalo",
+          "Outi Saloranta-Eriksson",
+          "Noora Piili",
+          "Antti Kilappa",
+          "Anni-Mari Syväniemi"
+        ]
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart ja kunnanpuutarhuri Timo Barman etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -350,7 +438,30 @@
         "ref": null,
         "proposer": "Vihreä valtuustoryhmä / Reetta Hyvärinen",
         "party": "vihr",
-        "name": "Reetta Hyvärinen"
+        "name": "Reetta Hyvärinen",
+        "first_signers_written": [
+          "Reetta Hyvärisen"
+        ],
+        "cosigners": [
+          "Johanna Fleming",
+          "Piia Aallonharja",
+          "Kim Åström",
+          "Martin Valtonen",
+          "Kim Liljequist",
+          "Jerri Kämpe-Hellenius",
+          "Josephine Frimodig",
+          "Sanni Jäppinen",
+          "Marjut Frantsi-Lankia",
+          "Liisa Kosonen",
+          "Ronja Karkinen",
+          "Anneli Granström",
+          "Katja Ylisiurua",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Reetta Hyvärisen lisäksi seuraavat valtuutetut: Johanna Fleming, Piia Aallonharja, Kim Åström, Martin Valtonen, Kim Liljequist, Jerri Kämpe-Hellenius, Josephine Frimodi",
+        "first_signers": [
+          "Reetta Hyvärinen"
+        ]
       },
       "sections": {
         "valmistelija": "ympäristöpäällikkö Anu Hynninen ja kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

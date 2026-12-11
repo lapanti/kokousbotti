@@ -275,8 +275,11 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Vartiointipalveluiden kanssa koetetaan jatkossa saada ratkaisuja, jotka tekisivät vartioinnin tilaamisesta yhdistyksille edullisempaa. Evästysehdotusta kannatti Henri Taussi",
+          "text": "Vartiointipalveluiden kanssa koetetaan jatkossa saada ratkaisuja, jotka tekisivät vartioinnin tilaamisesta yhdistyksille edullisempaa",
           "source": "introduction",
+          "seconders": [
+            "Henri Taussi"
+          ],
           "party": "vihr"
         }
       ]

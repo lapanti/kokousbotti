@@ -146,8 +146,13 @@
         {
           "proposer": "Ville Karttunen",
           "kind": "vastaehdotus",
-          "text": "”Ehdotan lisättäväksi uusi kohta 3: Kohta 3. Vesilaitoksen johtokunta edellyttää, että jatkossa päätösesityksissä on avattu selkeämmin mistä mahdolliset lisäkustannukset johtuvat, ne eritellään ja perustellaan päätöshistoria.” Janne Laitinen, Hans Ahlström, Tarja Glans kannattivat ehdotusta. Kirkkonummen Vesi- liikelaitoksen johtokunta hyväksyi ehdotuksen yksimielisesti",
+          "text": "”Ehdotan lisättäväksi uusi kohta 3: Kohta 3. Vesilaitoksen johtokunta edellyttää, että jatkossa päätösesityksissä on avattu selkeämmin mistä mahdolliset lisäkustannukset johtuvat, ne eritellään ja perustellaan päätöshistoria.”",
           "source": "introduction",
+          "seconders": [
+            "Janne Laitinen",
+            "Hans Ahlström",
+            "Tarja Glans"
+          ],
           "party": "kok"
         }
       ]

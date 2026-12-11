@@ -66,8 +66,13 @@
         {
           "proposer": "Sini Felipe",
           "kind": "vastaehdotus",
-          "text": "Muutetaan 2 § kohdista a, b ja c kohdat \"puheenjohtajalle, esittelijälle ja sihteerille maksetaan kokouspalkkio 50% korotettuna\" muotoon \"puheenjohtajalle maksetaan kokouspalkkio 50% korotettuna. Lisäksi luottamushenkilön toimiessa esittelijänä tai sihteerinä maksetaan kokouspalkkio 50% korotettuna\". Muutosehdotusta kannattivat Maija Jäntti, Pia Furu ja Marjaana Munther",
+          "text": "Muutetaan 2 § kohdista a, b ja c kohdat \"puheenjohtajalle, esittelijälle ja sihteerille maksetaan kokouspalkkio 50% korotettuna\" muotoon \"puheenjohtajalle maksetaan kokouspalkkio 50% korotettuna. Lisäksi luottamushenkilön toimiessa esittelijänä tai sihteerinä maksetaan kokouspalkkio 50% korotettuna\"",
           "source": "introduction",
+          "seconders": [
+            "Maija Jäntti",
+            "Pia Furu",
+            "Marjaana Munther"
+          ],
           "party": "sdp"
         }
       ]

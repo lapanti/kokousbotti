@@ -117,8 +117,14 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "\"Toimintaohjeissa vastuu puuttumiseen jää epäasiallista käytöstä kokevalle henkilölle. Toimintaohjeissa on hyvä painottaa myös muiden kuin epäasiallista käytöstä kokeneiden vastuuta puuttua tilanteeseen ja tarjota tähän myös selkeä toimintamalli, esimerkiksi suora kontakti häirintäyhdyshenkilöön. Hyviin toimintatapoihin kuuluu myös pysyä puheenvuoroissa käsiteltävänä olevissa asioissa ja arvostaa toisten aikaa.\" Ehdotusta kannattivat Henry Scheinin, Pertti Panula, Edla Niemi ja Leena Virkki",
+          "text": "\"Toimintaohjeissa vastuu puuttumiseen jää epäasiallista käytöstä kokevalle henkilölle. Toimintaohjeissa on hyvä painottaa myös muiden kuin epäasiallista käytöstä kokeneiden vastuuta puuttua tilanteeseen ja tarjota tähän myös selkeä toimintamalli, esimerkiksi suora kontakti häirintäyhdyshenkilöön. Hyviin toimintatapoihin kuuluu myös pysyä puheenvuoroissa käsiteltävänä olevissa asioissa ja arvostaa toisten aikaa.\"",
           "source": "introduction",
+          "seconders": [
+            "Henry Scheinin",
+            "Pertti Panula",
+            "Edla Niemi",
+            "Leena Virkki"
+          ],
           "party": "vihr"
         }
       ]
@@ -224,8 +230,14 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "\" Lautakunta evästää suunnittelemaan ja toteuttamaan yhteyden kantatie 51:n kevyen liikenteen väylään.\" Mikko Elfving, Henry Scheinin, Edla Niemi ja Leena Virkki kannattivat evästysehdotusta",
+          "text": "\" Lautakunta evästää suunnittelemaan ja toteuttamaan yhteyden kantatie 51:n kevyen liikenteen väylään.\"",
           "source": "introduction",
+          "seconders": [
+            "Mikko Elfving",
+            "Henry Scheinin",
+            "Edla Niemi",
+            "Leena Virkki"
+          ],
           "party": "vihr"
         }
       ]

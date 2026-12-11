@@ -97,7 +97,44 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "ponsiehdotus",
+          "text": "Tukeakseen yritystoimintaa ja luodakseen palvelujen kysyntää kunta ottaa huomioon yritystilojen tarpeen erityisesti kuntakeskustan vireillä olevissa kaavahankkeissa kaavoittamalla alueelle myös tiloja erilaisten yrityksien tarpeisiin. Lisäksi tulevissa kaavahankkeissa kunta vahvistaa palvelujen kysyntää ja kunnan elinvoimaisuutta ottamalla huomioon asikasvirtojen suuntautumisen",
+          "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Markus Myllyniemi",
+            "Sanni Jäppinen",
+            "Jani Ekman",
+            "Piia Aallonharja",
+            "Katja Ylisiurua",
+            "Maarit Orko",
+            "Matti Kaurila",
+            "Hannu Valtanen",
+            "Liisa Kosonen",
+            "Johanna Fleming",
+            "Kim Liljequist",
+            "Heidi Castrén",
+            "Anna Aintila",
+            "Marjut Frantsi-Lankia",
+            "Anna-Mari Toikka",
+            "Kari Virtanen",
+            "Urho Blom",
+            "Jussi Määttä",
+            "Leena Virkki",
+            "Ulf Kjerin",
+            "Marko Kari",
+            "Tony Björk",
+            "Anneli Granström",
+            "Jerri Kämpe-Hellenius",
+            "Martin Honkanen",
+            "Ulla Seppälä"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20221274-6",
@@ -110,7 +147,18 @@
         "ref": "14/2021",
         "proposer": "Kirkkoummen SDP:n valtuustoryhmä",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Pirkko Lehtinen",
+          "Ari Harinen",
+          "Tero Suominen",
+          "Jukka Tammi",
+          "Pekka Oksanen"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat SDP:n valtuustoryhmä / Johanna Fleming, Pirkko Lehtinen, Ari Harinen, Tero Suominen, Jukka Tammi ja Pekka Oksanen sekä heidän lisäksi Irja Berg",
+        "first_signers": []
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa kunnanvaltuustolle selostusosan mukaisen vastauksen vastauksena Kirkkonummen SDP:n valtuustoryhmän kunnanvaltuuston kokouksessa 31.5.2021 § 49 jättämään valtuustoaloitteeseen korona-exit -suunnitelmasta ja esittää, että kunnanvaltuusto toteaa aloitteen tulleen loppuun käsitellyksi",
@@ -173,8 +221,11 @@
         {
           "proposer": "Markus Myllyniemi",
           "kind": "palautusehdotus",
-          "text": "Vihreä valtuustoryhmä esittää asian palauttamista valmisteluun tehtävään sopivan henkilön löytämiseksi ja nimeämiseksi. Palautusehdotusta kannatti Reetta Hyvärinen. Kunnanvaltuusto hyväksyi palautusehdotuksen yksimielisesti",
+          "text": "Vihreä valtuustoryhmä esittää asian palauttamista valmisteluun tehtävään sopivan henkilön löytämiseksi ja nimeämiseksi",
           "source": "introduction",
+          "seconders": [
+            "Reetta Hyvärinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -190,7 +241,56 @@
         "ref": "16/2022",
         "proposer": "Matti Kaurila, Anna Sahiluoma, Ulla Seppälä, Liisa Kosonen, Kari Virtanen ja Jussi Määttä",
         "party": null,
-        "name": "Matti Kaurila"
+        "name": "Matti Kaurila",
+        "first_signers_written": [
+          "Matti Kaurilan",
+          "Anna Sahiluoman",
+          "Ulla Seppälän",
+          "Liisa Kososen",
+          "Kari Virtasen",
+          "Jussi Määtän"
+        ],
+        "cosigners": [
+          "Marko Kari",
+          "Jani Ekman",
+          "Piia Aallonharja",
+          "Urho Blom",
+          "Leena Virkki",
+          "Anneli Granström",
+          "Arttu Lankinen",
+          "Ville Salminen",
+          "Martin Honkanen",
+          "Reetta Hyvärinen",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Maarit Orko",
+          "Kim Liljequist",
+          "Sanni Jäppinen",
+          "Marjut Frantsi-Lankia",
+          "Aku Leijala",
+          "Minna Hakapää",
+          "Antti Kilappa",
+          "Antti Salonen",
+          "Noora Piili",
+          "Sini Felipe",
+          "Ari Harinen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Henri Annila",
+          "Anna-Mari Toikka",
+          "Heidi Castrén",
+          "Markus Myllyniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Matti Kaurilan, Anna Sahiluoman, Ulla Seppälän, Liisa Kososen, Kari Virtasen ja Jussi Määtän lisäksi seuraavat valtuutetut ja varavaltuutetut: Marko Kari, Jani Ekman, Piia Aallonharja, Urho Blom, Leena Virkki, Anneli Granström, Arttu Lankinen, Ville Salminen, Mar",
+        "first_signers": [
+          "Matti Kaurila",
+          "Anna Sahiluoma",
+          "Ulla Seppälä",
+          "Liisa Kosonen",
+          "Kari Virtanen",
+          "Jussi Määttä"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 16-2022 Vartiotien itäpuolen jalkakäytävän toteuttamisesta Valtuustoaloite 16/2022: Vartiontien itäpuolen jalkakäytävän toteuttaminen Kunnanvaltuusto 14.11.2022 § 101 1264/10.03.01.00/2022 Kokoomuksen valtuustoryhmä / Matti Kaurila, Anna Sahiluoma, Ulla Seppälä, Liisa Kosonen, Kari Virtanen ja Jussi Määttä jättivät kunnanvaltuuston kokouksessa 14.11.2022 seuraavan aloitteen: \"Me valtuustoaloitteen allekirjoittaneet valtuutetut ja varavaltuutetut haluamme edistää lasten turvallisia koulureittejä ja näemme tarpeellisena päivittää kunnassa vuonna 2017 tehtyä kävelyn ja pyöräilyn kehittämisohjelmaa erityisesti tästä näkökohdasta. Veikkolan kouluun johtavalle Vartiotielle on toteutettu pyöräilyn ja kävelyn reitti Vartiontien länsipuolelle. Reitti ohjaa pienet koululaiset suoraan vilkkaalle parkkialueelle, jossa on vilkasta koululaisten saattoliikennettä. Turvallinen koulureitti varsinkin alakouluikäisille, jotka kulkevat koulun itäpuolelle, kulkisi alla olevan kuvan mukaisesti Vartiontien itäpuolella runsaan sadan metrin matkan, jolloin koululaiset eivät olisi vilkkaan saattoliikenteen keskellä ja pääsisivät turvallisesti kouluun. Vuonna 2017 tehdyn em. kehittämisohjelman perusteella ko. yhteydellä on päivittäin 440 koulumatkaa, kävelijämäärä on 90 ja pyöräilijöiden määrä 120. Esitämme, että Vartiontien itäpuolelle selvitetään jalkakäytävän toteuttamismahdollisuutta siten, että jalkakäytävä toteutettaisiin viimeistään siinä vaiheessa, kun tehdään Impivaarantien ja Männistöntien peruskorjauksia talousarvioesityksen investointisuunnitelman mukaisesti vuosina 2024 ja 2025.\" Aloitteen allekirjoittivat Matti Kaurilan, Anna Sahiluoman, Ulla Seppälän, Liisa Kososen, Kari Virtasen ja Jussi Määtän lisäksi seuraavat valtuutetut ja varavaltuutetut: Marko Kari, Jani Ekman, Piia Aallonharja, Urho Blom, Leena Virkki, Anneli Granström, Arttu Lankinen, Ville Salminen, Martin Honkanen, Reetta Hyvärinen, Saara Huhmarniemi, Ronja Karkinen, Maarit Orko, Kim Liljequist, Sanni Jäppinen, Marjut Frantsi-Lankia, Aku Leijala, Minna Hakapää, Antti Kilappa, Antti Salonen, Noora Piili, Sini Felipe, Ari Harinen, Tero Suominen, Johanna Fleming, Katja Ylisiurua, Henri Annila, Anna-Mari Toikka, Heidi Castrén ja Markus Myllyniemi",

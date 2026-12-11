@@ -45,7 +45,6 @@
       "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20221193-3",
       "decision": "Kunnanhallitus päätti yksimielisesti ehdotuksen mukaisesti lisäyksellä, että kunnanvaltuuston käsiteltäessä Gesterbyn koulukeskusta 5.9.2022 tai myöhemmin väestöennuste tulee olla kokousmateriaaleissa, jotta valtuutetuilla on kaikki mahdollinen tieto käytettävissä",
       "sections": {
-        "liitteet": "Kuvake Numero Otsikko 1\n1_Taustaselvitys kustannusten muodostumisesta 18.8.2022 Gesterbyn koulukeskuksen kokonaiskustannuksen hyväksyminen ja lisämäärärahan esittäminen (kv) Kunnanhallitus 15.08.2022 § 250",
         "valmistelija": "yhdyskuntatekniikan johtaja Anna-Kaisa Kauppinen etunimi.sukunimi@kirkkonummi.fi",
         "esittelija": "Kunnanjohtaja Aarnio Tarmo",
         "paatosehdotus": "Kunnanhallitus päättää esittää kunnanvaltuustolle, että se hyväksyy hankkeen kokonaiskustannuksiksi 59 045 000 euroa, josta - urakkahinta 51 222 126 euroa - lisä- ja muutostyövaraus 1 000 000 euroa - indeksoinnin aiheuttama nousuriski 5 122 212 euroa - rakennuttajan kustannukset 1 700 000 euroa",
@@ -55,7 +54,6 @@
       },
       "lang": "fi",
       "text_encoding": "ok",
-      "paatos_labels": 2,
       "attachments": [
         {
           "group": "liite",
@@ -70,8 +68,12 @@
         {
           "proposer": "Antti Kilappa",
           "kind": "vastaehdotus",
-          "text": "Kunnanvaltuuston seminaarissa 2.9.2022 esitellään Kirkkonummen kunnan väestöennuste (MDI, Rasmus Aro). Kunnanvaltuuston käsiteltäessä Gesterbyn koulukeskusta 5.9.2022 tai myöhemmin väestöennuste tulee olla kokousmateriaaleissa, jotta valtuutetuilla on kaikki mahdollinen tieto käytettävissä. Lisäysehdotusta kannattivat Marjut Frantsi-Lankia ja Ari Harinen",
+          "text": "Kunnanvaltuuston seminaarissa 2.9.2022 esitellään Kirkkonummen kunnan väestöennuste (MDI, Rasmus Aro). Kunnanvaltuuston käsiteltäessä Gesterbyn koulukeskusta 5.9.2022 tai myöhemmin väestöennuste tulee olla kokousmateriaaleissa, jotta valtuutetuilla on kaikki mahdollinen tieto käytettävissä",
           "source": "introduction",
+          "seconders": [
+            "Marjut Frantsi-Lankia",
+            "Ari Harinen"
+          ],
           "party": "pro yl"
         }
       ]

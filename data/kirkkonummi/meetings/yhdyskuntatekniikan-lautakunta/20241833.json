@@ -118,8 +118,16 @@
         {
           "proposer": "Aleksander Polkko",
           "kind": "vastaehdotus",
-          "text": "Kirkkonummi ei osallistu kaupunkipyöräpalvelun kilpailutukseen.Kunta kehittää muilla keinoin kevyen liikenteen liikkumista kunnassa. Josephine Frimodig, Ronja Karkinen, Kim Åström, Hannu Valtanen, Teemu Kelkka, Antti Salonen ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "Kirkkonummi ei osallistu kaupunkipyöräpalvelun kilpailutukseen.Kunta kehittää muilla keinoin kevyen liikenteen liikkumista kunnassa",
           "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Ronja Karkinen",
+            "Kim Åström",
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Antti Salonen"
+          ],
           "party": "ps"
         }
       ]
@@ -239,7 +247,19 @@
             "source": "parsed",
             "evidence": "Ne, jotka kannattavat esittelijän pohjaesitystä äänestävät JAA ja ne, jotka kannattavat Kelkan muutosesitystä, äänestävät EI — Äänet jakautuivat seuraavasti: 2 JAA-ääntä (Polkko, Salonen) 7 EI- ääntä (Åström, Jäppinen P., Valtanen, Karkinen, Kelkka, Frimodig)"
           },
-          "suspect": true
+          "suspect": true,
+          "count_mismatch": {
+            "names": {
+              "jaa": 2,
+              "ei": 6,
+              "tyhja": 0
+            },
+            "totals": {
+              "jaa": 2,
+              "ei": 7,
+              "tyhja": 0
+            }
+          }
         }
       ],
       "sections": {
@@ -266,8 +286,13 @@
         {
           "proposer": "Josephine Frimodig",
           "kind": "evastysehdotus",
-          "text": "HSL:n kuntaosuuden / subventioasteen kasvun hillintään on kiinnitettävä erityistä huomiota Kim Åström, Aleksander Polkko, Teemu Kelkka ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "HSL:n kuntaosuuden / subventioasteen kasvun hillintään on kiinnitettävä erityistä huomiota",
           "source": "introduction",
+          "seconders": [
+            "Kim Åström",
+            "Aleksander Polkko",
+            "Teemu Kelkka"
+          ],
           "party": "rkp"
         },
         {
@@ -275,6 +300,7 @@
           "kind": "vastaehdotus",
           "text": "Muutetaan toiminnallinen tavoite liikkumisen kulkumuoto-osuuksia koskien viimevuotiseen muotoon: \"Kävelyn kulkumuoto-osuus kasvaa 25 prosenttiin ja pyöräilyn kulkumuoto-osuus 11 prosenttiin vuoteen 2030 mennessä. Joukkoliikenteen käyttäjämäärien kasvu. Uudet kaavoitettavat alueet suunnitellaan siten, että ne edistävät kestävien liikkumismuotojen kulkutapaosiuutta alueella.\"",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
@@ -282,13 +308,17 @@
           "kind": "evastysehdotus",
           "text": "Osaksi kokonaisbudjettiin tulevaa ilmastobudjetointia arvioidaan kunnan tavoitetaso julkisen liikenteen käyttäjämäärien kehitykseen",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "vastaehdotus",
-          "text": "Poistetaan urakoiden CO2 -päästöjen vähentämisen toiminnalliseen tavoitteesta loppu: \" kuitenkin niin, että urakoiden kustannukset eivät tästä johtuen nouse. Ronja Karkinen ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "Poistetaan urakoiden CO2 -päästöjen vähentämisen toiminnalliseen tavoitteesta loppu: \" kuitenkin niin, että urakoiden kustannukset eivät tästä johtuen nouse",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
           "party": "kesk"
         }
       ]

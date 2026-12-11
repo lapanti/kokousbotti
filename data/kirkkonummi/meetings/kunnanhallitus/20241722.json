@@ -68,8 +68,16 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan valmisteluun lisäselvityksiä varten: Millä asiakirjoilla kohde on myyty. Liitteenä olevien tutkimustulosten perusteella maaperän sulfidisavipitoisuus jää alle ohjearvojen",
+          "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anna Sahiluoma",
+            "Ville Salminen",
+            "Ari Harinen"
+          ],
+          "named_by": "surname",
+          "proposer_written": "Kaurila",
           "party": "kok"
         }
       ]
@@ -141,8 +149,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Lisäys lausuntoon: Lisäys ensimmäisen sivun toisen kappaleen loppuun \"Veikkolan kaupallisia palveluita käyttävät monet Kirkkonummen kunnan rajan lähellä asuvat vihtiläiset ja espoolaiset lähipalveluina. On tarkoituksenmukaista, että nämä ko. asukkaat otettaisiin huomioon Veikkolan sotepalveluiden suunnittelussa ja mitoituksessa.\" Lisäysehdotusta kannattivat Piia Aallonharja, Ville Salminen ja Carl-Johan Kajanti",
+          "text": "Lisäys lausuntoon: Lisäys ensimmäisen sivun toisen kappaleen loppuun \"Veikkolan kaupallisia palveluita käyttävät monet Kirkkonummen kunnan rajan lähellä asuvat vihtiläiset ja espoolaiset lähipalveluina. On tarkoituksenmukaista, että nämä ko. asukkaat otettaisiin huomioon Veikkolan sotepalveluiden suunnittelussa ja mitoituksessa.\"",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Ville Salminen",
+            "Carl-Johan Kajanti"
+          ],
           "party": "kok"
         }
       ]
@@ -184,16 +197,47 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus evästää jatkovalmistelua siten, että; 1. Laajakallion koulun lakkauttamista tai muuttamista varhaiskasvatusyksiköksi ei toteuteta, vaan alueen varhaiskasvatuksen tarpeisiin haetaan vaihtoehtoinen ratkaisu. 2. Pohjois-Kirkkonummen koulujen oppilasmääriä seurataan, mikäli tiloja vapautuu, on ensisijaisesti tutkittava sitä, että Veikkolan koulun tontilla olevasta parakista siirretään toiminnat koulun tiloihin. 3. Sjökullan koulu ja päiväkoti jatkavat nykyisissä tiloissa. Perusteluna tälle on odotettavissa oleva alueen lapsimäärän kasvu mm. Veikkolanpuro II ja Eerikinkartanon -asemakaavojen sekä Kylmälän osayleiskaavojen valmistuttua",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Piia Aallonharja",
+            "Ville Salminen",
+            "Kim Liljequist",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Myös Heikkilän koulua käyvien koulunkäynnin jatkuvuus on turvattava. Palveluverkon suunnittelussa tulee kiinnittää erityistä huomiota haavoittuvassa asemassa oleviin",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Matti Kaurila",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja",
+            "Ville Salminen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
+        },
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "evastysehdotus",
+          "text": "Nissnikun koulun väistötilat tehdään aiempien päätösten mukaan Köpaksen tontille",
+          "source": "header",
+          "seconders": [
+            "Ville Salminen",
+            "Ari Harinen",
+            "Piia Aallonharja",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Antti Kilapan",
+          "party": "pro yl"
         }
       ]
     },

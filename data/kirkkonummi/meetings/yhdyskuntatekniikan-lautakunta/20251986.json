@@ -550,13 +550,23 @@
           "kind": "vastaehdotus",
           "text": "”Oikaisuvaatimus hyväksytään. Perustelu: Rakennelma on ollut paikallaan kauan, eikä sen ole osoitettu aiheuttavan haittaa. Kunnossapitopäällikön päätöksen kumoaminen ei poista kunnan oikeutta edellyttää rakennelman poistamista myöhemmin, jos sille ilmenee perusteltu syy. Oikaisuvaatimuksen kohteena oleva päätös on epärakentava ja vaatimuksiltaan kohtuuton. Kiinteistönomistaja on sen tiimoilta joutunut turvautumaan oikeudelliseen apuun. Kokonaisuutena arvioiden oikaisuvaatimus on perusteltu ja asian seikat huomioiden voidaan hyväksyä kokonaisuudessaan.” Åströmin ehdotus raukesi kannattamattomana. Käsittelyn aikana",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "vastaehdotus",
-          "text": "”Yhdyskuntatekniikanlautakunta päättää: 1. Hylätä oikaisuvaatimuksen 2. Tarjota maanomistajalle mahdollisuuden vuokrata maa-alue perusteena pitkään jatkunut vakiintunut tilanne ja pieni haitta 3. Mikäli maanomista päättää jättää vuokrausmahdollisuuden käyttämättä. Myöntää rakenteiden poistamiselle ja alueen ennallistamiselle lisäaikaa 31.8.2025 saakka 4. Jättää huomautusmaksun määräämättä, mikäli alue ennallistetaan määräajassa tai maa-alue vuokrataan” Aleksander Polkko, Kim Åström, Ann-Christine Sved, Ronja Karkinen, ja Hannu Valtanen kannattivat ehdotusta",
+          "text": "”Yhdyskuntatekniikanlautakunta päättää: 1. Hylätä oikaisuvaatimuksen 2. Tarjota maanomistajalle mahdollisuuden vuokrata maa-alue perusteena pitkään jatkunut vakiintunut tilanne ja pieni haitta 3. Mikäli maanomista päättää jättää vuokrausmahdollisuuden käyttämättä. Myöntää rakenteiden poistamiselle ja alueen ennallistamiselle lisäaikaa 31.8.2025 saakka 4. Jättää huomautusmaksun määräämättä, mikäli alue ennallistetaan määräajassa tai maa-alue vuokrataan” Aleksander Polkko, Kim Åström, Ann-Christine Sved, Ronja Karkinen, ja",
           "source": "introduction",
+          "seconders": [],
+          "party": "kesk"
+        },
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
+          "text": "” Mikäli kohta 19.2 hyväksytään muutetaan kohta 2 muotoon. 2. Tarjota maanomistajalle mahdollisuuden tässä erityistapauksessa vuokrata maa-alue perusteena pitkään jatkunut vakiintunut tilanne josta maannykyisellä omistajalla ei ole ollut tietoa ja kyseessä on pieni haitta”",
+          "source": "introduction",
+          "seconders": [],
           "party": "kesk"
         },
         {
@@ -564,13 +574,20 @@
           "kind": "vastaehdotus",
           "text": "” VASTAESITYS: Yhdyskuntatekniikanlautakunta päättää: 1. Hylätä oikaisuvaatimuksen 2. Koska kunnan alueen myyminen kiinteistönomistajlle ei aiheuta kunnalle haittaa, niin maanomistaja kutsutaan neuvotteluihin rakennelman välittömän läheisyydessä olevaan maa-alueen myymiseksi ko. kiinteistön omistajalle kunnan määrittelemään hintaan, 3. Ellei myynnistä päästä yhteisymmärryksen, kunta myöntää rakenteiden poistamiselle ja alueen ennallistamiselle lisäaikaa 31.8.2025 saakka ja 4. Jättää huomautusmaksun määräämättä, mikäli alue ennallistetaan määräajassa.” Liljequistin ehdotus raukesi kannattamattoman. Käsittelyn aikana",
           "source": "introduction",
+          "seconders": [],
           "party": "rkp"
         },
         {
           "proposer": "Aleksander Polkko",
           "kind": "vastaehdotus",
-          "text": "” Palautetaan asia ja tuodaan seuraavaan kokoukseen.” Kim Åström, Teemu Kelkka, Hannu Valtanen ja Ann-Christine Sved kannattivat ehdotusta",
+          "text": "” Palautetaan asia ja tuodaan seuraavaan kokoukseen.”",
           "source": "introduction",
+          "seconders": [
+            "Kim Åström",
+            "Teemu Kelkka",
+            "Hannu Valtanen",
+            "Ann-Christine Sved"
+          ],
           "party": "ps"
         }
       ]
@@ -780,15 +797,33 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "” Urakoitsija noudattaa itse ja huolehtii siitä, että toimittajan aliurakoitsijat sekä materiaalitoimittajat noudattavat Kansainvälisen työjärjestön ILO:n perussopimusten sekä YK:n lapsen oikeuksien sopimuksen määräyksiä tarjottavaa tuotetta ja/tai raaka-ainetta valmistettaessa siinä tapauksessa, että niitä ei vielä ole pantu täytäntöön kansallisessa lainsäädännössä. Voittamassa olevan tarjoajan tulee ennen päätöksentekoa pyydettäessä toimittaa selvitys materiaalituotannon eettisen vastuullisuuden täyttymisestä siihen soveltuvalla sertifikaatilla tai itsearvioinnilla.” Ann-Christine Sved, Sanni Jäppinen ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "” Urakoitsija noudattaa itse ja huolehtii siitä, että toimittajan aliurakoitsijat sekä materiaalitoimittajat noudattavat Kansainvälisen työjärjestön ILO:n perussopimusten sekä YK:n lapsen oikeuksien sopimuksen määräyksiä tarjottavaa tuotetta ja/tai raaka-ainetta valmistettaessa siinä tapauksessa, että niitä ei vielä ole pantu täytäntöön kansallisessa lainsäädännössä. Voittamassa olevan tarjoajan tulee ennen päätöksentekoa pyydettäessä toimittaa selvitys materiaalituotannon eettisen vastuullisuuden täyttymisestä siihen soveltuvalla sertifikaatilla tai itsearvioinnilla.”",
           "source": "introduction",
+          "seconders": [
+            "Ann-Christine Sved",
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "” Kunnassa selvitetään miten jatkossa urakoissa voidaan seurata urakan elinkaaren aikana syntyneet raaka-aineet, raaka-aineiden kuljetus valmistukseen, tuotteen valmistus, kuljetus työmaalle ja työmaatoiminnot, jotta saadaan tietoa urakoiden hiilijalanjäljestä ja hiilijalanjälkeen vaikuttavista tekijöistä.” Ann-Christine Sved, Kim Åström, Teemu Kelkka, Ronja Karkinen ja Pekka Jäppinen kannattivat evästystä",
+          "text": "” Kunnassa selvitetään miten jatkossa urakoissa voidaan seurata urakan elinkaaren aikana syntyneet raaka-aineet, raaka-aineiden kuljetus valmistukseen, tuotteen valmistus, kuljetus työmaalle ja työmaatoiminnot, jotta saadaan tietoa urakoiden hiilijalanjäljestä ja hiilijalanjälkeen vaikuttavista tekijöistä.”",
           "source": "introduction",
+          "seconders": [
+            "Ann-Christine Sved",
+            "Kim Åström",
+            "Teemu Kelkka",
+            "Ronja Karkinen"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "vastaehdotus",
+          "text": "” Merkittävimmät päästövähennykset tulevat massojen ja raaka-aineiden valinnasta. Hinnan lisäksi hankintaan voidaan ottaa pisteytyskriteeriksi materiaalien kestävyyteen liittyviä asioita sekä urakoitsijan ekologisia referenssejä.” Ehdotus raukesi kannattamattomana",
+          "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         }
       ]

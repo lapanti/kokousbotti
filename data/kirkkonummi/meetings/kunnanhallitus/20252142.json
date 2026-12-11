@@ -74,29 +74,60 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Lisäys kunnan lausuntoon: \"Kirkkonummen kunta pitää kaksikielisenä kuntana erittäin hyvänä, että ruotsinkieliset palvelut järjestetään koko hyvinvointialueen tarve huomioiden.\"",
+          "source": "header",
+          "seconders": [
+            "Outi Saloranta-Eriksson",
+            "Martin Valtonen",
+            "Kim Åström",
+            "Maija Jäntti",
+            "Viveca Lindgren",
+            "Urho Blom",
+            "Minna Enqvist",
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
         },
         {
           "proposer": "Outi Saloranta-Eriksson",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutoslupaukset, toinen kappale: //Yhteisöllinen opiskeluhuolto on rehtorin/esiopetusyksikön johtajan johtamaa toimintaa//",
+          "source": "header",
+          "seconders": [
+            "Martin Valtonen",
+            "Kim Åström",
+            "Urho Blom",
+            "Minna Enqvist",
+            "Viveca Lindgren"
+          ],
+          "proposer_written": "Outi Saloranta-Erikssonin",
           "party": "prok"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Lisäys kunnan lausuntoon: Vammaispalvelulain tavoitteet ja saavutettavuus otettava huomioon",
+          "source": "header",
+          "seconders": [
+            "Maija Jäntti",
+            "Ronja Karkinen",
+            "Minna Enqvist"
+          ],
+          "proposer_written": "Sanni Jäppisen",
           "party": "vihr"
         },
         {
           "proposer": "Sari Haapasaari",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Nuorten mielenterveyspalvelut ja huumetilanteen huomiointi lausunnossa",
+          "source": "header",
+          "seconders": [
+            "Martin Valtonen",
+            "Sanni Jäppinen",
+            "Urho Blom"
+          ],
+          "proposer_written": "Sari Haapasaaren",
           "party": "kesk"
         }
       ]

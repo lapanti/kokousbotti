@@ -138,7 +138,22 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252110-6-131573.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Irja Tamm",
+          "kind": "vastaehdotus",
+          "text": "päätösehdotukseen: Osana kunnanhallituksen talousarvion laadintakehyksen 2026 asettamia säästötavoitteita suomenkielisestä opetuspalveluista esitetään musiikkiluokan 3. vuosiluokan perustamatta jättämistä 1.8.2026 alkaen. Lautakunta hyväksyy talousarvioesityksen muilta kuin musiikkiluokan perustamatta jättämisen osalta. Lautakunta esittää, että musiikkiluokan 3. vuosiluokan perustamatta jättämisen osalta lähetetään uudelleen valmisteluun ja tuodaan uudelleen päätöksentekoon, kun oppilaita ja heidän huoltajiaan on tosiasiallisesti kuultu ja osallistettu päätöksentekoprosessissa",
+          "source": "introduction",
+          "seconders": [
+            "Johanna Fleming",
+            "Monika Taimela",
+            "Aleksi Kivekäs",
+            "Birkitta Salonen",
+            "Mikael Ljungberg"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20252110-7",

@@ -362,8 +362,14 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Selvitetään jatkossa vuodelle 2027 kyseisen avustusmuodon jakamista useammalle toimijalle avustusten sääntöjen puitteissa, sekä kamariorkesterin toiminnasta erillistä avointa päätöksentekoa, että Kirkkonummella on oma kamariorkesteri. Esitystä kannattivat Tarja Siivonen, Sami Rantala, Arttu Lankinen ja Tero Suominen. Lautakunta hyväksyi lisäysesityksen yksimielisesti",
+          "text": "Selvitetään jatkossa vuodelle 2027 kyseisen avustusmuodon jakamista useammalle toimijalle avustusten sääntöjen puitteissa, sekä kamariorkesterin toiminnasta erillistä avointa päätöksentekoa, että Kirkkonummella on oma kamariorkesteri",
           "source": "introduction",
+          "seconders": [
+            "Tarja Siivonen",
+            "Sami Rantala",
+            "Arttu Lankinen",
+            "Tero Suominen"
+          ],
           "party": "prok"
         }
       ]

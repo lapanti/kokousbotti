@@ -77,7 +77,23 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231586-3-100772.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "päätökseen: Kunnanhallitus edellyttää, että varsinaisessa sopimuksessa kunta ei sitoudu vuotta pidempään ostopalveluun Vihdistä. Palkattavien henkilöiden ruotsin kielen osaaminen on varmistettava. Perustelu: Kirkkonummen kunta on tehnyt päätöksen muodostaa oma työssäkäyntialue osana TE-uudistusta. Yksi kunnan oman päätöksenteon suurista valinnoista on nimenomaan ollut ottaa elinvoima-asiat ja niihin liittyvät palvelut kokonaisuutena osaksi Kirkkonummen omaa palvelutuotantoa. Tietysti vahvassa yhteistyössä Vihdin ja Siuntion kuntien kanssa. Nyt aiesopimuksen kohteena olevat yritysneuvontapalvelut ovat osa laajempaa yrityspalvelujen kokonaisuutta, joista tulee sopia yhtenä kokonaisuutena. Yrityspalveluneuvojien tai muiden yrityksiä palvelevien henkilöiden tulee olla Kirkkonummen palkkalistoilla",
+          "source": "introduction",
+          "seconders": [
+            "Anna Aintila",
+            "Ulf Kjerin",
+            "Anneli Granström",
+            "Kati Kaihlaranta",
+            "Carl-Johan Kajanti",
+            "Piia Aallonharja"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20231586-4",
@@ -164,7 +180,16 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231586-4-100614.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan lausunnosta; Poistetaan; Sivu 2 Mitoitus-kohdan viimeinen kappale pois Sivu 7",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20231586-5",
@@ -254,9 +279,60 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus evästä jatkosuunnittelua siten, että tutkitaan vaihtoehtoa, jossa kevennetään rakennustehokkuutta siten, että rakennusmassoittelu jättää paremmin näkymiä mantereelta merelle. Nyt rakennusoikeuden massoittelu on tehty siten, että se lähes sulkee ko. näkymän. Lisäksi suunnitellun kerrostaloalueen reunoilla tulee rakennusten kerroskorkeus sovittaa yhteen olemassa olevan matalan rakennuskannan kanssa",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Jussi Määttä",
+            "Saara Huhmarniemi",
+            "Markus Myllyniemi",
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Antti Kilappa",
+            "Anna Aintila",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
+        },
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "evastysehdotus",
+          "text": "Kunnanhallitus evästää jatkosuunnittelua siten, että asemakaavan tulee mahdollistaa tulevaisuudessa laiturirakenteiden sekä pysäköintipaikkojen rakentamisen kaava-alueelle",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Piia Aallonharja",
+            "Matti Kaurila",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma",
+            "Anneli Granström",
+            "Markus Myllyniemi",
+            "Jussi Määttä"
+          ],
+          "proposer_written": "Antti Kilapan",
+          "party": "pro yl"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "Asemakaavan tavoitteeksi asetetaan, että rantaraitti on saavutettava ja helposti lähestyttävä ja raitille sijoitetaan myös ranta-alueen yleistä käyttöä ja palveluita tukeva rakennus, esimerkiksi kahvila",
+          "source": "header",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Piia Aallonharja",
+            "Anna Sahiluoma",
+            "Anneli Granström",
+            "Matti Kaurila",
+            "Anna Aintila",
+            "Carl-Johan Kajanti",
+            "Ulf Kjerin",
+            "Jussi Määttä",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
         }
       ]
     },
@@ -406,8 +482,11 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "vastaehdotus",
-          "text": "Valtuutetaan virkamiehet neuvottelemaan ratkaisuista, jotka voidaan hyväksyä. Tällöin voidaan irtisanominen mahdollisesti perua. Jäsen Anna Aintila kannatti ehdotusta",
+          "text": "Valtuutetaan virkamiehet neuvottelemaan ratkaisuista, jotka voidaan hyväksyä. Tällöin voidaan irtisanominen mahdollisesti perua",
           "source": "introduction",
+          "seconders": [
+            "Anna Aintila"
+          ],
           "party": "rkp"
         }
       ]
@@ -433,8 +512,11 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Kokoomus esittää Urho Blomia Sundsbergin vaalilautakunnan puheenjohtajaksi ja Jarmo Siivaria vastaavasti vaalilautakunnan jäseneksi Urho Blomin tilalle. Timo Haapaniemi kannatti muutosehdotusta",
+          "text": "Kokoomus esittää Urho Blomia Sundsbergin vaalilautakunnan puheenjohtajaksi ja Jarmo Siivaria vastaavasti vaalilautakunnan jäseneksi Urho Blomin tilalle",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]

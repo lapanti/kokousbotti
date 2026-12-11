@@ -59,9 +59,7 @@
           ],
           "ei": [
             "Harinen Ari",
-            "Kaihlaranta Kati Puheenjohtaja Timo Haapaniemi palasi kokoukseen",
-            "varajäsen Marko Kari poistui kokouksesta pykälän käsittelyn",
-            "päätöksenteon jälkeen klo 17.38"
+            "Kaihlaranta Kati"
           ],
           "tyhja": [],
           "totals": {
@@ -69,6 +67,17 @@
             "ei": 2,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Kaihlaranta Kati Puheenjohtaja Timo Haapaniemi palasi kokoukseen",
+                "varajäsen Marko Kari poistui kokouksesta pykälän käsittelyn",
+                "päätöksenteon jälkeen klo 17.38"
+              ],
+              "to": "Kaihlaranta Kati"
+            }
+          ],
           "parties": {
             "jaa": {
               "rkp": 3,
@@ -79,7 +88,7 @@
             },
             "ei": {
               "sdp": 1,
-              "tuntematon": 3
+              "vas": 1
             },
             "tyhja": {}
           },
@@ -93,8 +102,7 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Ari Harisen muutosehdotusta äänestävät EI — annettiin 11 JAA ja 2 EI ääntä."
-          },
-          "suspect": true
+          }
         },
         {
           "jaa": [
@@ -147,8 +155,7 @@
             "Suominen Tero",
             "Ronkainen Tuovi",
             "Ylisiurua Katja",
-            "Fleming Johanna Pohjaehdotus sai enemmän ääniä",
-            "asian käsittelyä päätettiin jatkaa"
+            "Fleming Johanna"
           ],
           "tyhja": [],
           "totals": {
@@ -156,6 +163,16 @@
             "ei": 6,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Fleming Johanna Pohjaehdotus sai enemmän ääniä",
+                "asian käsittelyä päätettiin jatkaa"
+              ],
+              "to": "Fleming Johanna"
+            }
+          ],
           "parties": {
             "jaa": {
               "rkp": 12,
@@ -167,9 +184,8 @@
               "kok": 10
             },
             "ei": {
-              "sdp": 4,
-              "vas": 1,
-              "tuntematon": 2
+              "sdp": 5,
+              "vas": 1
             },
             "tyhja": {}
           },
@@ -183,8 +199,7 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat asian jatkokäsittelyä äänestävät JAA, ja ne jotka kannattavat asian palauttamista äänestävät EI — annettiin 42 JAA ja 6 EI ääntä."
-          },
-          "suspect": true
+          }
         }
       ],
       "sections": {
@@ -262,15 +277,27 @@
         {
           "proposer": "Sini Felipe",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Hyvinvointikeskusta ei myydä, vaan kunta pitää kiinteistön ja tontin omistuksessaan. Myyntivoitto on kertaluontoinen, mutta kunnan omistuksessa pysyessään kiinteistö tuottaa vuokratuloa. Kiinteistö on myös huoltovarmuuden kannalta tärkeä rakennus, jonka omistusoikeuden säilyttäminen kunnalla tai mahdollisesti myöhemmin hyvinvointialueella on perusteltua, jotta kriittisten tehtävien hoitaminen on mahdollista myös poikkeusoloissa ilman riskiä yksityisen omistajan mahdollisista toimenpiteistä omistuksen suhteen",
+          "source": "header",
+          "seconders": [
+            "Johanna Fleming",
+            "Tuovi Ronkainen",
+            "Tero Suominen",
+            "Pekka Oksanen"
+          ],
+          "proposer_written": "Sini Felipen",
           "party": "sdp"
         },
         {
           "proposer": "Katja Ylisiurua",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Hyvinvointikeskusta ei myydä. Omistajan on oltava julkisen sektorin toimija",
+          "source": "header",
+          "seconders": [
+            "Johanna Fleming",
+            "Pekka Oksanen"
+          ],
+          "proposer_written": "Katja Ylisiuruan",
           "party": "vas"
         }
       ]
@@ -455,8 +482,15 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": "Kuntakeskus 2. osayleiskaava palautetaan valmisteluun Palautuksen aikana pyydetään uudelleen lausunto kaavoitusta ohjaavilta tahoilta. Kuulemisen avulla varmistetaan kaavan lainmukaisuus ja vältytään mahdollisilta viivytyksiltä. Uudenmaan liiton ja Uudenmaan ELY-keskuksen lausunnot on huomioitu kaavaratkaisussa puutteellisesti. Lausunnoissa kiinnitetään huomiota etenkin Humaljärven ranta-alueen rakentamiseen ja maakuntakaavaan merkittyyn itä-länsisuuntaiseen viheryhteystarpeeseen. Palautusehdotusta kannattivat Maarit Orko, Anna-Mari Toikka, Sanni Jäppinen, Irja Kekkonen ja Reetta Hyvärinen. Palautusehdotus ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kuntakeskus 2. osayleiskaava palautetaan valmisteluun Palautuksen aikana pyydetään uudelleen lausunto kaavoitusta ohjaavilta tahoilta. Kuulemisen avulla varmistetaan kaavan lainmukaisuus ja vältytään mahdollisilta viivytyksiltä. Uudenmaan liiton ja Uudenmaan ELY-keskuksen lausunnot on huomioitu kaavaratkaisussa puutteellisesti. Lausunnoissa kiinnitetään huomiota etenkin Humaljärven ranta-alueen rakentamiseen ja maakuntakaavaan merkittyyn itä-länsisuuntaiseen viheryhteystarpeeseen",
           "source": "introduction",
+          "seconders": [
+            "Maarit Orko",
+            "Anna-Mari Toikka",
+            "Sanni Jäppinen",
+            "Irja Kekkonen",
+            "Reetta Hyvärinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -486,11 +520,6 @@
             "Frantsi-Lankia Marjut"
           ],
           "tyhja": [],
-          "totals": {
-            "jaa": 23,
-            "ei": 28,
-            "tyhja": 0
-          },
           "parties": {
             "jaa": {
               "pro yl": 1,
@@ -505,18 +534,7 @@
             },
             "tyhja": {}
           },
-          "direction": {
-            "jaa_label": "pohjaehdotusta",
-            "ei_label": "Kim Männikön muutosehdotusta",
-            "jaa_kind": "pohjaehdotus",
-            "ei_kind": "vastaehdotus",
-            "kind": "substantive",
-            "rationale": null,
-            "winner": null,
-            "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Kim Männikön muutosehdotusta äänestävät EI — annettiin 23 JAA ja 28 EI ääntä."
-          },
-          "suspect": true
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -536,11 +554,6 @@
             "Granström Anneli"
           ],
           "tyhja": [],
-          "totals": {
-            "jaa": 31,
-            "ei": 20,
-            "tyhja": 0
-          },
           "parties": {
             "jaa": {
               "vihr": 2,
@@ -556,18 +569,7 @@
             },
             "tyhja": {}
           },
-          "direction": {
-            "jaa_label": "pohjaehdotusta",
-            "ei_label": "Hannu Valtasen muutosehdotusta",
-            "jaa_kind": "pohjaehdotus",
-            "ei_kind": "vastaehdotus",
-            "kind": "substantive",
-            "rationale": null,
-            "winner": null,
-            "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Hannu Valtasen muutosehdotusta äänestävät EI — annettiin 31 JAA ja 20 EI ääntä."
-          },
-          "suspect": true
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -587,11 +589,6 @@
             "Huhmarniemi Saara"
           ],
           "tyhja": [],
-          "totals": {
-            "jaa": 40,
-            "ei": 8,
-            "tyhja": 0
-          },
           "parties": {
             "jaa": {
               "kesk": 1,
@@ -607,18 +604,7 @@
             },
             "tyhja": {}
           },
-          "direction": {
-            "jaa_label": "pohjaehdotusta",
-            "ei_label": "Katja Ylisiuran muutosehdotusta",
-            "jaa_kind": "pohjaehdotus",
-            "ei_kind": "vastaehdotus",
-            "kind": "substantive",
-            "rationale": null,
-            "winner": null,
-            "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 40 JAA ja 8 EI ääntä."
-          },
-          "suspect": true
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -638,11 +624,6 @@
             "Harinen Ari"
           ],
           "tyhja": [],
-          "totals": {
-            "jaa": 41,
-            "ei": 8,
-            "tyhja": 0
-          },
           "parties": {
             "jaa": {
               "vihr": 2,
@@ -657,18 +638,7 @@
             },
             "tyhja": {}
           },
-          "direction": {
-            "jaa_label": "pohjaehdotusta",
-            "ei_label": "Katja Ylisiuran muutosehdotusta",
-            "jaa_kind": "pohjaehdotus",
-            "ei_kind": "vastaehdotus",
-            "kind": "substantive",
-            "rationale": null,
-            "winner": null,
-            "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 41 JAA ja 8 EI ääntä."
-          },
-          "suspect": true
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -728,8 +698,8 @@
           ],
           "tyhja": [],
           "totals": {
-            "jaa": 35,
-            "ei": 16,
+            "jaa": 23,
+            "ei": 28,
             "tyhja": 0
           },
           "parties": {
@@ -753,16 +723,15 @@
           },
           "direction": {
             "jaa_label": "pohjaehdotusta",
-            "ei_label": "Katja Ylisiuran muutosehdotusta",
+            "ei_label": "Kim Männikön muutosehdotusta",
             "jaa_kind": "pohjaehdotus",
             "ei_kind": "vastaehdotus",
             "kind": "substantive",
             "rationale": null,
             "winner": null,
             "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 35 JAA ja 16 EI ääntä."
-          },
-          "suspect": true
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Kim Männikön muutosehdotusta äänestävät EI — annettiin 23 JAA ja 28 EI ääntä."
+          }
         },
         {
           "jaa": [
@@ -822,8 +791,8 @@
           ],
           "tyhja": [],
           "totals": {
-            "jaa": 36,
-            "ei": 11,
+            "jaa": 31,
+            "ei": 20,
             "tyhja": 0
           },
           "parties": {
@@ -849,16 +818,15 @@
           },
           "direction": {
             "jaa_label": "pohjaehdotusta",
-            "ei_label": "Antti Salosen muutosehdotusta",
+            "ei_label": "Hannu Valtasen muutosehdotusta",
             "jaa_kind": "pohjaehdotus",
             "ei_kind": "vastaehdotus",
             "kind": "substantive",
             "rationale": null,
             "winner": null,
             "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Antti Salosen muutosehdotusta äänestävät EI — annettiin 36 JAA ja 11 EI ääntä."
-          },
-          "suspect": true
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Hannu Valtasen muutosehdotusta äänestävät EI — annettiin 31 JAA ja 20 EI ääntä."
+          }
         },
         {
           "jaa": [
@@ -919,9 +887,9 @@
             "Hyvärinen Reetta"
           ],
           "totals": {
-            "jaa": 37,
-            "ei": 10,
-            "tyhja": 0
+            "jaa": 40,
+            "ei": 8,
+            "tyhja": 3
           },
           "parties": {
             "jaa": {
@@ -946,16 +914,15 @@
           },
           "direction": {
             "jaa_label": "pohjaehdotusta",
-            "ei_label": "Ronja Karkisen muutosehdotusta",
+            "ei_label": "Katja Ylisiuran muutosehdotusta",
             "jaa_kind": "pohjaehdotus",
             "ei_kind": "vastaehdotus",
             "kind": "substantive",
             "rationale": null,
             "winner": null,
             "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Ronja Karkisen muutosehdotusta äänestävät EI — annettiin 37 JAA ja 10 EI ääntä."
-          },
-          "suspect": true
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 40 JAA ja 8 EI ääntä."
+          }
         },
         {
           "jaa": [
@@ -1016,9 +983,9 @@
             "Huhmarniemi Saara"
           ],
           "totals": {
-            "jaa": 45,
-            "ei": 5,
-            "tyhja": 0
+            "jaa": 41,
+            "ei": 8,
+            "tyhja": 2
           },
           "parties": {
             "jaa": {
@@ -1042,16 +1009,15 @@
           },
           "direction": {
             "jaa_label": "pohjaehdotusta",
-            "ei_label": "Antti Salosen muutosehdotusta",
+            "ei_label": "Katja Ylisiuran muutosehdotusta",
             "jaa_kind": "pohjaehdotus",
             "ei_kind": "vastaehdotus",
             "kind": "substantive",
             "rationale": null,
             "winner": null,
             "source": "parsed",
-            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Antti Salosen muutosehdotusta äänestävät EI — annettiin 45 JAA ja 5 EI ääntä."
-          },
-          "suspect": true
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 41 JAA ja 8 EI ääntä."
+          }
         },
         {
           "jaa": [
@@ -1110,6 +1076,11 @@
             "Kämpe-Hellenius Jerri"
           ],
           "tyhja": [],
+          "totals": {
+            "jaa": 35,
+            "ei": 16,
+            "tyhja": 0
+          },
           "parties": {
             "jaa": {
               "rkp": 6,
@@ -1130,6 +1101,17 @@
               "pro yl": 1
             },
             "tyhja": {}
+          },
+          "direction": {
+            "jaa_label": "pohjaehdotusta",
+            "ei_label": "Katja Ylisiuran muutosehdotusta",
+            "jaa_kind": "pohjaehdotus",
+            "ei_kind": "vastaehdotus",
+            "kind": "substantive",
+            "rationale": null,
+            "winner": null,
+            "source": "parsed",
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Katja Ylisiuran muutosehdotusta äänestävät EI — annettiin 35 JAA ja 16 EI ääntä."
           }
         },
         {
@@ -1190,6 +1172,11 @@
             "Myllyniemi Markus",
             "Leijala Aku"
           ],
+          "totals": {
+            "jaa": 36,
+            "ei": 11,
+            "tyhja": 4
+          },
           "parties": {
             "jaa": {
               "vihr": 4,
@@ -1211,6 +1198,17 @@
               "vihr": 3,
               "pro yl": 1
             }
+          },
+          "direction": {
+            "jaa_label": "pohjaehdotusta",
+            "ei_label": "Antti Salosen muutosehdotusta",
+            "jaa_kind": "pohjaehdotus",
+            "ei_kind": "vastaehdotus",
+            "kind": "substantive",
+            "rationale": null,
+            "winner": null,
+            "source": "parsed",
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Antti Salosen muutosehdotusta äänestävät EI — annettiin 36 JAA ja 11 EI ääntä."
           }
         },
         {
@@ -1269,6 +1267,11 @@
             "Leijala Aku",
             "Kajanti Carl-Johan"
           ],
+          "totals": {
+            "jaa": 37,
+            "ei": 10,
+            "tyhja": 2
+          },
           "parties": {
             "jaa": {
               "kok": 12,
@@ -1286,6 +1289,17 @@
               "pro yl": 1,
               "rkp": 1
             }
+          },
+          "direction": {
+            "jaa_label": "pohjaehdotusta",
+            "ei_label": "Ronja Karkisen muutosehdotusta",
+            "jaa_kind": "pohjaehdotus",
+            "ei_kind": "vastaehdotus",
+            "kind": "substantive",
+            "rationale": null,
+            "winner": null,
+            "source": "parsed",
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Ronja Karkisen muutosehdotusta äänestävät EI — annettiin 37 JAA ja 10 EI ääntä."
           }
         },
         {
@@ -1346,6 +1360,11 @@
           "tyhja": [
             "Kari Marko"
           ],
+          "totals": {
+            "jaa": 45,
+            "ei": 5,
+            "tyhja": 1
+          },
           "parties": {
             "jaa": {
               "kok": 11,
@@ -1363,6 +1382,17 @@
             "tyhja": {
               "kok": 1
             }
+          },
+          "direction": {
+            "jaa_label": "pohjaehdotusta",
+            "ei_label": "Antti Salosen muutosehdotusta",
+            "jaa_kind": "pohjaehdotus",
+            "ei_kind": "vastaehdotus",
+            "kind": "substantive",
+            "rationale": null,
+            "winner": null,
+            "source": "parsed",
+            "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Antti Salosen muutosehdotusta äänestävät EI — annettiin 45 JAA ja 5 EI ääntä."
           }
         }
       ],
@@ -1453,32 +1483,200 @@
       ],
       "proposals": [
         {
+          "proposer": "Kim Männikkö",
+          "kind": "vastaehdotus",
+          "text": "Hauklampi lisätään toteutuskoriin vuosile 2023-2024",
+          "source": "header",
+          "seconders": [
+            "Ville Salminen",
+            "Ulf Kjerin",
+            "Martin Honkanen",
+            "Aku Leijala",
+            "Matti Kaurila",
+            "Kari Virtanen",
+            "Tony Björk",
+            "Anna Sahiluoma",
+            "Johanna Järvinen",
+            "Pekka M. Sinisalo",
+            "Anni-Mari Syväniemi",
+            "Hannu Valtanen",
+            "Leena Virkki",
+            "Carl-Johan Kajanti",
+            "Kim Åström",
+            "Liisa Kosonen"
+          ],
+          "proposer_written": "Kim Männikön",
+          "party": "rkp"
+        },
+        {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Luoman OYK siirretään takaisin kunnan kaavoitusohjelman toteutuskoriin",
+          "source": "header",
+          "seconders": [
+            "Aku Leijala",
+            "Anna-Mari Toikka",
+            "Kari Virtanen",
+            "Jussi Määttä",
+            "Liisa Kosonen",
+            "Martin Honkanen",
+            "Anni-Mari Syväniemi",
+            "Marko Kari"
+          ],
+          "proposer_written": "Hannu Valtasen",
           "party": "kok"
         },
         {
           "proposer": "Katja Ylisiurua",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Killinmäen asemakaavaan lisätään kohtaan ''Hankkeen virkistyksellinen ja ei-aineellisten arvojen ulottuvuus'' viheryhteyden rakentaminen uuden kehätien yli/ali",
+          "source": "header",
+          "seconders": [
+            "Johanna Fleming",
+            "Pekka Oksanen",
+            "Tuovi Ronkainen",
+            "Sini Felipe",
+            "Anna Aintila"
+          ],
+          "proposer_written": "Katja Ylisiuruan",
+          "party": "vas"
+        },
+        {
+          "proposer": "Katja Ylisiurua",
+          "kind": "vastaehdotus",
+          "text": "Louhosrinne I -asemakaavaan ei kaavoiteta pientaloaluetta, vaan alue säilytetään keskusmetsänä virkistyskäyttöön. Asemakaavaan lisätään viheryhteyden rakentaminen uuden kehätien yli/ali",
+          "source": "header",
+          "seconders": [
+            "Johanna Fleming",
+            "Ronja Karkinen",
+            "Irja Kekkonen",
+            "Pekka Oksanen",
+            "Tuovi Ronkainen",
+            "Sini Felipe"
+          ],
+          "proposer_written": "Katja Ylisiuruan",
+          "party": "vas"
+        },
+        {
+          "proposer": "Katja Ylisiurua",
+          "kind": "vastaehdotus",
+          "text": "Gesterbyn kaava lisätään vuosien 2023-2025 toteutuskoriin",
+          "source": "header",
+          "seconders": [
+            "Irja Kekkonen",
+            "Johanna Fleming",
+            "Pekka Oksanen",
+            "Tuovi Ronkainen",
+            "Sini Felipe",
+            "Jerri Kämpe-Hellenius",
+            "Anna Aintila"
+          ],
+          "proposer_written": "Katja Ylisiuruan",
           "party": "vas"
         },
         {
           "proposer": "Antti Salonen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Masalan asemanseutu siirretään toteutuskoriin Perustelu: Masalan aluetta on kehitetty laajasti ja alueen keskeinen osa asemanseudulla on jäämässä kesken. Kirkkonummen strategioiden mukaista on kehittää asemien seutuja, joissa joukkoliikenne on jo olemassa",
+          "source": "header",
+          "seconders": [
+            "Anni-Mari Syväniemi",
+            "Pekka M. Sinisalo",
+            "Ronja Karkinen"
+          ],
+          "proposer_written": "Antti Salosen",
           "party": "pro yl"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kirkkolaakson kauppakeskuksen kaava poistetaan toteutuskorista. Varavaltuutetut Pekka M. Sinisalo ja Eero Lankia ilmoittivat olevansa jäävejä eivätkä osallistuneet tämän muutosehdotuksen käsittelyyn ja äänestykseen",
+          "source": "header",
+          "seconders": [
+            "Irja Kekkonen",
+            "Sanni Jäppinen",
+            "Markus Myllyniemi",
+            "Katja Ylisiurua",
+            "Maarit Orko",
+            "Anna-Mari Toikka"
+          ],
+          "proposer_written": "Ronja Karkisen",
           "party": "vihr"
+        },
+        {
+          "proposer": "Antti Salonen",
+          "kind": "vastaehdotus",
+          "text": "Suvimäki-Majvikin kaava siirretään toteutuskoriin Kaava-alueesta poistetaan siihen myöhemmin lisätty Koneiston alue tai vaihtoehtoisesti alue hankitaan kunnan omistukseen ostamalla tai maanvaihtokaupalla Kaavoituksen aikana alueen rakentamisoikeutta vähennetään ja alue toteutetaan tiivistä ja matalaa rakentamistapaa noudattaen. Suvimäki-Majvik hanke nostetaan näillä rajauksilla toteutuskoriin",
+          "source": "header",
+          "seconders": [
+            "Aku Leijala",
+            "Noora Piili"
+          ],
+          "proposer_written": "Antti Salosen",
+          "party": "pro yl"
+        },
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "ponsiehdotus",
+          "text": "Pulkuksenlaakso 1 asemakaava on liitetty toteutettavaksi Gesterbyn kaavan kanssa. Ehdotan että kunta selvittää maanomistajien maanmyynti halukkuus alueella",
+          "source": "header",
+          "seconders": [
+            "Kim Männikkö",
+            "Josephine Frimodig",
+            "Carl-Johan Kajanti",
+            "Martin Valtonen",
+            "Anna Aintila",
+            "Pekka M. Sinisalo",
+            "Hans Hedberg",
+            "Patrik Lundell",
+            "Tero Suominen",
+            "Pekka Oksanen"
+          ],
+          "proposer_written": "Ulf Kjerinin",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Anders Adlercreutz",
+          "kind": "ponsiehdotus",
+          "text": "Luoman OYK palautetaan toteutuskoriin heti kun kaavoitusresurssit sen sallivat. Kunta pyrkii kaavoituksen ja vaikuttamistyön kautta vaikuttamaan niin, että paikallisjunaliikenne voidaan palauttaa Luomaan",
+          "source": "header",
+          "seconders": [
+            "Reetta Hyvärinen",
+            "Markus Myllyniemi",
+            "Linda Basilier",
+            "Maarit Orko",
+            "Anna Aintila",
+            "Anni-Mari Syväniemi",
+            "Johanna Fleming",
+            "Josephine Frimodig",
+            "Antti Salonen",
+            "Patrik Lundell",
+            "Martin Valtonen",
+            "Ulf Kjerin",
+            "Pekka M. Sinisalo",
+            "Jerri Kämpe-Hellenius",
+            "Kari Virtanen",
+            "Leena Virkki",
+            "Irja Kekkonen",
+            "Anna-Mari Toikka",
+            "Hannu Valtanen",
+            "Tero Suominen",
+            "Hans Hedberg",
+            "Sini Felipe",
+            "Jussi Määttä",
+            "Kim Männikkö",
+            "Tony Björk",
+            "Urho Blom",
+            "Anna Sahiluoma",
+            "Tuovi Ronkainen",
+            "Sanni Jäppinen",
+            "Aku Leijala",
+            "Liisa Kosonen",
+            "Piia Aallonharja",
+            "Pekka Oksanen"
+          ],
+          "proposer_written": "Anders Adlercreutzin",
+          "party": "rkp"
         }
       ]
     },
@@ -1540,7 +1738,35 @@
         "ref": "3/2020",
         "proposer": "Kokoomuksen valtuustoryhmä",
         "party": "kok",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Kim Åström",
+          "Jarmo Uimonen",
+          "Timo Haapaniemi",
+          "Matti Kaurila",
+          "Ulla Seppälä",
+          "Raija Vahasalo",
+          "Petri Ronkainen",
+          "Pekka Rehn",
+          "Hanna Haikonen",
+          "Kati Kettunen",
+          "Mikko Kara",
+          "Rita Holopainen",
+          "Piia Aallonharja",
+          "Minna Hakapää",
+          "Antti Kilappa",
+          "Anders Adlercreutz",
+          "Erkki Majanen",
+          "Veikko Vanhamäki",
+          "Miika Engström",
+          "Ari Harinen",
+          "Tero Suominen",
+          "Pekka Oksanen",
+          "Jukka Tammi"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet: Kim Åström, Jarmo Uimonen, Timo Haapaniemi, Matti Kaurila, Ulla Seppälä, Raija Vahasalo, Petri Ronkainen, Pekka Rehn, Ha",
+        "first_signers": []
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa kunnanvaltuustolle yllä olevan selvityksen vastauksena valtuustoaloitteeseen 3/2020 ja ehdottaa että valtuusto pitää annettua vastausta riittävänä ja aloitetta loppuunkäsiteltynä",
@@ -1570,7 +1796,25 @@
         "ref": "11/2021",
         "proposer": "Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [
+          "Irja Bergholmin"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Maarit Orko",
+          "Anna-Mari Toikka",
+          "Krista Petäjäjärvi",
+          "Anneli Granström",
+          "Tony Björk",
+          "Markus Myllyniemi",
+          "Minna Hakapää",
+          "Timo Haapaniemi"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Irja Bergholmin lisäksi seuraavat valtuutetut ja varavaltuutetut: Piia Aallonharja, Maarit Orko, Anna-Mari Toikka, Krista Petäjäjärvi, Anneli Granström, Tony Björk, Markus Myllyniemi, Mi",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa selostusosan mukaisen vastauksen valtuustoaloitteeseen 11/2021 Kirkkonummen kunnan liittymisestä Kaikukortti-järjestelmään ja esittää kunnanvaltuustolle että valtuusto pitää vastausta riittävänä ja aloitetta loppuunkäsiteltynä",
@@ -1868,7 +2112,28 @@
         "ref": "6/2022",
         "proposer": "Valtuutettu Ronja Karkinen",
         "party": null,
-        "name": "Ronja Karkinen"
+        "name": "Ronja Karkinen",
+        "first_signers_written": [
+          "Ronja Karkisen"
+        ],
+        "cosigners": [
+          "Katja Ylisiurua",
+          "Elina Kärkimaa",
+          "Sini Felipe",
+          "Maarit Orko",
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Tony Björk",
+          "Martin Valtonen",
+          "Anna Sahiluoma",
+          "Antti Karkola",
+          "Krista Petäjäjärvi",
+          "Markus Myllyniemi"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Ronja Karkisen lisäksi Katja Ylisiurua, Elina Kärkimaa, Sini Felipe, Maarit Orko, Josephine Frimodig, Ulf Kjerin, Tony Björk, Martin Valtonen,",
+        "first_signers": [
+          "Ronja Karkinen"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa kunnanvaltuustolle selostusosan vastaukset vastauksena valtuustoaloitteeseen 6/2022: Energian käytön nopea vähentäminen ja kansainväliseen energiakriisiin varautuminen ja valtuustoaloitteeseen 11/2022: Kirkkonummen kunnan tulee heti vähentää energiankulutustaan nopeilla ja kustannustehokkailla ratkaisuilla esittää, että kunnanvaltuusto merkitsee annetut vastaukset tiedoksi ja pitää vastauksia riittävinä ja aloitteita loppuun käsiteltyinä",
@@ -1888,18 +2153,43 @@
       ],
       "proposals": [
         {
-          "proposer": "Ronja Karkinen",
-          "kind": "evastysehdotus",
-          "text": "Kunta ohjeistaa kiinteistöjen lämmityksestä vastaavia henkilöitä laskemaan kiinteistöjen lämpötilaa astetta alemmas. Evästysehdotusta kannattivat Anna-Mari Toikka, Maarit Orko ja Irja Kekkonen. Evästysehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
-          "source": "introduction",
-          "party": "vihr"
-        },
-        {
           "proposer": "Anna Sahiluoma",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Vastaus valtuustoaloitteeseen vastaa heikosti aloitteeseen, joka peräänkuuluttaa akuuttiin energiakriisiin varautumista konkreettisin energiansäästötoimenpitein. Esitän valtuustoaloitteen palauttamista valmisteluun siten, että valmistellaan pikaisesti kunnanhallituksen päätettäväksi konkreettiset toimet energiansäästötoimiksi seuraavasti: 1) lämmityskauden ajan toimet, joille energiaa voidaan säästää lämmityskaudella kulujen karsimiseksi ja kulutuksen siirtämiseksi pois huippuajoilta. 2) lyhyen ajan toimet, jotka voidaan toteuttaa akuutin sähköpulan uhatessa kulutusjouston aikaan saamiseksi ja katkojen välttämiseksi 3) muut pidemmän ajan energiatehokkuuden parantamistoimet. Sen lisäksi kunnanhallitukselle tuodaan katsaus sähkökatkoihin varautumissuunnitelmasta",
+          "source": "header",
+          "seconders": [
+            "Urho Blom",
+            "Leena Virkki",
+            "Kim Liljequist",
+            "Kari Virtanen",
+            "Liisa Kosonen",
+            "Jerri Kämpe-Hellenius",
+            "Martin Valtonen",
+            "Marko Kari",
+            "Piia Aallonharja",
+            "Jussi Määttä",
+            "Ville Salminen",
+            "Pekka M. Sinisalo",
+            "Hannu Valtanen",
+            "Antti Salonen",
+            "Josephine Frimodig",
+            "Martin Honkanen",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Anna Sahiluoman",
           "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Kunta ohjeistaa kiinteistöjen lämmityksestä vastaavia henkilöitä laskemaan kiinteistöjen lämpötilaa astetta alemmas",
+          "source": "introduction",
+          "seconders": [
+            "Anna-Mari Toikka",
+            "Maarit Orko",
+            "Irja Kekkonen"
+          ],
+          "party": "vihr"
         }
       ]
     },
@@ -2048,7 +2338,27 @@
         "ref": "13/2022",
         "proposer": "Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [
+          "Katja Ylisiuruan"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Katja Ylisiuruan lisäksi: Piia Aallonharja, Anneli Granström, Ville Salminen, Tuovi Ronkainen, Sini Felipe, Pekka Oksanen, Tero Suominen, Johanna",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite - fullmäktigemotion 13-2022 Valtuustoaloite 13/2022: Kilpailutettujen palvelujen henkilöstö-, laatu- ja kustannusvaikutusten arviointi Kunnanvaltuusto 24.10.2022 § 90 1044/00.01.02/2022 Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua jätti kunnanvaltuuston kokouksessa 24.10.2022 seuraavan aloitteen: \" Puolen vuoden päästä kunnan tehtävät painottuvat radikaalisti eri tavalla sote-uudistuksen vuoksi, joten kunnan palvelujen kustannustehokkaiden ja laadukkaiden palvelujen rakentamisen tulisi olla jo käynnissä. Kirkkonummen kunta on ulkoistanut laajasti eri palveluita, kuten toimitila-, suunnittelu-, ympäristö- ja turvallisuuspalveluja. Ulkoistuksissa on välillä ollut laadullisia puutteita tai omaan palvelutuotantoon nähden negatiivisia kustannusvaikutuksia. Esimerkiksi sosiaalialan työntekijöiden ulkoistaminen on maksanut kunnalle moninkertaisesti oman työntekijän palkkaamiseen verrattuna. Kunnan henkilöstö on lisäksi kritisoinut palvelujen ulkoistuksia tiedottamisen ja henkilöstön osallistamisen puuttumisesta. Yhteisillä, julkisilla ja säännöllisesti päivitettävillä mittareilla voidaan arvioida kriittisesti ulkoistuksien onnistuneisuutta ja toteutunutta laatua. Valtuutetuilla ja lautakunnilla olisi näin myös paremmat työkalut hankintojen valmisteluun, valvontaan ja oman palvelutuotannon kehittämiseen. Myös talousarviovalmistelussa mahdollisia uusia kilpailutuksia tai oman palvelutuotannon aloittamisia olisi helpompi arvioida kriittisesti. Kunnassa tapahtuvat muutokset, joilla on vaikutuksia henkilöstöön, kuuluvat yhteistoiminnan piiriin, jos muutokset vaikuttavat olennaisella tavalla henkilöstön asemaan tai työehtoihin. Pala palalta tai kokonaan tapahtuvasta ulkoistuksesta tulisi viestiä avoimesti ja osallistaa henkilöstö heidän työpanostaan koskevaan päätöksentekoon. Kirkkonummen Vasemmiston valtuustoryhmä esittää käytännön toimenpiteinä: I. Vuoden sisään päättyvien hankintojen ja option kautta uudelleen jatkettujen hankintojen henkilöstö-, laatuja kustannusvaikutusten arviointia. II. Luottamushenkilöille suunnattua iltakoulua kunnan hankinnoista sekä tiedotusta etupainotteisesti kunnan tulevien suurien hankintojen etenemisestä. III. Henkilöstön osallistamista aktiivisesti heitä koskevaan päätöksentekoon esimerkiksi kutsumalla henkilöstön edustaja kokouksiin. Kirkkonummen Vasemmiston valtuustoryhmä Katja Ylisiurua\" Aloitteen allekirjoittivat Katja Ylisiuruan lisäksi: Piia Aallonharja, Anneli Granström, Ville Salminen, Tuovi Ronkainen, Sini Felipe, Pekka Oksanen, Tero Suominen, Johanna Fleming, Irja Kekkonen, Ronja Karkinen ja Maarit Orko",
@@ -2078,7 +2388,43 @@
         "ref": "14/2022",
         "proposer": "RKP / Kim Liljequist",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Kari Virtanen",
+          "Jani Ekman",
+          "Johanna Järvinen",
+          "Kim Åström",
+          "Ulf Kjerin",
+          "Carl-Johan Kajanti",
+          "Josephine Frimodig",
+          "Tony Björk",
+          "Martin Valtonen",
+          "Antti Kilappa",
+          "Pekka M Sinisalo",
+          "Anders Adlercreutz",
+          "Noora Piili",
+          "Leena Virkki",
+          "Jukka Ylikoski",
+          "Matti Kaurila",
+          "Jussi Määttä",
+          "Patrik Lundell",
+          "Ville Salminen",
+          "Kim Männikkö",
+          "Antti Salonen",
+          "Martin Honkanen",
+          "Piia Aallonharja",
+          "Jerri Kämpe-Hellenius",
+          "Markus Myllyniemi",
+          "Eero Lankia"
+        ],
+        "signers_evidence": "Aloitteen oli allekirjoittanut Kim Liljequistin lisäksi: Anna Aintila, Kari Virtanen, Jani Ekman, Johanna Järvinen, Kim Åström, Ulf Kjerin, Carl-Johan Kajanti, Josephine Frimodi",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite - fullmäktigemotion 14-2022 Valtuustoaloite 14/2022: Kirkkonummen kunnan on kiirehdittävä tyhjien käytöstä poistettujen kiinteistöjen myyntiä Kunnanvaltuusto 24.10.2022 § 91 1077/02.07.00/2022 RKP / Kim Liljequist jätti kunnanvaltuuston kokouksessa 24.10.2022 seuraavan aloitteen: \" Energia-, rakennuskustannusindeksi- ja polttoainekulut kasvavat nykypäivänä erittäin voimakkaasti, ja odotettavissa on, että tämä kehitys saattaa kestää pitkään. Tämän lisäksi Kirkkonummen kunnan talous on haastavassa taloudellisessa tilanteessa ja tarvitsee kiireellistä tasapainottamista. Ylimääräisiä kuluja on syytä välttää. Siksi Kirkkonummen kunnan on kiirehdittävä tyhjien käytöstä poistettujen rakennusten myyntiä. Perusteluna myös, että ko. rakennusten lämmitys-, ylläpito- ja kiinteistöhuollon kulut juoksevat ja kasvavat jatkuvasti, mikä ei pitkässä juoksussa ole optimaalista kunnalle. Kustannustehokkuus-näkökulmasta näiden rakennusten purkua tulisi harkita yhtenä vaihtoehtona, ellei niitä voi myydä/saa järkevässä ajassa myytyä tai ylläpitokustannuksia minimoitua järkevälle tasolle. Kirkkonummi 30.9.2022 Kim Liljequist (RKP)\" Aloitteen oli allekirjoittanut Kim Liljequistin lisäksi: Anna Aintila, Kari Virtanen, Jani Ekman, Johanna Järvinen, Kim Åström, Ulf Kjerin, Carl-Johan Kajanti, Josephine Frimodig, Tony Björk, Martin Valtonen, Antti Kilappa, Pekka M Sinisalo, Anders Adlercreutz, Noora Piili, Leena Virkki, Jukka Ylikoski, Matti Kaurila, Jussi Määttä, Patrik Lundell, Ville Salminen, Kim Männikkö, Antti Salonen, Martin Honkanen, Piia Aallonharja, Jerri Kämpe-Hellenius, Markus Myllyniemi ja Eero Lankia",
@@ -2108,7 +2454,39 @@
         "ref": "15/2022",
         "proposer": "Kirkkonummen Perussuomalaisten valtuustoryhmä / Johanna Järvinen",
         "party": "ps",
-        "name": "Johanna Järvinen"
+        "name": "Johanna Järvinen",
+        "first_signers_written": [
+          "Johanna Järvisen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Riikka Purra",
+          "Ville Salminen",
+          "Martin Honkanen",
+          "Tony Björk",
+          "Antti Kilappa",
+          "Pekka M. Sinisalo",
+          "Anders Adlercreutz",
+          "Patrik Lundell",
+          "Carl-Gustaf Kajanti",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Sanni Jäppinen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Anne-Mari Toikka",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Johanna Järvisen lisäksi: Piia Aallonharja, Anneli Granström, Riikka Purra, Ville Salminen, Martin Honkanen, Tony Björk, Antti Kilappa, Pekka M. S",
+        "first_signers": [
+          "Johanna Järvinen"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite - fullmäktigemotion 15-2022 Valtuustoaloite 15/2022: Someturvan käyttöönotto Kirkkonummen peruskouluissa Kunnanvaltuusto 24.10.2022 § 92 1149/12.01.03/2022 Kirkkonummen Perussuomalaisten valtuustoryhmä / Johanna Järvinen jätti kunnanvaltuuston kokouksessa seuraavan aloitteen: \" Koulukiusaaminen ei jää enää nykyään kouluun. Somekiusaaminen voi jatkua vuorokauden ympäri. 90 prosenttia nuorista pitää nettikiusaamista suurena ongelmana. Suomalaisista 12-17 vuotiaista nuorista jopa puolet on itse kokeneet kiusaamista netissä. Kun koulukiusaaminen ei rajoitu enää pelkästään kouluun vaan voi jatkua vuorokauden ympäri, siitä tulee nuorelle vielä vaikeampaa kestää. Myös seksuaalista häirintää somessa on kokenut tutkimusten mukaan joka neljäs 8. ja 9. luokkalainen ja tytöistä jopa 40 prosenttia. Someturva on digitaalinen palvelu, josta saa apua somehäirintään ja nettikiusaamiseen. Apua voi pyytää matalalla kynnyksellä esimerkiksi jos henkilöstä on levitetty perättömiä juoruja, otettu kuvaa tai videota ilman lupaa, on lähetetty sopimattomia kuvia tai viestejä tai joku painostaa tai kiristää somessa. Apu on konkreettiset toimintasuositukset tilanteen ratkaisemiseen, oikeudellinen arvio ja neuvoja henkisen jaksamisen varmistamiseksi. Se on henkilökohtaista ja kyseiseen tapaukseen räätälöityä. Someturvan käsitellyistä tapauksista jopa 37% on täyttänyt rikoksen tunnusmerkit ja 10% tapauksissa on ollut rikoksen uhka. Apua on saatu ennen kuin tilanne on eskaloitunut rikokseksi. Lisäksi ennaltaehkäisevä vaikutus on mittava. Karkeasti kustannus palvelulle on noin 5€/ oppilas/vuosi. https://www.someturva.fi/ Someturva-palvelu on jo käytössä muun muassa Vantaan, Espoon, Turun ja Tampereen kouluissa. Kirkkonummen Perussuomalaisten valtuustoryhmä Johanna Järvinen\" Aloitteen allekirjoitti Johanna Järvisen lisäksi: Piia Aallonharja, Anneli Granström, Riikka Purra, Ville Salminen, Martin Honkanen, Tony Björk, Antti Kilappa, Pekka M. Sinisalo, Anders Adlercreutz, Patrik Lundell, Carl-Gustaf Kajanti, Kim Liljequist, Markus Myllyniemi, Sanni Jäppinen, Sini Felipe, Pekka Oksanen, Tero Suominen, Johanna Fleming, Katja Ylisiurua, Irja Kekkonen, Ronja Karkinen, Anne-Mari Toikka ja Maarit Orko",

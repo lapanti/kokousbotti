@@ -339,7 +339,16 @@
         "ref": "1/2019",
         "proposer": "Vihreä valtuustoryhmä kunnanvaltuuston",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Sanni Jäppinen",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet seuraavat valtuutetut ja varavaltuutetut: Sanni Jäppinen, Reetta Hyvärinen, Anna Kylmänen, Maarit Orko, Anna- Mari Toikka, Saara Huhmarniemi, Elina Utriainen, Pir",
+        "first_signers": []
       }
     },
     {

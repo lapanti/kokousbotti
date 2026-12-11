@@ -68,8 +68,15 @@
         {
           "proposer": "Anita Forssén",
           "kind": "evastysehdotus",
-          "text": "Henkilöstöjaosto evästää, 2023 aikana selvitetään mahdollisuutta henkilöstön tulospalkkiojärjestelmälle. Muutosesitystä kannattivat Ville Salminen, Maija Jäntti, Anna-Mari Toikka, Kati Kaihlaranta ja Jan Nordström",
+          "text": "Henkilöstöjaosto evästää, 2023 aikana selvitetään mahdollisuutta henkilöstön tulospalkkiojärjestelmälle",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Maija Jäntti",
+            "Anna-Mari Toikka",
+            "Kati Kaihlaranta",
+            "Jan Nordström"
+          ],
           "party": "rkp"
         }
       ]
@@ -95,8 +102,11 @@
         {
           "proposer": "Anita Forssén",
           "kind": "vastaehdotus",
-          "text": "Kehittämisraha myönnetään 1000 € yhteensä kyseiselle idealle. Muutosesitystä kannatti Ville Salminen",
+          "text": "Kehittämisraha myönnetään 1000 € yhteensä kyseiselle idealle",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen"
+          ],
           "party": "rkp"
         }
       ]

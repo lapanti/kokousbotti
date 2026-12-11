@@ -99,29 +99,39 @@
         {
           "proposer": "Nina Halme",
           "kind": "vastaehdotus",
-          "text": "Kirkkonummi pyrkii olemaan lapsiystävällinen ja sivistyksellinen kunta, joka edistää asukkaiden, erityisesti lasten ja nuorten, hyvinvointia. Viranhaltijoiden ehdotusten tulee tukea kunnan strategisia tavoitteita ja koulun arjen sujuvuutta. Toimitilapalvelujen lautakunta päätti 10.4.2025, että Kantvikin koululle järjestetään väistötilat Kantvikin alueelle, joihin voidaan siirtyä heti niiden valmistuttua. Väistötilaselvitys on osoittanut, että rakennusaikaiset väistöt on mahdollista toteuttaa Kantvikissa ja, näin ollen väistötilat tullaan sijoittamaan Kantvikiin toimitilapalvelujen lautakunnan 10.4.2025 päätöksen mukaisesti. Jäsen",
+          "text": "Kirkkonummi pyrkii olemaan lapsiystävällinen ja sivistyksellinen kunta, joka edistää asukkaiden, erityisesti lasten ja nuorten, hyvinvointia. Viranhaltijoiden ehdotusten tulee tukea kunnan strategisia tavoitteita ja koulun arjen sujuvuutta. Toimitilapalvelujen lautakunta päätti 10.4.2025, että Kantvikin koululle järjestetään väistötilat Kantvikin alueelle, joihin voidaan siirtyä heti niiden valmistuttua. Väistötilaselvitys on osoittanut, että rakennusaikaiset väistöt on mahdollista toteuttaa Kantvikissa ja, näin ollen väistötilat tullaan sijoittamaan Kantvikiin toimitilapalvelujen lautakunnan 10.4.2025 päätöksen mukaisesti",
           "source": "introduction",
+          "seconders": [],
           "party": "sdp"
         },
         {
           "proposer": "Elina Utriainen",
           "kind": "vastaehdotus",
-          "text": "Lautakunta päättää järjestää Kantvikin koulun rakennushankkeen väistötilaratkaisut niin, että koko koulun väestötilaratkaisut toteutetaan Kantvikin/Sepänkannaksen alueella. Esitys väistötilaratkaisusta tuodaan seuraavaan Toimitilapalveluiden lautakunnan kokoukseen. Nina Halme kannatti Elina Utriaisen vastaesitystä. Jäsen",
+          "text": "Lautakunta päättää järjestää Kantvikin koulun rakennushankkeen väistötilaratkaisut niin, että koko koulun väestötilaratkaisut toteutetaan Kantvikin/Sepänkannaksen alueella. Esitys väistötilaratkaisusta tuodaan seuraavaan Toimitilapalveluiden lautakunnan kokoukseen",
           "source": "introduction",
+          "seconders": [
+            "Nina Halme"
+          ],
           "party": "prok"
         },
         {
           "proposer": "Miisa Jeremejew",
           "kind": "vastaehdotus",
-          "text": "Lautakunta esittää keskustan väistötilaratkaisuun muutoksia tilojen käytöstä. Liikuntatilat järjestetään kokonaisuudessaan yhteistyössä Jokirinteen oppimiskeskuksen ja Wiggen koulukeskuksen kanssa. Väestösuoja ”pommaria”, Kirkkoharjun liikuntasalia eikä muita Kirkkoharjun opetustiloja tule käyttää edes väliaikaisesti. Arttu Lankinen kannatti Miisa Jeremejewin muutosesitystä. Jäsen",
+          "text": "Lautakunta esittää keskustan väistötilaratkaisuun muutoksia tilojen käytöstä. Liikuntatilat järjestetään kokonaisuudessaan yhteistyössä Jokirinteen oppimiskeskuksen ja Wiggen koulukeskuksen kanssa. Väestösuoja ”pommaria”, Kirkkoharjun liikuntasalia eikä muita Kirkkoharjun opetustiloja tule käyttää edes väliaikaisesti",
           "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Henri Taussi",
           "kind": "vastaehdotus",
-          "text": "Toteutetaan Kantvikin koulun väistötilat Väiskin tiloihin. Koko koulu mahtuu Väiskin luokkatiloihin. Kirkkoharjun sisäilmaongelmaisia tiloja ei tarvitse käyttää: - Liikuntatilat järjestetään kokonaisuudessaan yhteistyössä Jokirinteen oppimiskeskuksen ja Wiggen koulukeskuksen kanssa. - Ruokailu toteutettaisiin luokissa, mikäli tämä näetään tarpeelliseksi. Arttu Lankinen kannatti Henri Taussin muutosesitystä",
+          "text": "Toteutetaan Kantvikin koulun väistötilat Väiskin tiloihin. Koko koulu mahtuu Väiskin luokkatiloihin. Kirkkoharjun sisäilmaongelmaisia tiloja ei tarvitse käyttää: - Liikuntatilat järjestetään kokonaisuudessaan yhteistyössä Jokirinteen oppimiskeskuksen ja Wiggen koulukeskuksen kanssa. - Ruokailu toteutettaisiin luokissa, mikäli tämä näetään tarpeelliseksi",
           "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen"
+          ],
           "party": "kok"
         }
       ]

@@ -199,8 +199,11 @@
         {
           "proposer": "Sami Ragnell",
           "kind": "evastysehdotus",
-          "text": "” Pohjois-Jorvaksen asemakaava ja siihen liittyvät maankäyttösopimukset tulisi valmistella hyväksymiskäsittelyyn ennen heinäkuuta.” Matti Kaurila ja Heidi Castrén kannattivat ehdotusta",
+          "text": "” Pohjois-Jorvaksen asemakaava ja siihen liittyvät maankäyttösopimukset tulisi valmistella hyväksymiskäsittelyyn ennen heinäkuuta.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila"
+          ],
           "party": "kok"
         }
       ]
@@ -339,8 +342,11 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Kuntakehityslautakunta päättää kunnanhallituksen antaman evästyksen mukaisesti. ”Veikkolan Koskentien alueen kaupallisista palveluista on pidettävä huolta mahdollistamalla tilat usealle palvelun tarjoajalle. Asuintalojen rakentaminen K-tontille ja LPA-tontille Koskentien alueelle vähentää kaupallisten palveluiden tiloja” ja tämän takia kaavamerkintää ei muuteta A-alueeksi. Lautakunta velvoittaa esittelijää/valmistelijaa muuttamaan osallistumis- ja arviointisuunnitelmaa edellä esitetyn mukaiseksi. 2. päättää hyväksyä Turuntien itäisen kiertoliittymän asemakaavan osallistumis- ja arviointisuunnitelman kohdan 1 mukaisella muutoksella AKL § 62 ja § 63 mukaisesti.” Sami Ragnell ja Heidi Castrén kannattivat ehdotusta",
+          "text": "” Kuntakehityslautakunta päättää kunnanhallituksen antaman evästyksen mukaisesti. ”Veikkolan Koskentien alueen kaupallisista palveluista on pidettävä huolta mahdollistamalla tilat usealle palvelun tarjoajalle. Asuintalojen rakentaminen K-tontille ja LPA-tontille Koskentien alueelle vähentää kaupallisten palveluiden tiloja” ja tämän takia kaavamerkintää ei muuteta A-alueeksi. Lautakunta velvoittaa esittelijää/valmistelijaa muuttamaan osallistumis- ja arviointisuunnitelmaa edellä esitetyn mukaiseksi. 2. päättää hyväksyä Turuntien itäisen kiertoliittymän asemakaavan osallistumis- ja arviointisuunnitelman kohdan 1 mukaisella muutoksella AKL § 62 ja § 63 mukaisesti.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell"
+          ],
           "party": "kok"
         }
       ]
@@ -403,8 +409,16 @@
         {
           "proposer": "Jerri Kämpe-Hellenius",
           "kind": "evastysehdotus",
-          "text": "”Lautakunta käsittelee avustusperiaatteet kauttaaltaan kautensa aikana ja mm. tarkastaa mahdollisuuden periä maksua yksityistien säännöllisestä käytöstä, sekä varmistaa että tiekunnilla mahdollisuus lausuntoon kunnossapitoluokitusta muutettaessa.” Jessica Dannbäck, Jukka Lahti, Mervi Somervuori, Pinja Pekkarniemi, Matti Kaurila ja Nina Halme kannattivat evästystä. Evästys hyväksyttiin yksimielisesti",
+          "text": "”Lautakunta käsittelee avustusperiaatteet kauttaaltaan kautensa aikana ja mm. tarkastaa mahdollisuuden periä maksua yksityistien säännöllisestä käytöstä, sekä varmistaa että tiekunnilla mahdollisuus lausuntoon kunnossapitoluokitusta muutettaessa.”",
           "source": "introduction",
+          "seconders": [
+            "Jessica Dannbäck",
+            "Jukka Lahti",
+            "Mervi Somervuori",
+            "Pinja Pekkarniemi",
+            "Matti Kaurila",
+            "Nina Halme"
+          ],
           "party": "rkp"
         }
       ]

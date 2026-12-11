@@ -64,14 +64,12 @@
       "decision": "Merkitään vanhusneuvoston toimintasuunnitelma vuodelle 2022 käsitellyksi",
       "sections": {
         "valmistelija": "Vanhuspalveluiden koordinaattori Sari Suurjoki-Niemi, etunimi.sukunimi@kirkkonummi.fi Vanhusneuvoston toimintasuunnitelma, toteutunut tilanne",
+        "paatosehdotus": "Merkitään toteutunut tilanne tiedoksi",
         "kasittely": "Kokouksessa kävimme läpi vanhusneuvoston toimintaa vuonna 2022, ja arvioimme mikä on toteutunut ja mikä ei. Lisäksi löytyi kehittämiskohteita vuodelle 2023",
-        "paatos": "Merkitään vanhusneuvoston toimintasuunnitelma vuodelle 2022 käsitellyksi",
-        "tiedoksi": "Vanhusneuvosto 28.11.2022 § 76 407/05.23.00/2019",
-        "paatosehdotus": "Merkitään toteutunut tilanne tiedoksi"
+        "paatos": "Merkitään vanhusneuvoston toimintasuunnitelma vuodelle 2022 käsitellyksi"
       },
       "lang": "fi",
       "text_encoding": "ok",
-      "paatos_labels": 2,
       "attachments": [],
       "votes": [],
       "proposals": []
@@ -86,12 +84,10 @@
         "valmistelija": "Vanhuspalveluiden koordinaattori Sari Suurjoki-Niemi, etunimi.sukunimi@kirkkonummi.fi",
         "paatosehdotus": "Merkitään tiedoksi",
         "kasittely": "Sovittiin, että pidämme erillisen kokouksen jossa käsittelemme vanhusneuvoston toimintasuunnitelmaa vuodelle 2023",
-        "paatos": "Merkitään tiedoksi",
-        "tiedoksi": "Vanhusneuvosto 28.11.2022 § 77 407/05.23.00/2019"
+        "paatos": "Merkitään tiedoksi"
       },
       "lang": "fi",
       "text_encoding": "ok",
-      "paatos_labels": 2,
       "attachments": [],
       "votes": [],
       "proposals": []

@@ -121,7 +121,35 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20251951-4-120923.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "palautusehdotus",
+          "text": "Palautetaan valmisteluun ja lausuntokierrokselle valtuustoryhmille. Niiden pohjalta kv-ryhmäpuheenjohtajisto käy osaltaan ohjelmaa vielä läpi tarkentaen skenaarioita ja niiden arvioituja taloudellisia vaikutuksia. Lisätään ryhmien palautteiden perusteella myös selkeämpiä tavoitteita ns. ”isoihin linjoihin”. Tavoitteena käsitellä ohjelma tämän valtuustokauden aikana siten, että se osaltaan ohjaa kunnanhallituksen kevään lopulla viranhaltijoiden valmistelusta päättämää TA 2026 kehystä ja taloussuunnitelmaa",
+          "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Anneli Granström",
+            "Matti Kaurila",
+            "Antti Kilappa"
+          ],
+          "party": "kok",
+          "proposer_written": "Haapaniemi Timo"
+        },
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "evastysehdotus",
+          "text": null,
+          "source": "introduction",
+          "seconders": [],
+          "party": "ps",
+          "proposer_written": "Aallonharja Piia"
+        }
+      ]
     },
     {
       "id": "20251951-5",
@@ -204,7 +232,32 @@
         "ref": "4/2023",
         "proposer": "Vihreiden valtuustoryhmän puheenjohtaja Markus Myllyniemi",
         "party": "vihr",
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [
+          "Markus Myllyniemen"
+        ],
+        "cosigners": [
+          "Anna-Mari Toikka",
+          "Maarit Orko",
+          "Paula Oittinen",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Krista Petäjäjärvi",
+          "Kim Liljequist",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Josephine Frimodig",
+          "Jenny Mäkinen",
+          "Aku Leijala"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Markus Myllyniemen lisäksi seuraavat valtuutetut ja varavaltuutetut: Anna-Mari Toikka, Maarit Orko, Paula Oittinen, Irja Kekkonen, Ronja Karkinen, Miisa Jeremejew, Sanni Jäppinen, Katja Yli",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

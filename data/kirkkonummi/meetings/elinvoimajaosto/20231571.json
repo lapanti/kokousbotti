@@ -63,7 +63,18 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231571-3-99979.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "evastysehdotus",
+          "text": "Nyt käsiteltävänä oleva luonnos eettisistä ohjeista keskittyy luottamushenkilöiden keskinäiseen käyttäytymiseen. Tarve laatia käytöksen eettiset ohjeet syntyi kuitenkin erityisesti edellisen valtuustokauden aikana tehdyistä kyselyistä, joissa kävi selvästi ilmi työntekijöihin kohdistuva epäasiallinen käytös luottamushenkilöiden puolelta. Luottamushenkilöiden epäasiallinen käytös on omiaan heikentämään työhyvinvointia ja työn tuloksellisuutta ja aiheuttaa esimerkiksi tarpeetonta vaihtuvuutta. Epäasiallinen käytös on kokijalleen ja työyhteisölle kuormittavaa ja voi vaarantaa jopa työntekijöiden terveyden. Epäasiallinen käytös ei lisää myöskään työnantajakuvan houkuttelevuutta ja vaikeuttaa näin ollen rekrytointeja. Näin ollen on välttämätöntä, että ohjetta täydennetään jatkovalmistelussa seuraavilla seikoilla: Luottamushenkilön epäasiallinen käytös työntekijää kohtaan. Ohjeissa on tultava",
+          "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20231571-4",
@@ -109,8 +120,17 @@
         {
           "proposer": "Urho Blom",
           "kind": "evastysehdotus",
-          "text": "Esitän aiesopimuksen jatkovalmistelun evästykseksi, että aiesopimuksen aikamääre ja kustannukset sekä niiden vaikutukset juuri Kirkkonummen kunnanvaltuustossa hyväksyttyyn talousarvioon huomioidaan täsmällisesti. Evästystä kannattivat Ville Salminen, Marko Kari, Ulf Kjerin, Reetta Hyvärinen, Markus Myllyniemi, Jenny Mäkinen ja Sini Felipe",
+          "text": "Esitän aiesopimuksen jatkovalmistelun evästykseksi, että aiesopimuksen aikamääre ja kustannukset sekä niiden vaikutukset juuri Kirkkonummen kunnanvaltuustossa hyväksyttyyn talousarvioon huomioidaan täsmällisesti",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Marko Kari",
+            "Ulf Kjerin",
+            "Reetta Hyvärinen",
+            "Markus Myllyniemi",
+            "Jenny Mäkinen",
+            "Sini Felipe"
+          ],
           "party": "kok"
         }
       ]

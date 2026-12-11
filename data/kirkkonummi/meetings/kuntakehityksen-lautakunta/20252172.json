@@ -186,15 +186,36 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Lautakunta päättää muuttaa autopaikkojen vähimmäismäärää AK-korttelialueen osalta siten, että vaatimus on 1 ap / 135 k-m2 ja vähintään 0,5 ap/asunto. Esitetty autopaikkamäärä on edelleen pienempi kuin alueen Kuntatekniikan lautakunnan päättämät pysäköintimääräykset/-suositukset ovat. Päätöksen mukainen pysäköintipaikkojen muutos tehdään asemakaavakarttaan ja asemakaavan selostukseen ennen kunnanhallituksen käsittelyä. Muutosehdotuksessa on huomioitu Kirkkonummen vanhusneuvoston ja Länsi-Uudenmaan poliisilaitoksen lausunnot.” Aleksander Polkko, Sami Ragnell, Jessica Dannbäck, Thomas Vasenius, Anneli Granström, Heidi Castrén ja Jukka Lahti kannattivat ehdotusta",
+          "text": "” Lautakunta päättää muuttaa autopaikkojen vähimmäismäärää AK-korttelialueen osalta siten, että vaatimus on 1 ap / 135 k-m2 ja vähintään 0,5 ap/asunto. Esitetty autopaikkamäärä on edelleen pienempi kuin alueen Kuntatekniikan lautakunnan päättämät pysäköintimääräykset/-suositukset ovat. Päätöksen mukainen pysäköintipaikkojen muutos tehdään asemakaavakarttaan ja asemakaavan selostukseen ennen kunnanhallituksen käsittelyä. Muutosehdotuksessa on huomioitu Kirkkonummen vanhusneuvoston ja Länsi-Uudenmaan poliisilaitoksen lausunnot.”",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Sami Ragnell",
+            "Jessica Dannbäck",
+            "Thomas Vasenius",
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Jukka Lahti"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Heidi Castrén",
           "kind": "evastysehdotus",
-          "text": "”Lautakunta evästää, että ambulansseille ja inva-takseille tulee olla riittävät toiminta-alueet ja niiden tulee päästä riittävän lähelle pääovia ja sisäänkäyntejä. Lautakunta evästää myös, että tuleva kerrostalo tulee ensisijaisesti määrittää ikä-ihmisten asunnoiksi.” Matti Kaurila, Jessica Dannbäck, Thomas Vasenius, Anneli Granström, Pinja Pekkarniemi, Tuovi Ronkainen,Aleksander Polkko,Sami Ragnell, Mervi Somervuori ja Jukka Lahti kannattivat ehdotusta. Ehdotusta kannatettiin yksimielisesti",
+          "text": "”Lautakunta evästää, että ambulansseille ja inva-takseille tulee olla riittävät toiminta-alueet ja niiden tulee päästä riittävän lähelle pääovia ja sisäänkäyntejä. Lautakunta evästää myös, että tuleva kerrostalo tulee ensisijaisesti määrittää ikä-ihmisten asunnoiksi.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Jessica Dannbäck",
+            "Thomas Vasenius",
+            "Anneli Granström",
+            "Pinja Pekkarniemi",
+            "Tuovi Ronkainen",
+            "Aleksander Polkko",
+            "Sami Ragnell",
+            "Mervi Somervuori",
+            "Jukka Lahti"
+          ],
           "party": "kok"
         }
       ]
@@ -341,8 +362,16 @@
         {
           "proposer": "Jukka Lahti",
           "kind": "palautusehdotus",
-          "text": "” Palautetaan uudelleen käsiteltäväksi uudestaan korjattujen asiakirjojen mukaan.” Thomas Vasenius, Mervi Somervuori, Tuovi Ronkainen, Heidi Castrén, Sami Ragnell ja Jessica Dannbäck kannattivat palautusta. Palautusta kannatettiin yksimielisesti",
+          "text": "” Palautetaan uudelleen käsiteltäväksi uudestaan korjattujen asiakirjojen mukaan.”",
           "source": "introduction",
+          "seconders": [
+            "Thomas Vasenius",
+            "Mervi Somervuori",
+            "Tuovi Ronkainen",
+            "Heidi Castrén",
+            "Sami Ragnell",
+            "Jessica Dannbäck"
+          ],
           "party": "sdp"
         }
       ]

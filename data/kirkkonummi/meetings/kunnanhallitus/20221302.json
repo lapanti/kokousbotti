@@ -94,63 +94,9 @@
       },
       "lang": "fi",
       "text_encoding": "ok",
-      "paatos_labels": 4,
+      "paatos_labels": 2,
       "attachments": [],
       "votes": [
-        {
-          "jaa": [
-            "Harinen Ari",
-            "Sahiluoma Anna",
-            "Huhmarniemi Saara",
-            "Kilappa Antti",
-            "Frantsi-Lankia Marjut"
-          ],
-          "ei": [
-            "Aintila Anna",
-            "Frimodig Josephine",
-            "Kajanti Carl-Johan",
-            "Åström Kim",
-            "Haapaniemi Timo",
-            "Granström Anneli",
-            "Aallonharja Piia"
-          ],
-          "tyhja": [
-            "Markus Myllyniemi"
-          ],
-          "totals": {
-            "jaa": 5,
-            "ei": 7,
-            "tyhja": 1
-          },
-          "parties": {
-            "jaa": {
-              "sdp": 1,
-              "kok": 1,
-              "vihr": 1,
-              "pro yl": 1,
-              "kesk": 1
-            },
-            "ei": {
-              "rkp": 3,
-              "kok": 2,
-              "ps": 2
-            },
-            "tyhja": {
-              "vihr": 1
-            }
-          },
-          "direction": {
-            "jaa_label": "asian jatkokäsittelyä",
-            "ei_label": "asian palauttamista",
-            "jaa_kind": "jatkokasittely",
-            "ei_kind": "jatkokasittely",
-            "kind": "procedural_plain",
-            "rationale": null,
-            "winner": null,
-            "source": "parsed",
-            "evidence": "ne jotka kannattavat asian jatkokäsittelyä äänestävät JAA, ja ne jotka kannattavat asian palauttamista äänestävät EI — annettiin 5 JAA ja 7 EI ääntä."
-          }
-        },
         {
           "jaa": [
             "Sahiluoma Anna",
@@ -210,8 +156,11 @@
         {
           "proposer": "Anna Aintila",
           "kind": "vastaehdotus",
-          "text": "Sivistysjohtaja ei voi tehdä päätöstä, joka on hallintosäännön vastainen, sillä se on lainvastaista. Vain valtuusto voi muuttaa hallintosääntöä. Viranhaltija ei voi tehdä viranhaltijapäätöstä, joka tosiasiallisesti muuttaa kunnan hallintosääntöä. Siksi on tärkeä hyväksyä oikaisuvaatimus.Kunnanvaltuusto on Kirkkonummen korkein päätöksentekoelin, ja näin ollen valtuustolla on ja pitää olla ylin valta hallintosäännön muuttamisessa. On lain vastaista, että viranhaltijat voisivat/pystyisivät ohittamaan valtuuston ylimmän päätösvallan omilla viranhaltijapäätöksillään. Tähän vedoten myös sivistysjohtajan päätös hallintosäännön muuttamisesta on lain vastainen, ja asia pitäisi viedä valtuustolle päätettäväksi. Muutosehdotusta kannatti Tony Björk. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Sivistysjohtaja ei voi tehdä päätöstä, joka on hallintosäännön vastainen, sillä se on lainvastaista. Vain valtuusto voi muuttaa hallintosääntöä. Viranhaltija ei voi tehdä viranhaltijapäätöstä, joka tosiasiallisesti muuttaa kunnan hallintosääntöä. Siksi on tärkeä hyväksyä oikaisuvaatimus.Kunnanvaltuusto on Kirkkonummen korkein päätöksentekoelin, ja näin ollen valtuustolla on ja pitää olla ylin valta hallintosäännön muuttamisessa. On lain vastaista, että viranhaltijat voisivat/pystyisivät ohittamaan valtuuston ylimmän päätösvallan omilla viranhaltijapäätöksillään. Tähän vedoten myös sivistysjohtajan päätös hallintosäännön muuttamisesta on lain vastainen, ja asia pitäisi viedä valtuustolle päätettäväksi",
           "source": "introduction",
+          "seconders": [
+            "Tony Björk"
+          ],
           "party": "rkp"
         }
       ]
@@ -299,6 +248,9 @@
           "kind": "vastaehdotus",
           "text": "Pieni tarkennus kohtaan 3, 2. lause Uusi muotoilu: Toimia voidaan ottaa käyttöön määrärahojen ja henkilöstösuunnitelman puitteissa",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]
@@ -431,8 +383,7 @@
           ],
           "ei": [
             "Huhmarniemi Saara",
-            "Myllyniemi Markus Lisäksi puheenjohtaja Timo Haapaniemi ehdotti seuraavan lisäyksen päätökseen: Esitän",
-            "että tämä pykälä tarkastetaan kokouksessa"
+            "Myllyniemi Markus"
           ],
           "tyhja": [],
           "totals": {
@@ -440,6 +391,16 @@
             "ei": 2,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Myllyniemi Markus Lisäksi puheenjohtaja Timo Haapaniemi ehdotti seuraavan lisäyksen päätökseen: Esitän",
+                "että tämä pykälä tarkastetaan kokouksessa"
+              ],
+              "to": "Myllyniemi Markus"
+            }
+          ],
           "parties": {
             "jaa": {
               "kesk": 1,
@@ -450,8 +411,7 @@
               "pro yl": 1
             },
             "ei": {
-              "vihr": 1,
-              "tuntematon": 2
+              "vihr": 2
             },
             "tyhja": {}
           },
@@ -465,16 +425,18 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Saara Huhmarniemen muutosehdotusta äänestävät EI — annettiin 11 JAA ja 2 EI ääntä."
-          },
-          "suspect": true
+          }
         }
       ],
       "proposals": [
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Esitämme, että päätösesitys hylätään. Perustelu: Kunnanjohtajan johtajasopimuksen mukaisessa irtisanomismenettelyssä on toimittu eri tavoin kuin johtajasopimuksessa on määritelty. Nykyinen menettely on kyseenalainen myös henkilöstöjohtamisen näkökulmasta. Johtajasopimuksen mukaan irtisanomismenettely käynnistetään, kun kunnanhallitus ja kunnanjohtaja yhdessä kuitenkin toteavat, että kunnanjohtaja ei enää nauti kunnanvaltuuston luottamusta tai muutoin olisi syytä aloittaa kunnanjohtajan irtisanomismenettely luottamuspulan vuoksi. Kunnanhallitus käsittelee asiaa kuitenkin ensimmäistä kertaa vasta nyt. Muutosehdotusta kannatti Markus Myllyniemi. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Esitämme, että päätösesitys hylätään. Perustelu: Kunnanjohtajan johtajasopimuksen mukaisessa irtisanomismenettelyssä on toimittu eri tavoin kuin johtajasopimuksessa on määritelty. Nykyinen menettely on kyseenalainen myös henkilöstöjohtamisen näkökulmasta. Johtajasopimuksen mukaan irtisanomismenettely käynnistetään, kun kunnanhallitus ja kunnanjohtaja yhdessä kuitenkin toteavat, että kunnanjohtaja ei enää nauti kunnanvaltuuston luottamusta tai muutoin olisi syytä aloittaa kunnanjohtajan irtisanomismenettely luottamuspulan vuoksi. Kunnanhallitus käsittelee asiaa kuitenkin ensimmäistä kertaa vasta nyt",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ]
@@ -562,8 +524,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Esitämme, että Vihreiltä lisätään ryhmään 2. jäsen. Muutosehdotusta kannatti Markus Myllyniemi. Ehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Esitämme, että Vihreiltä lisätään ryhmään 2. jäsen",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ]

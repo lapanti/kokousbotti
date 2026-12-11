@@ -241,7 +241,40 @@
         "ref": "17/2019",
         "proposer": "seuraavan aloitteen:   ”Kunn",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Matti Kaurilan"
+        ],
+        "cosigners": [
+          "Ulla Seppälä",
+          "Mikko Kara",
+          "Antti Salonen",
+          "Marjut Frantsi-Lankia",
+          "Piia Aallonharja",
+          "Pekka M. Sinisalo",
+          "Maarit Orko",
+          "Markus Myllyniemi",
+          "Katarina Helander",
+          "Kati Kettunen",
+          "Raija Vahasalo",
+          "Veikko Vanhamäki",
+          "Kim Åström",
+          "Anni-Mari Syväniemi",
+          "Pekka Oksanen",
+          "Hanna Haikonen",
+          "Ville Salminen",
+          "Petri Ronkainen",
+          "Rita Holopainen",
+          "Miika Engström",
+          "Anna Kylmänen",
+          "Jukka Tammi",
+          "Santtu Vainionpää",
+          "Pekka Rehn"
+        ],
+        "signers_evidence": "Aloitteen olivat Matti Kaurilan lisäksi allekirjoittaneet seuraavat valtuutetut: Ulla Seppälä, Mikko Kara, Antti Salonen, Marjut Frantsi-Lankia, Piia Aallonharja, Pekka M. Sinisalo, Maarit Orko, Markus",
+        "first_signers": [
+          "Matti Kaurila"
+        ]
       },
       "sections": {
         "paatosehdotus": "Kunnanhallitus antaa selostusosan mukaisen vastauksen valtuustoaloitteeseen 17/2019 ja esittää edelleen kunnanvaltuustolle, että valtuusto pitää vastausta riittävänä ja aloitetta loppuun käsiteltynä. Jatkosuunnittelulle evästyksenä, että valtuustoaloitteen (16.12.2019) mukaisista hankesuunnitelmakokonaisuuksista käynnistetään ensi vuoden aikana hankesuunnitelman tasoiset suunnitelmat päätöksiä varten. Monitoimirakennuksen suunnitelmat tehdään yhteistyössä Länsi-uudenmaan hyvinvointialueen kanssa",
@@ -263,7 +296,36 @@
         "ref": "2/2023",
         "proposer": "teen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Liljequist (RKP)",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Anna Sahiluoma",
+          "Reetta Hyvärinen",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Elina Kärkimaa",
+          "Antti Kilappa",
+          "Anders Adlercreutz",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Sini Felipe",
+          "Noora Piili",
+          "Sanni Jäppinen",
+          "Jani Ekman",
+          "Anna Aintila",
+          "Stefan Gustafsson"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kim Liljequistin lisäksi seuraavat valtuutetut: Josephine Frimodig, Ulf Kjerin, Anna Sahiluoma, Reetta Hyvärinen, Markus Myllyniemi, Maarit Orko, Krista Petäjäjärvi, El",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 16 Valtuustoaloite - fullmäktigemotion, 2-2023 Vastaus valtuustoaloitteeseen 2/2023: Kirkkonummen kunnan tulee selvittää mahdollisuudet rakentaa yksi tai useampi aurinkopaneelipuisto Kunnanvaltuusto 14.04.2025 § 37 61/00.04.02/2023",
@@ -333,7 +395,28 @@
         "ref": "5/2025",
         "proposer": "anhallitukselle valmisteltavaksi.     Selostus   Kunnanvaltuuston puheenjohtaja Tony Björk",
         "party": null,
-        "name": "Tony Björk"
+        "name": "Tony Björk",
+        "first_signers_written": [
+          "Tony Björkin"
+        ],
+        "cosigners": [
+          "Anders Adlercreutz",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Sanni Jäppinen",
+          "Kati Kaihlaranta",
+          "Matti Kaurila",
+          "Jerri Kämpe-Hellenius",
+          "Kim Liljequist",
+          "Kim Männikkö",
+          "Maarit Orko",
+          "Hannu Valtanen",
+          "Anna-Mari Toikka"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Tony Björkin lisäksi Anders Adlercreutz, Johanna Fleming, Marjut Frantsi-Lankia, Sanni Jäppinen, Kati Kaihlaranta, Matti Kaurila, Jerri Kämpe",
+        "first_signers": [
+          "Tony Björk"
+        ]
       },
       "sections": {
         "paatos": "Esitän, että kunnanvaltuusto päättää: 1. Antaa kunnalle tehtäväksi selvittää mahdollisuus kieltää vaalimainonta teiden varsilla kaavoitetulla alueella kunnassa. 2. Selvitys tulee esittää kunnanvaltuustolle hyvissä ajoin ennen seuraavia vaaleja. Tony Björk, kommunfullmäktiges ordförande - kunnanvaltuuston puheenjohtaja” Valtuustoaloitteen allekirjoittivat Tony Björkin lisäksi Anders Adlercreutz, Johanna Fleming, Marjut Frantsi-Lankia, Sanni Jäppinen, Kati Kaihlaranta, Matti Kaurila, Jerri Kämpe-Hellenius, Kim Liljequist, Kim Männikkö, Maarit Orko, Hannu Valtanen ja Anna-Mari Toikka",
@@ -356,7 +439,44 @@
         "ref": "6/2025",
         "proposer": "aksi.   Selostus   Jani Ekman, Timo Haapaniemi, Matti Kaurila, Kari Virtanen ja Kim Åström",
         "party": null,
-        "name": "Kim Åström"
+        "name": "Kim Åström",
+        "first_signers_written": [
+          "Jani Ekmanin",
+          "Timo Haapaniemen",
+          "Matti Kaurilan",
+          "Kari Virtasen",
+          "Kim Åströmin"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Hans Hedberg",
+          "Sanni Jäppinen",
+          "Kati Kaihlaranta",
+          "Antti Kilappa",
+          "Jani Kähkönen",
+          "Elina Kärkimaa",
+          "Arttu Lankinen",
+          "Kim Männikkö",
+          "Noora Piili",
+          "Ville Salminen",
+          "Tero Suominen",
+          "Martin Valtonen",
+          "Aleksander Polkko",
+          "Anna Presnukhina",
+          "Paula Oittinen",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Jani Ekmanin, Timo Haapaniemen, Matti Kaurilan, Kari Virtasen, Kim Åströmin lisäksi valtuustoaloitteen allekirjoittivat myös Piia Aallonharja, Anders Adlercreutz, Johanna Fleming, Josephine Frimodig, Hans Hedberg, Sanni Jäppinen, Kati Kaihlarant",
+        "first_signers": [
+          "Jani Ekman",
+          "Timo Haapaniemi",
+          "Matti Kaurila",
+          "Kari Virtanen",
+          "Kim Åström"
+        ]
       },
       "sections": {
         "paatos": "Kunnanvaltuusto lähettää valtuustoaloitteen kunnanhallitukselle valmisteltavaksi",
@@ -378,7 +498,43 @@
         "ref": "7/2025",
         "proposer": "hallitukselle valmisteltavaksi.   Selostus   Sini Felipe, Tuovi Ronkainen ja Tero Suominen",
         "party": null,
-        "name": "Tero Suominen"
+        "name": "Tero Suominen",
+        "first_signers_written": [
+          "Sini Felipen",
+          "Tuovi Ronkaisen",
+          "Tero Suomisen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Jani Ekman",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Sanni Jäppinen",
+          "Kati Kaihlaranta",
+          "Matti Kaurila",
+          "Jani Kähkönen",
+          "Arttu Lankinen",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Noora Piili",
+          "Anna Sahiluoma",
+          "Antti Salonen",
+          "Ville Salminen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Kim Åström",
+          "Anna Presnukhina",
+          "Anna-Mari Toikka"
+        ],
+        "signers_evidence": "Sini Felipen, Tuovi Ronkaisen ja Tero Suomisen lisäksi valtuustoaloitteen allekirjoittivat myös Piia Aallonharja, Jani Ekman, Johanna Fleming, Marjut Frantsi-Lankia, Josephine Frimodig, Anneli Granström, Sanni Jäppin",
+        "first_signers": [
+          "Sini Felipe",
+          "Tuovi Ronkainen",
+          "Tero Suominen"
+        ]
       },
       "sections": {
         "paatos": "Kunnanvaltuusto toimittaa valtuustoaloitteen kunnanhallitukselle valmisteltavaksi",

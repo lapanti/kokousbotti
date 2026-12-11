@@ -98,7 +98,28 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20262270-5-138588.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Sahiluoma",
+          "kind": "palautusehdotus",
+          "text": "Kunnanhallitus palauttaa selvityksen uudelleen valmisteltavaksi. Selvityksen nykyinen sisältö ei kaikilta osin mahdollista luotettavaa ja tasapainoista arviointia päätöksenteon tueksi. Aineistossa esitettyjen tietojen lähteitä ja oletuksia ei ole riittävästi avattu tai perusteltu siten, että niiden paikkansapitävyyttä ja merkittävyyttä voitaisiin asianmukaisesti arvioida. Palautuksen aikana selvityksen sisältö tarkastetaan. Sen lisäksi päätöksenteon tueksi tuotetaan vertailu siitä miten tuki on järjestetty suomenkielisessä ja ruotsinkielisessä varhaiskasvatuksessa, mitkä ovat eri järjestämistapojen vahvuudet ja heikkoudet sekä niiden kustannukset nyt. Selvityksessä tarkastellaan tulevaisuuden järjestämisvaihdot niin, että palvelujen yhdenvertaisuus toteutuu",
+          "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin",
+            "Linda Basilier",
+            "Viveca Lindgren",
+            "Kim Åström",
+            "Urho Blom",
+            "Jani Kähkönen",
+            "Outi Saloranta-Eriksson",
+            "Sanni Jäppinen",
+            "Jaakko Kallio",
+            "Kim Liljequist"
+          ],
+          "party": "kok",
+          "proposer_written": "Sahiluoma Anna"
+        }
+      ]
     },
     {
       "id": "20262270-6",
@@ -250,15 +271,29 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan päätöskohdat 2 ja 3. Perustelu: Ei ole tarkoituksenmukaista määrittää tässä kohtaa etusijajärjestystä muille kuin hyväksyttävälle tarjoukselle, huomioiden, että tilanteet ja tarjousten voimassaolo voivat muuttua ennen kuin toisen tarjouksen hyväksyminen saattaisi ajankohtaistua",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Sari Haapasaari",
+            "Urho Blom"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         },
         {
           "proposer": "Anna Sahiluoma",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus evästää, että kauppakirjaan lisättäisiin ehto, että ostajan tarkoituksena on korjata rakennus kauppakirjan mukaiseen käyttötarkoitukseen, viranomaisten antamien päätösten ja ohjeiden mukaisesti",
+          "source": "header",
+          "seconders": [
+            "Sari Haapasaari",
+            "Viveca Lindgren",
+            "Kim Åström",
+            "Urho Blom",
+            "Jani Kähkönen"
+          ],
+          "proposer_written": "Anna Sahiluoman",
           "party": "kok"
         }
       ]
@@ -401,6 +436,7 @@
           "kind": "palautusehdotus",
           "text": "Kunnanhallitus päättää palauttaa asian uudelleen valmisteltavaksi. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
           "source": "introduction",
+          "seconders": [],
           "party": "rkp"
         }
       ]
@@ -503,8 +539,12 @@
         {
           "proposer": "Linda Basilier",
           "kind": "vastaehdotus",
-          "text": "Lisäys: 3. Kunnanhallitus päättää, että kotoutumisavustuksen jäljellä oleva osuus, 12 025 euroa, julistetaan uudelleen haettavaksi. Lisäysehdotusta kannattivat Kim Liljequist ja Ulf Kjerin",
+          "text": "Lisäys: 3. Kunnanhallitus päättää, että kotoutumisavustuksen jäljellä oleva osuus, 12 025 euroa, julistetaan uudelleen haettavaksi",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Ulf Kjerin"
+          ],
           "party": "rkp"
         }
       ]
@@ -531,8 +571,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Evästys kunnan yhtiökokousedustajalle (Åström Kim): Kirkkonummen Vuokra-asunnot Oy:n yhtiökokouksissa ei tule käsitellä vastuuvapauksia ennen kuin kunnanhallitus on käsitellyt aiemmin tilaamansa selvitykset. Evästysehdotusta kannatti Anna Sahiluoma",
+          "text": "Evästys kunnan yhtiökokousedustajalle (Åström Kim): Kirkkonummen Vuokra-asunnot Oy:n yhtiökokouksissa ei tule käsitellä vastuuvapauksia ennen kuin kunnanhallitus on käsitellyt aiemmin tilaamansa selvitykset",
           "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma"
+          ],
           "party": "kok"
         }
       ]

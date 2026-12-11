@@ -59,8 +59,20 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Evästys jatkoneuvotteluihin (Åström Kim): Yhteistoimintasopimuksen neuvotteluissa kunnan tulee varmistaa, että riskejä jaetaan siten, että kunta voi maltillisin tappioin perääntyä hankkeesta esim. mikäli tontteja ei saada myytyä, kaavan lainvoimaisuus viivästyy tai muu seikka olennaisesti heikentää hankkeen onnistumisen edellytyksiä. Evästysehdotusta kannattivat Anna Sahiluoma, Urho Blom, Viveca Lindgren, Jani Kähkönen, Suvi Annala, Josephine Frimodig, Martin Valtonen, Ronja Karkinen, Sari Haapasaari ja Ulf Kjerin",
+          "text": "Evästys jatkoneuvotteluihin (Åström Kim): Yhteistoimintasopimuksen neuvotteluissa kunnan tulee varmistaa, että riskejä jaetaan siten, että kunta voi maltillisin tappioin perääntyä hankkeesta esim. mikäli tontteja ei saada myytyä, kaavan lainvoimaisuus viivästyy tai muu seikka olennaisesti heikentää hankkeen onnistumisen edellytyksiä",
           "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Urho Blom",
+            "Viveca Lindgren",
+            "Jani Kähkönen",
+            "Suvi Annala",
+            "Josephine Frimodig",
+            "Martin Valtonen",
+            "Ronja Karkinen",
+            "Sari Haapasaari",
+            "Ulf Kjerin"
+          ],
           "party": "kok"
         }
       ]
@@ -129,8 +141,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Muutos kohtaan §3 (Åström Kim): Muutosesitys: §3 kohta 6 poistetaan rakennelman määritelmästä sana siirtokelpoinen. Perustelu: Kevytrakenteisuus riittää rakennelman määritteeksi, siinä missä siirtokelpoisuus voi aiheuttaa hämmennystä. Jopa 30m2 rakennelma ei lähtökohtaisesti ole rakenteena ehjänä siirrettävä, ellei sitä ole erikseen rakennettu siirrettäväksi. Muutosehdotus kannatti Urho Blom",
+          "text": "Muutos kohtaan §3 (Åström Kim): Muutosesitys: §3 kohta 6 poistetaan rakennelman määritelmästä sana siirtokelpoinen. Perustelu: Kevytrakenteisuus riittää rakennelman määritteeksi, siinä missä siirtokelpoisuus voi aiheuttaa hämmennystä. Jopa 30m2 rakennelma ei lähtökohtaisesti ole rakenteena ehjänä siirrettävä, ellei sitä ole erikseen rakennettu siirrettäväksi",
           "source": "introduction",
+          "seconders": [
+            "Urho Blom"
+          ],
           "party": "kok"
         }
       ]
@@ -373,16 +388,53 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutos kommenttiin luvusta 5: Poistetaan ensimmäinen kappale (kannanotto rakennuskieltojen enimmäispituuteen) Perustelu: Lain lähtökohta rakennuskiellolle on kahden vuoden kesto, maksimiketjuttaminen pitäisi tulla kyseeseen vain poikkeustapauksissa. Kirkkonummelle muutetaan ja rakennetaan perheen perustamisvaiheessa, jossa kahdeksan vuottakin on erittäin pitkä aika",
+          "source": "header",
+          "seconders": [
+            "Sari Haapasaari",
+            "Anna Sahiluoma",
+            "Martin Valtonen",
+            "Viveca Lindgren"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Lisäys sivu 6 kohta 18 2. kappaleen loppuun (muutoksenhaku): S6. Kohta 18 Muutoksenhaku. 2. Kappaleen loppuun: Vastaavasti myös maakunnan liiton ja muun kunnan valitusoikeuden rajautuminen ko. tahon toimivaltaan kaava-asiassa olisi syytä selkeästi määritellä ja kirjata",
+          "source": "header",
+          "seconders": [
+            "Outi Saloranta-Eriksson"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         },
         {
           "proposer": "Urho Blom",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "s.7. Kappale, alaotsikko ”Korvaus metsätalouden harjoittamisen rajoituksista (esitys AKL 101 a §), joka alkaa ”Kirkkonummen kunta ei hyväksy lakiesityksen kohtaa…” ja niin edelleen. Poistetaan kyseinen kappale kokonaan",
+          "source": "header",
+          "seconders": [
+            "Kim Åström",
+            "Sari Haapasaari",
+            "Jani Kähkönen",
+            "Viveca Lindgren",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Urho Blomin",
           "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "vastaehdotus",
+          "text": "Lisäys sivulle kuusi kappaleeseen 18 muutoksenhaku (Karkinen Ronja) Lisätään kappaleeseen virke \"Kirkkonummen kunta ei kannata valitusoikeuden rajaamista kaavoituksessa. Kirkkonummen kunta pitää yhdistysten valitusoikeuden rajaamista kaavaehdotusvaiheessa muistutuksen tehneisiin kohtuuttomana esimerkiksi pienten asukasyhdistysten kannalta.\" Ennen virkettä: \"Kirkkonummen kunta haluaa tuoda esille huolenaan,....\"",
+          "source": "header",
+          "seconders": [
+            "Suvi Annala"
+          ],
+          "proposer_written": "Ronja Karkisen",
+          "party": "vihr"
         }
       ]
     },

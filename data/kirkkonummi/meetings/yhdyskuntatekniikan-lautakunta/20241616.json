@@ -69,8 +69,14 @@
         {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": "\"Kunnan omaisuuden arvon säilyttäminen\" \"Riski, seuraus, syy, suuruus\" -kohtaan lisätään: Ilmaston muutos lisää erityisesti kunnan ikääntyneiden metsien erilaisten tuhojen esiintymisen todennäköisyyttä. \"Tavoitetaso\" -kohtaan lisätään: Uuden metsästrategian mukaisesti vanhojen kuusikoiden terveyden tilaa seurataan aktiivisesti ja ryhdytään nopeisiin toimiin tuhojen eliminoimiseksi. Kim Åström, Aleksander Polkko, Jenny Snellman, Pekka Jäppinen ja Antti Salonen kannattivat lisäystä. Käsittelyn aikana Kim Åström teki seuraavan tarkennuksen Valtasen ehdotukseen: Loppuun \"eliminoimiseksi\" tilalle \"torjumiseksi ja ennalta-ehkäisemiseksi\" Esitystä ja tarkennusta kannatettiin yksimielisesti",
+          "text": "\"Kunnan omaisuuden arvon säilyttäminen\" \"Riski, seuraus, syy, suuruus\" -kohtaan lisätään: Ilmaston muutos lisää erityisesti kunnan ikääntyneiden metsien erilaisten tuhojen esiintymisen todennäköisyyttä. \"Tavoitetaso\" -kohtaan lisätään: Uuden metsästrategian mukaisesti vanhojen kuusikoiden terveyden tilaa seurataan aktiivisesti ja ryhdytään nopeisiin toimiin tuhojen eliminoimiseksi",
           "source": "introduction",
+          "seconders": [
+            "Kim Åström",
+            "Aleksander Polkko",
+            "Jenny Snellman",
+            "Pekka Jäppinen"
+          ],
           "party": "kok"
         }
       ]
@@ -232,15 +238,21 @@
         {
           "proposer": "Pekka Jäppinen",
           "kind": "palautusehdotus",
-          "text": "Palutusehdotus. Lautakunta päättää palauttaa asian uudelleenvalmisteluun siten, että esteettömyys tarkastetaan ulkopuolisen asiantuntijan toimesta ja tieto tarkastuksesta tuodaan lautakuntaan. Sanni Jäppinen ja Henry Scheinin kannattivat palautusehdotusta",
+          "text": "Palutusehdotus. Lautakunta päättää palauttaa asian uudelleenvalmisteluun siten, että esteettömyys tarkastetaan ulkopuolisen asiantuntijan toimesta ja tieto tarkastuksesta tuodaan lautakuntaan",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
           "party": "sdp"
         },
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Pyydetään virkahenkilöstöä käymään vammaisneuvoston kanssa neuvottelu siitä, millä tavoin esteettömyyttä voidaan parantaa huomioiden käytännön realiteetit. Aleksander Polkko ja Hannu Valtanen kannattivat evästystä ja peruivat kannatuksen keskustelun aikana, jolloin myös puheenjohtaja perui evästysehdotuksensa. Kim Åström teki ehdotuksen uudesta päätöskohdasta: Velvoitetaan virkahenkilöstöä käymään vammaisneuvoston kanssa neuvottelu siitä, millä tavoin esteettömyyttä voidaan parantaa huomioiden käytännön realiteetit. Aleksander Polkko ja Hannu Valtanen kannattivat ehdotusta",
+          "text": "Pyydetään virkahenkilöstöä käymään vammaisneuvoston kanssa neuvottelu siitä, millä tavoin esteettömyyttä voidaan parantaa huomioiden käytännön realiteetit",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko"
+          ],
           "party": "kok"
         }
       ]

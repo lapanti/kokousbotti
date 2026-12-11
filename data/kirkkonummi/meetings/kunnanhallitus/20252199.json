@@ -58,8 +58,17 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "medianäkyvyydestä: Kirkkonummi edellyttää, että medianäkyvyydessä nostetaan esille Kirkkonummi strategisena kumppanina suunnistusalueena ja paikallinen suunnistusseura Lynx strategisena oheistapahtumakumppanina. Evästysehdotusta kannattivat Viveca Lindgren, Urho Blom, Jani Kähkönen, Anna Sahiluoma, Sari Haapasaari, Martin Valtonen ja Antti Kilappa",
+          "text": "medianäkyvyydestä: Kirkkonummi edellyttää, että medianäkyvyydessä nostetaan esille Kirkkonummi strategisena kumppanina suunnistusalueena ja paikallinen suunnistusseura Lynx strategisena oheistapahtumakumppanina",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Urho Blom",
+            "Jani Kähkönen",
+            "Anna Sahiluoma",
+            "Sari Haapasaari",
+            "Martin Valtonen",
+            "Antti Kilappa"
+          ],
           "party": "kok"
         }
       ]
@@ -254,8 +263,13 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kirkkonummen kunta katsoo, että lastauslaituri täyttää YVA hankkeen kriteerit ja että asianmukaista olisi tehdä ympäristövaikutusten arviointi laiturihankkeelle",
+          "source": "header",
+          "seconders": [
+            "Ronja Karkinen",
+            "Sari Haapasaari"
+          ],
+          "proposer_written": "Sanni Jäppisen",
           "party": "vihr"
         }
       ]

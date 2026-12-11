@@ -250,6 +250,14 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Hannaleena Kuutilo",
+            "Nina Halme"
+          ],
+          "unresolved": [
+            "Lisäksi"
+          ],
           "party": "prok"
         },
         {
@@ -257,6 +265,9 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Pauliina Kaaresvirta-Huhta"
+          ],
           "party": "vihr"
         }
       ]

@@ -518,7 +518,34 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20262251-7-136989.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "ponsiehdotus",
+          "text": "Kirkkonummi laatii pitkän aikavälin tavoitteet meluntorjunnalle ja esittää tärkeimmät meluntorjunnan toimenpiteet sopivassa yhteydessä, esimerkiksi kunnan ympäristönsuojelumääräysten päivittämisen aikana",
+          "source": "introduction",
+          "seconders": [
+            "Lauri Lavanti",
+            "Edla Niemi",
+            "Miisa Jeremejew",
+            "Sanni Jäppinen",
+            "Johanna Fleming",
+            "Maarit Orko",
+            "Piia Aallonharja",
+            "Noora Kettunen",
+            "Minna Enqvist",
+            "Ronja Karkinen",
+            "Jukka Lahti",
+            "Anna Aintila",
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Oona Ylitolonen",
+            "Miika Engström",
+            "Pauliina Kaaresvirta-Huhta"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20262251-8",
@@ -531,7 +558,11 @@
         "ref": "10/2024",
         "proposer": "valtuutettujen Kim Liljequistin ja Martin Valtosen tekemän valtuustoaloi",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [],
+        "signers_evidence": "Aloitteen allekirjoittivat aloitteentekijöiden lisäksi useat kunnanvaltuutetut, ja oheismateriaalina lautakunnalle toimitetaan kopio alkuperäisestä, allekirjoitetusta aloittee",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite 102024 Maksuttomia ja ympärivuorokauden auki olevia yleisiä vessoja julkisia käy (pdf 291.88 kb)\n2 Pöytäkirjanote §111, kunnanvaltuusto 9.12.2024 (pdf 226.82 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 10/2024: Maksuttomat ja ympärivuorokauden auki olevat yleiset käymälät Kunnanvaltuusto 02.02.2026 § 8 939/10.03.01.02/2024",
@@ -569,7 +600,25 @@
         "ref": "3/2025",
         "proposer": "päätti yksimielisesti päätösehdotuksen mukaisesti.     Selostus   Keskustan valtuustoryhmä",
         "party": "kesk",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Marjut Frantsi-Lankian"
+        ],
+        "cosigners": [
+          "Sini Felipe",
+          "Jukka Ylikoski",
+          "Anna Aintila",
+          "Antti Salonen",
+          "Johanna Fleming",
+          "Matti Kaurila",
+          "Miisa Jeremejew",
+          "Anna-Mari Toikka",
+          "Kati Kaihlaranta"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Marjut Frantsi-Lankian lisäksi Sini Felipe, Jukka Ylikoski, Anna Aintila, Antti Salonen, Johanna Fleming, Matti Kaurila, Miisa Jeremejew, Anna-Mari Toi",
+        "first_signers": [
+          "Marjut Frantsi-Lankia"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite: Ikääntyvien hyvinvoinnin edistäminen ja toimintakyvyn tukeminen yhteistyössä hyvinvointialueen kanssa (pdf 45.13 kb)\n2 Pöytäkirjanote §27, kunnanvaltuusto 3.3.2025 (pdf 136.90 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 3/2025: Ikääntyvien hyvinvoinnin edistäminen ja toimintakyvyn tukeminen yhteistyössä hyvinvointialueen kanssa Kunnanvaltuusto 02.02.2026 § 9 213/00.04.02/2025",
@@ -607,7 +656,13 @@
         "ref": "5/2025",
         "proposer": ") valtuustoaloitteen ”Ki",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Tony Björk"
+        ],
+        "first_signers": [
+          "Tony Björk"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite Kielto vaalimainonnalle teiden varsilla kaavoitetulla alueella kunnassa (1) (pdf 66.41 kb)\n2 Pöytäkirjanote §40, kunnanvaltuusto 14.4.2025 (pdf 119.92 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 5/2025: Kielto vaalimainonnalle teiden varsilla kaavoitetulla alueella kunnassa Kunnanvaltuusto 02.02.2026 § 10 253/08.00.01/2025",
@@ -867,8 +922,46 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan valmisteluun Valmistelun aikana selvitetään, millaisilla toimenpiteillä voidaan kehittää kunnan yleisten alueiden viihtyisyyttä pitkäjänteisesti ja puuttua viihtyisyyttä heikentäviin tekijöihin, kuten roskaantumiseen. Laaditaan kustannusarvio kunnan viihtyisyyden ja turvallisuuden edistämiseksi tehtäville vuosittaisille toimenpiteille, jotta näihin tavoitteisiin voidaan mahdollisuuksien mukaan varautua talousarviossa",
+          "source": "header",
+          "seconders": [
+            "Lauri Lavanti",
+            "Miisa Jeremejew",
+            "Maarit Orko",
+            "Ronja Karkinen",
+            "Johanna Fleming",
+            "Marjut Frantsi-Lankia",
+            "Minna Enqvist",
+            "Edla Niemi",
+            "Anneli Granström",
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "ponsiehdotus",
+          "text": "Laaditaan kustannusarvio kunnan viihtyisyyden ja turvallisuuden edistämiseksi tehtäville vuosittaisille toimenpiteille, jotta näihin tavoitteisiin voidaan mahdollisuuksien mukaan varautua talousarviossa",
+          "source": "header",
+          "seconders": [
+            "Edla Niemi",
+            "Johanna Fleming",
+            "Miisa Jeremejew",
+            "Maarit Orko",
+            "Noora Kettunen",
+            "Lauri Lavanti",
+            "Sanni Jäppinen",
+            "Ronja Karkinen",
+            "Oona Ylitolonen",
+            "Marjut Frantsi-Lankia",
+            "Minna Enqvist",
+            "Minna Hakapää",
+            "Noora Piili",
+            "Jukka Lahti",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         }
       ]
@@ -884,7 +977,54 @@
         "ref": "1/2026",
         "proposer": "ittaa valtuustoaloitteen kunnanhallitukselle valmisteltavaksi.   Selostus   Linda Basilier",
         "party": null,
-        "name": "Linda Basilier"
+        "name": "Linda Basilier",
+        "first_signers_written": [
+          "Linda Basilierin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Thomas Vasenius",
+          "Kim Liljequist",
+          "Matilda Björkqvist",
+          "Hans Hedberg",
+          "Josephine Frimodig",
+          "Oona Ylitolonen",
+          "Pauliina Kaaresvirta-Huhta",
+          "Suvi Tapio",
+          "Sami Ragnell",
+          "Kim Åström",
+          "Jani Ekman",
+          "Sofia Björkroth",
+          "Marko Kari",
+          "Heidi Castrén",
+          "Maiju Kiukas",
+          "Piia Aallonharja",
+          "Miika Engström",
+          "Urho Blom",
+          "Henri Taussi",
+          "Annika Eriksson",
+          "Fredrik Kock",
+          "Martin Valtonen",
+          "Viveca Lahti",
+          "Minna Hakapää",
+          "Lauri Valli",
+          "Noora Piili",
+          "Minna Enqvist",
+          "Edla Niemi",
+          "Johanna Fleming",
+          "Maarit Orko",
+          "Ronja Karkinen",
+          "Saara Huhmarniemi",
+          "Lauri Lavanti",
+          "Miisa Jeremejew",
+          "Jukka Lahti",
+          "Sanni Jäppinen",
+          "Tony Björk"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Linda Basilierin lisäksi Anna Aintila, Thomas Vasenius, Kim Liljequist, Matilda Björkqvist, Hans Hedberg, Josephine Frimodig, Oona Ylitolonen, Pa",
+        "first_signers": [
+          "Linda Basilier"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 51\n1 Valtuustoaloite 1 - 2026, sivistyksen talo Lyyran nimi ruotsiksi (pdf 696.07 kb) Kokousasian teksti Valtuustoaloite 1/2026: Sivistyksen talo Lyyran nimi ruotsiksi Kunnanvaltuusto 02.02.2026 § 12 87/12.00.00/2026",
@@ -915,7 +1055,36 @@
         "ref": "2/2026",
         "proposer": "llitukselle valmisteltavaksi.   Selostus   Vasemmistoliiton valtuustoryhmä / Minna Enqvist",
         "party": "vas",
-        "name": "Minna Enqvist"
+        "name": "Minna Enqvist",
+        "first_signers_written": [
+          "Minna Enqvistin"
+        ],
+        "cosigners": [
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Minna Hakapää",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Maiju Kiukas",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Martin Valtonen",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Minna Enqvistin lisäksi Sini Felipe, Johanna Fleming, Marjut Frantsi-Lankia, Anneli Granström, Minna Hakapää, Sanni Jäppinen, Ronja Karkinen, No",
+        "first_signers": [
+          "Minna Enqvist"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 52\n1 Valtuustoaloite: Työperäisen hyväksikäytön ja ihmiskaupan torjunta kunnan hankinnoissa ja alihankintaketjuissa (pdf 1.34 mb) Kokousasian teksti Valtuustoaloite 2/2026: Työperäisen hyväksikäytön ja ihmiskaupan torjunta kunnan hankinnoissa ja alihankintaketjuissa Kunnanvaltuusto 02.02.2026 § 13 92/00.01.03/2026",

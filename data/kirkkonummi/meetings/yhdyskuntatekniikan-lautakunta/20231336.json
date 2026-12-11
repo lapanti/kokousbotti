@@ -125,8 +125,11 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "palautusehdotus",
-          "text": "; Kaava palautetaan valmisteluun niin, että rakentaminen vastaa kunnan voimassa olevaa rakennusjärjestystä. Ehdotusta kannatti Ronja Karkinen",
+          "text": "Kaava palautetaan valmisteluun niin, että rakentaminen vastaa kunnan voimassa olevaa rakennusjärjestystä",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -281,29 +284,162 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "; Uusi päätöspykälä 2. Esittää kunnanhallitukselle ja edelleen kunnanvaltuustolle, että Masalan osayleiskaava-alueen A-kaavamerkinnöillä olevat alueet asemakaavoitetaan jatkossa pientalopainotteisina. Ehdotusta kannattivat Aleksander Polkko, Jenny Snellman, Hannu Valtanen, Kim Liljequist ja Josephine Frimodig",
+          "text": "Uusi päätöspykälä 2. Esittää kunnanhallitukselle ja edelleen kunnanvaltuustolle, että Masalan osayleiskaava-alueen A-kaavamerkinnöillä olevat alueet asemakaavoitetaan jatkossa pientalopainotteisina",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Jenny Snellman",
+            "Hannu Valtanen",
+            "Kim Liljequist",
+            "Josephine Frimodig"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Uusi päätöspykälä 4. Lautakunta päättää poistaa asemakaavaselostuksesta sanat KERROSTALOVALTAINEN A-kaavamerkintöjen yhteydessä seuraavasti; - Sivu 20 neljäs kappale - sivu 57 toinen kappale - sivu 57 toinen kappale pois \"pääosin kerros- ja pienkerrostaloista\" - sivu 57 kuudes kappale - sivu 57 seisemäs kappale - sivu 59 viimeinen kappale pois \"kerrostalojen lisäksi\" - sivu 60 ensimmäinen kappale - sivu 60 toinen kappale - sivu 62 ensimmäinen kappale pois \"on pääosin kerrostalovaltaista ja se\" - sivu 62 ensimmäinen kappale pois \"kerrostaloja\"",
+          "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Hannu Valtanen",
+            "Josephine Frimodig"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan kaavaselosteen sivulta 58 Asuntoalue A kohdasta viittaus Kerrostalovaltaisuuteen ja muutetaan muodosta Asuntoalue (A) on pääosin kerrostalovaltaista ja se sijoittuu keskustatoimintojen alueen läheisyyteen vyöhykkeisen yhdyskuntarakenteen mukaisesti. Asuntoalueelle saa sijoittaa kerrostaloja, pienkerrostaloja, rivitaloja, pientaloja ja erillispientaloja. Yleismääräyksen mukaan rakentamisen sovittamiseen maisemaan, olemassa olevaan rakennuskantaan ja luonnonolosuhteisiin on kiinnitettävä asemakaavavaiheessa erityistä huomiota. Muotoon Asuntoalue (A) sijoittuu keskustatoimintojen alueen läheisyyteen vyöhykkeisen yhdyskuntarakenteen mukaisesti. Asuntoalueelle saa sijoittaa kerrostaloja, pienkerrostaloja, rivitaloja, pientaloja ja erillispientaloja. Yleismääräyksen mukaan rakentamisen sovittamiseen maisemaan, olemassa olevaan rakennuskantaan ja luonnonolosuhteisiin on kiinnitettä",
+          "source": "introduction",
+          "seconders": [
+            "Pekka Jäppinen",
+            "Sanni Jäppinen"
+          ],
+          "party": "kesk"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Uusi päätöspykälä 5. Lautakunta päättää, että osayleiskaavaa muutetaan vahvan Sundet III asemakaavan mukaiseksi suojelualueiden osalta. Perustelut: Osayleiskaavan alueella on voimassa oleva Sundet III asemakaava, jossa on yksityiskohtaisesti määritelty suojelualue ja ranta-alueen VL-alueen luontoarvot sekä alueen sisällä s-1, s-2 ja s-3 -alueet. S-1 merkinnällä on määritelty asemakaavassa merkittävät luonnonmukaisena säilytettävät alueen osat, alueen hoitaminen maiseman luonnetta oleellisesti muuttamatta, maiseman lehto- ja/tai metsäluonteen säilyttäminen, eikä alueella saa tehdä liito-oravan elinedellytyksiä heikentäviä toimenpiteitä. VL-alueen rakennusjäännösten ja rakennelmien jäänteet on säilytettävä s-2 määräyksen mukaan ja VL-alueen s-3 osia on hoidettava luonnonmukaisena, jossa alueen suurikokoiset lehtipuut on säilytettävä. Asemakaava siis määrittelee jo yksityiskohtaisesti alu",
+          "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Teemu Kelkka",
+            "Josephine Frimodig",
+            "Antti Salonen"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "; Uusi päätöspykälä 6: Lautakunta päättää muuttaa/tarkentaa osayleiskaavan määräyksiä niin, että MRL 128 § toimenpiderajoitus ei koske maa- ja metsätalousalueiden (M, MA, MU ja MY) puunkaatoa. Ehdotusta kannattivat Matti Kaurila, Aleksander Polkko, Jenny Snellman, Josephine Frimodig ja Antti Salonen",
+          "text": "Uusi päätöspykälä 6: Lautakunta päättää muuttaa/tarkentaa osayleiskaavan määräyksiä niin, että MRL 128 § toimenpiderajoitus ei koske maa- ja metsätalousalueiden (M, MA, MU ja MY) puunkaatoa",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Jenny Snellman",
+            "Josephine Frimodig",
+            "Antti Salonen"
+          ],
           "party": "rkp"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Uusi päätöspykälä 7. Sjövikin pohjoispuolinen alue muutetaan kaavaehdotuksen mukaisesti virkistysalueeksi (VL), lisäksi tarkistetaan lehtoalueen rajaus",
+          "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen"
+          ],
+          "party": "kok"
         },
         {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": "; Esitän, että Näseuddenin kärki (257-404-878-3) poistetaan OYK:ssa esitetystä suojelualueesta ja että suojeluarvoja arvioidaan uudelleen jäljelle jäävän alueen osalta. Ehdotusta kannattivat Pekka Jäppinen ja Antti Salonen. Matti Kaurilan ja Hannu Valtasen ehdotukset yhdistettiin. Kannattajat suostuivat ehdotukseen",
+          "text": "Esitän, että Näseuddenin kärki (257-404-878-3) poistetaan OYK:ssa esitetystä suojelualueesta ja että suojeluarvoja arvioidaan uudelleen jäljelle jäävän alueen osalta",
           "source": "introduction",
+          "seconders": [
+            "Pekka Jäppinen",
+            "Antti Salonen"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "esitän, että Masalan OYK:n asukastavoitetta supistetaan voimakkaasti ja OYK:n suunnittelualue palautetaan alkuperäiseen kokoonsa poistamalla siitä Luoman kylän alueet. Ehdotusta ei kannatettu",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "esitän, että kaavakarttaan merkitään kaupunkiradan raideparille aluevaraus ja maakaapelilinjaus tämän varauksen itäpuolelle. Samalla \"ohjeellisuus\" poistetaan kaavaselostuksesta. Vaihtoehtoisesti 2*400 kV:n maakaapelimerkintä poistetaan kokonaisuudessaan kaavakartasta ja kaavaselostuksesta. Ehdotusta ei kannatettu",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "Esitän, että tieyhteystarve rantaradan ja KEHÄIII:n välistä poistetaan. Ehdotusta ei kannatettu",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "Esitän, että ohjeellinen pääulkoilureitti rantaradan länsisivulta poistetaan. Ehdotusta ei kannatettu",
+          "source": "introduction",
+          "seconders": [],
           "party": "kok"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "; Keskustan alueen tulevissa asemakaavoissa tulee kiinnittää huomiota joukkoliikenteen kehittämisen mahdollisuuteen, kävelyn ja pyöräilyn edellytysten kehittäminen ja panostaa innovatiivisesti ympäristön viihtyisyyteen ja laadukkaaseen kaupunkitilaan ja kaupunkikuvaan. Ehdotusta kannattivat Ronja Karkinen, Pekka Jäppinen, Antti Salonen, Kim Liljequist, Teemu Kelkka, Jenny Snellman ja Josephine Frimodig. Yhdyskuntatekniikan lautakunta hyväksyi ehdotuksen yksimielisesti",
+          "text": "Keskustan alueen tulevissa asemakaavoissa tulee kiinnittää huomiota joukkoliikenteen kehittämisen mahdollisuuteen, kävelyn ja pyöräilyn edellytysten kehittäminen ja panostaa innovatiivisesti ympäristön viihtyisyyteen ja laadukkaaseen kaupunkitilaan ja kaupunkikuvaan",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Pekka Jäppinen",
+            "Antti Salonen",
+            "Kim Liljequist",
+            "Teemu Kelkka",
+            "Jenny Snellman",
+            "Josephine Frimodig"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Hannu Valtanen",
+          "kind": "vastaehdotus",
+          "text": "Esitän, että Masalan OYK:n asukastavoite supistetaan 12 000 asukkaaseen",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "evastysehdotus",
+          "text": "Seuraavaan kaavan käsittelyyn tuodaan tiedoksi liitteenä liikennesuunnitelma, kaavataloudelliset laskelmat ja ilmastoselvitys",
+          "source": "introduction",
+          "seconders": [
+            "Teemu Kelkka",
+            "Hannu Valtanen",
+            "Ronja Karkinen",
+            "Kim Liljequist",
+            "Pekka Jäppinen",
+            "Jenny Snellman"
+          ],
           "party": "vihr"
         },
         {
@@ -311,6 +447,7 @@
           "kind": "poydallepanoehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]
@@ -326,7 +463,14 @@
         "ref": "18/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Irja Bergholm",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Vihreän valtuustoryhmän lisäksi valtuutettu Irja Bergholm ja Linda Basilier Päätös Kunnanvaltuusto lähettää aloitteen kunnanhallitukselle valmiste",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 18/2021: Ekologinen kompensaatio -aloite Vastaus valtuustoaloitteeseen 18/2021: Ekologinen kompensaatio -aloite Yhdyskuntatekniikan lautakunta 26.01.2023 § 17 674/10.00.00/2021",
@@ -408,8 +552,39 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "; Sivu 6, toinen riviosuus: Pyritään varmistamaan kaavoituksen eteneminen panostamalla mm. kunnallistekniikan yleissuunnittelun laatuun. Luodaan realistiset aikataulutavoitteet hankkeille, jolloin hankkeiden rakentamisen aikataulutarkkuus paranee. NEUVOTTELEMME PROAKTIIVISESTI MAANOMISTAJIEN KANSSA. Ehdotusta kannatti Josephine Frimodig. Yhdyskuntatekniikan lautakunta päätti hyväksyä ehdotuksen yksimielisesti",
+          "text": "Sivu 6, toinen riviosuus: Pyritään varmistamaan kaavoituksen eteneminen panostamalla mm. kunnallistekniikan yleissuunnittelun laatuun. Luodaan realistiset aikataulutavoitteet hankkeille, jolloin hankkeiden rakentamisen aikataulutarkkuus paranee. NEUVOTTELEMME PROAKTIIVISESTI MAANOMISTAJIEN KANSSA",
           "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig"
+          ],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "Sivu 6, kolmas riviosuus: Huolehditaan, että hankkeet suunnitellaan hyvin ja kohteista tehdään riittävät tutkimukset, joilla vältetään olosuhteista muodostuvat epävarmuustekijät. Varmistetaan urakoitsijoiden luotettavuus ennen sopimusten allekirjoittamista ja pyritään mahdollisimman hyvin ennakoimaan yleisenkustannustason vaikutus hankkeisiin esim. teettämällä uudet kustannusarviot mikäli aiempi arvio on jo vanhentunut. OPITAAN MENNEESTÄ. HAVAITUT EPÄKOHDAT KORJAUSTOIMINEEN RAPORTOIDAAN YHDYSKUNTATEKNIIKAN LAUTAKUNNALLE KERRAN VUODESSA. Ehdotusta ei kannatettu ja ehdotus raukesi",
+          "source": "introduction",
+          "seconders": [],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "Sivu 6, neljäs riviosuus: Huolehditaan, että henkilöstö voi hyvin ja että Kirkkonummen kunta on haluttu paikka työskennellä. Varmistetaan, että avoimet tehtävät täytetään ja panostetaan rekrytoinnin laatuun mm. käyttämällä asiantuntijoita apuna. Lisätään yhteistyötä mm. oppilaitosten kanssa, jotta alalle saadaan uusia tekijöitä. PANOSTAMME TIIMITYÖSKENTELYYN JA TUETAAN TOISIAMME TYÖTEHTÄVIEN VALMIIKSI SAATTAMISESSA. Ehdotusta ei kannatettu ja ehdotus raukesi",
+          "source": "introduction",
+          "seconders": [],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "Sivu 7, toinen riviosuus: Huolehditaan, että Kunnallistekniikkapalveluilla on riittävät resurssit niin henkilöstön osalta kuin määrärahojen osalta. Huolehditaan lisäksi, että henkilöstön ammattitaito on ajantasalla. VARMISTAMME, ETTÄ TALVIKUNNOSSAPITOTÖIDEN LAATUTASOA VALVOTAAN RIITTÄVÄSTI",
+          "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Teemu Kelkka",
+            "Pekka Jäppinen"
+          ],
           "party": "rkp"
         }
       ]

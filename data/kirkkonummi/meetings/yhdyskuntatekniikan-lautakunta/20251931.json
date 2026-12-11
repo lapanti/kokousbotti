@@ -90,15 +90,53 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Kaavavalmistelussa tulee yhteistyössä alueen nykyisten asukkaiden kanssa hakea ratkaisua, jossa uuden liikenteen häiriötekijät minimoidaan. Aleksander Polkko, Kim Liljequist, Josephine Frimodig, Ronja Karkinen, Antti Salonen, Pekka Jäppinen, Tarja Ketola ja Hannu Valtanen kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "Kaavavalmistelussa tulee yhteistyössä alueen nykyisten asukkaiden kanssa hakea ratkaisua, jossa uuden liikenteen häiriötekijät minimoidaan",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Kim Liljequist",
+            "Josephine Frimodig",
+            "Ronja Karkinen",
+            "Antti Salonen",
+            "Pekka Jäppinen",
+            "Tarja Ketola"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Alueella pyritään mahdollisimman hyvään massatasapainoon massojen uusiokäytön lisäksi etsimällä ratkaisut, joilla massojen syntyä vältetään. Tarja Ketola, Kim Åström, Antti Salonen, Pekka Jäppinen ja Hannu Valtanen kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "Alueella pyritään mahdollisimman hyvään massatasapainoon massojen uusiokäytön lisäksi etsimällä ratkaisut, joilla massojen syntyä vältetään",
           "source": "introduction",
+          "seconders": [
+            "Tarja Ketola",
+            "Kim Åström",
+            "Antti Salonen",
+            "Pekka Jäppinen"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Jo alueen suunnittelussa hahmotellaan aurinkopaneelit rakennuksiin",
+          "source": "introduction",
+          "seconders": [
+            "Tarja Ketola"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Otetaan kaavaan mukaan edellytyksiä puurakenteisuudesta niin rivitaloihin kuin kerrostaloihin",
+          "source": "introduction",
+          "seconders": [
+            "Tarja Ketola",
+            "Hannu Valtanen",
+            "Kim Åström",
+            "Kim Liljequist"
+          ],
           "party": "vihr"
         }
       ]

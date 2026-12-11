@@ -255,8 +255,19 @@
         {
           "proposer": "Jerri Kämpe-Hellenius",
           "kind": "vastaehdotus",
-          "text": "Ehdotan, että seuraavana valtuustokautena Kirkkonummella on 47 valtuutettua. Muutosehdotusta kannattivat Matti Kaurila, Tero Suominen, Ari Harinen, Sini Felipe, Tuovi Ronkainen, Hannu Valtanen, Jukka Ylikoski, Ulla Seppälä ja Kati Kaihlaranta. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Ehdotan, että seuraavana valtuustokautena Kirkkonummella on 47 valtuutettua",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Tero Suominen",
+            "Ari Harinen",
+            "Sini Felipe",
+            "Tuovi Ronkainen",
+            "Hannu Valtanen",
+            "Jukka Ylikoski",
+            "Ulla Seppälä",
+            "Kati Kaihlaranta"
+          ],
           "party": "rkp"
         }
       ]
@@ -340,7 +351,24 @@
         "ref": "8/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Saara Huhmarniemi",
+          "Markus Myllyniemi",
+          "Emmi Wehka-aho",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Sanni Jäppinen",
+          "Krista Petäjäjärvi",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Irja Bergholm",
+          "Linda Basilier",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Saara Huhmarniemi, Markus Myllyniemi, Emmi Wehka-aho, Reetta Hyvärinen, Anna Kylmänen, Sanni Jäppinen, Krista Petäjäjärv",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Walkers-nuorisokahvilan perustaminen Vastaus valtuustoaloitteeseen 8/2021: Walkers-nuorisokahvilan perustaminen Kirkkonummelle Kunnanvaltuusto 09.12.2024 § 108 328/12.05.02/2021",
@@ -406,7 +434,42 @@
         "ref": "10/2024",
         "proposer": "selle valmisteltavaksi.     Selostus   RKP / Kim Liljequist (RKP) ja Martin Valtonen (RKP)",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin",
+          "Martin Valtosen"
+        ],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Minna Hakapää",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Urho Blom",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Stefan Gustafsson",
+          "Ari Harinen",
+          "Hans Hedberg",
+          "Saara Huhmarniemi",
+          "Kati Kaihlaranta",
+          "Carl-Johan Kajanti",
+          "Antti Kilappa",
+          "Ulf Kjerin",
+          "Jerri Kämpe-Hellenius",
+          "Elina Kärkimaa",
+          "Kim Männikkö",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Tero Suominen"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kim Liljequistin ja Martin Valtosen liäksi seuraavat valtuutetut: Reetta Hyvärinen, Minna Hakapää, Anders Adlercreutz, Anna Aintila, Urho Blom, Sini Felipe, Johanna Fleming, Josephine Fr",
+        "first_signers": [
+          "Kim Liljequist",
+          "Martin Valtonen"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 5 Valtuustoaloite 10-2024, allekirjoituksilla - Maksuttomia ja ympärivuorokauden auki olevia yleisiä vessoja - julkisia käymälöitä Valtuustoaloite 10/2024: Maksuttomia ja ympärivuorokauden auki olevia yleisiä vessoja / julkisia käymälöitä Kunnanvaltuusto 09.12.2024 § 111 939/10.03.01.02/2024",
@@ -437,7 +500,40 @@
         "ref": "11/2024",
         "proposer": "uustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Åström",
         "party": null,
-        "name": "Kim Åström"
+        "name": "Kim Åström",
+        "first_signers_written": [
+          "Kim Åströmin"
+        ],
+        "cosigners": [
+          "Kari Virtanen",
+          "Matti Kaurila",
+          "Marko Kari",
+          "Urho Blom",
+          "Jani Ekman",
+          "Timo Haapaniemi",
+          "Leena Virkki",
+          "Anna Sahiluoma",
+          "Hannu Valtanen",
+          "Hans Hedberg",
+          "Ulf Kjerin",
+          "Josephine Frimodig",
+          "Anna Aintila",
+          "Stefan Gustafsson",
+          "Carl-Johan Kajanti",
+          "Kim Liljequist",
+          "Martin Valtonen",
+          "Miisa Jeremejew",
+          "Pekka Sinisalo",
+          "Minna Hakapää",
+          "Antti Kilappa",
+          "Noora Piili",
+          "Antti Salonen",
+          "Elina Kärkimaa"
+        ],
+        "signers_evidence": "Kim Åströmin lisäksi valtuustoaloitteen olivat allekirjoittaneet seuraavat valtuutetut: Kari Virtanen, Matti Kaurila, Marko Kari, Urho Blom, Jani Ekman, Timo Haapaniemi, Leena Virkki, Anna Sahiluoma, Hannu Va",
+        "first_signers": [
+          "Kim Åström"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 6 Valtuustoaloite 11-2024, allekirjoituksilla - Kulttuuriperinteen käytänteet kouluissa Valtuustoaloite 11/2024: Kulttuuriperinteen käytänteet kouluissa Kunnanvaltuusto 09.12.2024 § 112 947/12.00.00/2024",

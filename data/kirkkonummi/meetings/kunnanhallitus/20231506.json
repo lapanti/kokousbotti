@@ -311,10 +311,32 @@
       ],
       "proposals": [
         {
+          "proposer": "Outi Saloranta-Eriksson",
+          "kind": "vastaehdotus",
+          "text": "lausunnon kohtaan 3D lisätään //palveluiden saavutettavuuden osalta tulee vahvemmin ottaa huomioon maahan muuttaneiden suomen / RUOTSIN kielen osaaminen",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Carl-Johan Kajanti",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Outi Saloranta-Erikssonin",
+          "party": "pro yl"
+        },
+        {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "3 a Viimeiseen kappaleeseen jätetään \"erityisesti pienituloisten mahdollisuudet toimia omaishoitajana tulee vahvistaa.\"",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
@@ -322,6 +344,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "ps"
         }
       ]

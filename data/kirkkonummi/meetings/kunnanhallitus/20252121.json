@@ -88,7 +88,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta ilman evästystä äänestävät JAA, ja ne jotka kannattavat pohjaehdotusta evästyksellä äänestävät EI — annettiin 5 JAA ja 5 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -112,7 +113,18 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252121-3-129767.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "evastysehdotus",
+          "text": "Että kunnan henkilöstön vapaa-ajan tapaturmavakuutus merkitään henkilöstölle. Tämä on huomattava henkilöstöetu",
+          "source": "introduction",
+          "seconders": [
+            "Sari Haapasaari"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20252121-4",
@@ -231,8 +243,9 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Muutosehdotus (Kim Åström): § 5 viimeinen kappale uusi muotoilu Vanha muotoilu: ”Vanhusneuvosto valitsee lisäksi edustajan, jolla on läsnäolo- ja puheoikeus, sivistys- ja hyvinvointilautakuntaan, kuntakehityksen lautakuntaan sekä vammaisneuvostoon. Läsnäolo-oikeutta ei ole, jos käsiteltäviin asiakirjoihin sisältyy salassa pidettäviä tietoja.” Uusi muotoilu: “Vanhusneuvosto valitsee lisäksi edustajansa kunnan toimielimiin, joissa neuvoston edustajalla on kunnan hallintosäännön mukaisesti läsnäolo- ja puheoikeus.” Perustelu: Muihinkin kuin lueteltuihin toimielimiin on syytä valita edustaja, hallintosäännön siteeraus muilta osin epätarkoituksenmukaista. Muutosehdotusta kannattivat Urho Blom, Viveca Lindgren ja Antti Kilappa",
+          "text": "§ 5 viimeinen kappale uusi muotoilu Vanha muotoilu: ”Vanhusneuvosto valitsee lisäksi edustajan, jolla on läsnäolo- ja puheoikeus, sivistys- ja hyvinvointilautakuntaan, kuntakehityksen lautakuntaan sekä vammaisneuvostoon. Läsnäolo-oikeutta ei ole, jos käsiteltäviin asiakirjoihin sisältyy salassa pidettäviä tietoja.” Uusi muotoilu: “Vanhusneuvosto valitsee lisäksi edustajansa kunnan toimielimiin, joissa neuvoston edustajalla on kunnan hallintosäännön mukaisesti läsnäolo- ja puheoikeus.” Perustelu: Muihinkin kuin lueteltuihin toimielimiin on syytä valita edustaja, hallintosäännön siteeraus muilta osin epätarkoituksenmukaista",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -264,7 +277,19 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252121-8-129771.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "§ 6 viimeinen kappale uusi muotoilu Vanha muotoilu: ”Vammaisneuvosto valitsee lisäksi edustajan, jolla on läsnäolo- ja puheoikeus, sivistys- ja hyvinvointilautakuntaan, kuntakehityksen lautakuntaan sekä vanhusneuvostoon. Läsnäolo-oikeutta ei ole, jos käsiteltäviin asiakirjoihin sisältyy salassa pidettäviä tietoja.” Uusi muotoilu: “Vammaisneuvosto valitsee lisäksi edustajansa kunnan toimielimiin, joissa neuvoston edustajalla on kunnan hallintosäännön mukaisesti läsnäolo- ja puheoikeus.” Perustelu: Muihinkin kuin lueteltuihin toimielimiin on syytä valita edustaja, hallintosäännön siteeraus muilta osin epätarkoituksenmukaista",
+          "source": "introduction",
+          "seconders": [
+            "Urho Blom",
+            "Viveca Lindgren"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20252121-9",

@@ -92,7 +92,21 @@
         "ref": "9/2021",
         "proposer": "Valtuutettu Ulf Kjerin, rkp",
         "party": "rkp",
-        "name": "Ulf Kjerin"
+        "name": "Ulf Kjerin",
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Rita Holopainen",
+          "Tony Björk",
+          "Eja Björkqvist",
+          "Linda Basilier",
+          "Carl-Johan Kajanti",
+          "Siv Ahlberg"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat myös Miika Engström, Rita Holopainen, Tony Björk, Eja Björkqvist, Linda Basilier, Carl-Johan Kajanti ja varavaltuutettu Siv A",
+        "first_signers": [
+          "Ulf Kjerin"
+        ]
       },
       "sections": {
         "valmistelija": "toimitilajohtaja Ville Könönen etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

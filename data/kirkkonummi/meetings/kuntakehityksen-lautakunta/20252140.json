@@ -249,8 +249,14 @@
         {
           "proposer": "Lauri Lavanti",
           "kind": "evastysehdotus",
-          "text": "”evästää infrapalveluita selvittämään miten kunta pystyy varmistamaan alueen viihtyisyyden, siisteyden ja turvallisuuden yhteistyössä Kirkkolaakson liikekeskuksen kanssa” Matti Kaurila, Anneli Granström, Thomas Vasenius ja Sami Ragnell kannattivat evästysehdotusta. Evästystä kannatettiin yksimielisesti",
+          "text": "”evästää infrapalveluita selvittämään miten kunta pystyy varmistamaan alueen viihtyisyyden, siisteyden ja turvallisuuden yhteistyössä Kirkkolaakson liikekeskuksen kanssa”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Thomas Vasenius",
+            "Sami Ragnell"
+          ],
           "party": "vihr"
         }
       ]

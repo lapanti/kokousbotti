@@ -92,8 +92,15 @@
         {
           "proposer": "Maarit Orko",
           "kind": "vastaehdotus",
-          "text": "Talonrakennushankkeissa hankesuunnitelmavaiheessa osallistetaan nuorisovaltuusto, vammais- ja vanhusneuvosto sekä kolmas sektori. Esitystä kannattivat Heidi Castrén, Martin Valtonen, Mikko Elfving, Patrik Lundell ja Tero Suominen. Esitys hyväksyttiin yksimielisesti. Käsittelyn aikana puheenjohtaja",
+          "text": "Talonrakennushankkeissa hankesuunnitelmavaiheessa osallistetaan nuorisovaltuusto, vammais- ja vanhusneuvosto sekä kolmas sektori",
           "source": "introduction",
+          "seconders": [
+            "Heidi Castrén",
+            "Martin Valtonen",
+            "Mikko Elfving",
+            "Patrik Lundell",
+            "Tero Suominen"
+          ],
           "party": "vihr"
         },
         {
@@ -101,6 +108,7 @@
           "kind": "vastaehdotus",
           "text": "Sivistys- ja vapaa-aikalautakunta hyväksyy pohjaesityksen ja esittää lisättäväksi kohdan 3: Talonrakennusohjeeseen ehdotetaan lisättäväksi hankesuunnitelmavaiheessa nuorisovaltuuston, vammaisneuvoston ja vanhusneuvoston edustajien kuuleminen käyttäjien näkökulmasta. Esitys ei saanut kannatusta ja se raukesi",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -379,8 +387,11 @@
         {
           "proposer": "Martin Valtonen",
           "kind": "vastaehdotus",
-          "text": "Sivistys- ja vapaa-aikalautakunta päättää siirtää määräaikaisten sijaisuuksien osalta vapaa-aikajohtajan, opetusjohtajan ja varhaiskasvatusjohtajan valinnan enintään (6) kuudeksi kuukaudeksi sivistyksen palvelualueen johtajalle. Esitystä kannatti Patrik Lundell. Esitystä ei hyväksytty yksimielisesti",
+          "text": "Sivistys- ja vapaa-aikalautakunta päättää siirtää määräaikaisten sijaisuuksien osalta vapaa-aikajohtajan, opetusjohtajan ja varhaiskasvatusjohtajan valinnan enintään (6) kuudeksi kuukaudeksi sivistyksen palvelualueen johtajalle",
           "source": "introduction",
+          "seconders": [
+            "Patrik Lundell"
+          ],
           "party": "rkp"
         }
       ]

@@ -252,9 +252,44 @@
         {
           "proposer": "Marko Kari",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Viime vuosina asuntomessut ovat tuottaneet merkittäviä tappioita ja kävijämäärät ovat laskeneet huomattavasti huippuvuosista. Suurimmat tappiot ovat olleet useita miljoonia euroja. Esimerkiksi Loviisassa asuntomessujen budjetti paisui alkuperäisestä 9 miljoonasta eurosta 40 prosentilla, kun valtuusto joutui myöntämään lisämäärärahoja. Kaupunki on vastannut infrastruktuurista, kuten kaduista, sähköistä, vedestä ja viemäreistä, joiden kustannukset ovat myös kallistuneet. Asuntomessut aiheuttavat siis aina kunnalle merkittäviä kuluja. Ymmärrän, että asuntomessut voivat olla kiinnostava tapahtuma kunnille, joilla on muuttotappiota, mutta Kirkkonummi kasvaa jo nyt niin paljon kuin kaavoitus sallii. Lisäksi samana vuonna Kirkkonummi saa runsaasti näkyvyyttä 700-vuotisjuhliensa vuoksi. Ehdotan, että Kirkkonummi ei lähde hakemaan asuntomessuja",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Jussi Määttä",
+            "Ulla Seppälä",
+            "Jukka Ylikoski"
+          ],
+          "proposer_written": "Marko Karin",
           "party": "kok"
+        },
+        {
+          "proposer": "Reetta Hyvärinen",
+          "kind": "ponsiehdotus",
+          "text": "Tavoitteena on tukea laajasti Kirkkonummen kehittymistä ja myös rantojen saavutettavuutta sekä merellisyyttä kuntalaisille. Suunnittelussa edistetään Kantvikin kehityskuvassa osoitettujen uimarantojen toteuttamista. Oheiskohteina otetaan huomioon myös uudet julkiset rakennushankkeet, jotka ovat kunnalle merkittäviä investointeja asukkaiden hyvinvointiin",
+          "source": "header",
+          "seconders": [
+            "Maarit Orko",
+            "Irja Tamm",
+            "Markus Myllyniemi",
+            "Miisa Jeremejew",
+            "Paula Oittinen",
+            "Johanna Fleming",
+            "Saara Huhmarniemi",
+            "Anna-Mari Toikka",
+            "Ville Salminen",
+            "Ulf Kjerin",
+            "Katja Ylisiurua",
+            "Patrik Lundell",
+            "Anna Aintila",
+            "Stefan Gustafsson",
+            "Martin Valtonen",
+            "Matti Kaurila",
+            "Kari Virtanen",
+            "Jussi Määttä"
+          ],
+          "proposer_written": "Reetta Hyvärisen",
+          "party": "vihr"
         }
       ]
     },
@@ -409,8 +444,21 @@
         {
           "proposer": "Markus Myllyniemi",
           "kind": "vastaehdotus",
-          "text": "Valtuutettu Markus Myllyniemen muutosesitys hallintosäännön sivulle 75: Vammais- ja vanhusneuvoston sekä nuorisovaltuuston edustajalla on läsnäolo- ja puheoikeus sivistys- ja vapaa-aikalautakunnassa, yhdyskuntatekniikan lautakunnassa sekä suomen- ja ruotsinkielisissä kasvatus- ja koulutuslautakunnissa. Läsnäolo-oikeutta ei ole silloin, kun käsiteltäviin asiakirjoihin sisältyy salassa pidettäviä tietoja. Muutosehdotusta kannattivat Jeremejew Miisa, Orko Maarit, Fleming Johanna, Huhmarniemi Saara, Granström Anneli, Oittinen Paula, Tamm Irja, Ylisiurua Katja, Toikka Anna-Mari, Kjerin Ulf ja Lundell Patrik. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Valtuutettu Markus Myllyniemen muutosesitys hallintosäännön sivulle 75: Vammais- ja vanhusneuvoston sekä nuorisovaltuuston edustajalla on läsnäolo- ja puheoikeus sivistys- ja vapaa-aikalautakunnassa, yhdyskuntatekniikan lautakunnassa sekä suomen- ja ruotsinkielisissä kasvatus- ja koulutuslautakunnissa. Läsnäolo-oikeutta ei ole silloin, kun käsiteltäviin asiakirjoihin sisältyy salassa pidettäviä tietoja",
           "source": "introduction",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Maarit Orko",
+            "Johanna Fleming",
+            "Saara Huhmarniemi",
+            "Anneli Granström",
+            "Paula Oittinen",
+            "Irja Tamm",
+            "Katja Ylisiurua",
+            "Anna-Mari Toikka",
+            "Ulf Kjerin",
+            "Patrik Lundell"
+          ],
           "party": "vihr"
         }
       ]
@@ -627,7 +675,28 @@
         "ref": "1/2024",
         "proposer": "tus   Kunnanvaltuuston kokouksessa 5.2.2024 valtuutetut Katja Ylisiurua ja Johanna Fleming",
         "party": null,
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Katja Ylisiuruan",
+          "Johanna Fleming"
+        ],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Kari Virtanen",
+          "Miisa Jeremejew"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Katja Ylisiuruan ja Johanna Fleming lisäksi seuraavat valtuutetut ja varavaltuutetut: Reetta Hyvärinen, Saara Huhmarniemi, Ronja Karkinen, Elina Kärkimaa, Kim Liljequist, Markus Myllyniemi, Maarit Orko, Kri",
+        "first_signers": [
+          "Katja Ylisiurua",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite monikulttuurisuusneuvoston perustamisesta Kirkkonummelle Vastaus valtuustoaloitteeseen 1/2024: Monikulttuurisuusneuvoston perustaminen Kirkkonummelle Kunnanvaltuusto 17.06.2024 § 61 120/12.03.00/2024",
@@ -650,15 +719,44 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Pykälä 2 korvataan tekstillä: Monikulttuurisuusneuvoston mahdollisesta perustamisesta tai perustamatta jättämisestä ei päätetä tässä kokouksessa, vaan asia selvitetään ja tuodaan esimerkkeineen ja kustannusvaikutuksineen myöhemmin päätöksentekoon valmisteltuna",
+          "source": "header",
+          "seconders": [
+            "Hans Hedberg",
+            "Ulf Kjerin",
+            "Carl-Johan Kajanti",
+            "Anna Aintila",
+            "Martin Valtonen",
+            "Liisa Kosonen",
+            "Josephine Frimodig",
+            "Tony Björk",
+            "Patrik Lundell",
+            "Stefan Gustafsson"
+          ],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
         },
         {
           "proposer": "Markus Myllyniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanvaltuusto 1 päättää pitää selostusosan mukaista vastausta valtuustoaloitteeseen 1/2024: Monikulttuurisuusneuvoston perustaminen Kirkkonummelle riittävänä ja aloitetta loppuun käsiteltynä. 2 aloittaa valmistelut, jotta monikulttuurisuusneuvoston olisi mahdollista aloittaa toimintansa Kirkkonummella seuraavalla valtuustokaudella",
+          "source": "header",
+          "seconders": [
+            "Johanna Fleming",
+            "Katja Ylisiurua",
+            "Anna Presnukhina",
+            "Irja Tamm",
+            "Paula Oittinen",
+            "Miisa Jeremejew",
+            "Ulf Kjerin",
+            "Saara Huhmarniemi",
+            "Anna-Mari Toikka",
+            "Anna Aintila",
+            "Maarit Orko",
+            "Josephine Frimodig",
+            "Patrik Lundell"
+          ],
+          "proposer_written": "Markus Myllyniemen",
           "party": "vihr"
         }
       ]

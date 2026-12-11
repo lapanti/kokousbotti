@@ -533,36 +533,91 @@
         {
           "proposer": "Lauri Lavanti",
           "kind": "palautusehdotus",
-          "text": "”Esitän, että Keskusmetsän yleissuunnitelma palautetaan valmisteluun siten, että alueen asukkaita, asukasyhdistyksiä ja maanomistajia osallistetaan jatkovalmisteluun ennen kuin suunnitelman sisällöstä päätetään, kuten yhdyskuntatekniikan lautakunta 12.12.2024 evästyksessään edellytti.” Pinja Pekkarniemi, Jukka Lahti ja Tuovi Ronkainen kannattivat palautusehdotusta",
+          "text": "”Esitän, että Keskusmetsän yleissuunnitelma palautetaan valmisteluun siten, että alueen asukkaita, asukasyhdistyksiä ja maanomistajia osallistetaan jatkovalmisteluun ennen kuin suunnitelman sisällöstä päätetään, kuten yhdyskuntatekniikan lautakunta 12.12.2024 evästyksessään edellytti.”",
           "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi",
+            "Jukka Lahti"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Pinja Pekkarniemi",
           "kind": "vastaehdotus",
-          "text": "” 1. pääväylän leveys palautetaan lautakunnan evästyksen 12.12.2024 mukaisesti maksimissaan kahteen metriin” Lauri Lavanti, Tuovi Ronkainen ja Jukka Lahti kannattivat ehdotusta",
+          "text": "” 1. pääväylän leveys palautetaan lautakunnan evästyksen 12.12.2024 mukaisesti maksimissaan kahteen metriin”",
           "source": "introduction",
+          "seconders": [
+            "Lauri Lavanti",
+            "Tuovi Ronkainen",
+            "Jukka Lahti"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Pinja Pekkarniemi",
+          "kind": "vastaehdotus",
+          "text": "” 3. Sivu 22, \"reittien suunnittelun lähtökohtana on niiden toteuttaminen luonnonmukaisina ja ympäristöön sopeutuvina. Näillä alueilla reittien leveys on pääosin noin 3,5 metriä\" Muutetaan muotoon: Luonnonsuojelualueen läpi toteutettava reitti tehdään mahdollisimman kevyin ratkaisuin, mikä tarkoittaa maksimissaan 2m leveää pururata/lenkkipolkutyyppistä ratkaisua”",
+          "source": "introduction",
+          "seconders": [
+            "Lauri Lavanti",
+            "Tuovi Ronkainen",
+            "Jukka Lahti"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "” Jatkosuunnittelussa tulee huomioida mahdollisuuksien mukaan reittien esteettömyys sekä se, että ainakin pääreiteille on mahdollista tehdä latuja (lautakunnan evästys 12.12.2024), jolloin tavoitteena on vähintään hiihtoreitti Kuntakeskuksen ja Masalan välillä.” Marko Kari, Jessica Dannbäck, Heidi Castrén ja Anneli Granström kannattivat ehdotusta",
+          "text": "” Jatkosuunnittelussa tulee huomioida mahdollisuuksien mukaan reittien esteettömyys sekä se, että ainakin pääreiteille on mahdollista tehdä latuja (lautakunnan evästys 12.12.2024), jolloin tavoitteena on vähintään hiihtoreitti Kuntakeskuksen ja Masalan välillä.”",
           "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Jessica Dannbäck",
+            "Heidi Castrén",
+            "Anneli Granström"
+          ],
           "party": "kok"
+        },
+        {
+          "proposer": "Pinja Pekkarniemi",
+          "kind": "vastaehdotus",
+          "text": "”2. valaistus toteutetaan vähiten valosaastetta tuottavalla tavalla, esimerkiksi matalilla pollari-valoilla ja mahdollisella liiketunnistuksella.”",
+          "source": "introduction",
+          "seconders": [
+            "Lauri Lavanti",
+            "Tuovi Ronkainen",
+            "Jessica Dannbäck"
+          ],
+          "party": "vihr"
         },
         {
           "proposer": "Lauri Lavanti",
           "kind": "vastaehdotus",
-          "text": "”",
+          "text": "”Päätöskohtaa 2 täydennetään, lisäämällä listalle vammaisneuvosto.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Pinja Pekkarniemi",
+            "Tuovi Ronkainen",
+            "Jessica Dannbäck",
+            "Jukka Lahti"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Kämpe- Hellenius",
           "kind": "vastaehdotus",
-          "text": "”",
+          "text": "” Päätöskohtaa 2 täydennetään, lisäämällä listalle Kyrkslätt Landsbygdsförening r.f.”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Pinja Pekkarniemi",
+            "Lauri Lavanti",
+            "Jessica Dannbäck",
+            "Jukka Lahti",
+            "Tuovi Ronkainen",
+            "Anneli Granström"
+          ],
           "party": null
         }
       ]
@@ -597,8 +652,16 @@
         {
           "proposer": "Lauri Lavanti",
           "kind": "vastaehdotus",
-          "text": "” Lausuntoon lisätään kohtaan Kävely ja pyöräily (sivu 4) seuraava kappale: \"Kirkkonummen kunta pitää tärkeänä, että maanteiden varsilla olevien jalankulku- ja pyöräteiden talvihoitoluokka vastaa niiden käyttöä koulumatkoilla ja työmatkaliikenteessä. Kunnossapitämätön väylä ei toteuta suunnitelman liikenneturvallisuustavoitteita.\" Pinja Pekkarniemi, Matti Kaurila, Jukka Lahti, Heidi Castrén, Marko Kari, Jessica Dannbäck kannattivat ehdotusta. Kuntakehityksen lautakunta hyväksyi ehdotuksen yksimielisesti. Liikennesuunnittelija Marko Suni poistui kokouksesta pykälän päätyttyä",
+          "text": "” Lausuntoon lisätään kohtaan Kävely ja pyöräily (sivu 4) seuraava kappale: \"Kirkkonummen kunta pitää tärkeänä, että maanteiden varsilla olevien jalankulku- ja pyöräteiden talvihoitoluokka vastaa niiden käyttöä koulumatkoilla ja työmatkaliikenteessä. Kunnossapitämätön väylä ei toteuta suunnitelman liikenneturvallisuustavoitteita.\"",
           "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi",
+            "Matti Kaurila",
+            "Jukka Lahti",
+            "Heidi Castrén",
+            "Marko Kari",
+            "Jessica Dannbäck"
+          ],
           "party": "vihr"
         }
       ]
@@ -794,15 +857,64 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "”Muutetaan TS2028 ja TS2029 luovutettavien omakotitalotonttien määrä 20 tavoitteeseen 50.” Marko Kari ja Heidi Castrén kannattivat ehdotusta. Kuntakehityksen lautakunta hyväksyi muutosehdotuksen yksimielisesti. Käsittelyn aikana",
+          "text": "”Muutetaan TS2028 ja TS2029 luovutettavien omakotitalotonttien määrä 20 tavoitteeseen 50.”",
           "source": "introduction",
+          "seconders": [
+            "Marko Kari"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "” Henkilöstösuunnitelman taulukon alle lisätään seuraavaa \" Taloussuunnitelmavuosien henkilöstömäärä lisäykset toteutetaan ensisijaisesti tehtäväjärjestelyin siten, että henkilöstömäärä ei kokonaisuudessaan kasva taloussuunnitelmavuosien 2028 ja 2029 osalta.””",
+          "source": "introduction",
+          "seconders": [
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Marko Kari"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "” Sivu 27 uudet kaavahankkeet. Eerikinkartanon rakentamisaika-tavoitetta nopeutetaan vuodella siten, että kaava rakennetaan vuosien 2029 ja 2030 aikana.”",
+          "source": "introduction",
+          "seconders": [],
           "party": "kok"
         },
         {
           "proposer": "Lauri Lavanti",
           "kind": "vastaehdotus",
-          "text": "” Sitoviin toiminnallisiin tavoitteisiin lisätään tavoite, jonka mukaan kävelyn ja pyöräilyn edistämisohjelman tavoiteverkon pääreittien talvikunnossapito turvataan keliolosuhteista riippumatta. Mittarina on pääreittien talvikunnossapidon toteutuminen hoitoluokituksen mukaisesti.” Pinja Pekkarniemi kannatti ehdotusta",
+          "text": "” Sitoviin toiminnallisiin tavoitteisiin lisätään tavoite, jonka mukaan kävelyn ja pyöräilyn edistämisohjelman tavoiteverkon pääreittien talvikunnossapito turvataan keliolosuhteista riippumatta. Mittarina on pääreittien talvikunnossapidon toteutuminen hoitoluokituksen mukaisesti.”",
           "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "” Avustusmäärärahoistra kohdistetaan VPK-kiinteistöjen peruskorjaukseen 30 000 euroa.”",
+          "source": "introduction",
+          "seconders": [
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Marko Kari"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Lauri Lavanti",
+          "kind": "vastaehdotus",
+          "text": "”Käyttötalouteen varataan vähintään 30 000 euroa vuodessa kävelyn ja pyöräilyn edistämisohjelman koordinaatioon ja ei-investointiluonteisiin toimenpiteisiin. Henkilöstösuunnitelmaan lisätään vuodelle 2027 kävelyn ja pyöräilyn edistämisohjelman koordinaattorin työpanos, vähintään 0,4 henkilötyövuotta.”",
+          "source": "introduction",
+          "seconders": [
+            "Pinja Pekkarniemi",
+            "Jukka Lahti"
+          ],
           "party": "vihr"
         }
       ]

@@ -168,8 +168,13 @@
         {
           "proposer": "Arttu Lankinen",
           "kind": "vastaehdotus",
-          "text": "Lisäys 30 000 € (Lankinen Arttu) Kohdennetaan 30 000 € sivulla 47 mainittuihin sivistystoimen toimintaympäristön muutoksista johtuviin toimenpiteisiin, toimialan katsomiin kohteisiin, huomioiden kuntalaisille tehtävän hyvinvointi- ja turvallisuuskyselyn tulokset. Lisäysehdotusta kannattivat Anneli Granström, Timo Haapaniemi ja Ulf Kjerin. Lisäysehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Lisäys 30 000 € (Lankinen Arttu) Kohdennetaan 30 000 € sivulla 47 mainittuihin sivistystoimen toimintaympäristön muutoksista johtuviin toimenpiteisiin, toimialan katsomiin kohteisiin, huomioiden kuntalaisille tehtävän hyvinvointi- ja turvallisuuskyselyn tulokset",
           "source": "introduction",
+          "seconders": [
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Ulf Kjerin"
+          ],
           "party": "ps"
         }
       ]
@@ -223,7 +228,21 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231556-6-99448.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "vastaehdotus",
+          "text": "Raideliikenteen varikko (Kjerin Ulf) Kirkkonummen kunta on aiemmin päätöksissään ja lausunnoissaan vastustanut raskaan raideliikenteen varikon sijoittamista Kirkkonummelle. Kirkkonummen kunta toteaa MAL-sopimuksen hyväksymisen yhteydessä omana kannanottonaan sen, että Rantaradan varikon paikka on vielä avoin. Asiasta on sovittava yhdessä Espoon kaupungin, Kirkkonummen kunnan sekä joukkoliikenteen operaattorien ja varikon toteuttaja- ja rahoittajatahojen kanssa. Kirkkonummen kunta korostaa niin HSL:n hallituksen kuin HSYK:n 12.9.2023 tekemiä päätöksiä asiasta: Poistetaan rantaradan varikkoja koskevasta kohdasta MAL-suunnitelman sivulla 35 olevat lauseet: \"Rantaradalta Kauklahden ja Kirkkonummen läheisyydestä parhaimmiksi varikko sijainneiksi on tunnistettu Mankin ja Luoman alueet. Aiemmin tarkastelussa ollut Kirkkonummen Vuohimäki on jätetty pois tarkasteluista suuren siirtoajotarpeen ja",
+          "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen",
+            "Timo Haapaniemi",
+            "Anna Sahiluoma",
+            "Anneli Granström"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20231556-7",
@@ -296,10 +315,27 @@
       ],
       "proposals": [
         {
+          "proposer": "Carl-Johan Kajanti",
+          "kind": "vastaehdotus",
+          "text": "Lisätään sivun 4. \"Kävely ja pyöräily\" osion viimeisen kappaleen jälkeen seuraava teksti: Kun päällyste uusitaan kunnan alueella olevilla ELY-maanteillä tai niiden osuuksilla, joille ei odotusarvona ole kevyen liikenteen väylää moneen vuoteen, Kirkkonummen kunta näkee, että piennar tulisi päällystää mahdolisimman lähelle ojanpenkkaa. Kaikista vaarallisimmissa kohdissa piennarta voisi samalla leventää vähän, mikäli muuten ei ns. sorareunaa jäisi riittävästi. Tämä lisäisi merkittävästi turvallisuutta monella tiellä kustannustehokkaalla tavalla, vaikka liikenneturvallisuusratkaisuna se ei ole yhtä hyvä kuin kevyen liikenteen väylä",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Arttu Lankinen",
+            "Anna Sahiluoma",
+            "Anna Aintila",
+            "Antti Kilappa",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Carl-Johan Kajannin",
+          "party": "rkp"
+        },
+        {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]

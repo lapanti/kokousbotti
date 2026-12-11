@@ -68,8 +68,13 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan valmisteluun siten, että kunnanhallitukselle tuodaan kartta ostettavasta alueesta",
+          "source": "header",
+          "seconders": [
+            "Kati Kaihlaranta",
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         }
       ]
@@ -160,8 +165,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Asia palautetaan uuteen valmisteluun ja hakijaa kehotetaan tekemään avustushakemus kunnanhallituksen avustuskäytäntöjen mukaisesti",
+          "source": "header",
+          "seconders": [
+            "Maija Jäntti",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]
@@ -205,6 +215,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]

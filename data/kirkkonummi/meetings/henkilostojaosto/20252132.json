@@ -54,7 +54,20 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Maija Jäntti",
+          "kind": "evastysehdotus",
+          "text": "Henkilöstöjaosto laatii henkilöstöpoliittiset periaatteet jaoston päätöksenteon ja linjausten pohjaksi tälle kaudelle. Henkilöstöjaosto pyytää virkahenkilöstöltä yhteenvetoa Kirkkonummella tällä hetkellä noudettavista periaatteista henkilöstöasioissa pohjaesitykseksi periaatteiden laatimista varten",
+          "source": "introduction",
+          "seconders": [
+            "Sini Felipe",
+            "Juha Oksanen"
+          ],
+          "party": "kok",
+          "proposer_written": "Jäntti Maija"
+        }
+      ]
     },
     {
       "id": "20252132-4",

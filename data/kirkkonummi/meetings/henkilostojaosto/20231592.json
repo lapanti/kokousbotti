@@ -83,7 +83,20 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231592-4-99756.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Arttu Lankinen",
+          "kind": "evastysehdotus",
+          "text": "Toimintaohjelmaan lisätään linkit ohjelmassa viitattuihin ohjeisiin ja prosesseihin. Jatkossa nämä esitellään henkilöstöjaostolle toimintaohjelman käsittelyn yhteydessä",
+          "source": "introduction",
+          "seconders": [
+            "Anna-Mari Toikka",
+            "Kati Kaihlaranta",
+            "Jyki Grönlund"
+          ],
+          "party": "ps"
+        }
+      ]
     },
     {
       "id": "20231592-5",

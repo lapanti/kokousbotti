@@ -102,8 +102,13 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "EVÄSTYS KAAVOITUSOHJELMAN LAADINTAAN: Kaavoituskatsauksessa on hyvin runsaasti erilaisia kaavoja, eikä tämä kaavamäärä ole lyhyellä tähtäimellä realistinen nykyistä väestönkasvuprosenttia tarkastellen. Tulevan kaavoitusohjelman laadintaan liittyen evästyksenä, että kaavoja tarkastellaan Kirkkonummen odotettua väestönkasvua, kuntastrategiaa, haluttuja maantieteellisiä kasvusuuntia ja kaavataloutta huomioiden. Odotuskoreissa olevien kaavojen määrää on mahdollisuuksien mukaan karsittava niin, että kaavoitusohjelmasta tulee sekä realistinen että taloudellisesti järkevä kunnalle. Ann-Christine Sved, Kim Åström ja Aleksander Polkko kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "EVÄSTYS KAAVOITUSOHJELMAN LAADINTAAN: Kaavoituskatsauksessa on hyvin runsaasti erilaisia kaavoja, eikä tämä kaavamäärä ole lyhyellä tähtäimellä realistinen nykyistä väestönkasvuprosenttia tarkastellen. Tulevan kaavoitusohjelman laadintaan liittyen evästyksenä, että kaavoja tarkastellaan Kirkkonummen odotettua väestönkasvua, kuntastrategiaa, haluttuja maantieteellisiä kasvusuuntia ja kaavataloutta huomioiden. Odotuskoreissa olevien kaavojen määrää on mahdollisuuksien mukaan karsittava niin, että kaavoitusohjelmasta tulee sekä realistinen että taloudellisesti järkevä kunnalle",
           "source": "introduction",
+          "seconders": [
+            "Ann-Christine Sved",
+            "Kim Åström",
+            "Aleksander Polkko"
+          ],
           "party": "rkp"
         }
       ]

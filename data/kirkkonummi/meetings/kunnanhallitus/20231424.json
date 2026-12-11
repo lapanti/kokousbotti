@@ -118,6 +118,12 @@
             "Aintila Anna"
           ],
           "tyhja": [],
+          "totals": {
+            "jaa": 7,
+            "ei": 6,
+            "tyhja": 0
+          },
+          "totals_ei_unlabelled": true,
           "parties": {
             "jaa": {
               "ps": 2,
@@ -149,8 +155,13 @@
         {
           "proposer": "Anna Aintila",
           "kind": "vastaehdotus",
-          "text": "Palautus: Rerytointiprosessissa ja kelpoisuuskriteerien arvioinnissa esiintyneiden epäkohtien ja epäselvyyksien vuoksi lautakunnan päätös opetusjohtajan viran täyttämisestä kumotaan. Asia palautetaan sivistyslautakuntaan seuraavin evästyksin - Haku tulee avata uudestaan syyskuun loppuun mennessä - Edellytetään molempien kotimaisten kielten osaamista. Muutosehdotusta kannattivat Carl-Johan Kajanti, Kim Åström ja Anna Sahiluoma. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Palautus: Rerytointiprosessissa ja kelpoisuuskriteerien arvioinnissa esiintyneiden epäkohtien ja epäselvyyksien vuoksi lautakunnan päätös opetusjohtajan viran täyttämisestä kumotaan. Asia palautetaan sivistyslautakuntaan seuraavin evästyksin - Haku tulee avata uudestaan syyskuun loppuun mennessä - Edellytetään molempien kotimaisten kielten osaamista",
           "source": "introduction",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Kim Åström",
+            "Anna Sahiluoma"
+          ],
           "party": "rkp"
         }
       ]
@@ -517,6 +528,7 @@
           "kind": "vastaehdotus",
           "text": "154.1 Muutos s. 2 (Åström Kim) 2. kappale kuvan alla lause \"Kirkkonummen kunnan näkökulmasta nämä periaatteet ovat perusteltua.\" muutos \"... pääosin perusteltuja\" Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -630,8 +642,14 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "155.1 Muutoksia määräyksiin (Åström Kim): 1 . Kohdasta Kaavakartta ja määräykset kohta - \"Alueelle toteutettavan rakennusoikeuden määrän on oltava vähintään 100 000 k-m2 ja enintään 150 000 k-m2. Rakennusoikeudesta vähintään 10 % on varattava työpaikkatoiminnoille\". korvataan \"Alueelle toteutettavan rakennusoikeuden määrän on oltava noin 100 000 k-m2. Rakennusoikeudesta vähintään 10 % on varattava työpaikkatoiminnoille\" 2. Osayleiskaavan selostus kohta 2.2.2 sivu 12 ensimmäinen kappale. Poistetaan loppuosa; - \"Edellä mainitut sisältyvät Veikkolan asemanseutuun, jonka kokonaisrakennusoikeutta on rajattu erillisellä kaavamääräyksellä (100 000 k-m2 - 150 000 k-m2)\" - Tilalle; \"Edellä mainitut sisältyvät Veikkolan asemanseutuun, jonka kokonaisrakennusoikeutta on rajattu erillisellä kaavamääräyksellä ( noin 100 000 k-m2).\"",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Marjut Frantsi-Lankia",
+            "Piia Aallonharja",
+            "Marko Kari"
+          ],
           "party": "kok"
         }
       ]
@@ -839,6 +857,7 @@
           "kind": "evastysehdotus",
           "text": "Strategian luonnosversio tuotava KH:n käsittelyyn ennen kesää",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

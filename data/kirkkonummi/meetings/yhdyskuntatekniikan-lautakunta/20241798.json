@@ -155,8 +155,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "päätösehdotuksen kohtaan 1: Kunnossapitoluokka säilytetään tien loppuosan osalta luokassa 2. Perustelu: Viranomaistoiminta edellyttää keskimäärin parempaa kuljettavuutta kuin tavanomainen päättyvä tie, mitä ei suoranaisesti tieyksiköinnissä kyetä huomioimaan. Jenny Snellman ja Antti Salonen kannattivat ehdotusta",
+          "text": "päätösehdotuksen kohtaan 1: Kunnossapitoluokka säilytetään tien loppuosan osalta luokassa 2. Perustelu: Viranomaistoiminta edellyttää keskimäärin parempaa kuljettavuutta kuin tavanomainen päättyvä tie, mitä ei suoranaisesti tieyksiköinnissä kyetä huomioimaan",
           "source": "introduction",
+          "seconders": [
+            "Jenny Snellman"
+          ],
           "party": "kok"
         }
       ]

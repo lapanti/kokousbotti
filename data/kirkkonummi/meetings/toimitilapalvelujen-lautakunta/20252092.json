@@ -78,8 +78,11 @@
         {
           "proposer": "Jani Ekman",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Lautakunta päättää palauttaa asian valmisteluun: 1) Tarveselvityksessä (ToPa 25.9.2024, pykälä 53), lukee: “Hankkeen toteutettavuutta, kustannuksia ja vaikutuksia päiväkodin toiminnallisuuteen selvitetään tarkemmin hankesuunnitteluvaiheessa. Hankesuunnitteluvaiheessa tutkitaan ratkaisua, joka huomioi Masalan alueen varhaiskasvatuksen tilatarpeet kokonaisuudessaan niin, että uuden päiväkodin valmistuessa tiloihin siirtyisi Piennarpihan asukaspuisto ja samanaikaisesti Nissnikun päiväkodin toiminta voitaisiin siirtää väistöön uusiin tiloihin Nissnikun päiväkodin peruskorjauksen ajaksi (2028–2029).” Tällaista tarkastelua ei hankesuunnitelmassa ole esitetty. Tarveselvityksestä ja hankesuunnitelmasta ei käy esiin Masalan alueen päivähoitopaikkojen lisäys, kun huomioidaan mahdollinen uusi päiväkoti sekä lakkautettavat päiväkodit. Lautakunnalle aiemmin pidetyssä esittelyssä kävi ilmi, että päiv",
+          "source": "introduction",
+          "seconders": [
+            "Marko Kari"
+          ],
           "party": "kok"
         }
       ]

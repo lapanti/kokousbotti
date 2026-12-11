@@ -118,8 +118,19 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "”Kunta pyytää lisäämään suunnitelmiin saarekkeisen suojatien Kirkkonummen ja Vihdin raja-alueelle tarkoituksenmukaiseen paikkaan. Saarekkeisella suojatiellä varmistetaan turvallisempi kulku kohdan bussipysäkkiparille. Kirkkonummella ei ole muuta huomautettavaa tiesuunnitelmaratkaisuun.” Jukka Lahti, Heidi Castrén, Pinja Pekkarniemi, Nina Halme, Thomas Vasenius, Mervi Somervuori, Anneli Granström, Sami Ragnell ja Jessica Dannbäck kannattivat ehdotusta",
+          "text": "”Kunta pyytää lisäämään suunnitelmiin saarekkeisen suojatien Kirkkonummen ja Vihdin raja-alueelle tarkoituksenmukaiseen paikkaan. Saarekkeisella suojatiellä varmistetaan turvallisempi kulku kohdan bussipysäkkiparille. Kirkkonummella ei ole muuta huomautettavaa tiesuunnitelmaratkaisuun.”",
           "source": "introduction",
+          "seconders": [
+            "Jukka Lahti",
+            "Heidi Castrén",
+            "Pinja Pekkarniemi",
+            "Nina Halme",
+            "Thomas Vasenius",
+            "Mervi Somervuori",
+            "Anneli Granström",
+            "Sami Ragnell",
+            "Jessica Dannbäck"
+          ],
           "party": "kok"
         }
       ]

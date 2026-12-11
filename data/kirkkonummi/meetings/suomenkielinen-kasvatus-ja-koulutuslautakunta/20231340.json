@@ -90,8 +90,15 @@
         {
           "proposer": "Anna-Mari Toikka",
           "kind": "vastaehdotus",
-          "text": "Nuorisovaltuusto, vanhusneuvosto sekä vammaisneuvosto saavat mahdollisuuden olla kuultavana niiltä osin, kun tarveselvitys koskee varhaiskasvatusta, opetusta tai vapaa-aikaa. Jäsenet Lavanti, Sinisalo, Fleming, Järä-Isotalo ja Haapasaari kannattivat ehdotusta. Lisäys päätösehdotukseen hyväksyttiin yksimielisesti",
+          "text": "Nuorisovaltuusto, vanhusneuvosto sekä vammaisneuvosto saavat mahdollisuuden olla kuultavana niiltä osin, kun tarveselvitys koskee varhaiskasvatusta, opetusta tai vapaa-aikaa",
           "source": "introduction",
+          "seconders": [
+            "Lauri Lavanti",
+            "Pekka Sinisalo",
+            "Johanna Fleming",
+            "Heljä Järä-Isotalo",
+            "Sari Haapasaari"
+          ],
           "party": "vihr"
         }
       ]

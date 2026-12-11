@@ -127,7 +127,8 @@
             "winner": "jaa",
             "source": "parsed",
             "evidence": "ne, jotka kannattavat asian jatkokäsittelyä äänestävät JAA, ja ne, jotka kannattavat pöydälle panoa äänestävät EI — annettiin 6 JAA ja 2 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -140,7 +141,17 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kaj Sjöblom",
+          "kind": "vastaehdotus",
+          "text": "Ehdotan, että asia pöydätään, kunnes vanhusneuvosto on antanut lausuntonsa asiasta. Viitaten kuntalakiin, 27 § Vanhusneuvosto: Vanhusneuvostolle on annettava mahdollisuus vaikuttaa kunnan eri toimijoiden toimialojen suunnitteluun, valmisteluun ja seurantaan asioissa, joilla on merkitystä ikääntyneen väestön hyvinvoinnin, terveyden, osallisuuden, elinympäristön, asumisen, liikkumisen tai päivittäisistä toiminnoista suoriutumisen taikka heidän tarvitsemansa palvelujen kannalta",
+          "source": "introduction",
+          "seconders": [],
+          "party": "rkp",
+          "proposer_written": "Sjöblom Kaj"
+        }
+      ]
     },
     {
       "id": "20252029-6",
@@ -185,7 +196,8 @@
             "winner": "jaa",
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne, jotka kannattavat Jenny Mäkisen vastaehdotusta äänestävät EI — annettiin 5 JAA ja 3 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -212,8 +224,20 @@
         {
           "proposer": "Jenny Mäkinen",
           "kind": "vastaehdotus",
-          "text": "Uusi vastaesitys (Jenny Mäkinen) Ehdotan, että Kirkkonummen kunta tukee 2500 eurolla LUCKANin CIRKELN kohtaamisalustan teknologista kehitystä. Tällä tavalla kunta näyttää tukevansa digitaalista ja teknologista integraatiota. Kaj Sjöblom ja Anni-Mari Syväniemi kannattivat ehdotusta. Vastaehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti, että asiasta on äänestettävä",
+          "text": "Uusi",
           "source": "introduction",
+          "seconders": [],
+          "party": "rkp"
+        },
+        {
+          "proposer": "Jenny Mäkinen",
+          "kind": "vastaehdotus",
+          "text": "Ehdotan, että Kirkkonummen kunta tukee 2500 eurolla LUCKANin CIRKELN kohtaamisalustan teknologista kehitystä. Tällä tavalla kunta näyttää tukevansa digitaalista ja teknologista integraatiota",
+          "source": "introduction",
+          "seconders": [
+            "Kaj Sjöblom",
+            "Anni-Mari Syväniemi"
+          ],
           "party": "rkp"
         }
       ]

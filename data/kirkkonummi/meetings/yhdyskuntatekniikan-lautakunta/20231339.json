@@ -134,8 +134,28 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Muutetaan sivun 1 lausuntoa siten, että kunta suhtautuu myönteisesti Perälänjärven eteläpuolella esitettyyn tieyhteyteen. joka on olemassa ja jäämässä radan alle . Keskustelun kuluessa esitys vaihtui seuraavanlaiseksi;",
+          "text": "sivun neljä neljänteen kappaleeseen ja uusi viides kappale: Yleissuunnitelmassa on osoitettu radan molemmin puolin huoltotiet. Kirkkonummen kunta edellyttää, että huoltoteitä voidaan käyttää soveltuvin osin myös kävelyn ja pyöräilyn yhteyksinä, kuten on ratasuunnitteluvaiheen yhteydessä nähty mahdollisena. UUSI KAPPALE Veikkolasta erityisesti itään Espoon (Histan) suuntaan suuntautuva AJONEUVO- JA KEVYENLIIKENTEEN KULKUYHTEYDET nähdään kunnassa TÄRKEINÄ, mutta yhtä lailla myös länteen Vihtiin päin suuntautuvan yhteyden merkitys voi kasvaa tulevaisuudessa. VEIKKOLAN JA HISTAN VÄLINEN TIEYHTEYS ON SYYTÄ SUUNNITELLA MAHDOLLISIMMAN LÄHELLE OIKORATAA. ALUEELLA VOIMASSA OLEVASSA YLEISKAAVASSA ON TÄLLÄ HETKELLÄ ESITETTY TIEYHTEYS VEIKKOLASTA SIIKAJÄRVELLE. KÄYNNISTYNEESSÄ RATASUUNNITELUSSA TULEE ESITTÄÄ, KUINKA YHTEYDET VEIKKOLAN ASEMALTA HISTAAN, VIHDIN JA SIIKAJÄRVEN SUUNTAAN TOTEUTETAAN",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Hannu Valtanen"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Muutetaan sivun 1 lausuntoa siten, että kunta suhtautuu myönteisesti Perälänjärven eteläpuolella esitettyyn tieyhteyteen. joka on olemassa ja jäämässä radan alle . Keskustelun kuluessa esitys vaihtui seuraavanlaiseksi",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Poistetaan lausunnosta kohdat, joiden mukaan Radan ja Turunväylän väliin suunniteltu tieyhteys Peräläjärven eteläpuolella olisi tarpeeton. Vastaesitystä kannatettiin yksimielisesti",
+          "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -501,15 +521,26 @@
         {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": "Kunnan lausunnon sivu 2, 3.kpl, loppupuolella: Valtion tulisi osaltaan tukea tätä NIIN väyläverkon kehittämisellä KUIN liittymähankkeillaKIN. Matti Kaurila, Sanni Jäppinen, Jenny Snellman ja Pekka Jäppinen kannattivat ehdotusta",
+          "text": "Kunnan lausunnon sivu 2, 3.kpl, loppupuolella: Valtion tulisi osaltaan tukea tätä NIIN väyläverkon kehittämisellä KUIN liittymähankkeillaKIN",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Sanni Jäppinen",
+            "Jenny Snellman"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "vastaehdotus",
-          "text": ", tasapuolisuuteen: Suomen vilkasliikenteisimmät tiet sijaitsevat Helsingin seudulla. Tiestö ku-luu keskimääräistä nopeammin suurten liikennemäärien takia, mikä aset-taa haasteita kunnossapidolle. Myös alempitasoisen tieverkon kunnossa-pito kasvavalla Helsingin seudulla tulee turvata. Liikenneturvallisuuden, henkilöliikenteen ja tavaraliikenteen määrän merkitys tulisi tunnistaa laaja-alaisesti investointiohjelman valmistelussa. Sanni Jäppinen, Jenny Snellman, Ronja Karkinen, Teemu Kelkka ja Hannu Valtanen kannattivat esitystä",
+          "text": ", tasapuolisuuteen: Suomen vilkasliikenteisimmät tiet sijaitsevat Helsingin seudulla. Tiestö ku-luu keskimääräistä nopeammin suurten liikennemäärien takia, mikä aset-taa haasteita kunnossapidolle. Myös alempitasoisen tieverkon kunnossa-pito kasvavalla Helsingin seudulla tulee turvata. Liikenneturvallisuuden, henkilöliikenteen ja tavaraliikenteen määrän merkitys tulisi tunnistaa laaja-alaisesti investointiohjelman valmistelussa",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Jenny Snellman",
+            "Ronja Karkinen",
+            "Teemu Kelkka"
+          ],
           "party": "sdp"
         }
       ]
@@ -626,7 +657,23 @@
         "ref": "8/2022",
         "proposer": "Perussuomalaisten Kirkkonummen valtuustoryhmä",
         "party": "ps",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Ville Salminen",
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Anna Sahiluoma",
+          "Marko Kari",
+          "Matti Kaurila",
+          "Liisa Kosonen",
+          "Kari Virtanen",
+          "Ulf Kjerin",
+          "Josephine Frimodig",
+          "Jerri Kämpe-Hellenius"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat: Ville Salminen, Piia Aallonharja, Anneli Granström, Anna Sahiluoma, Marko Kari, Matti Kaurila, Liisa Kosonen, Kari Virta",
+        "first_signers": []
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

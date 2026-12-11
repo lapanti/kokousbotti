@@ -146,7 +146,16 @@
         }
       ],
       "votes": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Jani Ekman",
+          "kind": "palautusehdotus",
+          "text": "asia palautetaan valmisteluun, jonka aikana suunnitelmaan tehdään keskustelussa esiin nousseet muutokset ja lisäykset",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262435-7",

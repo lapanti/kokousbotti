@@ -57,8 +57,13 @@
         {
           "proposer": "Kati Kaihlaranta",
           "kind": "vastaehdotus",
-          "text": "Henkilöstöjohtajan virkaan valitaan diplomi-insinööri Teija Parkkonen ja varalle valitaan Lea Pääkkönen Vastaesitystä kannattivat Saara Huhmarniemi, Sanni Jäppinen ja Antti Kilappa. Vastaesitystä ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Henkilöstöjohtajan virkaan valitaan diplomi-insinööri Teija Parkkonen ja varalle valitaan",
           "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Sanni Jäppinen",
+            "Antti Kilappa"
+          ],
           "party": "vas"
         }
       ]
@@ -99,8 +104,14 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": "Palautetaan (Huhmarniemi Saara): Palautuksen aikana tuodaan - Päivitetty sanasto - Kunnan yksiköiden lausunnot ja asukkaiden muistutukset tuodaan päätöksenteon tueksi - Useissa lausunnoissa kiinnitettiin huomiota ohjelman ristiriitaisuuksiin strategian ja liitteen välillä. Tuodaan kunnanhallitukselle selvitys, miten kommentteihin ristiriitaisuuksista on vastattu. - Liitetään mukaan kartta kunnan metsäalueista. Palautusehdotusta kannattivat Sanni Jäppinen, Ville Salminen, Kati Kaihlaranta ja Piia Aallonharja",
+          "text": "Palautetaan (Huhmarniemi Saara): Palautuksen aikana tuodaan - Päivitetty sanasto - Kunnan yksiköiden lausunnot ja asukkaiden muistutukset tuodaan päätöksenteon tueksi - Useissa lausunnoissa kiinnitettiin huomiota ohjelman ristiriitaisuuksiin strategian ja liitteen välillä. Tuodaan kunnanhallitukselle selvitys, miten kommentteihin ristiriitaisuuksista on vastattu. - Liitetään mukaan kartta kunnan metsäalueista",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Ville Salminen",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja"
+          ],
           "party": "vihr"
         }
       ]
@@ -298,8 +309,11 @@
         {
           "proposer": "Ari Harinen",
           "kind": "vastaehdotus",
-          "text": "Valtuuston koko (Harinen Ari): Kunnanhallitus ehdottaa kunnanvaltuustolle että kuntavaaleissa 2025 valitaan 43 valtuutettua Muutosehdotusta kannatti Matti Kaurila. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Valtuuston koko (Harinen Ari): Kunnanhallitus ehdottaa kunnanvaltuustolle että kuntavaaleissa 2025 valitaan 43 valtuutettua",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila"
+          ],
           "party": "sdp"
         }
       ]
@@ -388,8 +402,12 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": "Vastaesitys 42 § (Sahiluoma Anna): Säilytetään pykälän aiempi muotoilu. Vastaehdotusta kannattivat Ari Harinen ja Ville Salminen. Vastaehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Säilytetään pykälän aiempi muotoilu",
           "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Ville Salminen"
+          ],
           "party": "kok"
         }
       ]
@@ -533,7 +551,16 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Sahiluoma",
+          "kind": "evastysehdotus",
+          "text": "Selvitetään myös vaihtoehto sijoittaa raskaat varikkotoiminnot Vuohimäkeen ja Kauklahteen vain kevyitä varikkotoimintoja. Kevyen ja raskaan varikon yhdistelmä on sekä taloudellisesti ja toiminnallisesti kiinnostava, sillä se mahdollistaa tehokkaamman maankäytön, sekä laskee siirtoajojen määrää ja siten vuosittaisia operointikustannuksia. Kauklahteen sijoitettavilla säilytysraiteilla voitaisiin säilyttää junia yön yli ja ruuhkahuippujen välillä, sekä suorittaa siivoukset (vrt. Kerava-Jäspilä-suunnitelma). Tämä vähentäisi liikenteen määrää Vuohimäen raskaalle varikolle, sillä raskaita huoltotoimenpiteitä suoritetaan muutamia kertoja vuodessa. Jos Kauklahti-Vuohimäki-välillä tarvittaan raidekapasiteettia vähemmän, Rantadalla tarvittavien uusien raidekilometrien määrä voi osoittautua aiempia selvityksiä pienemmäksi. Tässä vaihtoehdossa sekä Vuohimäen raskas varikko, että Kauklahteen sijoite",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20241888-18",

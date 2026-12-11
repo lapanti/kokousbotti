@@ -604,7 +604,23 @@
         }
       ],
       "votes": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "\"Esitys Lupaa ei myönnetä. Hakemuksen mukainen toiminta aiheuttaisi naapuruussuhdelain 17 §:n mukaista kohtuutonta rasitusta naapurustolle sekä ympäristönsuojelulain 5 §:n mukaista merkittävää ympäristön pilaantumista ja luvan myöntäminen olisi näin ollen ympäristönsuojelulain 49 §:n 2 ja 5 kohtien vastaista. Johdanto Lautakunta hyväksyy hallinto-oikeuden päätöksen 28.10.2019 näkemyksen, että lupaa ei voida hylätä meluselvitysten tulosten perusteella. Lautakunta kuitenkin katsoo edelleen, että toiminta aiheuttaa naapuruussuhdelain 17 §:n 1 momentin kohtuutonta rasitusta erityisesti huomioiden toiminnan kesto, joka on nyt käsittelyssä olevassa lupahakemuksessa tarkentunut olevan 6 vuotta. Ympäristöluvan myöntäminen perustuu kokonaisharkintaan ja yleisvaltaisen tarkastelun suorittaminen on lupaviranomaisen velvollisuus. Yksittäisten seikkojen erillisten vaikutusten arviointi ei riitä. Ymp",
+          "source": "introduction",
+          "seconders": [
+            "Mikko Elfving",
+            "Edla Niemi",
+            "Pertti Panula",
+            "Henri Annila",
+            "Kerstin Grönqvist",
+            "Leena Virkki"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20231344-20",

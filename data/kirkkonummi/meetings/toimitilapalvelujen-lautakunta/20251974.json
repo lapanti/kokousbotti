@@ -120,6 +120,13 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Elina Utriainen",
+            "Elina Kärkimaa",
+            "Miisa Jeremejew",
+            "Jani Ekman",
+            "Anneli Granström"
+          ],
           "party": "pro yl"
         },
         {
@@ -127,6 +134,14 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Noora Piili",
+            "Miisa Jeremejew",
+            "Elina Kärkimaa",
+            "Marko Kari",
+            "Elina Utriainen",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -153,15 +168,22 @@
         {
           "proposer": "Jani Ekman",
           "kind": "palautusehdotus",
-          "text": "Palautetaan, seuraavin perustein: 1. Lautakunnalle kerrotun mukaisesti koulun tarve on 26 tuntia viikossa, mutta tiloja vuokrataan 35 tuntia viikossa. Lisäksi osalle ajasta vuokrattaisiin tuplatilat, yhteensä 70 tuntia viikossa. Tuntimäärä on sopeutettava siten, että vuokrattavien tilojen käyttöaste on mahdollisimman lähellä 100%. 2. Tilat on lautakunnalle kerrotun mukaisesti suunniteltu vuorkattavan myös loma-ajoille. Tiloja ei tarvitse vuokrata koulun loma-ajoille. 3. Vuokrasopimuksen hinta vaikuttaa olevan erittäin korkea verrattuna Joo Areenan listahintaan. Hintaa on saatava halvemmaksi, sillä Areenan käyttöaste oletettavasti on hyvin matala päiväsaikaan. 4. Sopimuksesta puuttuu irtisanomisehdot. Ne on lisättävä. Jani Kähkönen ja Marko Kari kannattivat Jani Ekmanin palautusesitystä",
+          "text": "Palautetaan, seuraavin perustein: 1. Lautakunnalle kerrotun mukaisesti koulun tarve on 26 tuntia viikossa, mutta tiloja vuokrataan 35 tuntia viikossa. Lisäksi osalle ajasta vuokrattaisiin tuplatilat, yhteensä 70 tuntia viikossa. Tuntimäärä on sopeutettava siten, että vuokrattavien tilojen käyttöaste on mahdollisimman lähellä 100%. 2. Tilat on lautakunnalle kerrotun mukaisesti suunniteltu vuorkattavan myös loma-ajoille. Tiloja ei tarvitse vuokrata koulun loma-ajoille. 3. Vuokrasopimuksen hinta vaikuttaa olevan erittäin korkea verrattuna Joo Areenan listahintaan. Hintaa on saatava halvemmaksi, sillä Areenan käyttöaste oletettavasti on hyvin matala päiväsaikaan. 4. Sopimuksesta puuttuu irtisanomisehdot. Ne on lisättävä",
           "source": "introduction",
+          "seconders": [
+            "Jani Kähkönen",
+            "Marko Kari"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Elina Kärkimaa",
           "kind": "palautusehdotus",
-          "text": "Palautetaan valmisteluun: lisättävä vuokrasopimukseen irtisanomisehdot mm. ensimmäisen vuoden jälkeen voitava irtisanoa, hinta neuvoteltava uudestaan kokonaisuuden laajuus huomioiden, otettava huomioon loma-ajat ja talviliikunta. Lautakunnan olisi hyvä ymmärtää myös vaihtoehdot tälle Joo.arenan vuokraamiselle. Miisa Jeremejew kannatti Elina Kärkimaan palautusesitystä. Pekka Oksanen esitti seuraavan evästyksen: Asia siirretään seuraavaan kokoukseen ja pyydetään rehtori paikalle",
+          "text": "Palautetaan valmisteluun: lisättävä vuokrasopimukseen irtisanomisehdot mm. ensimmäisen vuoden jälkeen voitava irtisanoa, hinta neuvoteltava uudestaan kokonaisuuden laajuus huomioiden, otettava huomioon loma-ajat ja talviliikunta. Lautakunnan olisi hyvä ymmärtää myös vaihtoehdot tälle Joo.arenan vuokraamiselle",
           "source": "introduction",
+          "seconders": [
+            "Miisa Jeremejew"
+          ],
           "party": "vihr"
         }
       ]

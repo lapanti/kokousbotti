@@ -86,7 +86,31 @@
         "ref": "1/2025",
         "proposer": "isesta nuorille ja vähävaraisille Kirkkonummella.   Tiedoksi   Selostus   Anja Presnukhina",
         "party": null,
-        "name": "Anja Presnukhina"
+        "name": "Anja Presnukhina",
+        "first_signers_written": [],
+        "cosigners": [
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Kari Saari",
+          "Saara Huhmarniemi",
+          "Reetta Hyvärinen",
+          "Minna Hakapää",
+          "Anna-Mari Toikka",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Kati Kaihlaranta",
+          "Johanna Fleming",
+          "Ronja Karkinen",
+          "Martin Valtonen",
+          "Mathilda Björkqvist",
+          "Jenny Mäkinen",
+          "Patrik Lundell"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anja Presnukhina, Maarit Orko, Sanni Jäppinen, Kari Saari, Saara Huhmarniemi, Reetta Hyvärinen, Minna Hakapää, Anna-Mari",
+        "first_signers": [
+          "Anja Presnukhina"
+        ]
       }
     },
     {

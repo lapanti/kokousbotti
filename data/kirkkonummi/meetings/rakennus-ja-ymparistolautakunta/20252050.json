@@ -267,8 +267,17 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "liitteenä olevan lausunnon loppuun ”melu”- väliotsikon alle: ”Kirkkonummen rakennus- ja ympäristölautakunta katsoo, että koska kantatie 51 on merkittävä melun aiheuttaja, meluntorjuntatoimet on suunniteltava ja toteutettava täysimääräisenä heti rakentamisen yhteydessä. Koska alueella on myös muita melua aiheuttavia tekijöitä, tulisi melun torjuntaan panostaa arviointiselostuksessa esitettyä enemmän.” Ehdotusta kannattivat Henry Scheinin, Pertti Panula, Kerstin Grönqvist, Kim Männikkö, Mikko Elfving, Edla Niemi ja Viveca Lindgren",
+          "text": "liitteenä olevan lausunnon loppuun ”melu”- väliotsikon alle: ”Kirkkonummen rakennus- ja ympäristölautakunta katsoo, että koska kantatie 51 on merkittävä melun aiheuttaja, meluntorjuntatoimet on suunniteltava ja toteutettava täysimääräisenä heti rakentamisen yhteydessä. Koska alueella on myös muita melua aiheuttavia tekijöitä, tulisi melun torjuntaan panostaa arviointiselostuksessa esitettyä enemmän.”",
           "source": "introduction",
+          "seconders": [
+            "Henry Scheinin",
+            "Pertti Panula",
+            "Kerstin Grönqvist",
+            "Kim Männikkö",
+            "Mikko Elfving",
+            "Edla Niemi",
+            "Viveca Lindgren"
+          ],
           "party": "vihr"
         }
       ]

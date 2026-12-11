@@ -111,8 +111,11 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "poydallepanoehdotus",
-          "text": "Pöydätään esitys talousarviokäsittelyn, brändiuudistuksen ja yhteistyön kriteerien päivittämisen ajaksi ja tuodaan esitys päätettäväksi yhteisen urheilu- ja kulttuurisponsoroinnin haun yhteydessä. Tällöin kirkkonummelaisilla toimijoilla on tasapuoliset mahdollisuudet markkinointiyhteistyön hakemisessa. Pöydällepanoehdotusta kannatti Saara Huhmarniemi. Pöydällepanoehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti, että asiasta on äänestettävä",
+          "text": "Pöydätään esitys talousarviokäsittelyn, brändiuudistuksen ja yhteistyön kriteerien päivittämisen ajaksi ja tuodaan esitys päätettäväksi yhteisen urheilu- ja kulttuurisponsoroinnin haun yhteydessä. Tällöin kirkkonummelaisilla toimijoilla on tasapuoliset mahdollisuudet markkinointiyhteistyön hakemisessa",
           "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi"
+          ],
           "party": "vihr"
         }
       ]
@@ -220,6 +223,7 @@
           "kind": "poydallepanoehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -306,8 +310,9 @@
         {
           "proposer": "Piia Aallonharja",
           "kind": "palautusehdotus",
-          "text": "Palautusesitys (Aallonharja Piia): Palautetaan valmisteluun ja palautuksen aikana selvitetään miten kotoutumislain tehtävät voidaan hoitaa lisäämättä lisäresursseja. Palautusehdotusta kannattivat Matti Kaurila ja Anneli Granström. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Palautetaan valmisteluun ja palautuksen aikana selvitetään miten kotoutumislain tehtävät voidaan hoitaa lisäämättä lisäresursseja",
           "source": "introduction",
+          "seconders": [],
           "party": "ps"
         }
       ]
@@ -434,8 +439,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Lisäys kohtaan 1.1 ja poisto kohtaan 1.2 (Kaurila Matti): Kohtaan 1.1 lisäys \"Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2026).\" Vastaavan asemakaavahankkeen poisto kohdassa 1.2. Muutosehdotusta kannattivat Piia Aallonharja, Anna Sahiluoma ja Anneli Granström. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Lisäys kohtaan 1.1 ja poisto kohtaan 1.2 (Kaurila Matti): Kohtaan 1.1 lisäys \"Veikkolanportin asemakaava (liiketoiminta, työpaikat ja palvelut, jatkuu 2026).\" Vastaavan asemakaavahankkeen poisto kohdassa 1.2",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anna Sahiluoma",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -485,8 +495,9 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Evästys (Kaurila Matti): Alueen kaavoittaminen tulee tehdä siten, että kaava mahdollistaa venesataman toteuttamisen alueen asukkaille. Evästysehdotusta kannattivat Anna Sahiluoma, Anneli Granström ja Antti Kilappa",
+          "text": "Alueen kaavoittaminen tulee tehdä siten, että kaava mahdollistaa venesataman toteuttamisen alueen asukkaille",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

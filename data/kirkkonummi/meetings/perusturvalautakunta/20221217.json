@@ -84,7 +84,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jotka kannattavat jatkokäsittelyä, äänestävät JAA, ja ne, jotka kannattavat Strandin ehdotusta pöydälle jättämisestä, ä änestävät EI"
-          }
+          },
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -121,7 +122,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jot ka kannattavat puheenjohtajan pohjaehdotusta, äänestävät JAA, ja ne, jotka kannattavat Sini Felipen hylkäysesitystä, äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -148,8 +150,11 @@
         {
           "proposer": "Sini Felipe",
           "kind": "vastaehdotus",
-          "text": "Lautakunta ei hyväksy ravintolatoiminnan kilpailutuksen aloittamista. Hankinta koskee jo aikaa, jolloin toiminta on hyvinvointialueella. Tästä syystä hyvinvointialueen tulisi olla hankinnasta vastaava taho. Perusturvalautakunnan jäsen Tero Strand kannatti Sini Felipen vastaehdotusta. Koska oli tehty kannatettu, esittelijän pohjaehdotuksesta poikkeava vastaehdotus, jota ei hyväksytty yksimielisesti, tästä äänestettiin",
+          "text": "Lautakunta ei hyväksy ravintolatoiminnan kilpailutuksen aloittamista. Hankinta koskee jo aikaa, jolloin toiminta on hyvinvointialueella. Tästä syystä hyvinvointialueen tulisi olla hankinnasta vastaava taho. Perusturvalautakunnan",
           "source": "introduction",
+          "seconders": [
+            "Tero Strand"
+          ],
           "party": "sdp"
         }
       ]

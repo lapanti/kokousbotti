@@ -182,8 +182,11 @@
         {
           "proposer": "Kim Männikkö",
           "kind": "vastaehdotus",
-          "text": "lausuntoon siltä osin, kun se koskee kuormalavoja: ”Puhtaita kuormalavoja ei voida tulkita jätteeksi vaan energiapuuksi”. Kerstin Grönqvist kannatti muutosesitystä",
+          "text": "lausuntoon siltä osin, kun se koskee kuormalavoja: ”Puhtaita kuormalavoja ei voida tulkita jätteeksi vaan energiapuuksi”",
           "source": "introduction",
+          "seconders": [
+            "Kerstin Grönqvist"
+          ],
           "party": "rkp"
         }
       ]

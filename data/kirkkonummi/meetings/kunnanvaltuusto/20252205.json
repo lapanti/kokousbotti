@@ -353,7 +353,29 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252205-3-135443.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Maiju Kiukas",
+          "kind": "vastaehdotus",
+          "text": "Kunnanvaltuusto 1 hyväksyy liitteen mukaisessa muodossa Länsirata Oy:tä koskevan osakassopimuksen liitteineen ja kuntaosakkaiden sitoumuksen toisen rakentamisvaiheen rahoittamisesta osakassopimuksen rahoitussitoumus liitteen mukaisesti. 2 sitoutuu Länsirata Oy:n ratahankkeen ensimmäisen rakentamisvaiheen rahoittamiseen enintään 15 miljoonalla eurolla ja vastaa Länsirata Oy:n 520 miljoonan euron vieraan pääoman ehtoisen rahoituksen tai Suomen valtion muutoin järjestelmän rahoituksen kustannuksista enintään 1,24 prosentilla. 3 hyväksyy Helsingin kaupungin omistamien osakkeiden hankinnan Länsirata Oy:lle ja sen, että Länsirata Oy:n sijoitettua vapaata omaa pääomaa voidaan käyttää mahdollisen tasausmaksun ja sen loppuerän suorittamiseksi Helsingin kaupungille. 4 hyväksyy osakassopimuksen mukaisen maksuttoman suunnatun osakeannin, jonka jälkeen Kirkkonummen kunnan osuus Länsirata Oy:n rakent",
+          "source": "header",
+          "seconders": [
+            "Jukka Lahti",
+            "Viveca Lindgren",
+            "Oona Ylitolonen",
+            "Sami Ragnell",
+            "Lauri Lavanti",
+            "Maarit Orko",
+            "Saara Huhmarniemi",
+            "Sari Haapasaari",
+            "Eero Lankia",
+            "Sanni Jäppinen",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Maiju Kiukaksen",
+          "party": "kd"
+        }
+      ]
     },
     {
       "id": "20252205-4",

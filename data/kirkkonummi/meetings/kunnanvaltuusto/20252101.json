@@ -430,7 +430,40 @@
         "ref": "10/2025",
         "proposer": "ustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Lauri Lavanti (Vihreät)",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Lauri Lavannin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Tony Björk",
+          "Sofia Björkroth",
+          "Minna Enqvist",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Saara Huhmarniemi",
+          "Miisa Jeremejew",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Antti Kilappa",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Suvi Tapio",
+          "Martin Valtonen",
+          "Oona Ylitolonen",
+          "Linda Basilier",
+          "Suvi Annala",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Lauri Lavannin lisäksi seuraavat valtuutetut: Anna Aintila, Tony Björk, Sofia Björkroth, Minna Enqvist, Johanna Fleming, Josephine Frimodig, Saara Huhmarniemi, Miisa",
+        "first_signers": [
+          "Lauri Lavanti"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 5 Valtuustoaloite allekirjoituksineen Valtuustoaloite 10/2025: vuosittainen Pride-liputus Kirkkonummelle Kunnanvaltuusto 16.06.2025 § 82 603/00.04.02/2025",

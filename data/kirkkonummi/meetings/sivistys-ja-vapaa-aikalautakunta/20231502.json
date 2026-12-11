@@ -233,7 +233,18 @@
         "ref": "1/2021",
         "proposer": "niin aamupalan kustannukset tulee huomioida talousarviossa.     Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Outi Saloranta-Eriksson",
+          "Sanni Jäppinen",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Irja Bergholm, Johanna Fleming, Outi Saloranta-Eriksson, Sanni Jäppinen ja varavaltuutettu Nina Bogatenko.",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       }
     },
     {

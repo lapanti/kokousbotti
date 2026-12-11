@@ -77,8 +77,14 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "palautusehdotus",
-          "text": "Ehdotan että asia palautetaan jatkovalmisteluun joka perustuu selkeään valintaan ja tuodaan esille sopimuksesta saatava näkyvyys ottaen huomioon kaikki lajit. Palautusehdotusta kannattivat Saara Huhmarniemi, Markus Myllyniemi, Kati Kaihlaranta ja Anna Aintila",
+          "text": "Ehdotan että asia palautetaan jatkovalmisteluun joka perustuu selkeään valintaan ja tuodaan esille sopimuksesta saatava näkyvyys ottaen huomioon kaikki lajit",
           "source": "introduction",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Markus Myllyniemi",
+            "Kati Kaihlaranta",
+            "Anna Aintila"
+          ],
           "party": "rkp"
         }
       ]
@@ -189,8 +195,13 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "Jatkosuunnittelussa kiinnitetään huomiota kaupunkikuvallisesti laadukkaaseen ratkaisuun ja liikenteen melun torjuntaan. Evästysehdotusta kannattivat Markus Myllyniemi, Anneli Granström ja Timo Haapaniemi",
+          "text": "Jatkosuunnittelussa kiinnitetään huomiota kaupunkikuvallisesti laadukkaaseen ratkaisuun ja liikenteen melun torjuntaan",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Anneli Granström",
+            "Timo Haapaniemi"
+          ],
           "party": "vihr"
         }
       ]
@@ -287,8 +298,14 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "Jatkosuunnittelussa kiinnitetään huomiota kaupunkikuvallisesti laadukkaaseen ratkaisuun ja liikenteen melun torjuntaan. Evästysehdotusta kannattivat Markus Myllyniemi, Anneli Granström, Piia Aallonharja ja Timo Haapaniemi",
+          "text": "Jatkosuunnittelussa kiinnitetään huomiota kaupunkikuvallisesti laadukkaaseen ratkaisuun ja liikenteen melun torjuntaan",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Timo Haapaniemi"
+          ],
           "party": "vihr"
         }
       ]
@@ -314,8 +331,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää neuvotteluja varsinaisesta osakassopimuksesta siten, että Kirkkonummen maksuosuus Helsinki Turku radan (Länsirata) rakentamiskustannuksista tulisi rajoittua suuruudeltaan Veikkolan seisakkeen rakentamiskustannuksiin. Evästysehdotusta kannattivat Piia Aallonharja, Anneli Granström ja Timo Haapaniemi",
+          "text": "Kunnanhallitus evästää neuvotteluja varsinaisesta osakassopimuksesta siten, että Kirkkonummen maksuosuus Helsinki Turku radan (Länsirata) rakentamiskustannuksista tulisi rajoittua suuruudeltaan Veikkolan seisakkeen rakentamiskustannuksiin",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]
@@ -520,8 +542,13 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "poydallepanoehdotus",
-          "text": "Pöydällepanoehdotusta kannattivat Markus Myllyniemi, Matti Kaurila ja Piia Aallonharja",
+          "text": null,
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Matti Kaurila",
+            "Piia Aallonharja"
+          ],
           "party": "vihr"
         }
       ]
@@ -601,6 +628,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]
