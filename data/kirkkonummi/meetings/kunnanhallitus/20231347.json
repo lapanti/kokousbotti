@@ -192,8 +192,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "palautusehdotus",
-          "text": "Palautetaan valmisteluun seuraavin reunaehdoin: 1. Selvitetään Porkala Marinan kanssa, mitä toteuttamiskelpoisia maankäytöllisiä ja kaavoituksellisia ratkaisuja satamatoiminnan kehittäminen edellyttäisi 2. Jatketaan neuvotteluja maakaupan osalta siten, että ostettava alue rajautuu ensisijaisesti yleiskaavan AT-alueeseen. Palautusehdotusta kannatti puheenjohtaja Timo Haapaniemi. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja totesi että asiasta on äänestettävä",
+          "text": "Palautetaan valmisteluun seuraavin reunaehdoin: 1. Selvitetään Porkala Marinan kanssa, mitä toteuttamiskelpoisia maankäytöllisiä ja kaavoituksellisia ratkaisuja satamatoiminnan kehittäminen edellyttäisi 2. Jatketaan neuvotteluja maakaupan osalta siten, että ostettava alue rajautuu ensisijaisesti yleiskaavan AT-alueeseen",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]
@@ -388,15 +391,23 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta yllä mainitulla lisäyksellä äänestävät JAA, ja ne jotka kannattavat Kim Åströmin muutosehdotusta äänestävät EI — annettiin 7 JAA ja 6 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "proposals": [
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "- ja muutosesitykset: Jäsen Kim Åströmin lisäysehdotus kohtaan 4: Vastaisuudessa olisi tiedolla johtamisen vahvistamiseksi syytä sisällyttää kokonaisvaikutusten arviointiin myös investointien rakentamisaikaisen hiilijalanjäljen. Lisäysehdotusta kannattivat Anna Aintila, Timo Haapaniemi, Antti Kilappa, Tony Björk ja Anneli Granström",
+          "text": "- ja muutosesitykset: Jäsen Kim Åströmin lisäysehdotus kohtaan 4: Vastaisuudessa olisi tiedolla johtamisen vahvistamiseksi syytä sisällyttää kokonaisvaikutusten arviointiin myös investointien rakentamisaikaisen hiilijalanjäljen",
           "source": "introduction",
+          "seconders": [
+            "Anna Aintila",
+            "Timo Haapaniemi",
+            "Antti Kilappa",
+            "Tony Björk",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -481,8 +492,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "poydallepanoehdotus",
-          "text": "ehdotuksen koska ELY:n oikaisukehotus puuttuu materiaaleista. Pöydällepanoehdotusta kannatti Markus Myllyniemi",
+          "text": "koska ELY:n oikaisukehotus puuttuu materiaaleista",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ]
@@ -567,7 +581,23 @@
         "ref": "8/2022",
         "proposer": "Perussuomalaisten Kirkkonummen valtuustoryhmä",
         "party": "ps",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Ville Salminen",
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Anna Sahiluoma",
+          "Marko Kari",
+          "Matti Kaurila",
+          "Liisa Kosonen",
+          "Kari Virtanen",
+          "Ulf Kjerin",
+          "Josephine Frimodig",
+          "Jerri Kämpe-Hellenius"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat: Ville Salminen, Piia Aallonharja, Anneli Granström, Anna Sahiluoma, Marko Kari, Matti Kaurila, Liisa Kosonen, Kari Virta",
+        "first_signers": []
       }
     },
     {
@@ -601,7 +631,39 @@
         "ref": "15/2022",
         "proposer": "Kirkkonummen Perussuomalaisten valtuustoryhmä / Johanna Järvinen",
         "party": "ps",
-        "name": "Johanna Järvinen"
+        "name": "Johanna Järvinen",
+        "first_signers_written": [
+          "Johanna Järvisen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Riikka Purra",
+          "Ville Salminen",
+          "Martin Honkanen",
+          "Tony Björk",
+          "Antti Kilappa",
+          "Pekka M. Sinisalo",
+          "Anders Adlercreutz",
+          "Patrik Lundell",
+          "Carl-Gustaf Kajanti",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Sanni Jäppinen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Anne-Mari Toikka",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Johanna Järvisen lisäksi: Piia Aallonharja, Anneli Granström, Riikka Purra, Ville Salminen, Martin Honkanen, Tony Björk, Antti Kilappa, Pekka M. S",
+        "first_signers": [
+          "Johanna Järvinen"
+        ]
       }
     },
     {

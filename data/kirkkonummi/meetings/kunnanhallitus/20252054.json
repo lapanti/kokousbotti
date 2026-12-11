@@ -199,16 +199,30 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
+          "text": "Kunnanhallitus esittää valtuustolle, että se päättää 1 Tehtyjen selvitysten perusteella Kirkkonummi jatkaa lähijunavarikon mahdollistavan kaavoituksen jatkoselvittämistä ja asemakaavan laatimista Vuohimäen alueelle. 2 Samalla käynnistetään viipymättä jatkoneuvottelut valtion kanssa varikkoratkaisun edellyttämän Vuohimäen eritasoliittymäratkaisun valtionrahoituksesta ja eritasoliittymän toteuttamisen suunnittelusta. 3 Kunnanvaltuusto toteaa, että kunnalla ei ole taloudellisia edellytyksiä rahoittaa varikkoratkaisun edellyttämää huoltoraidejärjestelyä, myöskään siltä osin kun se aiheuttaa lisärakentamistarvetta, esim. alikulkuja, Kirkkonummen keskustan ja Vuohimäen välillä. 4 Edellyttää, että Espoon jatkoselvittävää Näkinmetsän varikon kustannusrakennetta, jotta esitetyn kustannushaarukan laveus saadaan supistettua ja ratkaisun avoinna olevat asiat selvitettyä tarkemmin",
+          "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Ari Harinen",
+            "Anneli Granström",
+            "Antti Kilappa",
+            "Timo Haapaniemi",
+            "Kati Kaihlaranta",
+            "Kim Åström"
+          ],
+          "party": "kok",
+          "proposer_written": "Sahiluoma Anna"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "vihr"
+          "text": "1 Esittää kunnanvaltuustolle, että lähijunavarikon mahdollistavaa kaavahanketta ei käynnistetä Kirkkonummella. Perustelu: Varikkoratkaisu palvelee lähes yksinomaan Espoon liikennettä. Kirkkonummen kunnanvaltuusto on päättänyt, että varikkoa ei sijoiteta Kirkkonummelle. Rantaradan lähijunaliikenteen varikkoselvitys ei ole sellaisella tasolla, että se tukisi kaavavalmistelun aloittamista Kirkkonummella",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
+          "party": "vihr",
+          "proposer_written": "Huhmarniemi Saara"
         }
       ]
     },
@@ -325,7 +339,30 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252054-5-125209.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "vastaehdotus",
+          "text": "Esittelijän, kunnanjohtajan Virpi Sailaksen kokouksessa antama muutettu päätösehdotus: Kunnanhallitus päättää 1 esittää kunnanvaltuustolle, että se merkitsee kestävän kasvun ohjelman liitteineen tiedoksi ja lopullinen ohjelma hyväksytään talousarvion 2026 ja taloussuunnitelman 2027 - 2028 käsittelyn yhteydessä. Kunnanhallitus hyväksyy talousarvion kehyksen kokouksessaan 9.6.2025. 2 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa. Esittelijän muutettu päätösehdotus hyväksyttiin yksimielisesti",
+          "source": "introduction",
+          "seconders": [],
+          "party": "ps"
+        },
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "vastaehdotus",
+          "text": "Kirkkonummen kunta teettää erillisen selvityksen kunnan HSL-kustannuksista mahdollisen eroamisen tietopohjaksi, jos kuntaosuuden infrakustannusten kohtuullistamisessa ei päästä tyydyttävään ratkaisuun (Selvitys käynnistetään lähtökohtaisesti heti Kestävän kasvun ohjelman tultua käsitellyksi 19.5.2025 valtuuston kokouksessa.)",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Piia Aallonharjan",
+          "party": "ps"
+        }
+      ]
     },
     {
       "id": "20252054-6",
@@ -418,9 +455,14 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "vihr"
+          "text": "160 § Läsnäolo toimielimen kokouksessa Lisätään: Nuorisovaltuuston edustajalla on läsnäolo- ja puheoikeus sivistys- ja hyvinvointilautakunnassa, kuntakehityksen lautakunnassa sekä suomen- ja ruotsinkielisissä kasvatus- ja koulutuslautakunnissa sekä kunnanhallituksessa",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Anna Sahiluoma"
+          ],
+          "party": "vihr",
+          "proposer_written": "Huhmarniemi Saara"
         }
       ]
     },
@@ -547,7 +589,27 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "Vuoden 2024 tilinpäätöksen perusteella Kirkkonummen kuntaosuus on ollut 52,3 %. Kirkkonummen kunta kiinnittää huomiota kunnan kuntaosuuden kasvamiseen yli 50 % ja on aikaisemmissa lausunnoissaan edellyttänyt kuntaosuuden pysymistä alle 50 % tason. Kunta edellyttää HSL:ltä toimenpiteitä, jolla Kirkkonummen kuntaosuus tulevina vuosina jää alle 50 prosentin",
+          "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Antti Kilappa",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma",
+            "Ari Harinen",
+            "Carl-Johan Kajanti",
+            "Anna Aintila",
+            "Anneli Granström"
+          ],
+          "party": "kok",
+          "proposer_written": "Kaurila Matti"
+        }
+      ]
     },
     {
       "id": "20252054-12",

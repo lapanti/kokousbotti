@@ -164,8 +164,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Kohta 6, ensimmäinen lause (Åström Kim): Lause muotoon “Hankinnoissa (hankinnan ennakoidusta arvosta riippumatta) tulee lähtökohtaisesti noudattaa hankintalain mukaisia yleisiä periaatteita Perustelu: Hankintalain etusijaisuus on jo mainittu edellä dokumentissa, sen ulkopuolisissa hankinnoissa sen periaatteita noudatetaan soveltuvin osin. Muutosehdotusta kannatti Viveca Lindgren",
+          "text": "Kohta 6, ensimmäinen lause (Åström Kim): Lause muotoon “Hankinnoissa (hankinnan ennakoidusta arvosta riippumatta) tulee lähtökohtaisesti noudattaa hankintalain mukaisia yleisiä periaatteita Perustelu: Hankintalain etusijaisuus on jo mainittu edellä dokumentissa, sen ulkopuolisissa hankinnoissa sen periaatteita noudatetaan soveltuvin osin",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren"
+          ],
           "party": "kok"
         }
       ]
@@ -234,8 +237,14 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Lisäysehdotus kohtaan \"Kirkkonummen kuntaosuuksien taso\" (Åström Kim): HSL:n talousarvio perustuu sisäiseen tavoitteeseen 40 prosentin subventioasteesta ilman infrakorvauksia. Kirkkonummen kunnan näkemyksen mukaan talouden ensisijaisena ohjausmittarina tulee kuitenkin olla kokonaissubventioaste, sillä se määrittää kuntien maksuosuuksien tason ja tämän ennustettavuuden yli ajan. Lisäysehdotusta kannattivat Urho Blom, Anna Sahiluoma, Viveca Lindgren ja Sari Haapasaari",
+          "text": "Lisäysehdotus kohtaan \"Kirkkonummen kuntaosuuksien taso\" (Åström Kim): HSL:n talousarvio perustuu sisäiseen tavoitteeseen 40 prosentin subventioasteesta ilman infrakorvauksia. Kirkkonummen kunnan näkemyksen mukaan talouden ensisijaisena ohjausmittarina tulee kuitenkin olla kokonaissubventioaste, sillä se määrittää kuntien maksuosuuksien tason ja tämän ennustettavuuden yli ajan",
           "source": "introduction",
+          "seconders": [
+            "Urho Blom",
+            "Anna Sahiluoma",
+            "Viveca Lindgren",
+            "Sari Haapasaari"
+          ],
           "party": "kok"
         }
       ]
@@ -366,7 +375,22 @@
         }
       ],
       "votes": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Sahiluoma",
+          "kind": "vastaehdotus",
+          "text": "päätösehdotuksen 1 kohdan osalta: Kunnanhallitus päättää: 1. hyväksyä liitteen mukaiset Länsi-Uudenmaan rannikkokuntien yhteiset hallitusohjelmatavoitteet kärkien 1 ja 4 osalta 2. olla hyväksymättä liitteen mukaisia Länsi-Uudenmaan rannikkokuntien yhteisiä hallitusohjelmatavoitteita kärkien 2 ja 3 osalta, koska ne eivät vastaa Västra-kuntien yhdessä sopimia painopisteitä eikä niitä ole neuvoteltu yhdessä. 3. linjata, ettei Kirkkonummi osallistu kyseisten tavoitteiden (2 ja 3) jatkovalmisteluun, viestintään tai edunvalvonnan koordinointiin, eikä Västran nimissä niistä viestitä; sekä 4. edellyttää, että Västra-kehitysjohtajan työpanos kohdennetaan yksinomaan Västra-sopimuksen mukaisten, kuntien yhdessä hyväksymien tavoitteiden edistämiseen",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kim Åström",
+            "Viveca Lindgren",
+            "Jani Kähkönen",
+            "Urho Blom"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262386-11",

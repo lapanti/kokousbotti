@@ -198,8 +198,16 @@
         {
           "proposer": "Heidi Castrén",
           "kind": "vastaehdotus",
-          "text": "Lautakunta päättää, että kohdat 1 ja 2 palautetaan valmisteluun ja päättää kohdasta 3 esityksen mukaisesti. Esitystä kannattivat Sea Eklund, Sanna Andersén, Birkitta Salonen, Martin Valtonen, Tero Suominen ja Mikko Elfving. Lautakunta hyväksyi vastaesityksen yksimielisesti. Kunnanhallituksen edustaja Antti Kilappa poistui kokouksesta tämän asian käsittelyn aikana klo 19:38. Lautakunta päätti pitää kokouksesta lyhyen tauon tämän asian käsittelyn jälkeen klo 20:28",
+          "text": "Lautakunta päättää, että kohdat 1 ja 2 palautetaan valmisteluun ja päättää kohdasta 3 esityksen mukaisesti",
           "source": "introduction",
+          "seconders": [
+            "Sea Eklund",
+            "Sanna Andersén",
+            "Birkitta Salonen",
+            "Martin Valtonen",
+            "Tero Suominen",
+            "Mikko Elfving"
+          ],
           "party": "kok"
         }
       ]
@@ -215,7 +223,46 @@
         "ref": "8/2024",
         "proposer": "rkkonummen SDP valtuustoryhmä / Sini Felipe, Tuovi Ronkainen, Ari Harinen ja Tero Suominen",
         "party": "sdp",
-        "name": "Sini Felipe"
+        "name": "Sini Felipe",
+        "first_signers_written": [],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Urho Blom",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Timo Haapaniemi",
+          "Sanni Jäppinen",
+          "Marko Kari",
+          "Ronja Karkinen",
+          "Antti Kilappa",
+          "Jani Kähkönen",
+          "Jerri Kämpe-Hellenius",
+          "Elina Kärkimaa",
+          "Arttu Lankinen",
+          "Aku Leijala",
+          "Markus Myllyniemi",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Noora Piili",
+          "Antti Salonen",
+          "Ville Salminen",
+          "Martin Valtonen",
+          "Katja Ylisiurua",
+          "Matilda Björkqvist",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Miisa Jeremejew",
+          "Irja Tamm"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat lisäksi myös seuraavat valtuutetut / varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Urho Blom, Johanna Fleming, Marjut Frantsi-Lankia, Jo",
+        "first_signers": [
+          "Sini Felipe"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 6.3.2025 oheismateriaali_Valtuustoaloite 8_2024 Kirkkonummen omaishoitajille ilmainen uintimahdollisuus Vastaus valtuustoaloitteeseen 8/2024: Kirkkonummen omaishoitajille ilmainen uintimahdollisuus Sivistys- ja vapaa-aikalautakunta 06.03.2025 § 14 754/12.04.01/2024",
@@ -241,8 +288,17 @@
         {
           "proposer": "Kari Virtanen",
           "kind": "vastaehdotus",
-          "text": "Palautetaan valmisteluun. Omaishoitajat tekevät työtä, jossa on vähän vapaa-aikaa. On epätodennäköistä, että he pystyisivät hyödyntämään uimahallin palveluita siinä laajuudessa, että kk-kortin hinta tulee katettua. Valmistelun aikana selvitetään alle 65-vuotiaiden omaishoitajien (141 henkilöä) maksuttoman uinti- ja kuntosalin käyttömahdollisuuden taloudelliset vaikutukset tasavertaisesti senioriliikuntakortin vaikutuksia vastaavasti. Valmistelussa otetaan huomioon myös arkaluonteisten tietojen käsittely maksuttomuuden käsittelyssä. Lisäksi haetaan mahdollisuuksien mukaan esimerkkejä arkaluontoisten tietojen käsittelystä muissa kunnissa. Esitystä kannattivat Martin Valtonen, Tero Suominen, Sea Eklund, Heidi Castrén, Sanna Andersén, Mikko Elfving ja Anna-Mari Toikka. Lautakunta hyväksyi vastaesityksen yksimielisesti",
+          "text": "Palautetaan valmisteluun. Omaishoitajat tekevät työtä, jossa on vähän vapaa-aikaa. On epätodennäköistä, että he pystyisivät hyödyntämään uimahallin palveluita siinä laajuudessa, että kk-kortin hinta tulee katettua. Valmistelun aikana selvitetään alle 65-vuotiaiden omaishoitajien (141 henkilöä) maksuttoman uinti- ja kuntosalin käyttömahdollisuuden taloudelliset vaikutukset tasavertaisesti senioriliikuntakortin vaikutuksia vastaavasti. Valmistelussa otetaan huomioon myös arkaluonteisten tietojen käsittely maksuttomuuden käsittelyssä. Lisäksi haetaan mahdollisuuksien mukaan esimerkkejä arkaluontoisten tietojen käsittelystä muissa kunnissa",
           "source": "introduction",
+          "seconders": [
+            "Martin Valtonen",
+            "Tero Suominen",
+            "Sea Eklund",
+            "Heidi Castrén",
+            "Sanna Andersén",
+            "Mikko Elfving",
+            "Anna-Mari Toikka"
+          ],
           "party": "kok"
         }
       ]

@@ -68,7 +68,28 @@
         "ref": "7/2022",
         "proposer": "Pro Kirkkonummen valtuustoryhmän",
         "party": "prok",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Antti Salonen",
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Noora Piili",
+          "Aku Leijala",
+          "Pekka M. Sinisalo",
+          "Matti Kaurila",
+          "Katja Ylisiurua",
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Tony Björk",
+          "Ville Salminen",
+          "Anna Sahiluoma",
+          "Antti Karkola",
+          "Martin Valtonen",
+          "Marjut Frantsi-Lankia"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat: Antti Salonen, Antti Kilappa, Minna Hakapää, Noora Piili, Aku Leijala, Pekka M. Sinisalo, Matti Kaurila, Katja Ylisiurua",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Kirkkonummen järvien sekä rannikko- ja virtavesien kunnostamiseksi Vastaus valtuustoaloitteeseen 7/2022: Kirkkonummen järvien sekä rannikko- ja virtavesien kunnostaminen, kv Kunnanhallitus 16.10.2023 § 333 472/10.03.01.03/2022",
@@ -196,8 +217,12 @@
         {
           "proposer": "Antti Kilappa",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää, että mahdollisuuksien mukaan lattiamateriaali on parketti ja halliin tulisi haitarikatsomo max 200 hengelle. Piia Aallonharja ja Anneli Granström kannattivat evästysehdotusta. Evästysehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kunnanhallitus evästää, että mahdollisuuksien mukaan lattiamateriaali on parketti ja halliin tulisi haitarikatsomo max 200 hengelle",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Anneli Granström"
+          ],
           "party": "pro yl"
         }
       ]
@@ -356,7 +381,18 @@
         "ref": "1/2021",
         "proposer": "niin aamupalan kustannukset tulee huomioida talousarviossa.     Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Outi Saloranta-Eriksson",
+          "Sanni Jäppinen",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Irja Bergholm, Johanna Fleming, Outi Saloranta-Eriksson, Sanni Jäppinen ja varavaltuutettu Nina Bogatenko.",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Maksuton aamupalatarjoilu peruskouluihin Vastaus valtuustoaloitteeseen 1/2021: Maksuton aamupalatarjoilu peruskouluihin / sivistys- ja vapaa-aikapalvelujen toimiala, Kv Kunnanhallitus 16.10.2023 § 340 317/12.01.03/2021",
@@ -380,8 +416,16 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan uuteen valmisteluun, jonka aikana selvitetään mahdollisten aikaisempien kokeilujen kokemukset. Tiedossa on, että mm. Masalan koulussa on maksutonta aamupalatarjoilua kokeiltu vaihtelevalla menestyksellä",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Carl-Johan Kajanti",
+            "Piia Aallonharja"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
@@ -389,6 +433,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "rkp"
         }
       ]
@@ -461,7 +506,17 @@
         "ref": "10/2022",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Martin Valtonen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Anna Aintila",
+          "Päätös Kunnanvaltuuto"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat yllä mainittujen lisäksi Martin Valtonen, Johanna Fleming, Katja Ylisiurua, Anna Aintila, Päätös Kunnanvaltuuto toimittaa aloitteen",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon Vastaus valtuustoaloitteeseen 10/2022: Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon, Kv Kunnanhallitus 16.10.2023 § 341 610/00.04.02/2022",
@@ -486,8 +541,14 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": "Palautuksen aikana selvitetään kuinka paljon resursseja tähän tarvitaan ja paljonko liittyminen maksaa vuodessa huomioiden myös ns. omatyö erityisesti perustettavissa työryhmissä. Lisäksi liittyminen edellyttää sen, että siinä ei ole ristiriitaa kunnanvaltuustossa hyväksyttävän metsästrategian kanssa, jolloin metsästrategia tulee olla hyväksytty kunnanvaltuustossa ennen päätöstä liittyä Luontoviisas kunnat -hankkeen verkostoon. Palautusehdotusta kannattivat Ari Harinen, Piia Aallonharja, Timo Haapaniemi ja Sari Haapasaari. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Palautuksen aikana selvitetään kuinka paljon resursseja tähän tarvitaan ja paljonko liittyminen maksaa vuodessa huomioiden myös ns. omatyö erityisesti perustettavissa työryhmissä. Lisäksi liittyminen edellyttää sen, että siinä ei ole ristiriitaa kunnanvaltuustossa hyväksyttävän metsästrategian kanssa, jolloin metsästrategia tulee olla hyväksytty kunnanvaltuustossa ennen päätöstä liittyä Luontoviisas kunnat -hankkeen verkostoon",
           "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Sari Haapasaari"
+          ],
           "party": "kok"
         }
       ]

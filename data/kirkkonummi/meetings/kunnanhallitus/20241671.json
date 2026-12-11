@@ -89,8 +89,18 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää Kantvikin koulun jatkosuunnittelua siten, että koulun toteutuksessa vältetään avoimia oppimisympäristöjä, joita ei väliseinillä pystytä kunnolla jakamaan. Lisäksi uudisrakentamis-vaihtoehdossa tavoitellaan suunnittelussa sitä, että nykyisen koulurakennuksen tiloja voisi hyödyntää mahdollisimman hyvin aina siihen saakka, kunnes koulun uudet tilat otetaan käyttöön. Evästysehdotusta kannattivat Piia Aallonharja, Kati Kaihlaranta, Anna Sahiluoma, Timo Haapaniemi, Johanna Fleming, Ulf Kjerin, Ari Harinen ja Anneli Granström",
+          "text": "Kunnanhallitus evästää Kantvikin koulun jatkosuunnittelua siten, että koulun toteutuksessa vältetään avoimia oppimisympäristöjä, joita ei väliseinillä pystytä kunnolla jakamaan. Lisäksi uudisrakentamis-vaihtoehdossa tavoitellaan suunnittelussa sitä, että nykyisen koulurakennuksen tiloja voisi hyödyntää mahdollisimman hyvin aina siihen saakka, kunnes koulun uudet tilat otetaan käyttöön",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma",
+            "Timo Haapaniemi",
+            "Johanna Fleming",
+            "Ulf Kjerin",
+            "Ari Harinen",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -206,8 +216,16 @@
         {
           "proposer": "Timo Haapaniemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus päättää muuttuneessa tilanteessa: 1 että sopimusta ei hyväksytä, vaan palkataan yritysneuvoja heti, kun mahdollista omaan organisaatioon valtuuston talousarviossa hyväksymän määrärahan ja päätöksen mukaisesti 2 oikeutetaan kunnanjohtaja/virkahenkilöstö selvittämään voidaanko Vihdin tekemästä, Kirkkonummelle haetuista hakijoista joku hakija saada suoraan Kirkkonummen kunnan omaan toimintaan, joko aluksi määräaikaisena tai jos mahdollista vakituisena työntekijänä 3 oikeutetaan kunnanjohtaja/virkahenkilöstö neuvottelemaan Vihdin kanssa siitä, että Kirkkonummi korvaa heidän jo tekemästään yritysneuvontapalveluiden rekrytointityöstä aiheutuneet kohtuulliset kustannukset",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Ulf Kjerin",
+            "Ari Harinen",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]

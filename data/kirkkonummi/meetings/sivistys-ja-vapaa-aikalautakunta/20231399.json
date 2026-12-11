@@ -62,8 +62,11 @@
         {
           "proposer": "Martin Valtonen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Sivistys- ja vapaa-aikalautakunta päättää julistaa opetusjohtajan virka uudelleen haettavaksi. Perustelut: sivistysjohtaja on syksyllä 2022 tehnyt organisaatiomuutoksen, jonka mukaan opetusjohtaja on myös vastuussa ruotsinkielisistä kouluista. Aikaisemmin ruotsinkielisillä kouluilla ja suomenkielisillä kouluilla oli erilliset opetusjohtajat. Ruotsinkielisten koulujen asioiden hoitaminen ja niistä vastaaminen on siten organisaatiomuutoksen myötä olennainen osa uuden opetusjohtajan työtehtävistä. Hakijoita opetusjohtajan virkaan oli yhteensä seitsemän, joista viidellä oli soveltuva ylempi korkeakoulututkinto. Näistä viidestä ei ollut yhtään hakijaa, jolla olisi ollut myös sitä osaamista, jota hakemuksen mukaan edellytettiin. Sivistysjohtaja on näistä viidestä hakijasta esittänyt kaksi hakijaa, joista lautakunta nimittäisi opetusjohtajan. Kumpikaan näistä hakijoista ei kuitenkaan omaa työt",
+          "source": "introduction",
+          "seconders": [
+            "Patrik Lundell"
+          ],
           "party": "rkp"
         }
       ]

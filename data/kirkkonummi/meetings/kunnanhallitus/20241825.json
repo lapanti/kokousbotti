@@ -74,8 +74,37 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Saara Huhmarniemen lisäysehdotus: 2. viimeinen kappale: lisätään \"hulevesien\" jälkeen \"sekä tehtaan purkuvesien\" Lisäysehdotusta kannattivat Piia Aallonharja, Kati Kaihlaranta, Anna Sahiluoma, Carl-Johan Kajanti, Anneli Granström, Ulf Kjerin, Kim Liljequist, Kim Åström ja Timo Haapaniemi",
-          "source": "introduction",
+          "text": "2. viimeinen kappale: lisätään \"hulevesien\" jälkeen \"sekä tehtaan purkuvesien\"",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Kati Kaihlaranta",
+            "Anna Sahiluoma",
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Ulf Kjerin",
+            "Kim Liljequist",
+            "Kim Åström",
+            "Timo Haapaniemi"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "Kaava-alueen koko on noin 444 hehtaaria. Toteutuessaan hankkeella tulee olemaan väistämättä merkittäviä ympäristövaikutuksia. Suunnittelussa on kaikin tavoin varmistettava haitallisten ympäristövaikutusten minimointi esimerkiksi Itämereen ja läntisen Uudenmaan herkälle saaristoluonnolle",
+          "source": "header",
+          "seconders": [
+            "Kim Åström",
+            "Piia Aallonharja",
+            "Kim Liljequist",
+            "Kati Kaihlaranta",
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         }
       ]

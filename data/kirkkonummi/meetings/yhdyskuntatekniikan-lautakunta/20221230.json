@@ -109,10 +109,38 @@
       ],
       "proposals": [
         {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Varuskunnan toivomus lisätään liitteeksi lausuntoon",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Antti Salonen",
+            "Ronja Karkinen",
+            "Teemu Kelkka",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Hannu Valtanen",
+            "Ann-Christine Sved",
+            "Aleksander Polkko",
+            "Pekka Jäppinen"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunta neuvottelee jatkossa ELY:n kanssa, kun kunta ottaa hoidettavakseen kaavoituksen yhteydessä ELY:n ylläpitämiä teitä, että tiet tulee olla kunnossa",
+          "source": "header",
+          "seconders": [
+            "Ronja Karkinen",
+            "Teemu Kelkka",
+            "Jenny Snellman",
+            "Kim Liljequist",
+            "Pekka Jäppinen"
+          ],
+          "proposer_written": "Sanni Jäppisen",
           "party": "vihr"
         }
       ]
@@ -177,7 +205,38 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20221230-5-82207.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "evastysehdotus",
+          "text": "Aluevuokrasopimuksiin on muistettava laittaa tiukat, sanktion uhalla olevat ehdot, alueen ennallistamisesta käytön päättymisen jälkeen",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Ronja Karkinen"
+          ],
+          "proposer_written": "Teemu Kelkan",
+          "party": "kesk",
+          "unresolved": [
+            "Alesander Polkko"
+          ]
+        },
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
+          "text": "Lisätään taulukon alle Toiseksi kohdaksi Kunnossapitopäällikkö voi harkinnan mukaan päättää jättää perimättä maksun opasteista (kohta 12) mikäli opasteet on tarkoitettu kuntalaisten yleiseen tiedottamiseen",
+          "source": "header",
+          "seconders": [
+            "Jenny Snellman",
+            "Kim Liljequist",
+            "Antti Salonen",
+            "Sanni Jäppinen",
+            "Pekka Jäppinen"
+          ],
+          "proposer_written": "Teemu Kelkan",
+          "party": "kesk"
+        }
+      ]
     },
     {
       "id": "20221230-6",

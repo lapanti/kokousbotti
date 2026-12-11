@@ -267,15 +267,31 @@
         {
           "proposer": "Anneli Granström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutokset päätösesitykseen 2. esittää kunnanvaltuustolle, että hanke toteutetaan uudisrakentamisena (hankesuunnitelmassa esitetty vaihtoehto VE1) 3. esittää kunnanhallitukselle ja kunnanvaltuustolle, että se hyväksyy hankkeen investointikustannuksiksi 17 199 000 euroa",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Ari Harinen"
+          ],
+          "proposer_written": "Anneli Granströmin",
           "party": "ps"
         },
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "5. Väistötilaratkaisun osalta tulee vielä jatkoselvittää, miten väistötilaselvityksessä esille tuodut Kantvikin väistötilaratkaisun tilan- ja tontinkäytölliset haasteet liittyen mm. saattoliikenteen turvallisuuteen ja työmaan läheisyyteen voidaan ratkaista. Osana jatkoselvitystä tulee tarkastella mahdollista vaihtoehtoista sijoitusratkaisua Kantvikissa väistötiloille tai osalle niistä. Jatkoselvityksessä huomioidaan suomenkielisen kasvatus- ja koulutuslautakunnan evästys koulun kuulemisesta. Väistötilaratkaisu tuodaan erillisenä päätöksentekoon",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Saara Huhmarniemi",
+            "Matti Kaurila",
+            "Kati Kaihlaranta",
+            "Carl-Johan Kajanti",
+            "Sanni Jäppinen",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Anna Sahiluoman",
           "party": "kok"
         }
       ]
@@ -319,7 +335,31 @@
         "ref": "26/2021",
         "proposer": "päätösehdotuksen mukaisesti.   Selostus   Martin Honkanen / Kirkkonummen Perussuomalaiset",
         "party": "ps",
-        "name": "Kirkkonummen Perussuomalaiset"
+        "name": "Kirkkonummen Perussuomalaiset",
+        "first_signers_written": [
+          "Martin Honkasen"
+        ],
+        "cosigners": [
+          "Antti Karkola",
+          "Anna Sahiluoma",
+          "Liisa Kosonen",
+          "Kim Åström",
+          "Hannu Valtanen",
+          "Jani Ekman",
+          "Piia Aallonharja",
+          "Riikka Purra",
+          "Johanna Järvinen",
+          "Arttu Lankinen",
+          "Ville Salminen",
+          "Urho Blom",
+          "Jussi Määttä",
+          "Kim Liljequist",
+          "Ronja Karkinen"
+        ],
+        "signers_evidence": "Martin Honkasen lisäksi valtuustoaloitteen allekirjoittivat seuraavat valtuutetut: Antti Karkola, Anna Sahiluoma, Liisa Kosonen, Kim Åström, Hannu Valtanen, Jani Ekman, Piia Aallonharja, Riikka Purra, Jo",
+        "first_signers": [
+          "Martin Honkanen"
+        ]
       },
       "sections": {
         "valmistelija": "toimitilajohtaja Kari Toikka, kuntakehitysjohtaja Anna-Kaisa Kauppinen etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -375,6 +415,7 @@
           "kind": "evastysehdotus",
           "text": "Yhdistyksen toiminta: Jolkbynjoki-Estbynjoki on saneerauskohde, jota kunta haluaa vauhdittaa ja josta kunnan tulee saada lausunto työn valmistuttua. Kunta toivoo tapaavansa Länsi-Uudenmaan veden ja ympäristön edustajia tutustuakseen yhdistyksen toimintaan ja tulevaisuuden suunnitelmiin",
           "source": "introduction",
+          "seconders": [],
           "party": "rkp"
         }
       ]

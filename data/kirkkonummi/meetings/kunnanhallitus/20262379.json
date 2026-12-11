@@ -441,7 +441,50 @@
         "ref": "3/2024",
         "proposer": "Kirkkonummen Vihreät ja ensimmäisinä allekirjoittajina Miisa Jeremejew ja Johanna Fleming",
         "party": "vihr",
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Miisa Jeremejewin",
+          "Johanna Flemingin"
+        ],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Saara Huhmarniemi",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Aku Leijala",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Ville Salminen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Nina Bogatenko",
+          "Anna-Mari Toikka",
+          "Patrik Lundell",
+          "Arttu Lankinen",
+          "Jani Kähkönen"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Miisa Jeremejewin ja Johanna Flemingin lisäksi seuraavat valtuutetut ja varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Urho Blom, Jani Ekman, Sini Felipe, Marjut Frantsi-Lankia, Anneli G",
+        "first_signers": [
+          "Miisa Jeremejew",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 S-VL 20.5.2025 oheismateriaali_Valtuustoaloite 3_2024 Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi (pdf 228.89 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 3/2024: Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi, Kv Kunnanhallitus 17.08.2026 § 213 231/01.00.00/2024",
@@ -466,8 +509,14 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "palautusehdotus",
-          "text": "Asia palautetaan valmisteluun siten, että valvonta-ateria tehtävä laajennetaan kaikille lapsia ruokailutilanteessa valvoville ja samalla itse malliruokaileville henkilöstöryhmille. Palautusehdotusta kannattivat Antti Kilappa, Sanni Jäppinen, Sini Felipe ja Sari Haapasaari. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti, että asiasta on äänestettävä",
+          "text": "Asia palautetaan valmisteluun siten, että valvonta-ateria tehtävä laajennetaan kaikille lapsia ruokailutilanteessa valvoville ja samalla itse malliruokaileville henkilöstöryhmille",
           "source": "introduction",
+          "seconders": [
+            "Antti Kilappa",
+            "Sanni Jäppinen",
+            "Sini Felipe",
+            "Sari Haapasaari"
+          ],
           "party": "vihr"
         }
       ]
@@ -483,7 +532,31 @@
         "ref": "1/2025",
         "proposer": "allitus päätti yksimielisesti päätösehdotuksen mukaisesti.     Selostus   Anja Presnukhina",
         "party": null,
-        "name": "Anja Presnukhina"
+        "name": "Anja Presnukhina",
+        "first_signers_written": [],
+        "cosigners": [
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Kari Saari",
+          "Saara Huhmarniemi",
+          "Reetta Hyvärinen",
+          "Minna Hakapää",
+          "Anna-Mari Toikka",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Kati Kaihlaranta",
+          "Johanna Fleming",
+          "Ronja Karkinen",
+          "Martin Valtonen",
+          "Mathilda Björkqvist",
+          "Jenny Mäkinen",
+          "Patrik Lundell"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anja Presnukhina, Maarit Orko, Sanni Jäppinen, Kari Saari, Saara Huhmarniemi, Reetta Hyvärinen, Minna Hakapää, Anna-Mari",
+        "first_signers": [
+          "Anja Presnukhina"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 5\n1 Nuorisovaltuuston lausunto (pdf 45.09 kb)",

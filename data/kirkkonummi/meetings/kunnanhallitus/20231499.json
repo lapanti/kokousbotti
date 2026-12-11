@@ -59,9 +59,17 @@
         {
           "proposer": "Anna Aintila",
           "kind": "evastysehdotus",
-          "text": "Sivistysjohtajan viran täyttämisen valmistelu tuotava viipymättä kunnanhallitukselle ja mikäli haku avataan, hakuajan on oltava tarpeeksi pitkä. Evästysehdotusta kannattivat Carl-Johan Kajanti, Kim Åström, Kati Kailharanta ja Tony Björk",
+          "text": "Sivistysjohtajan viran täyttämisen valmistelu tuotava viipymättä kunnanhallitukselle ja mikäli haku avataan, hakuajan on oltava tarpeeksi pitkä",
           "source": "introduction",
-          "party": "rkp"
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Kim Åström",
+            "Tony Björk"
+          ],
+          "party": "rkp",
+          "unresolved": [
+            "Kati Kailharanta"
+          ]
         }
       ]
     },

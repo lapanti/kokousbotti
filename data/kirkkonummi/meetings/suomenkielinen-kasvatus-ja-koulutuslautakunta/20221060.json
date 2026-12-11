@@ -97,10 +97,25 @@
       ],
       "proposals": [
         {
+          "proposer": "Johanna Fleming",
+          "kind": "vastaehdotus",
+          "text": "Esitän, ettei suomenkielisen varhaiskasvatuksen ja opetustoimialan säästöjä toteuteta vielä vuonna 2023, vaan ne toteutetaan pitkäjänteisesti ensi vuodesta alkaen perustuen selvitykseen toimialan kustannustehokkaasta ja yhdenvertaisesta toiminnasta. Perustelut: Esitetyt leikkaukset suomenkielisen varhaiskasvatuksen ja opetustoimen toimialalle heikentäisivät oleellisesti niiden toimintaedellytyksiä, ja koti- ja kouluyhdistysten avustuksien leikkaamista lukuun ottamatta leikkaustoimet kohdistuisivat henkilöstöön. Erityisesti ryhmäkokojen kasvattaminen ja ohjaajien määrän vähentäminen ovat kestämättömiä ratkaisuja niin oppilaiden tuen saannin, ryhmien toimivuuden kuin henkilökunnan jaksamisen näkökulmasta. Yhtä lailla leikkaukset johtavat kalliimpien tukitoimien lisääntyneeseen tarpeeseen ja vaikeuttavat henkilöstötilannetta mm. rekrytointivaikeuksien ja irtisanoutumisten kautta. Kunnanhal",
+          "source": "introduction",
+          "seconders": [
+            "Irja Kekkonen",
+            "Sari Haapasaari"
+          ],
+          "unresolved": [
+            "Keskustelun"
+          ],
+          "party": "sdp"
+        },
+        {
           "proposer": "Tuovi Ronkainen",
           "kind": "vastaehdotus",
           "text": "päätösesitys kohtaan 1. Varhaiskasvatuksen toiminnalliset tavoitteet asiakastyytyväisyys tasolla 4. Jäsen Sari haapasaari kannatti muutosesitystä. Lautakunta hyväksyi muutosesityksen yksimielisesti",
           "source": "introduction",
+          "seconders": [],
           "party": "sdp"
         }
       ]

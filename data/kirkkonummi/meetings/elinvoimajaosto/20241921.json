@@ -63,7 +63,27 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241921-3-117385.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Jani Ekman",
+          "kind": "evastysehdotus",
+          "text": "Kehitysehdotus kansainvälisten huippuosaajien huomioimiseksi Kirkkonummen kotoutumisohjelmassa Kirkkonummen kotoutumisohjelma 2025–2026 tarjoaa kattavan tuen maahanmuuttajien kotoutumisen alkuvaiheessa, mutta ohjelmaa tulisi kehittää niin, että se vastaisi entistä paremmin myös kansainvälisten huippuosaajien erityistarpeisiin. Tämä vahvistaisi kunnan vetovoimaisuutta globaalissa kilpailussa osaajista ja tukisi alueen elinkeinoelämän kasvua sekä innovaatioekosysteemin kehittymistä",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Jani Ekman",
+          "kind": "evastysehdotus",
+          "text": "Mittareiden ja tavoitetasojen määrittely Kirkkonummen kotoutumisohjelma 2025–2026 asettaa tärkeät suuntaviivat maahanmuuttajien kotoutumisen tukemiselle, mutta ohjelman vaikutusten seuraamiseksi ja jatkuvaksi kehittämiseksi on oleellista määritellä selkeät mittarit sekä niiden tavoitetasot. Tämä mahdollistaisi ohjelman tehokkuuden ja vaikuttavuuden arvioinnin, resurssien oikean kohdentamisen ja läpinäkyvän raportoinnin päätöksentekijöille sekä kuntalaisille",
+          "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Marko Kari"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20241921-4",

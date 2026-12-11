@@ -382,29 +382,59 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "- Sitovat toiminnalliset tavoitteet (muutosesitys ISOLLA): Tavoitteena on luovuttaa pitkällä aikavälillä vuosittain VÄHINTÄÄN 50 omakotitalotonttia... Michaela Lindholm, Josephine Frimodig, Hannu Valtanen, Aleksander Polkko, Kim Åström, Antti Salonen ja Teemu Kelkka kannattivat em. esitystä",
+          "text": "- Sitovat toiminnalliset tavoitteet (muutosesitys ISOLLA): Tavoitteena on luovuttaa pitkällä aikavälillä vuosittain VÄHINTÄÄN 50 omakotitalotonttia",
           "source": "introduction",
+          "seconders": [
+            "Michaela Lindholm",
+            "Josephine Frimodig",
+            "Hannu Valtanen",
+            "Aleksander Polkko",
+            "Kim Åström",
+            "Antti Salonen",
+            "Teemu Kelkka"
+          ],
           "party": "rkp"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "- Muutetaan metsästrategiaa koskevaa kirjausta sarakkeessa \"tavoite\" muotoon: \"Uusi metsästrategia lisää vuotuista hiilinielua, turvaa hiilivarastojen ja luonnon monimuotoisuuden kehittymisen ja tukee kuntalaisten virkistyskäyttöä.\" Tarja Ketola kannatti em. esitystä. - Lisätään kohtaan \"Houkuttelemme ja kasvamme: Huolehdimme keskuksien, asuntoalueiden ja työpaikka-alueiden saavutettavuudesta myös kevyttä liikennettä ja joukkoliikennettä kehittäen.\" sarakkeeseen \"tavoite\": \"Kävelyn kulkumuoto-osuus kasvaa 25 prosenttiin ja pyöräilyn kulkumuoto-osuus kasvaa 11 prosenttiin vuoteen 2030 mennessä.\" Tarja Ketola kannatti em. esitystä",
+          "text": "- Muutetaan metsästrategiaa koskevaa kirjausta sarakkeessa \"tavoite\" muotoon: \"Uusi metsästrategia lisää vuotuista hiilinielua, turvaa hiilivarastojen ja luonnon monimuotoisuuden kehittymisen ja tukee kuntalaisten virkistyskäyttöä.\"",
           "source": "introduction",
+          "seconders": [
+            "Tarja Ketola"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "vastaehdotus",
-          "text": "- Yksityistieavustukset ovat pysyneet samalla tasolla jo vuosia. Ylläpidon kustannukset ovat nousseet merkittävästi yleisen kustannustason nousun myötä. Ehdotan, että lautakunta päättää kasvattaa avustusmäärärahaa 15.000 €:lla. Michaela Lindholm, Antti Salonen, Hannu Valtanen, Teemu Kelkka, Josephine Frimodig, Aleksander Polkko ja Kim Liljequist kannattivat Pekka Jäppisen esitystä",
+          "text": "- Yksityistieavustukset ovat pysyneet samalla tasolla jo vuosia. Ylläpidon kustannukset ovat nousseet merkittävästi yleisen kustannustason nousun myötä. Ehdotan, että lautakunta päättää kasvattaa avustusmäärärahaa 15.000 €:lla",
           "source": "introduction",
+          "seconders": [
+            "Michaela Lindholm",
+            "Antti Salonen",
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Josephine Frimodig",
+            "Aleksander Polkko",
+            "Kim Liljequist"
+          ],
           "party": "sdp"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "vastaehdotus",
-          "text": "- Lautakunta esittää talousarvion jatkokäsittelyyn, että investointiohjelma ei olisi ehdottoman sitova vaan ulkoisista syistä lykkääntyvien hankkeiden tilalle voitaisiin ottaa lautakunnan päätöksellä suunnitelmavuosien kohteita niin että budjetoidut määrärahat eivät kuitenkaan ylity. Talousarvioesityksen yhteydessä lautakunnalla on mahdollisuus esittää jo valmiiksi suunnitelmavuosien kohteita ensisijaisiksi lykkääntyvien hankkeiden korvaavaksi kohteiksi. Pekka Jäppinen, Josephine Frimodig, Ronja Karkinen, Kim Liljequist, Kim Åström, Hannu Valtanen ja Aleksander Polkko kannattivat Teemu Kelkan vastaesitystä",
+          "text": "- Lautakunta esittää talousarvion jatkokäsittelyyn, että investointiohjelma ei olisi ehdottoman sitova vaan ulkoisista syistä lykkääntyvien hankkeiden tilalle voitaisiin ottaa lautakunnan päätöksellä suunnitelmavuosien kohteita niin että budjetoidut määrärahat eivät kuitenkaan ylity. Talousarvioesityksen yhteydessä lautakunnalla on mahdollisuus esittää jo valmiiksi suunnitelmavuosien kohteita ensisijaisiksi lykkääntyvien hankkeiden korvaavaksi kohteiksi",
           "source": "introduction",
+          "seconders": [
+            "Pekka Jäppinen",
+            "Josephine Frimodig",
+            "Ronja Karkinen",
+            "Kim Liljequist",
+            "Kim Åström",
+            "Hannu Valtanen",
+            "Aleksander Polkko"
+          ],
           "party": "kesk"
         },
         {
@@ -412,6 +442,7 @@
           "kind": "vastaehdotus",
           "text": "Uusi metsästrategia lisää vuotuista hiilinielua, turvaa luonnon moni-muotoisuutta ja parantaa metsien virkistyskäyttömahdollisuuksia. Lisäksi vuotuisilla puun-myyntituloilla katetaan vähintään metsien hoidon kustannukset",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -688,8 +719,11 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Korvaus kohtuullistetaan 800 euroon ja vaatimus puuaineksen toimittamisesta kunnan varikolle poistetaan. Muilta osin oikaisuvaatimuksen kohteena oleva viranhaltijapäätös pysytetään. Aleksander Polkko kannatti Kim Åströmin vastaehdotusta",
+          "text": "Korvaus kohtuullistetaan 800 euroon ja vaatimus puuaineksen toimittamisesta kunnan varikolle poistetaan. Muilta osin oikaisuvaatimuksen kohteena oleva viranhaltijapäätös pysytetään",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko"
+          ],
           "party": "kok"
         }
       ]

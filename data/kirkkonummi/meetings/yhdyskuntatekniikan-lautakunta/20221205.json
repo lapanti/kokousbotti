@@ -226,23 +226,76 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Suonsyrjän p-alueen suunnittelu ja rakentaminen (esityksessä 2023-2024) ja Impivaaranpolun ja p-alueen (koulun ja päiväkodin länsipuolella) suunnittelu ja rakentaminen (esityksessä 2024-2025) vaihtavat toteutusajankohtia",
+          "source": "header",
+          "seconders": [
+            "Antti Salonen",
+            "Aleksander Polkko",
+            "Kim Liljequist",
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Jenny Snellman",
+            "Josephine Frimodig"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Sitovat toiminnalliset tavoitteet / nykytilanne: Tontinmyynti- ja vuokratuloja tarvitaan vahvistamaan kunnan taloustilannetta. Omakotitonttituotanto kunnan omistamalle maalle on ollut viime vuosina vähäistä. Tavoite: POISTETAAN KOHTA \"PITKÄN AIKAVÄLIN\", ELI JÄLJELLE JÄÄ: Tavoitteena on VÄHINTÄÄN 50 luovutettua omakotitonttia sekä tuottajamuotoisten tonttien rakennusoikeus 5000 k-m2 vuodessa\"",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Antti Salonen",
+            "Jenny Snellman",
+            "Teemu Kelkka",
+            "Josephine Frimodig",
+            "Hannu Valtanen"
+          ],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
         },
         {
           "proposer": "Hannu Valtanen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnan uudistaessa metsästrategiaansa erityistä huomiota tulee kiinnittää siihen, että kunnan metsien hoito ja käyttö on kunnalle tuloa tuottavaa ja että metsien uusiutumiskykyä, ts. vuotuista kasvua voidaan kestävästi nostaa myös ilmastopoliittisista syistä. Metsätalouden aikaansaamia tuloja ja sen aiheuttamia menoja on siten seurattava vuosittain",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Teemu Kelkka",
+            "Kim Liljequist",
+            "Josephine Frimodig",
+            "Antti Salonen",
+            "Pekka Jäppinen",
+            "Jenny Snellman"
+          ],
+          "proposer_written": "Hannu Valtasen",
           "party": "kok"
+        },
+        {
+          "proposer": "Kim Liljequist",
+          "kind": "vastaehdotus",
+          "text": "Urakoissa ei tällä hetkellä ohjausta hiilidioksidipäästöjen vähentämiseksi. Rakennetaan mahdollisuuksien mukaan urakkakilpailutuksia siten, että urakoissa voi a) saada tietyn määrän laatupisteitä esittämällä vaihtoehtoisen suunnitelman, joka vähentää hankkeen rakentamisesta aiheutuvia päästöjä tai b) vaihtoehtoisesti päästövähennykset ja ilmastotavoitteet lisätään tarjouspyyntöön ehdottomina vaatimuksina, jolloin valintakriteerinä on 100 pistettä (%) halvin hinta ilmastokriteerit huomioon ottaen. Muutosehdotusta ei kannatettu, joten se raukesi",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Kim Liljequistin",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
+          "text": "Urakoissa ei tällä hetkellä ohjausta hiilidioksidipäästöjen vähentämiseksi. Muutetaan urakkakilpailutuksia siten, että urakoissa voidaan harkinnan mukaan ottaa huomioon päästöjä vähentäviä tavoitteita",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kim Liljequist",
+            "Pekka Jäppinen",
+            "Jenny Snellman"
+          ],
+          "proposer_written": "Teemu Kelkan",
+          "party": "kesk"
         }
       ]
     },
@@ -358,8 +411,20 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Neidonkallion läheisen uuden asuinalueen A-kaavamerkintä muutetaan kaavaluonnoksessa esitetyn ja kuntastrategian mukaisesti AP-kaavamerkinnäksi. Hannu Valtanen, Aleksander Polkko, Kim Liljequist, Jenny Snellman, Sanni Jäppinen, Ronja Karkinen, Antti Salonen, Teemu Kelkka, Pekka Jäppinen ja Josephine Frimodig kannattivat Matti Kaurilan muutosesitystä. Yhdyskuntatekniikan lautakunta hyväksyi muutosehdotuksen yksimielisesti",
+          "text": "Neidonkallion läheisen uuden asuinalueen A-kaavamerkintä muutetaan kaavaluonnoksessa esitetyn ja kuntastrategian mukaisesti AP-kaavamerkinnäksi",
           "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Aleksander Polkko",
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Sanni Jäppinen",
+            "Ronja Karkinen",
+            "Antti Salonen",
+            "Teemu Kelkka",
+            "Pekka Jäppinen",
+            "Josephine Frimodig"
+          ],
           "party": "kok"
         }
       ]

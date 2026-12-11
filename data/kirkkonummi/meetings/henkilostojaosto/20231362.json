@@ -79,9 +79,19 @@
         {
           "proposer": "Anna-Mari Toikka",
           "kind": "evastysehdotus",
-          "text": "Evästys (Toikka Anna-Mari): Lisätään toimintakertomukseen vuoden 2022 loppupuolella päätetty Valtakunnallinen monimuotokoulutus varhaiskasvatuksen opettajaksi-koulutuksen koulutusetu, jossa työnantaja tukee opiskelijaa palkallisilla vapaapäivillä. Evästys (Toikka Anna-Mari): Henkilöstöjaosto jatkaa edelleen fyysisen ja psyykkisen väkivaltatilastojen seurantaa",
+          "text": "Lisätään toimintakertomukseen vuoden 2022 loppupuolella päätetty Valtakunnallinen monimuotokoulutus varhaiskasvatuksen opettajaksi-koulutuksen koulutusetu, jossa työnantaja tukee opiskelijaa palkallisilla vapaapäivillä",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
+        },
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "evastysehdotus",
+          "text": "Henkilöstöjaosto jatkaa edelleen fyysisen ja psyykkisen väkivaltatilastojen seurantaa",
+          "source": "introduction",
+          "seconders": [],
+          "party": "vihr",
+          "proposer_written": "Toikka Anna-Mari"
         }
       ]
     },

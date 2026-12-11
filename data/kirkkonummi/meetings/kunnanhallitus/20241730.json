@@ -68,8 +68,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "\"Hinnanalennus ei myönnetä. Kauppakirjan pykälän 12-Rakentamisenkelpoisuus mukaan, \"Ostaja vastaa KL-tontilla mahdollisesti tarvittavista louhinnoista tai täytöistä, perustamistavan valinnasta, rakennushankkeen suunnitteluun liittyvien maaperätutkimusten suorittamisesta, maaperän edellyttämistä hankkeen rakenteellisien ratkaisujen sekä mahdollisten maanalaisten johtojen sijainnin selvittämisestä.\" GTK julkaisee avoimesti sivuillaan happamien sulfaattimaiden karttaa https://gtkdata.gtk.fi/hasu/index.html, jonka perusteella ko. kortteli sijaitsee alueella, joka on luokiteltu alueeksi, jossa sulfaattisaven esiintymisen todennäköisyys on kohtalainen. Tämän ko. nettisivuilla olevan kirjauksen perusteella on ollut ennakoitavissa se, että alueella esiintyy sulfidisavea.\"",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Anneli Granström",
+            "Jussi Määttä",
+            "Kati Kaihlaranta",
+            "Carl-Johan Kajanti",
+            "Ari Harinen",
+            "Piia Aallonharja"
+          ],
           "party": "kok"
         }
       ]
@@ -118,8 +127,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "\"Edistetään luontoselvitysten laatimista Lähteelän alueelta kiireellisellä aikataululla.\" Evästysehdotusta kannatti Kati Kaihlaranta",
+          "text": "\"Edistetään luontoselvitysten laatimista Lähteelän alueelta kiireellisellä aikataululla.\"",
           "source": "introduction",
+          "seconders": [
+            "Kati Kaihlaranta"
+          ],
           "party": "vihr"
         }
       ]
@@ -183,8 +195,14 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Vuoden 2023 tilinpäätöksen perusteella Kirkkonummen kuntaosuus on ollut 52,9 %. Kirkkonummen kunta kiinnittää huomiota kunnan kuntaosuuden kasvamiseen yli 50 % ja on aikaisemmissa lausunnoissaan edellyttänyt kuntaosuuden pysymistä alle 50 % tason. Kunta edellyttää HSL:ltä toimenpiteitä, jolla Kirkkonummen kuntaosuus tulevina vuosina jää alle 50 prosentin",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Piia Aallonharja",
+            "Jussi Määttä"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]

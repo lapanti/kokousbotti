@@ -590,8 +590,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Kunnanhallitus ei anna pohjaesityksen mukaisia lausuntoja ELY-keskuksen sekä SLL:n ja Kirkkonummen ympäristöyhdistyksen valituksiin vaan näiden osalta lausuu, että valituksissa esitetyt seikat tulee tutkia hallinto-oikeuden käsittelyssä. Saara Huhmarniemen esitystä kannatti Markus Myllyniemi. Esitystä ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti, että asiasta on äänestettävä",
+          "text": "Kunnanhallitus ei anna pohjaesityksen mukaisia lausuntoja ELY-keskuksen sekä SLL:n ja Kirkkonummen ympäristöyhdistyksen valituksiin vaan näiden osalta lausuu, että valituksissa esitetyt seikat tulee tutkia hallinto-oikeuden käsittelyssä",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ]

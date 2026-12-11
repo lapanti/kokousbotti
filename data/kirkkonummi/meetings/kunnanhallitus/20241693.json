@@ -259,8 +259,12 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Kunnanhallitus päättää siirtää Eerikinkartanon taksiaseman sekä Navalan huvimajan ja puistoladon C-salkusta B-salkkuun. Muutosehdotusta kannattivat Markus Myllyniemi ja Piia Aallonharja",
+          "text": "Kunnanhallitus päättää siirtää Eerikinkartanon taksiaseman sekä Navalan huvimajan ja puistoladon C-salkusta B-salkkuun",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Piia Aallonharja"
+          ],
           "party": "kok"
         }
       ]

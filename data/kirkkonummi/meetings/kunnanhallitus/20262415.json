@@ -395,8 +395,12 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "”otto-oikeudenkäyttö kuntakehityksen lautakunnan kokoukseen 10.9.2026 pykälään 93” Sanni Jäppisen vastaehdotusta kannattivat Ronja Karkinen ja Minna Enqvist. Sanni Jäppisen vastaehdotus otto-oikeuden käyttämisestä ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "”otto-oikeudenkäyttö kuntakehityksen lautakunnan kokoukseen 10.9.2026 pykälään 93”",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Minna Enqvist"
+          ],
           "party": "vihr"
         }
       ]

@@ -275,7 +275,24 @@
         "ref": "8/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Saara Huhmarniemi",
+          "Markus Myllyniemi",
+          "Emmi Wehka-aho",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Sanni Jäppinen",
+          "Krista Petäjäjärvi",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Irja Bergholm",
+          "Linda Basilier",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Saara Huhmarniemi, Markus Myllyniemi, Emmi Wehka-aho, Reetta Hyvärinen, Anna Kylmänen, Sanni Jäppinen, Krista Petäjäjärv",
+        "first_signers": []
       }
     },
     {

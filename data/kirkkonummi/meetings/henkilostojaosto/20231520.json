@@ -106,8 +106,13 @@
         {
           "proposer": "Anita Forssén",
           "kind": "vastaehdotus",
-          "text": "Henkilöstöjaosto hyväksyy päätösesityksen loppuvuodeksi 2023. Edun saamisen kriteeristöä tarkistetaan uudelleen ennen 31.12.2023. Huomioidaan kausityöntekijöiden suuri määrä ja varhaiskasvatuksen tarpeet. Vastaesitystä kannattivat Maija Jäntti, Arttu Lankinen ja Kati Kaihlaranta",
+          "text": "Henkilöstöjaosto hyväksyy päätösesityksen loppuvuodeksi 2023. Edun saamisen kriteeristöä tarkistetaan uudelleen ennen 31.12.2023. Huomioidaan kausityöntekijöiden suuri määrä ja varhaiskasvatuksen tarpeet",
           "source": "introduction",
+          "seconders": [
+            "Maija Jäntti",
+            "Arttu Lankinen",
+            "Kati Kaihlaranta"
+          ],
           "party": "rkp"
         }
       ]

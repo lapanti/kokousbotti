@@ -310,6 +310,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "introduction",
+          "seconders": [],
           "party": "rkp"
         }
       ]
@@ -391,7 +392,28 @@
         "ref": "5/2024",
         "proposer": "teen kunnanhallitukselle valmisteltavaksi.   Selostus   Kirkkonummen Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Markus Myllyniemi",
+          "Reetta Hyvärinen",
+          "Saara Huhmarniemi",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Johanna Fleming",
+          "Elina Kärkimaa",
+          "Maarit Orko",
+          "Noora Piili",
+          "Tony Björk",
+          "Hans Hedberg",
+          "Katja Ylisiurua",
+          "Jenny Mäkinen",
+          "Matilda Björkqvist",
+          "Linda Basilier",
+          "Miisa Jeremejew"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat: Markus Myllyniemi, Reetta Hyvärinen, Saara Huhmarniemi, Sanni Jäppinen, Ronja Karkinen, Johanna Fleming, Elina Kärkimaa,",
+        "first_signers": []
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 19 Valtuustoaloite 5/2024: Maksuttoman toisen asteen säilyttäminen Kirkkonummella Valtuustoaloite 5/2024: Maksuttoman toisen asteen säilyttäminen Kirkkonummella Kunnanvaltuusto 29.04.2024 § 46 414/12.01.02/2024",
@@ -423,7 +445,24 @@
         "ref": "6/2024",
         "proposer": "demokraattinen valtuustoryhmä / Sini Felipe, Tuovi Ronkainen, Ari Harinen ja Tero Suominen",
         "party": null,
-        "name": "Sini Felipe"
+        "name": "Sini Felipe",
+        "first_signers_written": [
+          "Sini Felipen",
+          "Tuovi Ronkaisen",
+          "Ari Harisen",
+          "Tero Suomisen"
+        ],
+        "cosigners": [
+          "Antti Kilappa",
+          "Katja Ylisiurua"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Sini Felipen, Tuovi Ronkaisen, Ari Harisen ja Tero Suomisen lisäksi Antti Kilappa ja Katja Ylisiurua. Navigointi Edellinen asia | Seuraava asia Muutoksenhakuohje Kokousas",
+        "first_signers": [
+          "Sini Felipe",
+          "Tuovi Ronkainen",
+          "Ari Harinen",
+          "Tero Suominen"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 20 Valtuustoaloite 6/2024: Kirkkonummen torjuttava maksuttoman toisen asteen koulutuksen romuttaminen Valtuustoaloite 6/2024: Kirkkonummen torjuttava maksuttoman toisen asteen koulutuksen romuttaminen Kunnanvaltuusto 29.04.2024 § 47 415/12.01.02/2024",

@@ -195,15 +195,38 @@
         {
           "proposer": "Anneli Granström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Väistötilat järjestetään Kirkkonummen koulukeskuksen yhteydessä olevassa väistötilarakennuksessa Väiskissä. Muutosesitystä ei kannatettu, joten puheenjohtaja totesi sen rauenneen kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Anneli Granströmin",
           "party": "ps"
+        },
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "vastaehdotus",
+          "text": "Kunnanhallitus päättää 1 järjestää Kantvikin koulun rakennushankkeen väistötilat hajautetusti niin, että 1-4 luokkien tilat toteutetaan Kantvikin alueella ja 5-6 luokkien osalta väistöt sijoitetaan keskusta-alueella oleviin koulukiinteistöihin ja/tai väistötilaan. 2 että vanhoja Kirkkoharjun koulun tiloja käytetään tarvittaessa vain ruokailuun. 3 merkitä tiedoksi liitteenä olevan väistötilaselvityksen, väistötilaratkaisun vaikutusten ennakkoarvioinnin sekä huoltajille järjestetyssä keskustelu- ja informaatiotilaisuudessa esitetyt kommentit, kysymykset ja niihin laaditut vastaukset 4 merkitä toimitilapalvelujen lautakunnan 4.12.2025 § 71 päätöksestä tehdyt neljä erillistä oikaisuvaatimusta tiedokseen ja todeta, että lautakunnan päätös ja siihen kohdistuneet oikaisuvaatimukset ovat rauenneet 5 toimeenpanna päätöksen odottamatta sen lainvoimaisuutta",
+          "source": "header",
+          "seconders": [
+            "Sini Felipe"
+          ],
+          "proposer_written": "Antti Kilapan",
+          "party": "prok"
         },
         {
           "proposer": "Viveca Lindgren",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Villa Hagan ja muun keskustan rakennustöiden alkaessa tulee melun- ja rakennustyömaan liikennejärjestelyissä huomioida koulurauhan säilyminen Väiskissä, ja koulun opetuspisteiden välillä tulee varmistaa turvallinen kulkureitti Lyyran suuntaan",
+          "source": "header",
+          "seconders": [
+            "Josephine Frimodig",
+            "Sanni Jäppinen",
+            "Sini Felipe",
+            "Minna Enqvist",
+            "Martin Valtonen",
+            "Anneli Granström",
+            "Kim Åström"
+          ],
+          "proposer_written": "Viveca Lindgrenin",
           "party": "kok"
         }
       ]
@@ -251,8 +274,13 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Evästetään toimitilapalvelulautakuntaa ennen Nedergårdin rakennusten purkamista selvittämään alueen käyttötarpeen kokonaisuutta. Evästysehdotusta kannattivat Minna Enqvist, Antti Kilappa ja Martin Valtonen",
+          "text": "Evästetään toimitilapalvelulautakuntaa ennen Nedergårdin rakennusten purkamista selvittämään alueen käyttötarpeen kokonaisuutta",
           "source": "introduction",
+          "seconders": [
+            "Minna Enqvist",
+            "Antti Kilappa",
+            "Martin Valtonen"
+          ],
           "party": "vihr"
         }
       ]

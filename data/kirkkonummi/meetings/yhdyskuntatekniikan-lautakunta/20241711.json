@@ -75,15 +75,24 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Lisäysesitys: Nuorisovaltuustoa osallistetaan mopo-viikon suunnitteluun ja toteutukseen. Lisäksi toimialalla seurataan liikenneturvallisuuden tiedotteiden määrää ja niiden saavutettavuutta. Ronja Karkinen ja Kim Åström kannattivat esitystä. Evästystä kannatettiin yksimielisesti",
+          "text": "Lisäysesitys: Nuorisovaltuustoa osallistetaan mopo-viikon suunnitteluun ja toteutukseen. Lisäksi toimialalla seurataan liikenneturvallisuuden tiedotteiden määrää ja niiden saavutettavuutta",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Kim Åström"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
-          "text": "Seurantamittareissa säilytetään \"pyöräilyn kulkutapaosuus Kirkkonummella.\" Kirkkonummen pyöräilyn kehittämisohjelmassa asetetaan tavoitteeksi, että vuoteen 2030 mennessä Kirkkonummella pyöräilyn kulkumuoto-osuus kasvaa 11 prosenttiin. Kasvun eteen tarvitaan liikenneturvallisuustyöryhmän työtä, sillä uusimman HSL:n liikkumistutkimuksen 2023 tuloksien mukaan pyöräilyn määrä Kirkkonummella on vähentynyt vuoden 2018 kuudesta prosentista viiteen prosenttiin. Sanni Jäppinen, Antti Salonen, Kim Åström ja Pekka Jäppinen kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "Seurantamittareissa säilytetään \"pyöräilyn kulkutapaosuus Kirkkonummella.\" Kirkkonummen pyöräilyn kehittämisohjelmassa asetetaan tavoitteeksi, että vuoteen 2030 mennessä Kirkkonummella pyöräilyn kulkumuoto-osuus kasvaa 11 prosenttiin. Kasvun eteen tarvitaan liikenneturvallisuustyöryhmän työtä, sillä uusimman HSL:n liikkumistutkimuksen 2023 tuloksien mukaan pyöräilyn määrä Kirkkonummella on vähentynyt vuoden 2018 kuudesta prosentista viiteen prosenttiin",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Antti Salonen",
+            "Kim Åström"
+          ],
           "party": "vihr"
         }
       ]
@@ -126,29 +135,60 @@
         {
           "proposer": "Antti Salonen",
           "kind": "vastaehdotus",
-          "text": "Kirkkonummen kunnankatu- ja puistoalueet määrärahasta tehdään Veikkolan keskustan alueen (liikenneympöröiden väli) kasvillisuuden harventaminen liikenneturvallisuuden turvaamiseksi. Alueen valaistus on erittäin heikko. Tarkastetaan alueen valaistus ja tehdään mahdolliset toimenpiteet mahdollisimman nopeasti. Perustelut: Alue on koulujen, julkisen liikenteen ja palveluiden kannalta oleellinen kulkureitti kevyelle liikenteelle. Tällä hetkellä ELY päällystää aluetta ja samalla suojatien kohdalla hidasteena ollut noppakiveys poistetaan ja korvataan asfaltilla. Näin valaistuksen heikkous ja kasvillisuus yhdessä hidasteiden poiston kanssa tekee kevyelle liikeenteelle turvattoman ympäristön. Pekka Jäppinen, Kim Liljequist, Teemu Kelkka, Aleksander Polkko, Ronja Karkinen, Jenny Snellman ja Hannu Valtanen kannattivat esitystä",
+          "text": "Kirkkonummen kunnankatu- ja puistoalueet määrärahasta tehdään Veikkolan keskustan alueen (liikenneympöröiden väli) kasvillisuuden harventaminen liikenneturvallisuuden turvaamiseksi. Alueen valaistus on erittäin heikko. Tarkastetaan alueen valaistus ja tehdään mahdolliset toimenpiteet mahdollisimman nopeasti. Perustelut: Alue on koulujen, julkisen liikenteen ja palveluiden kannalta oleellinen kulkureitti kevyelle liikenteelle. Tällä hetkellä ELY päällystää aluetta ja samalla suojatien kohdalla hidasteena ollut noppakiveys poistetaan ja korvataan asfaltilla. Näin valaistuksen heikkous ja kasvillisuus yhdessä hidasteiden poiston kanssa tekee kevyelle liikeenteelle turvattoman ympäristön",
           "source": "introduction",
+          "seconders": [
+            "Pekka Jäppinen",
+            "Kim Liljequist",
+            "Teemu Kelkka",
+            "Aleksander Polkko",
+            "Ronja Karkinen",
+            "Jenny Snellman"
+          ],
           "party": "pro yl"
         },
         {
           "proposer": "Teemu Kelkka",
           "kind": "evastysehdotus",
-          "text": "Talvella liikenneturvallisuus kärsii Masalassa monessa kohtaa kunnan ja ELY -keskuksen rajapinnoissa. Lumikasoja työnnetään risteyksien näkemä alueelle. Pidetään yhteistyöpalaveri ELY -keskuksen kanssa rajapintojen toiminnasta ja sovitaan lumien läjitysalueista koordinoidusti koko kunnan alueella rajapintojen osalta. Aleksander Polkko, Hannu Valtanen, Kim Liljequist, Pekka Jäppinen ja Jenny Snellman kannattivat esitystä",
+          "text": "Talvella liikenneturvallisuus kärsii Masalassa monessa kohtaa kunnan ja ELY -keskuksen rajapinnoissa. Lumikasoja työnnetään risteyksien näkemä alueelle. Pidetään yhteistyöpalaveri ELY -keskuksen kanssa rajapintojen toiminnasta ja sovitaan lumien läjitysalueista koordinoidusti koko kunnan alueella rajapintojen osalta",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Hannu Valtanen",
+            "Kim Liljequist",
+            "Pekka Jäppinen"
+          ],
           "party": "kesk"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "MUUTOSESITYS: Kohde \"6 Kirkkonummen kunnan katu- ja puistoalueet\" muutetaan muotoon \"6 Kirkkonummen kunnan katu- ja puistoalueet sekä muut erityisen vaaralliset paikat\". Josephine Frimodig, Jenny Snellman, Teemu Kelkka, Kim Åström, Ronja Karkinen ja Aleksander Polkko kannattivat esitystä",
+          "text": "MUUTOSESITYS: Kohde \"6 Kirkkonummen kunnan katu- ja puistoalueet\" muutetaan muotoon \"6 Kirkkonummen kunnan katu- ja puistoalueet sekä muut erityisen vaaralliset paikat\"",
           "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Jenny Snellman",
+            "Teemu Kelkka",
+            "Kim Åström",
+            "Ronja Karkinen",
+            "Aleksander Polkko"
+          ],
           "party": "rkp"
         },
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Huomiodaan myös Upinniementien/Naisaarentien suojatien turvallisuuden parantamisen liikenneturvallisuusaloite ja valtuustoaloite vuoden 2024 toimenpiteissä. Asiasta saapuneet aloitteet toimitetaan ELY-keskukselle. Kim Liljequist, Pekka Jäppinen, Jenny Snellman, Ronja Karkinen, Josephine Frimodig, Hannu Valtanen ja Teemu Kelkka kannattivat lisäysehdotusta",
+          "text": "Huomiodaan myös Upinniementien/Naisaarentien suojatien turvallisuuden parantamisen liikenneturvallisuusaloite ja valtuustoaloite vuoden 2024 toimenpiteissä. Asiasta saapuneet aloitteet toimitetaan ELY-keskukselle",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Pekka Jäppinen",
+            "Jenny Snellman",
+            "Ronja Karkinen",
+            "Josephine Frimodig",
+            "Hannu Valtanen",
+            "Teemu Kelkka"
+          ],
           "party": "kok"
         }
       ]

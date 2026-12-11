@@ -110,8 +110,43 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "sivu 4, kohta 1,2 ensimmäinen kappale: Talonrakennusinvestoinnit perustuvat kunnan palveluverkkosuunnitelmaan sekä kunnan talousarvioon ja taloussuunnitelmavuosien investointisuunnitelmaan ja rakennusten investointiohjelmaan",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "lisäys kohtaan 3.4 (sivu 12) mahdolliset muut selvitykset: - Ensikertaisen kalustuksen hankintasuunnitelma",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Piia Aallonharja",
+            "Timo Haapaniemi"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "muutos kohdan 3.5.4 (sivu 13) Hankesuunnitelmasta poikkeaminen : Hankkeen ohjausryhmä voi ehdottaa perustellusta syystä hankkeen toteutusmuodon (urakkamuodon) vaihtamista. Päätöksen tästä tekee kunnanvaltuusto. (korvaa toimitilapalveluiden lautakunnan)",
+          "source": "header",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Saara Huhmarniemi",
+            "Anneli Granström",
+            "Carl-Johan Kajanti",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]

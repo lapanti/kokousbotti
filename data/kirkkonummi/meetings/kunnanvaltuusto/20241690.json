@@ -53,7 +53,27 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Markus Myllyniemi",
+          "kind": "palautusehdotus",
+          "text": "Esitän, että asia palautetaan takaisin valmisteluun päätösesityksen muotovirheen vuoksi. Perustelut: Kuntaliiton kokousmenettelyä ja asian kokouskäsittelyä koskevien ohjeiden (https://www.kuntaliitto.fi/laki/kokousmenettely/asian-kokouskasittely) mukaan päätöksen pitäisi aina \"oltava sellainen, että toimielin voi hyväksyä sen päätökseksi\", mitä nykyisen päätöspykälän kohta yksi ei ole. Konsultoimme asiassa Kuntaliiton juristia nykyisen valtuuston käsiteltävissä olevan esityslistan pohjalta, ja perjantaina 12.4. saamamme näkemyksen mukaan: \" ko. päätösehdotus sisältää nyt vaihtoehtoisia kohtia (esim. mikäli päättää näin niin näin) eikä päätösehdotuksessa tulisi sellaisia olla, koska silloin toimielimellä ei ole mahdollisuutta hyväksyä sitä suoraan toimielimen päätökseksi. Tilapäisen valiokunnan tulisi siis ehdottaa joko, että lautakunta erotetaan tai sitten ettei sitä eroteta. Valtuusto",
+          "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Johanna Fleming",
+            "Maarit Orko",
+            "Elina Kärkimaa",
+            "Sanni Jäppinen",
+            "Krista Petäjäjärvi",
+            "Reetta Hyvärinen",
+            "Saara Huhmarniemi",
+            "Marjut Frantsi-Lankia",
+            "Martin Valtonen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241690-4",
@@ -72,7 +92,27 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Markus Myllyniemi",
+          "kind": "palautusehdotus",
+          "text": "Esitän, että asia palautetaan takaisin valmisteluun päätösesityksen muotovirheen vuoksi. Perustelut: Kuntaliiton kokousmenettelyä ja asian kokouskäsittelyä koskevien ohjeiden (https://www.kuntaliitto.fi/laki/kokousmenettely/asian-kokouskasittely) mukaan päätöksen pitäisi aina \"oltava sellainen, että toimielin voi hyväksyä sen päätökseksi\", mitä nykyisen päätöspykälän kohta yksi ei ole. Konsultoimme asiassa Kuntaliiton juristia nykyisen valtuuston käsiteltävissä olevan esityslistan pohjalta, ja perjantaina 12.4. saamamme näkemyksen mukaan: \" ko. päätösehdotus sisältää nyt vaihtoehtoisia kohtia (esim. mikäli päättää näin niin näin) eikä päätösehdotuksessa tulisi sellaisia olla, koska silloin toimielimellä ei ole mahdollisuutta hyväksyä sitä suoraan toimielimen päätökseksi. Tilapäisen valiokunnan tulisi siis ehdottaa joko, että lautakunta erotetaan tai sitten ettei sitä eroteta. Valtuusto",
+          "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Johanna Fleming",
+            "Maarit Orko",
+            "Elina Kärkimaa",
+            "Sanni Jäppinen",
+            "Krista Petäjäjärvi",
+            "Reetta Hyvärinen",
+            "Saara Huhmarniemi",
+            "Marjut Frantsi-Lankia",
+            "Martin Valtonen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241690-5",
@@ -91,7 +131,27 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Markus Myllyniemi",
+          "kind": "palautusehdotus",
+          "text": "Esitän, että asia palautetaan takaisin valmisteluun päätösesityksen muotovirheen vuoksi. Perustelut: Kuntaliiton kokousmenettelyä ja asian kokouskäsittelyä koskevien ohjeiden (https://www.kuntaliitto.fi/laki/kokousmenettely/asian-kokouskasittely) mukaan päätöksen pitäisi aina \"oltava sellainen, että toimielin voi hyväksyä sen päätökseksi\", mitä nykyisen päätöspykälän kohta yksi ei ole. Konsultoimme asiassa Kuntaliiton juristia nykyisen valtuuston käsiteltävissä olevan esityslistan pohjalta, ja perjantaina 12.4. saamamme näkemyksen mukaan: \" ko. päätösehdotus sisältää nyt vaihtoehtoisia kohtia (esim. mikäli päättää näin niin näin) eikä päätösehdotuksessa tulisi sellaisia olla, koska silloin toimielimellä ei ole mahdollisuutta hyväksyä sitä suoraan toimielimen päätökseksi. Tilapäisen valiokunnan tulisi siis ehdottaa joko, että lautakunta erotetaan tai sitten ettei sitä eroteta. Valtuusto",
+          "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Johanna Fleming",
+            "Maarit Orko",
+            "Elina Kärkimaa",
+            "Sanni Jäppinen",
+            "Krista Petäjäjärvi",
+            "Reetta Hyvärinen",
+            "Saara Huhmarniemi",
+            "Marjut Frantsi-Lankia",
+            "Martin Valtonen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241690-6",
@@ -214,7 +274,54 @@
         "ref": "4/2024",
         "proposer": "ukselle valmisteltavaksi.   Selostus   Kim Liljequist (RKP) ja Jerri Kämpe-Hellenius (RKP)",
         "party": "rkp",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Kim Liljequistin",
+          "Jerri Kämpe-Helleniuksen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anna Aintila",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Stefan Gustafsson",
+          "Timo Haapaniemi",
+          "Ari Harinen",
+          "Hans Hedberg",
+          "Sanni Jäppinen",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Ronja Karkinen",
+          "Matti Kaurila",
+          "Antti Kilappa",
+          "Elina Kärkimaa",
+          "Arttu Lankinen",
+          "Markus Myllyniemi",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Antti Salonen",
+          "Tero Suominen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Leena Virkki",
+          "Patrik Lundell",
+          "Matilda Björkqvist"
+        ],
+        "signers_evidence": "Kim Liljequistin ja Jerri Kämpe-Helleniuksen lisäksi aloitteen allekirjoittivat Piia Aallonharja, Anna Aintila, Urho Blom, Jani Ekman, Sini Felipe, Johanna Fleming, Josephine Frimodig, Anneli Granströ",
+        "first_signers": [
+          "Kim Liljequist",
+          "Jerri Kämpe-Hellenius"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite - fullmäktigemotion 4-2024, allekirjoituksineen Valtuustoaloite 4/2024: Kirkkonummen kunnan tulee viipymättä parantaa Upinniementien ja Naissaarentien risteysalueen turvallisuutta Kunnanvaltuusto 15.04.2024 § 38 363/08.00.01/2024",

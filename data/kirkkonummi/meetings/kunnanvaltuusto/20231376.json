@@ -408,8 +408,48 @@
         {
           "proposer": "Hannu Valtanen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Esitän, että maakaapelin ohjeellinen linjaus poistetaan osayleiskaavasta. Kunta on tehnyt useita sopimuksia, joissa se on jo sitoutunut kaapelin toteuttamiseen Fortumin edellyttämällä tavalla",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Hannu Valtasen",
+          "party": "kok",
+          "unresolved": [
+            "Aki Leijala"
+          ]
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "ponsiehdotus",
+          "text": "Tiedolla johtaminen Vastaisuudessa kaavataloudellisiin analyyseihin tulee arvioida verotulokertymää ja palvelutarpeita nykyistä tarkemmin. Luonteeltaan samankaltaisten alueiden tilastotietoja hyödyntäen tulee muodostaa alueelliset arviot, pyrkien huomioimaan mm. asuntokannan, sijainnin, saavutettavuuden ja demografisten tekijöiden vaikutukset",
+          "source": "header",
+          "seconders": [
+            "Kari Virtanen",
+            "Kim Liljequist",
+            "Martin Honkanen",
+            "Urho Blom",
+            "Marko Kari",
+            "Matti Kaurila",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Leena Virkki",
+            "Jukka Ylikoski",
+            "Ville Salminen",
+            "Riikka Purra",
+            "Jussi Määttä",
+            "Ulla Seppälä",
+            "Jani Ekman",
+            "Johanna Järvinen",
+            "Hannu Valtanen",
+            "Liisa Kosonen",
+            "Anna Sahiluoma",
+            "Patrik Lundell",
+            "Eero Lankia",
+            "Jenny Mäkinen",
+            "Aku Leijala",
+            "Markus Myllyniemi"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         }
       ]
@@ -609,7 +649,16 @@
         "ref": "1/2019",
         "proposer": "Vihreä valtuustoryhmä kunnanvaltuuston",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Sanni Jäppinen",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet seuraavat valtuutetut ja varavaltuutetut: Sanni Jäppinen, Reetta Hyvärinen, Anna Kylmänen, Maarit Orko, Anna- Mari Toikka, Saara Huhmarniemi, Elina Utriainen, Pir",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite osallistuvan budjetoinnin käyttöön ottamisesta kuntalaisten osallistumismahdollisuuksien ja kunnan toiminnan avoimuuden lisäämiseksi Vastaus valtuustoaloitteeseen 1/2019: Valtuustoaloite osallistuvan budjetoinnin käyttöön ottamisesta kuntalaisten osallistumismahdollisuuksien ja kunnan toiminnan avoimuuden lisäämiseksi Kunnanvaltuusto 06.03.2023 § 18 1042/02.02.02/2022",
@@ -640,7 +689,14 @@
         "ref": "18/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Irja Bergholm",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Vihreän valtuustoryhmän lisäksi valtuutettu Irja Bergholm ja Linda Basilier Päätös Kunnanvaltuusto lähettää aloitteen kunnanhallitukselle valmiste",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 18/2021: Ekologinen kompensaatio -aloite Vastaus valtuustoaloitteeseen 18/2021: Ekologinen kompensaatio -aloite Kunnanvaltuusto 06.03.2023 § 19 674/10.00.00/2021",
@@ -671,7 +727,23 @@
         "ref": "8/2022",
         "proposer": "Perussuomalaisten Kirkkonummen valtuustoryhmä",
         "party": "ps",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Ville Salminen",
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Anna Sahiluoma",
+          "Marko Kari",
+          "Matti Kaurila",
+          "Liisa Kosonen",
+          "Kari Virtanen",
+          "Ulf Kjerin",
+          "Josephine Frimodig",
+          "Jerri Kämpe-Hellenius"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat: Ville Salminen, Piia Aallonharja, Anneli Granström, Anna Sahiluoma, Marko Kari, Matti Kaurila, Liisa Kosonen, Kari Virta",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 8/2022: Kunnan frisbeegolfratojen jätehuolto Vastaus valtuustoaloitteeseen 8/2022: Kunnan frisbeegolfratojen jätehuolto Kunnanvaltuusto 06.03.2023 § 20 476/12.04.02/2022",
@@ -702,7 +774,39 @@
         "ref": "15/2022",
         "proposer": "Kirkkonummen Perussuomalaisten valtuustoryhmä / Johanna Järvinen",
         "party": "ps",
-        "name": "Johanna Järvinen"
+        "name": "Johanna Järvinen",
+        "first_signers_written": [
+          "Johanna Järvisen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Riikka Purra",
+          "Ville Salminen",
+          "Martin Honkanen",
+          "Tony Björk",
+          "Antti Kilappa",
+          "Pekka M. Sinisalo",
+          "Anders Adlercreutz",
+          "Patrik Lundell",
+          "Carl-Gustaf Kajanti",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Sanni Jäppinen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Anne-Mari Toikka",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Johanna Järvisen lisäksi: Piia Aallonharja, Anneli Granström, Riikka Purra, Ville Salminen, Martin Honkanen, Tony Björk, Antti Kilappa, Pekka M. S",
+        "first_signers": [
+          "Johanna Järvinen"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite - fullmäktigemotion 15-2022 Vastaus valtuustoaloitteeseen 15/2022: Someturvan käyttöönotto Kirkkonummen peruskouluissa Kunnanvaltuusto 06.03.2023 § 21 1149/12.01.03/2022",
@@ -800,7 +904,36 @@
         "ref": "3/2023",
         "proposer": "een kunnanhallitukselle valmisteltavaksi.     Selostus   Kunnanvaltuutettu Martin Honkanen",
         "party": null,
-        "name": "Martin Honkanen"
+        "name": "Martin Honkanen",
+        "first_signers_written": [
+          "Martin Honkasen"
+        ],
+        "cosigners": [
+          "Aku Leijala",
+          "Urho Blom",
+          "Jani Ekman",
+          "Minna Hakapää",
+          "Matti Kaurila",
+          "Antti Kilappa",
+          "Ulf Kjerin",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Anna Sahiluoma",
+          "Antti Salonen",
+          "Martin Valtonen",
+          "Jukka Ylikoski",
+          "Kim Åström",
+          "Sanni Jäppinen",
+          "Eero Lankia",
+          "Leena Virkki"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Martin Honkasen lisäksi seuraavat valtuutetut ja varavaltuutetut: Aku Leijala, Urho Blom, Jani Ekman, Minna Hakapää, Matti Kaurila, Antti Kilappa, Ulf Kjerin, Kim Liljequist, Markus Myll",
+        "first_signers": [
+          "Martin Honkanen"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Pohjois-Kirkkonummen jalkapallohalli - Pohjois-Kirkkonummen hiilijalkapallojaÌˆljen pienentaÌˆminen Valtuustoaloite 3/2023: Pohjois-Kirkkonummen jalkapallohalli - Pohjois-Kirkkonummen hiilijalkapallojäljen pienentäminen Kunnanvaltuusto 06.03.2023 § 25 221/10.00.02/2023",
@@ -831,7 +964,32 @@
         "ref": "4/2023",
         "proposer": "ksi.     Selostus   Vihreä valtuustoryhmä, valtuustoryhmän puheenjohtaja Markus Myllyniemi",
         "party": "vihr",
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [
+          "Markus Myllyniemen"
+        ],
+        "cosigners": [
+          "Anna-Mari Toikka",
+          "Maarit Orko",
+          "Paula Oittinen",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Krista Petäjäjärvi",
+          "Kim Liljequist",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Josephine Frimodig",
+          "Jenny Mäkinen",
+          "Aku Leijala"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Markus Myllyniemen lisäksi seuraavat valtuutetut ja varavaltuutetut: Anna-Mari Toikka, Maarit Orko, Paula Oittinen, Irja Kekkonen, Ronja Karkinen, Miisa Jeremejew, Sanni Jäppinen, Katja Yli",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite vieraslajien torjuntaan keskittyneiden nuorten kesätyöpaikkojen luomiseksi Valtuustoaloite 4/2023: Vieraslajien torjuntaan keskittyneiden nuorten kesätyöpaikkojen luomiseksi Kunnanvaltuusto 06.03.2023 § 26 222/10.03.01.03/2023",

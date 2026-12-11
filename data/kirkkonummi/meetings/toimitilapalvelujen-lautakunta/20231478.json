@@ -73,6 +73,9 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Jani Ekman"
+          ],
           "party": "sdp"
         }
       ]
@@ -109,6 +112,13 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Hans Hedberg",
+            "Pekka Oksanen",
+            "Elina Utriainen",
+            "Miisa Jeremejew",
+            "Marko Kari"
+          ],
           "party": "kok"
         },
         {
@@ -116,6 +126,11 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Elina Kärkimaa",
+            "Elina Utriainen"
+          ],
           "party": "pro yl"
         }
       ]

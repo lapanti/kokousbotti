@@ -123,8 +123,13 @@
         {
           "proposer": "Jani Ekman",
           "kind": "vastaehdotus",
-          "text": "1. Vuokrata Volskodin JST Aves Oy:lle seuraavin muutoksin lautakunnalle esitettyyn sopimukseen: - Lämmitys ja vesi eivät sisälly vuokraan - Tällä sopimuksella saa kiinteistöön perustaa yhden, enintään 21 henkilön, alaikäisten vastaanottoyksikön 2. Koska kiinteistö sijoittuu kunnan kiinteistösalkussa C-luokkaan, ei kunta tule tekemään merkittävämpiä investointeja kiinteistöön. Johanna Järvinen, Pekka Oksanen ja Marko Kari kannattivat Jani Ekmanin muutosesitystä",
+          "text": "1. Vuokrata Volskodin JST Aves Oy:lle seuraavin muutoksin lautakunnalle esitettyyn sopimukseen: - Lämmitys ja vesi eivät sisälly vuokraan - Tällä sopimuksella saa kiinteistöön perustaa yhden, enintään 21 henkilön, alaikäisten vastaanottoyksikön 2. Koska kiinteistö sijoittuu kunnan kiinteistösalkussa C-luokkaan, ei kunta tule tekemään merkittävämpiä investointeja kiinteistöön",
           "source": "introduction",
+          "seconders": [
+            "Johanna Järvinen",
+            "Pekka Oksanen",
+            "Marko Kari"
+          ],
           "party": "kok"
         }
       ]

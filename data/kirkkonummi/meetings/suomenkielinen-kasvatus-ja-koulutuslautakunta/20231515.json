@@ -75,8 +75,12 @@
         {
           "proposer": "Irja Kekkonen",
           "kind": "evastysehdotus",
-          "text": "Lautakunta evästää hankesuunnitelmassa huomioimaan tulevan Nissniku-talon rakennusmateriaalien soveltuvuuden kestävän kehityksen ja elämäntavan periaatteisiin. Evästystä kannattivat jäsenet Bogatenko ja Fleming. Evästys hyväksyttiin yksimielisesti. Jäsen Juha Oksanen saapui kokoukseen pykälän käsittelyn aikana klo 17.10",
+          "text": "Lautakunta evästää hankesuunnitelmassa huomioimaan tulevan Nissniku-talon rakennusmateriaalien soveltuvuuden kestävän kehityksen ja elämäntavan periaatteisiin",
           "source": "introduction",
+          "seconders": [
+            "Nina Bogatenko",
+            "Johanna Fleming"
+          ],
           "party": "vihr"
         }
       ]
@@ -111,8 +115,15 @@
         {
           "proposer": "Johanna Fleming",
           "kind": "evastysehdotus",
-          "text": "Evästetään jatkovalmistelussa ottamaan huomioon mahdollisuus siitä, että Laajakallion koulun lakkauttamista tai muuttamista varhaiskasvatusyksiköksi ei toteuteta. Asiasta tiedotetaan järjestettävissä asukastilaisuuksissa mahdollisimman pian. Evästystä kannattivat jäsenet Kekkonen, Bogatenko, Järä-Isotalo, Oksanen ja Polkko. Evästys hyväksyttiin yksimielisesti. Suunnittelupäällikkö Reetta Hyvärinen ja suunnittelija Heidi Kurkinen poistuivat pykälän käsittelyn jälkeen klo 18.40",
+          "text": "Evästetään jatkovalmistelussa ottamaan huomioon mahdollisuus siitä, että Laajakallion koulun lakkauttamista tai muuttamista varhaiskasvatusyksiköksi ei toteuteta. Asiasta tiedotetaan järjestettävissä asukastilaisuuksissa mahdollisimman pian",
           "source": "introduction",
+          "seconders": [
+            "Irja Kekkonen",
+            "Nina Bogatenko",
+            "Heljä Järä-Isotalo",
+            "Juha Oksanen",
+            "Aleksander Polkko"
+          ],
           "party": "sdp"
         }
       ]

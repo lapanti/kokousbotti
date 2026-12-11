@@ -218,11 +218,45 @@
       ],
       "proposals": [
         {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "”1.0. Lautakunta päättää evästää ja edellyttää lausuntoluonnoksen täydentämistä ennen kunnanhallituksen kokousta seuraavilla evästyksillä.”",
+          "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Aleksander Polkko",
+            "Kim Lindström",
+            "Paula Tuominen",
+            "Thomas Vasenius",
+            "Jessica Dannbäck"
+          ],
+          "party": "kok"
+        },
+        {
           "proposer": "Pinja Pekkarniemi",
           "kind": "evastysehdotus",
-          "text": "viitaten Kaurilan evästysehdotukseen 1.2.: ” Kaurilan evästyksen (1.2.) kohdat 1, 4, 8 hyväksytään evästykseksi. Muita kohtia ei evästetä.” Mervi Somervuori, Tuovi Ronkainen ja Jukka Lahti kannattivat evästystä",
+          "text": "viitaten Kaurilan evästysehdotukseen 1.2.: ” Kaurilan evästyksen (1.2.) kohdat 1, 4, 8 hyväksytään evästykseksi. Muita kohtia ei evästetä.”",
           "source": "introduction",
+          "seconders": [
+            "Mervi Somervuori",
+            "Tuovi Ronkainen",
+            "Jukka Lahti"
+          ],
           "party": "vihr"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "” 1.3. Maanpuolustus Upinniemen sv-p alueen kaavamerkinnän selostus tulee korjata valtioneuvoston asetukseen 1101/2015 ja sotilasräjähdeasetuksen mukaiseksi ja rajaus korjata. Suojavyöhykemäärittelyt ilmenevät Uudenmaan liiton valmisteluaineistosta Puolustusvoimat Uudellamaalla https://uudenmaanliitto.fi/wp-content/uploads/2021/10/Puolustusvoimat-Uudellamaalla.pdf. Upinniemen sv-p rajaus tulee korjata em. julkaisussa esitetyn mukaiseksi (kuva sivulla 33), ja kaavamääritteissä tarkentaa, että rajoitukset eroavat eri vyöhykkeillä. Rajoitukset ulommalla A-vyöhykkeellä koskevat ainoastaan sairaalaa, vankeinhoitolaitosta, hoitokotia, vanhainkotia, lastentarhaa tai muuta vastaavaa laitosta, jossa olevat ihmiset tarvitsevat ulkopuolista apua evakuointitilanteessa. Muuta rakentamista ei ole valtioneuvoston asetukseen 1101/2015 ja sotilasräjähdeasetuksen perusteella rajoitettu. Maakuntakaavassa",
+          "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Paula Tuominen",
+            "Sami Ragnell",
+            "Jessica Dannbäck",
+            "Thomas Vasenius"
+          ],
+          "party": "kok"
         }
       ]
     },

@@ -45,7 +45,36 @@
         "ref": null,
         "proposer": "nä ja aloitetta loppuun käsiteltynä.   Tiedoksi   Selostus   Pro Kirkkonummi / Lauri Valli",
         "party": "prok",
-        "name": "Lauri Valli"
+        "name": "Lauri Valli",
+        "first_signers_written": [
+          "Lauri Vallin"
+        ],
+        "cosigners": [
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Sami Ragnell",
+          "Suvi Tapio",
+          "Matti Kaurila",
+          "Kim Åström",
+          "Jani Ekman",
+          "Sofia Björkroth",
+          "Timo Haapaniemi",
+          "Heidi Castrén",
+          "Maiju Kiukas",
+          "Kim Liljequist",
+          "Jani Kähkönen",
+          "Piia Aallonharja",
+          "Viveca Lindgren",
+          "Miika Engström",
+          "Henri Taussi",
+          "Urho Blom",
+          "Martin Valtonen",
+          "Noora Piili"
+        ],
+        "signers_evidence": "Lauri Vallin lisäksi valtuustoaloitteen allekirjoittivat Antti Kilappa, Minna Hakapää, Sami Ragnell, Suvi Tapio, Matti Kaurila, Kim Åström, Jani Ekman, Sofia Björkroth, Timo Haa",
+        "first_signers": [
+          "Lauri Valli"
+        ]
       },
       "sections": {
         "valmistelija": "palvelujohtaja Johanna Tuppurainen etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",

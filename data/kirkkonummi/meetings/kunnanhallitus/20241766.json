@@ -121,9 +121,26 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "2. esittää kunnanvaltuustolle, että asuntomessuja ei järjestetä. PERUSTELUT Merkittävä ylimääräinen investointi kunnalle esim. projektiorganisaatiosta ja väliaikaisista rakenteista ja palveluista * Kirkkonummi ja Kantvik ovat jo nykyisellään vetovoimaisia – tontit menevät kaupaksi myös ilman messuja Alueen alustava suunnitelma ei tue Kirkkonummen strategiaa, jossa mainitaan mm. siitä, että \"Kaavoitamme pientalovaltaisesti luonnonläheisiä, viihtyisiä ja turvallisia asuinalueita.\" Kaurilan muutosehdotus ei saanut kannatusta, joten se raukesi",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
+        },
+        {
+          "proposer": "Anneli Granström",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuuston jäsenet käy tutustumassa messualueeseen",
+          "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Antti Kilappa",
+            "Kati Kaihlaranta",
+            "Timo Haapaniemi",
+            "Matti Kaurila",
+            "Ari Harinen"
+          ],
+          "party": "ps"
         }
       ]
     },
@@ -208,8 +225,17 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": "Korjataan hallintosääntöä niin, että jatkossakin noudatetaan periaatetta, että johtavat viranhaltijat nimittää kunnanhallitus ja lautakunnat niin, että kunnanhallitukselle tuodaan johtavat viranhaltijat mukaan lukien hallintojohtaja, talousjohtaja ja henkilöstöjohtaja ja lautakunnille tuodaan toimialajohtajien alaisuudessa toimivat johtavat viranhaltijat. Muutosehdotusta kannattivat Matti Kaurila, Ari Harinen, Kati Kaihlaranta, Piia Aallonharja, Timo Haapaniemi, Carl-Johan Kajanti ja Antti Kilappa. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ehdotti, että asiasta on äänestettävä",
+          "text": "Korjataan hallintosääntöä niin, että jatkossakin noudatetaan periaatetta, että johtavat viranhaltijat nimittää kunnanhallitus ja lautakunnat niin, että kunnanhallitukselle tuodaan johtavat viranhaltijat mukaan lukien hallintojohtaja, talousjohtaja ja henkilöstöjohtaja ja lautakunnille tuodaan toimialajohtajien alaisuudessa toimivat johtavat viranhaltijat",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Ari Harinen",
+            "Kati Kaihlaranta",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Antti Kilappa"
+          ],
           "party": "kok"
         }
       ]
@@ -232,7 +258,16 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "päätösehdotukseen: Kunnanhallitus päättää 1 hyväksyä liitteen mukaisen vuoden 2025 talousarvion laadintakehyksen 2 merkitä tiedoksi vuosien 2026–2027 taloussuunnitelman laadintakehyksen sillä lisäyksellä, että suunnitelmavuoden 2026 tulos on saatava positiiviseksi tarkentuvien verotuloennusteiden ja tarvittavin talouden sopeuttamistoimin, joita tarkastuslautakuntakin on edellyttänyt 3 kehottaa kaikkia toimialoja laatimaan vuoden 2025 talousarvioehdotuksensa toimielintasoisen toimintakatteen puitteissa ottaen huomioon erikseen sitovan HSL:n määrärahan 4 kehottaa kaikkia palvelualueita kiinnittämään erityistä huomiota siihen, että talousarviovuoden sitovat toiminnalliset tavoitteet asetetaan siten, että ne tukevat Kirkkonummen kunnan taloudellisen tilan tasapainottamista suunnittelukauden aikana 5 kehottaa käynnistämään neuvottelut HSL:n johdon kanssa siitä, että kunnan maksuosuudet arvioi",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20241766-8",
@@ -319,7 +354,19 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241766-8-108213.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "vastaehdotus",
+          "text": "Nissnikun yläkoulun väistötilat tulee suunnitella ja rakentaa ns. Köpaksen tontille aikaisempien päätösten mukaisesti. Kunnan talousarviossa 2022 esitettiin että koulun väistötilaratkaisut toteutetaan Köpaksen tontille ja että kouluhanke on valmis 2025. Perustelut: Aiemmat päätökset tehty lautakunnassa, kunnanhallituksessa sekä valtuustossa (talousarvio 2022), että Nissnikun koulun väistötilat toteutetaan Köpaksen tontille. Maaliskuussa 2024 on saatu Nissnikun koulun väistötiloja koskevassa vanhempainillassa tieto, että tontti tulisi varata päiväkotirakennukselle. Köpaksen tontti on tärkeä Nissnikun yläkoululle, erityisesti kulkuyhteyksien sekä turvallisuuden kulkemisen vuoksi. Päiväkotihanke ei ole vielä kunnan investointiohjelmassa ja se tulee käsitellä pikaisesti, jotta voimme turvata laadukkaat varhaiskasvatuksen palvelut Masalan alueella",
+          "source": "introduction",
+          "seconders": [
+            "Ari Harinen",
+            "Matti Kaurila"
+          ],
+          "party": "pro yl"
+        }
+      ]
     },
     {
       "id": "20241766-9",
@@ -394,8 +441,11 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "palautusehdotus",
-          "text": "Kannatan Eerikinkartanon rakennuksen korjaustöiden suorittaminsta. Ehdotan asian palauttamista uuteen valmisteluun jonka aikana arvioidaan korjaustöiden ajankohtaa ja aikataulua. Korjaustyöt kilpailutetaan avoimena kipailutuksena, tavoitteena useampi tarjous sekä laadun ja edullisemman hinnan saavuttaminen. Palautusehdotusta kannatti Carl-Johan Kajanti. Palautusehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kannatan Eerikinkartanon rakennuksen korjaustöiden suorittaminsta. Ehdotan asian palauttamista uuteen valmisteluun jonka aikana arvioidaan korjaustöiden ajankohtaa ja aikataulua. Korjaustyöt kilpailutetaan avoimena kipailutuksena, tavoitteena useampi tarjous sekä laadun ja edullisemman hinnan saavuttaminen",
           "source": "introduction",
+          "seconders": [
+            "Carl-Johan Kajanti"
+          ],
           "party": "rkp"
         }
       ]
@@ -484,7 +534,28 @@
         "ref": "1/2024",
         "proposer": "tus   Kunnanvaltuuston kokouksessa 5.2.2024 valtuutetut Katja Ylisiurua ja Johanna Fleming",
         "party": null,
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Katja Ylisiuruan",
+          "Johanna Fleming"
+        ],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Kari Virtanen",
+          "Miisa Jeremejew"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Katja Ylisiuruan ja Johanna Fleming lisäksi seuraavat valtuutetut ja varavaltuutetut: Reetta Hyvärinen, Saara Huhmarniemi, Ronja Karkinen, Elina Kärkimaa, Kim Liljequist, Markus Myllyniemi, Maarit Orko, Kri",
+        "first_signers": [
+          "Katja Ylisiurua",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite monikulttuurisuusneuvoston perustamisesta Kirkkonummelle Vastaus valtuustoaloitteeseen 1/2024: Monikulttuurisuusneuvoston perustaminen Kirkkonummelle, Kv Kunnanhallitus 10.06.2024 § 211 120/12.03.00/2024",
@@ -509,8 +580,12 @@
         {
           "proposer": "Piia Aallonharja",
           "kind": "vastaehdotus",
-          "text": "Kunnanhallitus päättää 1 antaa selostusosan mukaisen vastauksen valtuustoaloitteeseen 1/2024: Monikulttuurisuusneuvoston perustaminen Kirkkonummelle ja esittää kunnanvaltuustolle, että valtuusto pitää vastausta riittävänä ja aloitetta loppuun käsiteltynä 2 ettei Monikulttuurisuusneuvostoa perusteta Kirkkonummelle 3 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa. Muutosehdotusta kannattivat Matti Kaurila ja Anneli Granström. Muutosehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kunnanhallitus päättää 1 antaa selostusosan mukaisen vastauksen valtuustoaloitteeseen 1/2024: Monikulttuurisuusneuvoston perustaminen Kirkkonummelle ja esittää kunnanvaltuustolle, että valtuusto pitää vastausta riittävänä ja aloitetta loppuun käsiteltynä 2 ettei Monikulttuurisuusneuvostoa perusteta Kirkkonummelle 3 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Anneli Granström"
+          ],
           "party": "ps"
         }
       ]
@@ -591,8 +666,19 @@
         {
           "proposer": "Carl-Johan Kajanti",
           "kind": "palautusehdotus",
-          "text": "Palautetaan valmisteluun. Päätöksenteon tueksi kunnanhallitukselle tuodaan tiedoksi kaikki kunnan vastineet reklamaatioihin, sekä kohteen myynnissä ilmoitetut tiedot ja liitteet. Lisäksi tuodaan myös kauppakirjan liitteinä olleet kuntoarviot. Palautusehdotusta kannattivat Matti Kaurila, Kati Kaihlaranta, Timo Haapaniemi, Antti Kilappa, Ulf Kjerin, Anna Aintila, Ari Harinen, Saara Huhmarniemi ja Piia Aallonharja",
+          "text": "Palautetaan valmisteluun. Päätöksenteon tueksi kunnanhallitukselle tuodaan tiedoksi kaikki kunnan vastineet reklamaatioihin, sekä kohteen myynnissä ilmoitetut tiedot ja liitteet. Lisäksi tuodaan myös kauppakirjan liitteinä olleet kuntoarviot",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Kati Kaihlaranta",
+            "Timo Haapaniemi",
+            "Antti Kilappa",
+            "Ulf Kjerin",
+            "Anna Aintila",
+            "Ari Harinen",
+            "Saara Huhmarniemi",
+            "Piia Aallonharja"
+          ],
           "party": "rkp"
         }
       ]

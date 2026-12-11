@@ -340,15 +340,22 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": "Poistetaan sivulta neljä maininta Turunväylän lisäkaistaan varautumisesta. Sanni Jäppinen kannatti esitystä",
+          "text": "Poistetaan sivulta neljä maininta Turunväylän lisäkaistaan varautumisesta",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
           "proposer": "Antti Salonen",
           "kind": "vastaehdotus",
-          "text": "Länsi-Uudenmaan liikennejärjestelmän kehittämisessä rantarata on keskeinen. Rantaradan ja Hangon suunnan henkilöjunaliikennettä tulee kehittää ja toteuttaa Kirkkonummen raide- ja vaihdejärjestelyt. Muutetaan muotoon . Länsi-Uudenmaan liikennejärjestelmän kehittämisessä rantarata on keskeinen. Rantaradan ja Hangon suunnan henkilöjunaliikennettä tulee kehittää ja toteuttaa Kirkkonummen raide- ja vaihdejärjestelyt. Näiden asioiden kehittymistä tuetaan junavarikon toteuttamisella Vuohimäkeen. Aleksander Polkko, Hannu Valtanen, Kim Liljequist, Josephine Frimodig ja Jenny Snellman kannattivat esitystä",
+          "text": "Länsi-Uudenmaan liikennejärjestelmän kehittämisessä rantarata on keskeinen. Rantaradan ja Hangon suunnan henkilöjunaliikennettä tulee kehittää ja toteuttaa Kirkkonummen raide- ja vaihdejärjestelyt. Muutetaan muotoon . Länsi-Uudenmaan liikennejärjestelmän kehittämisessä rantarata on keskeinen. Rantaradan ja Hangon suunnan henkilöjunaliikennettä tulee kehittää ja toteuttaa Kirkkonummen raide- ja vaihdejärjestelyt. Näiden asioiden kehittymistä tuetaan junavarikon toteuttamisella Vuohimäkeen",
           "source": "introduction",
+          "seconders": [
+            "Aleksander Polkko",
+            "Hannu Valtanen",
+            "Kim Liljequist",
+            "Josephine Frimodig"
+          ],
           "party": "pro yl"
         }
       ]
@@ -505,8 +512,13 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Jatkossa pyydetään kaapelinäyttö kolmensilta osapuolilta ja sähkökaapeleiden paikat katu-urakoissa ja pyydetään toimijoilta kaapelikartat. Ronja Karkinen, Antti Salonen, Aleksander Polkko kannattivat evästystä",
+          "text": "Jatkossa pyydetään kaapelinäyttö kolmensilta osapuolilta ja sähkökaapeleiden paikat katu-urakoissa ja pyydetään toimijoilta kaapelikartat",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Antti Salonen",
+            "Aleksander Polkko"
+          ],
           "party": "vihr"
         }
       ]

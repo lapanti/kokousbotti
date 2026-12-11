@@ -366,7 +366,35 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20262275-6-112259.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "ponsiehdotus",
+          "text": "Lisätään kriteereihin, että jatkossa kuljettajilta vaaditaan rikosrekisteriote, koska työskentelevät lasten kanssa ja rikosrekisteriote tarkastetaan vuosittain",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Josephine Frimodig",
+            "Lauri Valli",
+            "Jani Kähkönen",
+            "Viveca Lindgren",
+            "Oona Ylitolonen",
+            "Maiju Kiukas",
+            "Timo Haapaniemi",
+            "Anna Aintila",
+            "Jani Ekman",
+            "Heidi Castrén",
+            "Anneli Granström",
+            "Ulf Kjerin",
+            "Sofia Björkroth",
+            "Sami Ragnell",
+            "Kim Åström",
+            "Suvi Tapio",
+            "Riikka Purra"
+          ],
+          "party": "ps"
+        }
+      ]
     },
     {
       "id": "20262275-7",
@@ -379,7 +407,36 @@
         "ref": "5/2026",
         "proposer": "kunnanhallitukselle valmisteltavaksi.     Selostus   Noora Kettunen / SDP:n valtuustoryhmä",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Noora Kettusen"
+        ],
+        "cosigners": [
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Maiju Kiukas",
+          "Nadia Korkman",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Lauri Lavanti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Thomas Vasenius",
+          "Linda Basilier",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Noora Kettusen lisäksi Miika Engström, Minna Enqvist, Sini Felipe, Johanna Fleming, Miisa Jeremejew, Sanni Jäppinen, Ronja Karkinen, Maiju Kiuk",
+        "first_signers": [
+          "Noora Kettunen"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 19\n1 Valtuustoaloite 5-2026, Koulukuljetusten laajentaminen koskemaan aamu- ja iltapäivätoimintaa sekä vuoroasuvien lasten yhdenvertaisen kohtelun varmistaminen (pdf 1.36 mb) Kokousasian teksti Valtuustoaloite 5/2026: Koulukuljetusten laajentaminen koskemaan aamu- ja iltapäivätoimintaa sekä vuoroasuvien lasten yhdenvertaisen kohtelun varmistaminen Kunnanvaltuusto 13.04.2026 § 28 302/08.01.01/2026",
@@ -410,7 +467,54 @@
         "ref": "6/2026",
         "proposer": "anhallitukselle valmisteltavaksi.     Selostus   Saara Huhmarniemi / Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Saara Huhmarniemen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Ronja Karkinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Nadia Korkman",
+          "Jani Kähkönen",
+          "Jukka Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Sami Ragnell",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Suvi Tapio",
+          "Henri Taussi",
+          "Lauri Valli",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström",
+          "Linda Basilier",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Saara Huhmarniemen lisäksi Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Sofia Björkroth, Urho Blom, Miika Engström, Minna Enqvist, Johanna F",
+        "first_signers": [
+          "Saara Huhmarniemi"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 20\n1 Valtuustoaloite 6-2026, Kuntalaisten tiedonsaannin parantaminen ja avoimuuden vahvistaminen (pdf 1.31 mb) Kokousasian teksti Valtuustoaloite 6/2026: Kuntalaisten tiedonsaannin parantaminen ja avoimuuden vahvistaminen Kunnanvaltuusto 13.04.2026 § 29 304/07.02.01/2026",
@@ -441,7 +545,48 @@
         "ref": "7/2026",
         "proposer": "nanhallitukselle valmisteltavaksi.       Selostus   Ronja Karkinen / Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Ronja Karkisen"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Heidi Castrén",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Antti Kilappa",
+          "Nadia Korkman",
+          "Jukka Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Lauri Valli",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Kim Åström",
+          "Linda Basilier",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Ronja Karkisen lisäksi Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Sofia Björkroth, Heidi Castrén, Miika Engström, Minna Enqvist, Sini",
+        "first_signers": [
+          "Ronja Karkinen"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 21\n1 Valtuustoaloite 7-2026, Ylijäämämaiden sijoittelun suunnittelu kunnan tilaamissa urakoissa (pdf 1.24 mb) Kokousasian teksti Valtuustoaloite 7/2026: Ylijäämämaiden sijoittelun suunnittelu kunnan tilaamissa urakoissa Kunnanvaltuusto 13.04.2026 § 30 306/10.03.01.00/2026",

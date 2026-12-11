@@ -133,7 +133,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaehdotusta ilman pontta äänestävät JAA, ja ne, jotka kannattavat pohjaehdotusta lisättynä Ulf Kjerinin tekemällä ponnella äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -144,7 +145,28 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "ponsiehdotus",
+          "text": "kielitaidosta: Kirkkonummen kunta on kasvava kaksikielinen kunta, jossa on 6244 ruotsinkielistä asukasta. Kunnan strategian mukaisesti kunta tähtää väestönkasvuun sekä nykyisten kuntalaisten pitämiseen. Tämä koskee myös ruotsinkielistä väestöä. Siksi on tärkeää, että kunnanjohtajamme hallintokielen lisäksi pystyy keskustelemaan ja seurustelemaan kuntalaisten kanssa vapaasti myös ruotsiksi. RKP:n valtuustoryhmä esittää, että kunnanhallitus ja vt. kunnanjohtaja uuden kunnanjohtajan työ- ja johtajasopimuksen laatimisen yhteydessä asettavat yhdeksi tavoitteeksi, että kunnanjohtaja kehittää kielitaitojaan ruotsissa sekä edellyttää häneltä hyväksyttyä soveltuvaa kielikoetta kohtuullisessa ajassa",
+          "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Josephine Frimodig",
+            "Hans Hedberg",
+            "Patrik Lundell",
+            "Linda Basilier",
+            "Kim Liljequist",
+            "Martin Valtonen",
+            "Kim Åström",
+            "Tony Björk",
+            "Minna Hakapää",
+            "Jussi Määttä"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20231405-4",
@@ -212,7 +234,42 @@
         "ref": "2/2021",
         "proposer": "Kunnanvaltuutettu Timo Haapaniemi",
         "party": null,
-        "name": "Timo Haapaniemi"
+        "name": "Timo Haapaniemi",
+        "first_signers_written": [
+          "Timo Haapaniemen"
+        ],
+        "cosigners": [
+          "Hanna Haikonen",
+          "Susan Honka",
+          "Matti Kaurila",
+          "Kati Kettunen",
+          "Erkki Majanen",
+          "Pekka Rehn",
+          "Jarmo Uimonen",
+          "Raija Vahasalo",
+          "Kim Åström",
+          "Riikka Purra",
+          "Anneli Granström",
+          "Piia Aallonharja",
+          "Pekka Oksanen",
+          "Carl-Johan Kajanti",
+          "Ari Harinen",
+          "Rita Holopainen",
+          "Tero Suominen",
+          "Anna Kylmänen",
+          "Ulla Seppälä",
+          "Ulf Kjerin",
+          "Tony Björk",
+          "Irja Bergholm",
+          "Eja Björkqvist",
+          "Linda Basilier",
+          "Markus Myllyniemi",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Timo Haapaniemen lisäksi seuraavat valtuutetut: Hanna Haikonen, Susan Honka, Matti Kaurila, Kati Kettunen, Erkki Majanen, Pekka Rehn, Jarmo Uimonen, Raija Vahasalo, Kim",
+        "first_signers": [
+          "Timo Haapaniemi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite (allekirjoitettu) Etelä-Karjalan malli käyttöön lainvastaisiin tekoihin puuttumiseksi kouluissa Vastaus valtuustoaloitteeseen 2/2021: Etelä-Karjalan malli käyttöön lainvastaisiin tekoihin puuttumiseksi kouluissa Kunnanvaltuusto 08.05.2023 § 31 318/12.01.03/2021",
@@ -243,7 +300,21 @@
         "ref": "9/2021",
         "proposer": "Valtuutettu Ulf Kjerin, rkp",
         "party": "rkp",
-        "name": "Ulf Kjerin"
+        "name": "Ulf Kjerin",
+        "first_signers_written": [],
+        "cosigners": [
+          "Miika Engström",
+          "Rita Holopainen",
+          "Tony Björk",
+          "Eja Björkqvist",
+          "Linda Basilier",
+          "Carl-Johan Kajanti",
+          "Siv Ahlberg"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat myös Miika Engström, Rita Holopainen, Tony Björk, Eja Björkqvist, Linda Basilier, Carl-Johan Kajanti ja varavaltuutettu Siv A",
+        "first_signers": [
+          "Ulf Kjerin"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Vols-kodin kiinteistön käyttö peruskorjauksen jälkeen ikäihmisten asumis- ja tukiasumismuotona Vastaus valtuustoaloitteeseen 9/2021: Vols-kodin kiinteistön käyttö peruskorjauksen jälkeen ikäihmisten asumis- ja tukiasumismuotona Kunnanvaltuusto 08.05.2023 § 32 335/05.23.00/2021",
@@ -290,7 +361,53 @@
         "ref": "5/2023",
         "proposer": "eltavaksi.     Selostus   Kirkkonummen Perussuomalaisten valtuustoryhmä / Anneli Granström",
         "party": "ps",
-        "name": "Anneli Granström"
+        "name": "Anneli Granström",
+        "first_signers_written": [
+          "Anneli Granströmin"
+        ],
+        "cosigners": [
+          "Aku Leijala",
+          "Piia Aallonharja",
+          "Tony Björk",
+          "Urho Blom",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Stefan Gustafsson",
+          "Saara Huhmarniemi",
+          "Sanni Jäppinen",
+          "Johanna Järvinen",
+          "Carl-Johan Kajanti",
+          "Marko Kari",
+          "Antti Kilappa",
+          "Liisa Kosonen",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Riikka Purra",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Antti Salonen",
+          "Ville Salminen",
+          "Tero Suominen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Kim Åström",
+          "Anna-Mari Toikka",
+          "Paula Oittinen",
+          "Leena Salomaa",
+          "Patrik Lundell",
+          "Linda Basilier",
+          "Minna Hakapää",
+          "Sini Felipe",
+          "Ari Harinen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anneli Granströmin lisäksi seuraavat valtuutetut ja varavaltuutetut: Aku Leijala, Piia Aallonharja, Tony Björk, Urho Blom, Johanna Fleming, Marjut Frantsi-Lankia, Josephine Frimodig, Stefan",
+        "first_signers": [
+          "Anneli Granström"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite ResQ-applikaation käyttöönotosta koulujen ylijäämäruuan myymiseksi ja hävikin vähentämiseksi Valtuustoaloite 5/2023: ResQ-applikaation käyttöönotto koulujen ylijäämäruuan myymiseksi ja hävikin vähentämiseksi Kunnanvaltuusto 08.05.2023 § 34 425/10.03.02.06/2023",

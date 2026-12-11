@@ -89,7 +89,21 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241646-4-102761.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anni-Mari Syväniemi",
+          "kind": "vastaehdotus",
+          "text": "päätösehdotukseen: Elinvoimajaosto päättää, että kotouttamismäärärahan käytölle luodaan nykyistä selkeämmät tavoitteet ja mittaristoa sekä selkeämpi haku- ja raportointilomakkeisto",
+          "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Ville Salminen",
+            "Urho Blom",
+            "Anna Presnukhina"
+          ],
+          "party": "pro yl"
+        }
+      ]
     },
     {
       "id": "20241646-5",
@@ -129,22 +143,37 @@
         {
           "proposer": "Marko Kari",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ehdotan että määrärahaa ei myönnetä kenellekään ennen kuin hakukriteerit tarkennetaan sekä saadaan kriteereitä vastaavat hakemukset. Vastaesitys raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Marko Karin",
           "party": "kok"
         },
         {
           "proposer": "Urho Blom",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Elinvoimajaosto päättää 1 myöntää Life in Kirkkonummi -ryhmittymälle kotouttamisavustusmäärärahan 26000 euroa ja FC Kirkkonummelle 4000 euroa. 2 edellyttää, että Life in Kirkkonummi -ryhmittymä ja FC Kirkkonummi raportoivat elinvoimajaostolle määrärahan käytöstä tammikuussa 2025 siten, että raportista käy ilmi, miten elinvoimajaoston kalenterivuonna 2024 päivittämät ja edellyttämät kriteerit ovat toteutuneet. Hakijoita informoidaan päivitetyistä kriteereistä koskien vuotta 2025 6/2024 mennessä",
+          "source": "header",
+          "seconders": [
+            "Ville Salminen",
+            "Kaj Sjöblom",
+            "Anni-Mari Syväniemi",
+            "Marko Kari",
+            "Anna Presnukhina"
+          ],
+          "proposer_written": "Urho Blomin",
           "party": "kok"
         },
         {
           "proposer": "Sini Felipe",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Vuodesta 2025 alkaen hakemuksia varten suunnitellaan ja otetaan käyttöön lomake hakijoiden täytettäväksi avustusten hakua varten. Lomakkeessa on oltava selkeästi huomioitu kriteerit, avustuksen käyttösuunnitelma ja tavoitteet",
+          "source": "header",
+          "seconders": [
+            "Anni-Mari Syväniemi",
+            "Anna Presnukhina"
+          ],
+          "proposer_written": "Sini Felipen",
           "party": "sdp"
         }
       ]
@@ -186,8 +215,10 @@
         {
           "proposer": "Ville Salminen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Elinvoimajaosto päättää, että se: A) ei esitä kunnanhallitukselle ehdotettua sopimusta B) kehottaa välittömästi käynnistämään neuvottelut liiketoimintasiirron tekemiseksi, kuten mahdollisesti jo palkattujen henkilöiden (yritysneuvojat) siirtämiseksi Kirkkonummen organisaatioon, jonka kautta työllisyysalueen osapuolet yli ajan järjestävät nyt kyseessä olevien palveluiden järjestämisen ja tuottamisen (yritysneuvontapalvelut uusille ja olemassa oleville yrityksille sekä yritysten omistaja- ja sukupolvenvaihdokset). Reetta Hyvärisen esitys jättää asia pöydälle: Esitän asian jättämistä pöydälle ja ottamista käsittelyyn seuraavassa kokouksessa niin, että jaosto saa asiasta esittelyn valmistelija",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Ville Salmisen",
           "party": "ps"
         }
       ]

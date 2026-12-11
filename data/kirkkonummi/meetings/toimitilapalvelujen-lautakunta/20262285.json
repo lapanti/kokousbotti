@@ -71,8 +71,11 @@
         {
           "proposer": "Hannaleena Kuutilo",
           "kind": "vastaehdotus",
-          "text": "Mikäli väestönsuojassa on ns. tiiviysongelmia tulee ne saattaa ensisijaisesti kuntoon. Tiiviyskoe on tehty milloin viimeksi? Elina Utriainen kannatti Hannaleena Kuutilon vastaesitystä. Keskustelun jälkeen puheenjohtaja totesi yhteenvetona, että Hannaleena Kuutilon vastaesitystä käsitellään evästyksenä ja, että lautakunta pyytää sivistys- ja hyvinvointilautakunnan lausuntoa keskustan väestösuojan liikuntatilat, peruskorjaushankkeen tarveselvitykseen ja hankesuunnitelmaan ja muutoin lautakunta yksimielisesti palauttaa asia valmisteluun",
+          "text": "Mikäli väestönsuojassa on ns. tiiviysongelmia tulee ne saattaa ensisijaisesti kuntoon. Tiiviyskoe on tehty milloin viimeksi?",
           "source": "introduction",
+          "seconders": [
+            "Elina Utriainen"
+          ],
           "party": "kok"
         }
       ]

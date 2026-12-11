@@ -84,8 +84,12 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Lisätään sopimuksen kohtaan 4. Lähtökohdat ja kunnan esittämät tavoitteet asemakaavalle suunnittelualueella kolmannen tavoitteen loppuun \"sekä olemassaolevan asumisen tarpeet\". Lisäysehdotusta kannattivat Ronja Karkinen ja Teemu Kelkka",
+          "text": "Lisätään sopimuksen kohtaan 4. Lähtökohdat ja kunnan esittämät tavoitteet asemakaavalle suunnittelualueella kolmannen tavoitteen loppuun \"sekä olemassaolevan asumisen tarpeet\"",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Teemu Kelkka"
+          ],
           "party": "vihr"
         }
       ]
@@ -160,17 +164,32 @@
       "attachments": [],
       "proposals": [
         {
+          "proposer": "Ulf Kjerin",
+          "kind": "vastaehdotus",
+          "text": "Asuntomessujen tilannekatsaus syksyllä 2026. Kunnanvaltuustolle annetaan asuntomessujen tilannekatsaus syksyllä 2026. Valtuusto keskustelee asiasta ja antaa valtuudet neuvottelujen jatkamiseksi",
+          "source": "header",
+          "seconders": [
+            "Martin Valtonen",
+            "Kim Liljequist"
+          ],
+          "proposer_written": "Ulf Kjerinin",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
+          "text": "Kunnanvaltuustolle annetaan asuntomessujen tilannekatsaus mahdollisimman pian. Valtuusto keskustelee asiasta ja tekee niiden pohjalta toimenpiteet. Ottaen myös huomioon jo kesäkuussa päättyneen sopimuksen. Hyväksyttiin yksimielisesti, että Ulf Kjerinin ja Teemu Kelkan muutosehdotuksia yhdistettiin. Ulf Kjerinin ja Teemu Kelkan yhdistettyä muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Teemu Kelkan",
+          "party": "kesk"
+        },
+        {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
           "text": "Kunnanvaltuustolle tuodaan Asuntomessuhankkeen varaussopimuksen päättyminen tiedoksi syksyllä 2026, ja samalla pohditaan lähialueiden jatkokehittämisen/kaavoittamisen eri vaihtoehtoja. Kim Liljequistin muutosehdotus raukesi kannattamattomana",
           "source": "introduction",
-          "party": "rkp"
-        },
-        {
-          "proposer": "Ulf Kjerin",
-          "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "seconders": [],
           "party": "rkp"
         }
       ]
@@ -245,8 +264,18 @@
         {
           "proposer": "Urho Blom",
           "kind": "vastaehdotus",
-          "text": "Kirkkonummi pitää erityisen tärkeänä sopimuspalokuntien toiminnan turvaamista tulevissa päätöksissä. Kirkkonummi kantaa huolta siitä, että toimintavalmius ei ole kehittynyt tavoitteiden mukaisesti ja riskiruudut ovat kehittyneet huonompaan suuntaan, johon on vaikuttanut osaltaan paloasemahankkeiden viivästyminen. Kirkkonummi kiirehtii Masalan ja Veikkolan pelastusasemien toteuttamista. Lisäysehdotusta kannattivat Teemu Kelkka, Sini Felipe, Martin Valtonen, Anna Sahiluoma, Sanni Jäppinen, Kim Åström, Anneli Granström ja Viveca Lindgren",
+          "text": "Kirkkonummi pitää erityisen tärkeänä sopimuspalokuntien toiminnan turvaamista tulevissa päätöksissä. Kirkkonummi kantaa huolta siitä, että toimintavalmius ei ole kehittynyt tavoitteiden mukaisesti ja riskiruudut ovat kehittyneet huonompaan suuntaan, johon on vaikuttanut osaltaan paloasemahankkeiden viivästyminen. Kirkkonummi kiirehtii Masalan ja Veikkolan pelastusasemien toteuttamista",
           "source": "introduction",
+          "seconders": [
+            "Teemu Kelkka",
+            "Sini Felipe",
+            "Martin Valtonen",
+            "Anna Sahiluoma",
+            "Sanni Jäppinen",
+            "Kim Åström",
+            "Anneli Granström",
+            "Viveca Lindgren"
+          ],
           "party": "kok"
         }
       ]

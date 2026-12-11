@@ -69,7 +69,36 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20262327-3-142886.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "ponsiehdotus",
+          "text": "Jos kunta päättää talousarvioneuvotteluissa ja vuoden 2027 talousarviossa jatkaa varhaiskasvatuksen ja esiopetuksen ei-lakisääteisten kuraattori- ja psykologipalveluiden järjestämistä, toiminnan tulee kattaa sekä suomen- että ruotsinkielisten yksiköiden lapset yhdenvertaisesti siten, että palvelujen sisältö ja kelpoisuusvaatimukset ovat samat molemmille kieliryhmille",
+          "source": "introduction",
+          "seconders": [
+            "Anna Aintila",
+            "Hans Hedberg",
+            "Viveca Lahti",
+            "Stefan Gustafsson",
+            "Fredrik Kock",
+            "Annika Eriksson",
+            "Matilda Björkqvist",
+            "Martin Valtonen",
+            "Jukka Lahti",
+            "Thomas Vasenius",
+            "Henri Taussi",
+            "Oona Ylitolonen",
+            "Kim Liljequist",
+            "Miika Engström",
+            "Lauri Valli",
+            "Minna Enqvist",
+            "Birkitta Salonen",
+            "Sofia Björkroth",
+            "Kim Åström"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20262327-4",
@@ -268,7 +297,32 @@
         "ref": "9/2026",
         "proposer": "ltuustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   RKP / Kim Liljequist",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Miika Engström",
+          "Hans Hedberg",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Viveca Lahti",
+          "Lauri Lavanti",
+          "Viveca Lindgren",
+          "Anna Sahiluoma",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Matilda Björkqvist",
+          "Annika Eriksson",
+          "Stefan Gustafsson"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Kim Liljequistin lisäksi Anna Aintila, Sofia Björkroth, Urho Blom, Miika Engström, Hans Hedberg, Ulf Kjerin, Fredrik Kock, Viveca Lahti, Lauri La",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 9\n1 Valtuustoaloite 9-2026, Ruotsinkielisen keskustelukerhon perustaminen Kirkkonummen kuntaan - Fullmäktigemotion 9-2026, Grundande av en svenskspråkig diskussionsklubb i Kyrkslätts kommun (pdf 1.83 mb) Kokousasian teksti Valtuustoaloite 9/2026: Ruotsinkielisen keskustelukerhon perustaminen Kirkkonummen kuntaan Kunnanvaltuusto 15.06.2026 § 54 523/01.00.00/2026",
@@ -299,7 +353,28 @@
         "ref": "10/2026",
         "proposer": "tteen kunnanhallitukselle valmisteltavaksi.   Selostus   Kirkkonummen SDP:n valtuustoryhmä",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Anna Aintila",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Fredrik Kock",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Matilda Björkqvist",
+          "Annika Eriksson",
+          "Paula Oittinen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anna Aintila, Minna Enqvist, Sini Felipe, Johanna Fleming, Ronja Karkinen, Noora Kettunen, Fredrik Kock, Jukka Lahti, Vi",
+        "first_signers": []
       },
       "sections": {
         "liitteet": "Numero Otsikko 10\n1 Valtuustoaloite 10-2026, Perusteettomien määräaikaisten työsuhteiden kieltäminen Kirkkonummen kunnassa - Fullmäktigemotion 10-2026, Förbud mot ogrundade visstidsanställningar i Kyrkslätts kommun (pdf 1.82 mb) Kokousasian teksti Valtuustoaloite 10/2026: Perusteettomien määräaikaisten työsuhteiden kieltäminen Kirkkonummen kunnassa Kunnanvaltuusto 15.06.2026 § 55 530/01.00.00/2026",

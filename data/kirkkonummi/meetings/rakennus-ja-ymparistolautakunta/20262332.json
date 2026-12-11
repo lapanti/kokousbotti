@@ -119,8 +119,13 @@
         {
           "proposer": "Pekka Mutanen",
           "kind": "vastaehdotus",
-          "text": "”Lautakunta päättää hyväksyä kirkkonummen seurakuntayhtymän oikaisuvaatimuksen päivämäärällä 12.1.2026 ja muuttaa alkuperäistä päätöstä siten, että purkamislupa hakemuksen mukaisesti myönnetään.” Vastaesitystä kannattivat Toni Lehtinen, Oona Ylitolonen ja Jari Palosaari. Vastaesitystä ei kuitenkaan kannatettu yksimielisesti, joten siitä oli äänestettävä",
+          "text": "”Lautakunta päättää hyväksyä kirkkonummen seurakuntayhtymän oikaisuvaatimuksen päivämäärällä 12.1.2026 ja muuttaa alkuperäistä päätöstä siten, että purkamislupa hakemuksen mukaisesti myönnetään.”",
           "source": "introduction",
+          "seconders": [
+            "Toni Lehtinen",
+            "Oona Ylitolonen",
+            "Jari Palosaari"
+          ],
           "party": "rkp"
         }
       ]

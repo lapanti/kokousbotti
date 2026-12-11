@@ -497,10 +497,29 @@
       ],
       "proposals": [
         {
+          "proposer": "Saara Brax",
+          "kind": "evastysehdotus",
+          "text": "e i saanut kannatusta, joten se raukesi. 11. Saara Brax in evästysehdotus : Lautakunta päättää evästää tulevia kaavoitusohjelmia ja -kaavoituskatsauksia laadittavan siten, että tiiviimpää asutusta sisältävien hankkeiden kuvauksissa arvioidaan liikenneyhteyksien toimivuutta joukkoliikenteen osalta erityisen tarkasti. Raskaampaa massoittelua varten joukkoliikenteen tulee olla sujuvaa. Jos joukkoliikenteen sujuvuutta ei pystytä varmistamaan kohtuullisin resurssein, tulee alueella suosia pientalorakentamista",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Saara Braxin",
+          "party": "kok"
+        },
+        {
+          "proposer": "Saara Brax",
+          "kind": "evastysehdotus",
+          "text": "ei saanut kannatusta, joten se raukesi. 1 2 . Te e mu Kelk an vastae hdotu s : Hauklammen asemakaava nostetaan odotuskorista toteutuskoriin vuodelle 2024",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Saara Braxin",
+          "party": "kok"
+        },
+        {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         },
         {
@@ -508,6 +527,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         },
         {
@@ -515,20 +535,28 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "rkp"
         },
         {
-          "proposer": "Saara Brax",
-          "kind": "evastysehdotus",
+          "proposer": "Teemu Kelkka",
+          "kind": "vastaehdotus",
           "text": null,
           "source": "order",
-          "party": "kok"
+          "seconders": [
+            "Aleksander Polkko",
+            "Saara Brax"
+          ],
+          "party": "kesk"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         },
         {
@@ -536,6 +564,9 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -882,6 +913,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         },
         {
@@ -889,6 +921,11 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Saara Brax",
+            "Pekka Jäppinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -989,6 +1026,7 @@
           "kind": "vastaehdotus",
           "text": "muistutuksen vastineeseen. \" Alue ei kuulu suunnittelualueeseen. Ely-keskus vastaa tiealueen puuston karsimisesta. Kunnasta ollaan olla yhteydessä Ely-keskukseen.\"",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

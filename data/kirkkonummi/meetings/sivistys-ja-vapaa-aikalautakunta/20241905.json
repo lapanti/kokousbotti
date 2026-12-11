@@ -129,7 +129,50 @@
         "ref": "3/2024",
         "proposer": "Kirkkonummen Vihreät ja ensimmäisinä allekirjoittajina Miisa Jeremejew ja Johanna Fleming",
         "party": "vihr",
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Miisa Jeremejewin",
+          "Johanna Flemingin"
+        ],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Saara Huhmarniemi",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Aku Leijala",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Ville Salminen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Nina Bogatenko",
+          "Anna-Mari Toikka",
+          "Patrik Lundell",
+          "Arttu Lankinen",
+          "Jani Kähkönen"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Miisa Jeremejewin ja Johanna Flemingin lisäksi seuraavat valtuutetut ja varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Urho Blom, Jani Ekman, Sini Felipe, Marjut Frantsi-Lankia, Anneli G",
+        "first_signers": [
+          "Miisa Jeremejew",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 3_2024 Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi Vastaus valtuustoaloitteeseen 3/2024: Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi Sivistys- ja vapaa-aikalautakunta 12.12.2024 § 75 231/01.00.00/2024",
@@ -152,7 +195,21 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241905-6-116549.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "palautusehdotus",
+          "text": "Esitän, että aloite palautetaan uudelleenkäsittelyyn, jossa kattavammin vastataan itse aloitteeseen. - Inkluusio on keskeinen osa varhaiskasvatusta ja avustajien jatkuva läsnäolo on keskeinen osa varhaiskasvatusta ja välttämätöntä turvallisuuden ja yhdenvertaisuuden takaamiseksi. - Aloitteessa esitetään, että kaikille varhaiskasvatukseen osallistuville pitäisi antaa mahdollisuus osallistua tasavertaisesti ruokailuhetkeen - Tämä malli ei vahvista veto- ja pitovoimaa - Verotusoikeuden tulisi koskea kaikkia aikuisia, jotka osallistuvat ruokailuhetkeen - Kasvatuksellisesti on suositeltavaa, että lasten kanssa aterioivat aikuiset syövät samaa ruokaa lasten kanssa - Vastauksessa ei ole pohdittu kustannuksia, jos mahdollistettaisiin koko henkilöstölle tämä etu",
+          "source": "introduction",
+          "seconders": [
+            "Tero Suominen",
+            "Patrik Lundell",
+            "Birkitta Salonen",
+            "Martin Valtonen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241905-7",
@@ -367,8 +424,18 @@
         {
           "proposer": "Heidi Castrén",
           "kind": "vastaehdotus",
-          "text": "Siirretään hakemusten viimeistä jättöpäivämäärä 08.1.25. Esitystä kannattivat Anna-Mari Toikka, Sea Eklund, Kari Virtanen, Mikko Elfving, Birkitta Salonen, Sanna Andersén, Tero Suominen ja Patrik Lundell. Lautakunta hyväksyi muutosesityksen yksimielisesti",
+          "text": "Siirretään hakemusten viimeistä jättöpäivämäärä 08.1.25",
           "source": "introduction",
+          "seconders": [
+            "Anna-Mari Toikka",
+            "Sea Eklund",
+            "Kari Virtanen",
+            "Mikko Elfving",
+            "Birkitta Salonen",
+            "Sanna Andersén",
+            "Tero Suominen",
+            "Patrik Lundell"
+          ],
           "party": "kok"
         }
       ]
@@ -427,7 +494,20 @@
         "ref": "11/2020",
         "proposer": "Valtuutettu Irja Bergholm",
         "party": null,
-        "name": "Irja Bergholm"
+        "name": "Irja Bergholm",
+        "first_signers_written": [
+          "Irja Bergholmin"
+        ],
+        "cosigners": [
+          "Ulf Kjerin",
+          "Johanna Fleming",
+          "Saara Huhmarniemi",
+          "Krista Petäjäjärvi"
+        ],
+        "signers_evidence": "Aloitteen olivat Irja Bergholmin lisäksi allekirjoittaneet seuraavat valtuutetut: Ulf Kjerin, Johanna Fleming, Saara Huhmarniemi ja Krista Petäjäjärvi. Päätös Kunnanvaltuusto päätti lähettää",
+        "first_signers": [
+          "Irja Bergholm"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 11_2020 Liikkumisstrategian laatiminen Kirkkonummen kuntaan Vastaus valtuustoaloitteeseen 11/2020: Liikkumisstrategian laatiminen Kirkkonummen kuntaan Sivistys- ja vapaa-aikalautakunta 12.12.2024 § 85 1142/12.04.00/2020",
@@ -462,7 +542,41 @@
         "ref": "27/2021",
         "proposer": "Krista Petäjäjärvi",
         "party": null,
-        "name": "Krista Petäjäjärvi"
+        "name": "Krista Petäjäjärvi",
+        "first_signers_written": [
+          "Krista Petäjäjärven"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Ville Salminen",
+          "Jukka Ylikoski",
+          "Urho Blom",
+          "Anna Sahiluoma",
+          "Josephine Frimodig",
+          "Anna Aintila",
+          "Tony Björk",
+          "Carl-Johan Kajanti",
+          "Martin Valtonen",
+          "Markus Myllyniemi",
+          "Miisa Jeremejew",
+          "Reetta Hyvärinen",
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Noora Piili",
+          "Pekka Oksanen",
+          "Sini Felipe",
+          "Tero Suominen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Maarit Orko",
+          "Anna-Mari Toikka",
+          "Ronja Karkinen"
+        ],
+        "signers_evidence": "Krista Petäjäjärven lisäksi valtuustoaloitteen allekirjoittivat seuraavat valtuutetut: Piia Aallonharja, Anneli Granström,Ville Salminen, Jukka Ylikoski, Urho Blom, Anna Sahiluoma, Josephine Frimodig, Anna A",
+        "first_signers": [
+          "Krista Petäjäjärvi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 27_2021 Graffitiseinä kuntakeskuksen alueelle Vastaus valtuustoaloitteeseen 27/2021: Graffitiseinä kuntakeskuksen alueelle Sivistys- ja vapaa-aikalautakunta 12.12.2024 § 86 1220/10.03.01.02/2021",
@@ -497,7 +611,30 @@
         "ref": "3/2022",
         "proposer": "Markus Myllyniemi ja Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Markus Myllyniemen"
+        ],
+        "cosigners": [
+          "Sanni Jäppinen",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Maarit Orko",
+          "Miisa Jeremejew",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Ville Salminen",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Katja Ylisiurua",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström"
+        ],
+        "signers_evidence": "Aloitteen oli Markus Myllyniemen lisäksi allekirjoittaneet seuraavat valtuutetut: Sanni Jäppinen, Saara Huhmarniemi, Ronja Karkinen, Elina Kärkimaa, Maarit Orko, Miisa Jeremejew, Johanna Fleming, Joseph",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 3_2022 Jääkenttien ja -ratojen ylläpito vapaaehtoisvoimin Vastaus valtuustoaloitteeseen 3/2022: Jääkenttien ja -ratojen ylläpito vapaaehtoisvoimin Sivistys- ja vapaa-aikalautakunta 12.12.2024 § 87 145/10.03.01.03/2022",
@@ -532,7 +669,47 @@
         "ref": "17/2022",
         "proposer": "kunnanhallitukselle valmisteltavaksi.   Selostus   Valtuutettu Markus Myllyniemi (Vihreät)",
         "party": "vihr",
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [
+          "Minna Hakapään",
+          "Antti Kilapan",
+          "Noora Piilin",
+          "Antti Salosen"
+        ],
+        "cosigners": [
+          "Hannu Valtanen",
+          "Marko Kari",
+          "Matti Kaurila",
+          "Liisa Kosonen",
+          "Kim Åström",
+          "Kari Virtanen",
+          "Timo Haapaniemi",
+          "Jani Ekman",
+          "Jussi Määttä",
+          "Urho Blom",
+          "Hans Hedberg",
+          "Ulf Kjerin",
+          "Jenny Mäkinen",
+          "Anna Aintila",
+          "Tony Björk",
+          "Linda Basilier",
+          "Stefan Gustafsson",
+          "Martin Valtonen",
+          "Kim Liljequist",
+          "Aku Leijala",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Tero Suominen",
+          "Elina Kärkimaa",
+          "Henri Annila"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Minna Hakapään, Antti Kilapan, Noora Piilin ja Antti Salosen lisäksi seuraavat valtuutetut ja varavaltuutetut: Hannu Valtanen, Marko Kari, Matti Kaurila, Liisa Kosonen, Kim Åström, Kari Virtanen, Timo Haapaniemi, Jani Ekman, Jussi",
+        "first_signers": [
+          "Minna Hakapää",
+          "Antti Kilappa",
+          "Noora Piili",
+          "Antti Salonen"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 17_2022 Pitkä hiihtolatu Kirkkonummelle S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 1_2023 Koiraladun toteuttaminen Kirkkonummelle S-VL 12.12.2024 oheismateriaali_Valtuustoaloite 2_2024 Kirkkonummen hiihtomahdollisuuksien parantamiseksi Vastaukset valtuustoaloitteisiin 17/2022: Pitkä hiihtolatu Kirkkonummelle, 1/2023: Koiraladun toteuttaminen Kirkkonummelle ja 2/2024: Kirkkonummen hiihtomahdollisuuksien parantamiseksi Sivistys- ja vapaa-aikalautakunta 12.12.2024 § 88 230/10.03.01.02/2024",

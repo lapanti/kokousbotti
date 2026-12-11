@@ -176,8 +176,26 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Sivun 10 ensimmäisen kappaleen loppuun lisäys; (Kaurila Matti): Harkinnan mukaan maanalaisia viivytysrakenteita ei tarvitse toteuttaa, mikäli viivytys edellyttäisi hulevesipumppaamon rakentamista, sen toteutus edellyttäisi huomattavaa louhintaa, viivytysrakenteen toteuttaminen aiheuttaisi rakennukselle kosteusvaurioriskin tai rakennus sijaitsee lähellä merta. Vastaehdotusta kannattivat Marko Kari, Lauri Valli, Piia Aallonharja, Jani Kähkönen, Miika Engström, Kim Liljequist, Ulf Kjerin, Fredrik Kock, Thomas Vasenius, Timo Haapaniemi, Anneli Granström, Heidi Castrén, Sofia Björkroth, Viveca Lindgren, Jani Ekman ja Sami Ragnell. Vastaehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiata on äänestettävä",
+          "text": "Sivun 10 ensimmäisen kappaleen loppuun lisäys; (Kaurila Matti): Harkinnan mukaan maanalaisia viivytysrakenteita ei tarvitse toteuttaa, mikäli viivytys edellyttäisi hulevesipumppaamon rakentamista, sen toteutus edellyttäisi huomattavaa louhintaa, viivytysrakenteen toteuttaminen aiheuttaisi rakennukselle kosteusvaurioriskin tai rakennus sijaitsee lähellä merta",
           "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Lauri Valli",
+            "Piia Aallonharja",
+            "Jani Kähkönen",
+            "Miika Engström",
+            "Kim Liljequist",
+            "Ulf Kjerin",
+            "Fredrik Kock",
+            "Thomas Vasenius",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Sofia Björkroth",
+            "Viveca Lindgren",
+            "Jani Ekman",
+            "Sami Ragnell"
+          ],
           "party": "kok"
         }
       ]
@@ -273,7 +291,21 @@
         "ref": "12/2025",
         "proposer": "valtuustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Viveca Lahti (SDP)",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Viveca Lahden"
+        ],
+        "cosigners": [
+          "Tuovi Ronkainen",
+          "Noora Kettunen",
+          "Tero Suominen",
+          "Minna Enqvist",
+          "Sini Felipe"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Viveca Lahden lisäksi seuraavat: Tuovi Ronkainen, Noora Kettunen, Tero Suominen, Minna Enqvist ja Sini Felipe. Navigointi Edellinen asia",
+        "first_signers": [
+          "Viveca Lahti"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: vesijumpat uimahallissa Valtuustoaloite 12/2025: vesijumpat uimahallissa Kunnanvaltuusto 01.09.2025 § 90 741/12.04.01/2025",
@@ -304,7 +336,31 @@
         "ref": "13/2025",
         "proposer": "onja Karkinen, Johanna Fleming, Maarit Orko, Sanni Jäppinen, Lauri Lavanti, Veera Väisänen",
         "party": null,
-        "name": "Veera Väisänen"
+        "name": "Veera Väisänen",
+        "first_signers_written": [
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Johanna Fleming",
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Lauri Lavanti"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Noora Kettunen",
+          "Marjut Frantsi-Lankia",
+          "Matti Kaurila",
+          "Minna Enqvist"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Vihreä valtuustoryhmän (Miisa Jeremejew, Saara Huhmarniemi, Ronja Karkinen, Johanna Fleming, Maarit Orko, Sanni Jäppinen, Lauri Lavanti, Veera Väisänen) lisäksi seuraavat: Piia Aallonharja, Noora Kettunen, Marjut Frantsi-Lankia, Matti Kaurila ja Minna Enqvist. Navigointi Edelline",
+        "first_signers": [
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Johanna Fleming",
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Lauri Lavanti"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko valtuustoaloite: koulujen pihojen avaaminen lasten iltapäiväkäyttöön Valtuustoaloite 13/2025: koulujen pihojen avaaminen lasten iltapäiväkäyttöön Kunnanvaltuusto 01.09.2025 § 91 742/12.00.01/2025",

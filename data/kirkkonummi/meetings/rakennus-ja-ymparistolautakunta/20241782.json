@@ -311,8 +311,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "”Rakennettu kerrosala tarkistetaan ja korjataan päätökseen.” Kerstin Grönqvist kannatti ehdotusta",
+          "text": "”Rakennettu kerrosala tarkistetaan ja korjataan päätökseen.”",
           "source": "introduction",
+          "seconders": [
+            "Kerstin Grönqvist"
+          ],
           "party": "vihr"
         }
       ]

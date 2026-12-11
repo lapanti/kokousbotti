@@ -294,7 +294,14 @@
         "ref": "18/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Irja Bergholm",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Vihreän valtuustoryhmän lisäksi valtuutettu Irja Bergholm ja Linda Basilier Päätös Kunnanvaltuusto lähettää aloitteen kunnanhallitukselle valmiste",
+        "first_signers": []
       }
     },
     {

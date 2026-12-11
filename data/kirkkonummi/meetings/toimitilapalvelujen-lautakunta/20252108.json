@@ -115,6 +115,7 @@
           "kind": "palautusehdotus",
           "text": "Annetusta aineistoista ei selvinnyt ajantasaiset ennusteet",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

@@ -325,8 +325,17 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "”Sivu 2, toinen kappale viimeinen lause pois ” Viihtyisä, kaupunkimaisesti rakennettu ympäristö tukee osaltaan palveluiden kehittymistä.” o Tilalle ” Viihtyisä, kaupunkimaisesti rakennettu alue Sundsbergintien ja Länsiväylän risteysalueen tuntumassa sekä pientalovaltaisesti rakennetut ympäristöt tukevat osaltaan palveluiden kehittymistä.” Sami Ragnell, Heidi Castrén, Jessica Dannbäck, Thomas Vasenius, Mervi Somervuori, Pinja Pekkarniemi ja Anneli Granström kannattivat ehdotusta. Ehdotusta kannatettiin yksimielisesti. Minna Hakapää poistui kokouksesta klo 19.00 pykälän esittelyn aikana Kaavoitusarkkitehti Anniina Lehtonen poistui kokouksesta pykälän käsittelyn jälkeen klo 19.52",
+          "text": "”Sivu 2, toinen kappale viimeinen lause pois ” Viihtyisä, kaupunkimaisesti rakennettu ympäristö tukee osaltaan palveluiden kehittymistä.” o Tilalle ” Viihtyisä, kaupunkimaisesti rakennettu alue Sundsbergintien ja Länsiväylän risteysalueen tuntumassa sekä pientalovaltaisesti rakennetut ympäristöt tukevat osaltaan palveluiden kehittymistä.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Heidi Castrén",
+            "Jessica Dannbäck",
+            "Thomas Vasenius",
+            "Mervi Somervuori",
+            "Pinja Pekkarniemi",
+            "Anneli Granström"
+          ],
           "party": "kok"
         }
       ]
@@ -575,7 +584,19 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252116-10-127769.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Pinja Pekkarniemi",
+          "kind": "vastaehdotus",
+          "text": "”Muutetaan lausunnon vastausta HSL:n kysymykseen a (s.2.) Alkuperäinen: “Kirkkonummen kunta pitää tärkeänä lipputulotavoitteen nostamista ja kuntaosuuksien pienentämistä. Kirkkonummi kannattaa esitetyn 6,4 % lippujen hintojen korotuksia ja siten, että vähintään vastaavan verran nostetaan Kirkkonummelta käytettävien ABCD, BCD, BD ja D-vyöhykkeiden hintoja. Lippujen hintojen korotukset tulisi kohdistaa kaikkien vyöhykkeiden lippujen hintoihin. Kirkkonummi muistuttaa, että vuonna 2020 laskettiin lippujen hintoja ja vuonna 2023 laskettiin vielä pitkien matkojen lippujen hintoja, millä on ollut negatiivinen vaikutus kehyskuntien ja Kirkkonummen kuntaosuuksiin.” Muutettu: “Kirkkonummi pitää kannatettavana HSL:n strategista tavoitetta käyttäjämäärien kasvattamisesta. Kirkkonummi toteaa, että alustavan toiminta- ja taloussuunnitelman liitteenä toimitetussa taulukossa vaihtoehtoisista hinnoittel",
+          "source": "introduction",
+          "seconders": [
+            "Mervi Somervuori",
+            "Jukka Lahti"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20252116-11",
@@ -617,9 +638,19 @@
         {
           "proposer": "Sami Ragnell",
           "kind": "vastaehdotus",
-          "text": "”Lisätään kohtaan 2. Eduksi luetaan kokemus elinkeinoelämästä.” Matti Kaurila, Heidi Castrén, Thomas Vasenius, Mervi Somervuori, Jessica Dannäck ja Pinja Pekkarniemi kannattivat ehdotusta. Ehdotusta kannatettiin yksimielisesti",
+          "text": "”Lisätään kohtaan 2. Eduksi luetaan kokemus elinkeinoelämästä.”",
           "source": "introduction",
-          "party": "kok"
+          "seconders": [
+            "Matti Kaurila",
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Mervi Somervuori",
+            "Pinja Pekkarniemi"
+          ],
+          "party": "kok",
+          "unresolved": [
+            "Jessica Dannäck"
+          ]
         }
       ]
     },

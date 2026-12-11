@@ -131,8 +131,14 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "lukuun 3 (suunnittelu): Kohdasta ” On erittäin kannatettavaa, että kiertotalouden edistäminen tuodaan lakiin mukaan. Olisi hyvä täsmentää puhtaiden ylijäämämaiden käyttöä eri tilanteissa ja esimerkiksi lisätä vaatimus, että käyttökelpoiset maa-ainekset tulee hyödyntää hankealueella sellaisenaan tai kohtuullisin toimin muokattuina. Myös kunnan vastuu puhtaiden ylijäämämaiden käytölle kunnan hankkeiden välillä tulisi olla vaatimuksena ja esimerkiksi ylijäämämaiden välivarastoinnille pitäisi luoda selkeät ja riittävän joustavat säännöt, jotta ajallisesti eriaikaan toteutuvien hankkeiden välillä voidaan puhtaita ylijäämämaita joustavasti hyödyntää. Sama voisi tietyin edellytyksin päteä myös purkujätteen kuten betonimurskeen hyödyntämiselle, jolloin joustavalla säädöspohjalla luodaan paremmat mahdollisuudet käyttää esimerkiksi julkisen rakennuksen purkamisesta syntyvä infrarakentamisessa kelv",
+          "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Urho Blom",
+            "Viveca Lindgren",
+            "Ulf Kjerin"
+          ],
           "party": "kok"
         }
       ]
@@ -192,7 +198,30 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20262319-7-142855.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Åström",
+          "kind": "palautusehdotus",
+          "text": "Palautus evästyksin (Åström Kim): Palautetaan valmisteluun tarkennettavaksi alla olevien evästysten pohjalta",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Viveca Lindgren",
+            "Ronja Karkinen",
+            "Kim Liljequist",
+            "Urho Blom"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "evastysehdotus",
+          "text": "Täydennetään ohjetta linjauksilla, joilla Kirkkonummen kunta huolehtii ihmisoikeus- ja ympäristövastuustaan sekä torjuu työperäistä hyväksikäyttöä ja harmaata taloutta. Kannatus: Sanni Jäppinen",
+          "source": "introduction",
+          "seconders": [],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20262319-8",
@@ -298,7 +327,54 @@
         "ref": "1/2026",
         "proposer": "ittaa valtuustoaloitteen kunnanhallitukselle valmisteltavaksi.   Selostus   Linda Basilier",
         "party": null,
-        "name": "Linda Basilier"
+        "name": "Linda Basilier",
+        "first_signers_written": [
+          "Linda Basilierin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Thomas Vasenius",
+          "Kim Liljequist",
+          "Matilda Björkqvist",
+          "Hans Hedberg",
+          "Josephine Frimodig",
+          "Oona Ylitolonen",
+          "Pauliina Kaaresvirta-Huhta",
+          "Suvi Tapio",
+          "Sami Ragnell",
+          "Kim Åström",
+          "Jani Ekman",
+          "Sofia Björkroth",
+          "Marko Kari",
+          "Heidi Castrén",
+          "Maiju Kiukas",
+          "Piia Aallonharja",
+          "Miika Engström",
+          "Urho Blom",
+          "Henri Taussi",
+          "Annika Eriksson",
+          "Fredrik Kock",
+          "Martin Valtonen",
+          "Viveca Lahti",
+          "Minna Hakapää",
+          "Lauri Valli",
+          "Noora Piili",
+          "Minna Enqvist",
+          "Edla Niemi",
+          "Johanna Fleming",
+          "Maarit Orko",
+          "Ronja Karkinen",
+          "Saara Huhmarniemi",
+          "Lauri Lavanti",
+          "Miisa Jeremejew",
+          "Jukka Lahti",
+          "Sanni Jäppinen",
+          "Tony Björk"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Linda Basilierin lisäksi Anna Aintila, Thomas Vasenius, Kim Liljequist, Matilda Björkqvist, Hans Hedberg, Josephine Frimodig, Oona Ylitolonen, Pa",
+        "first_signers": [
+          "Linda Basilier"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite 1 - 2026, sivistyksen talo Lyyran nimi ruotsiksi (pdf 696.07 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 1/2026: Sivistyksen talo Lyyran nimi ruotsiksi, Kv Kunnanhallitus 04.05.2026 § 137 87/12.00.00/2026",
@@ -336,7 +412,16 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Åström",
+          "kind": "evastysehdotus",
+          "text": "Edustajaksi Anna Sahiluoma Evästys: Kirkkonummen kunta kiinnittää huomionsa ja huolensa HSL:n kohoaviin infrakorvauskustannuksiin sekä infran hallinto- ja ylläpitokustannuksiin ja kiirehtii muutosta Infrakorvauskustannusten jakautumiseen oikeudenmukaisemmalla tavalla siten, että ns. isäntäkunnan hyöty kaavoitukseen liittyen huomioitaisiin korvausmenettelyssä nykyistä paremmin. Kannatukset: Viveca Lindgren, Sanni Jäppinen, Kim Liljequist, Antti Kilappa, Urho Blom ja Ronja Karkinen",
+          "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20262319-13",
@@ -395,8 +480,17 @@
         {
           "proposer": "Urho Blom",
           "kind": "palautusehdotus",
-          "text": "Kunnantalon tilojen hyödyntäminen on kannatettavaa. Muilta osin annettu tieto ei ole riittävää perustellun ennakkokäsityksen muodostamiseksi. Kunnanhallitus kehottaa yhtiötä toimittamaan lisätietoja sopimusasiassa ennakkokäsityksen antamiseksi. Palautusehdotusta kannattivat Viveca Lindgren, Martin Valtonen, Antti Kilappa, Kim Åström, Kim Liljequist, Ulf Kjerin ja Sari Haapasaari",
+          "text": "Kunnantalon tilojen hyödyntäminen on kannatettavaa. Muilta osin annettu tieto ei ole riittävää perustellun ennakkokäsityksen muodostamiseksi. Kunnanhallitus kehottaa yhtiötä toimittamaan lisätietoja sopimusasiassa ennakkokäsityksen antamiseksi",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Martin Valtonen",
+            "Antti Kilappa",
+            "Kim Åström",
+            "Kim Liljequist",
+            "Ulf Kjerin",
+            "Sari Haapasaari"
+          ],
           "party": "kok"
         }
       ]

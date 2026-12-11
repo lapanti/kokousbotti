@@ -105,16 +105,25 @@
         {
           "proposer": "Anita Forssén",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
-          "party": "rkp"
+          "text": "Henkilöstöjaosto evästää vt. henkilöstöjohtajaa ja työntekijöiden edustajia pyrkimään vielä paikalliseen sopimukseen. Jos asia ei selkeästi etene, työntekijöiden edustajia pyydetään henkilöstöjaoston kesäkuun kokoukseen keskustelemaan asiasta. Jäsen Anita Forssénin evästys raukesi kannattamattomana",
+          "source": "introduction",
+          "seconders": [],
+          "party": "rkp",
+          "proposer_written": "Forssén Anita"
         },
         {
           "proposer": "Kati Kaihlaranta",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
-          "party": "vas"
+          "text": "Henkilöstöjaosto evästää vt. henkilöstöjohtajaa ja työntekijöiden edustajia pyrkimään vielä paikalliseen sopimukseen. Työntekijöiden edustajia pyydetään esittelemään asia henkilöstöjaostolle, jos paikallista sopimusta ei saavuteta",
+          "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen",
+            "Tarja Siivonen",
+            "Maarit Orko",
+            "Jyki Grönlund"
+          ],
+          "party": "vas",
+          "proposer_written": "Kaihlaranta Kati"
         }
       ]
     },

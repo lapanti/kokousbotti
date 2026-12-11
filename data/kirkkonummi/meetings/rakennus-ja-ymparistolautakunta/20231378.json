@@ -136,8 +136,15 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "\" Tilapäinen rakennuslupa johtuu siitä, että seura on joutunut väistämään harjoitustiloistaan rakennustöiden ajaksi. Tilapäiselle rakennusluvalle ei ole mahdollista saada jatkoa. Tämän vuoksi rakennus- ja ympäristölautakunta pyytää kuntaa huolehtimaan siitä, että seura pääsee palaamaan entisiin harjoitustiloihin välittömästi rakennushankkeen päätyttyä.\" Evästysehdotusta kannattivat Mikko Elfving, Henri Annila, Edla Niemi, Leena Virkki ja Kerstin Grönqvist",
+          "text": "\" Tilapäinen rakennuslupa johtuu siitä, että seura on joutunut väistämään harjoitustiloistaan rakennustöiden ajaksi. Tilapäiselle rakennusluvalle ei ole mahdollista saada jatkoa. Tämän vuoksi rakennus- ja ympäristölautakunta pyytää kuntaa huolehtimaan siitä, että seura pääsee palaamaan entisiin harjoitustiloihin välittömästi rakennushankkeen päätyttyä.\"",
           "source": "introduction",
+          "seconders": [
+            "Mikko Elfving",
+            "Henri Annila",
+            "Edla Niemi",
+            "Leena Virkki",
+            "Kerstin Grönqvist"
+          ],
           "party": "vihr"
         }
       ]

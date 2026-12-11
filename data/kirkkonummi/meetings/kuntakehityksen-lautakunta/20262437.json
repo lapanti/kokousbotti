@@ -126,13 +126,21 @@
           "kind": "palautusehdotus",
           "text": "Lautakunta päättää palauttaa suunnitelman uudelleen valmisteluun siten, että lämmitettävät yleiset alueet jätetään lämmittämättä. Lisäksi tutkitaan vaihtoehtoa, jossa lisätään katuvihreää ja puita. Matti Kaurila veti palautusehdotuksensa pois. Käsittelyn aikana",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         },
         {
           "proposer": "Pinja Pekkarniemi",
           "kind": "vastaehdotus",
-          "text": "Lautakunta siirtää asian käsittelyn seuraavaan kokoukseen, jonne tuodaan kustannuslaskelmat eri osa-alueista (sulanapito, hulevedet jne.) Mervi Somervuori, Sami Ragnell, Matti Kaurila, Heidi Castrén ja Anneli Granström kannattivat muutosehdotusta",
+          "text": "Lautakunta siirtää asian käsittelyn seuraavaan kokoukseen, jonne tuodaan kustannuslaskelmat eri osa-alueista (sulanapito, hulevedet jne.)",
           "source": "introduction",
+          "seconders": [
+            "Mervi Somervuori",
+            "Sami Ragnell",
+            "Matti Kaurila",
+            "Heidi Castrén",
+            "Anneli Granström"
+          ],
           "party": "vihr"
         }
       ]
@@ -225,8 +233,13 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": "”Kuntakehityksen lautakunta päättää palauttaa suunnitelman uudelleen valmisteltavaksi siten, että hankkeen suunnitelman kustannusarvio ei saisi ylittää 1,7 milj. €.” Sami Ragnell, Jessica Dannbäck ja Thomas Vasenius kannattivat ehdotusta",
+          "text": "”Kuntakehityksen lautakunta päättää palauttaa suunnitelman uudelleen valmisteltavaksi siten, että hankkeen suunnitelman kustannusarvio ei saisi ylittää 1,7 milj. €.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Jessica Dannbäck",
+            "Thomas Vasenius"
+          ],
           "party": "kok"
         }
       ]
@@ -344,8 +357,12 @@
         {
           "proposer": "Thomas Vasenius",
           "kind": "vastaehdotus",
-          "text": "”Ehdotan että maaliskuun kokous aikaistetaan viikolla, eli pidettäisiin 11.3.2027” Matti Kaurila ja Mervi Somervuori kannattivat ehdotusta. Kuntakehityksen lautakunta hyväksyi ehdotuksen yksimielisesti",
+          "text": "”Ehdotan että maaliskuun kokous aikaistetaan viikolla, eli pidettäisiin 11.3.2027”",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Mervi Somervuori"
+          ],
           "party": "rkp"
         }
       ]

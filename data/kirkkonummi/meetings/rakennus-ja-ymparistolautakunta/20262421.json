@@ -338,7 +338,18 @@
           }
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "”Lupaa ei myönnetä ennen kuin hankkeelle pakollinen YVA-arviointi on tehty. Luvitettava halli rakennetaan uuden kaapelivalmistustornin tuotteiden laatutestaukseen. Kyseinen lastaushalli on tehtaan lastauslaiturin kanssa toiminnallisesti samaa kokonaisuutta: lastauslaituria ei tarvittaisi ilman tehdasta ja tehdas ei voisi tuottaa merikaapelia ilman lastauslaituria. Rakennusluvan yhteys lastauslaituriin käy ilmi myös hakemuksesta, jossa todetaan, että “Uuden kaapelivalmistustornin valmistuttua uuden sukupolven tuotteen on tilaajien vaatimusten mukaan laatutestattava.” Lupa- ja valvontavirasto on antamallaan lausunnolla 2.4.2026 edellyttänyt lastauslaiturilta YVA-menettelyä, sillä hanke on suoraan YVA-lain liitteen I kohta 9 f mukainen hanke, jossa YVA-menettely on pakollinen. YVA-lain 15 §:n mukaan arvioinnin on oltava käytettävissä 25 §:n mukaista lupa-asiaa ratkaistaessa. YVA-direktiivi",
+          "source": "introduction",
+          "seconders": [
+            "Minna Elo"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20262421-12",

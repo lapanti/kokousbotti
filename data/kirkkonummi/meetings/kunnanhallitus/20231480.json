@@ -447,15 +447,21 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "poydallepanoehdotus",
-          "text": "Pöydällepanoa kannatti Markus Myllyniemi. Pöydällepanoa ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": null,
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Esitän, että vastoin Åströmin esitystä edustajien poliittisia painotuksia ei muuteta, vaan Yhdyskuntatekniikan lautakunnan varaedustajana jatkaa Saara Huhmarniemi. Saara Huhmarniemen esitystä kannatti Markus Myllyniemi. Esityksiä ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Esitän, että vastoin Åströmin esitystä edustajien poliittisia painotuksia ei muuteta, vaan Yhdyskuntatekniikan lautakunnan varaedustajana jatkaa Saara Huhmarniemi",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi"
+          ],
           "party": "vihr"
         }
       ]

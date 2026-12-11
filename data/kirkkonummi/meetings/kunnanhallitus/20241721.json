@@ -118,8 +118,15 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": "Kunnanhallitus evästää tutkimaan asemakaavoituksessa vaihtoehtoa, jossa Navalan kartanolle rakennettava katuyhteys toteutetaan myös nykyisen yhteyden mukaisesti Kapakkatien kautta. Evästysehdotusta kannattivat Anna Sahiluoma, Timo Haapaniemi, Piia Aallonharja, Anneli Granström ja Markus Myllyniemi",
+          "text": "Kunnanhallitus evästää tutkimaan asemakaavoituksessa vaihtoehtoa, jossa Navalan kartanolle rakennettava katuyhteys toteutetaan myös nykyisen yhteyden mukaisesti Kapakkatien kautta",
           "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Markus Myllyniemi"
+          ],
           "party": "kok"
         }
       ]

@@ -131,8 +131,11 @@
         {
           "proposer": "Jukka Ylikoski",
           "kind": "vastaehdotus",
-          "text": "VASTAESITYS kohtaan2. Esitän, että Kirkkonummen Vesi ei avusta Kylmälän vesiosuuskuntaa nyt esitetyllä tai millään muullakaan tavalla. Kirkkonummen vesi pidättäytyy perintätoimista 30.4.2024 saakka. Urho Blom kannatti esitystä",
+          "text": "VASTAESITYS kohtaan2. Esitän, että Kirkkonummen Vesi ei avusta Kylmälän vesiosuuskuntaa nyt esitetyllä tai millään muullakaan tavalla. Kirkkonummen vesi pidättäytyy perintätoimista 30.4.2024 saakka",
           "source": "introduction",
+          "seconders": [
+            "Urho Blom"
+          ],
           "party": "ps"
         }
       ]

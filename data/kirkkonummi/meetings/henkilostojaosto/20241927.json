@@ -63,7 +63,21 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241927-3-117806.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "evastysehdotus",
+          "text": "Lisätään koulutussuunnitelmaan jo olemassa olevat pakolliset yleiset koulutukset, kuten esimerkiksi tietoturva- ja -suojakoulutus",
+          "source": "introduction",
+          "seconders": [
+            "Maija Jäntti",
+            "Kati Kaihlaranta",
+            "Arttu Lankinen",
+            "Jyki Grönlund"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241927-4",

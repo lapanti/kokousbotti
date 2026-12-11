@@ -64,7 +64,7 @@
             "Åström Kim",
             "Orko Maarit",
             "Haapaniemi Timo",
-            "Pekka M"
+            "Pekka M. Sinisalo"
           ],
           "ei": [
             "Adlercreutz Anders",
@@ -99,13 +99,18 @@
             "Juuti Katja"
           ],
           "tyhja": [],
+          "totals": {
+            "jaa": 20,
+            "ei": 30,
+            "tyhja": 0
+          },
           "parties": {
             "jaa": {
               "kok": 8,
               "ps": 6,
               "rkp": 4,
               "vihr": 1,
-              "tuntematon": 1
+              "prok": 1
             },
             "ei": {
               "rkp": 8,
@@ -186,6 +191,11 @@
             "Adlercreutz Anders"
           ],
           "tyhja": [],
+          "totals": {
+            "jaa": 29,
+            "ei": 21,
+            "tyhja": 0
+          },
           "parties": {
             "jaa": {
               "kok": 9,
@@ -224,7 +234,25 @@
         "ref": "19/2021",
         "proposer": "Keskustan valtuustoryhmän puheenjohtaja Marjut Frantsi-Lankia",
         "party": "kesk",
-        "name": "Marjut Frantsi-Lankia"
+        "name": "Marjut Frantsi-Lankia",
+        "first_signers_written": [
+          "Marjut Frantsi-Lankian"
+        ],
+        "cosigners": [
+          "Miika Engström",
+          "Irja Bergholm",
+          "Krista Petäjäjärvi",
+          "Linda Basilier",
+          "Anni-Mari Syväniemi",
+          "Sanni Jäppinen",
+          "Maarit Orko",
+          "Outi Saloranta-Eriksson",
+          "Anna-Mari Toikka"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Marjut Frantsi-Lankian lisäksi seuraavat valtuutetut: Miika Engström, Irja Bergholm, Krista Petäjäjärvi, Linda Basilier, Anni-Mari Syväniemi, Sanni Jäppinen, Maarit Orko, Out",
+        "first_signers": [
+          "Marjut Frantsi-Lankia"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 19/2021: Järjestöystävällinen Kirkkonummi Vastaus valtuustoaloitteeseen 19/2021: Järjestöystävällinen Kirkkonummi Kunnanvaltuusto 30.01.2023 § 3 675/00.04.02/2021",
@@ -243,7 +271,62 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231341-3-53941.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "ponsiehdotus",
+          "text": "Kunnan tulee kartoittaa ja olla tietoinen, mitä palveluita yhdistykset tuottavat. Kun kunta kehittää palvelutarjontaansa on tärkeää, että vältetään päällekkäisyyksiä",
+          "source": "header",
+          "seconders": [
+            "Aleksander Polkko",
+            "Jani Ekman",
+            "Jussi Määttä",
+            "Timo Haapaniemi",
+            "Tony Björk",
+            "Maarit Orko",
+            "Kim Liljequist",
+            "Pekka M. Sinisalo",
+            "Piia Aallonharja",
+            "Ville Salminen"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Josephine Frimodig",
+          "kind": "ponsiehdotus",
+          "text": "Kunta tekee sivuston johon yhdistykset voivat itse rekisteröidä tapahtumiaan jos haluavat enemmän näkyvyyttä, jotta kuntalaiset helposti voivat katsoa missä on itselleen sopivia tapahtumia",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko",
+            "Kim Åström",
+            "Kari Virtanen",
+            "Jussi Määttä",
+            "Tony Björk",
+            "Urho Blom",
+            "Katja Ylisiurua",
+            "Sini Felipe",
+            "Stefan Gustafsson",
+            "Hannu Valtanen",
+            "Ulf Kjerin",
+            "Marjut Frantsi-Lankia",
+            "Maarit Orko",
+            "Ville Salminen",
+            "Timo Haapaniemi",
+            "Kim Liljequist",
+            "Pekka M. Sinisalo",
+            "Martin Valtonen",
+            "Hans Hedberg",
+            "Anna Aintila",
+            "Jerri Kämpe-Hellenius",
+            "Piia Aallonharja",
+            "Minna Hakapää"
+          ],
+          "proposer_written": "Josephine Frimodigin",
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20231341-4",
@@ -326,7 +409,27 @@
         "ref": null,
         "proposer": "nnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Markus Myllyniemi (Vihreät)",
         "party": "vihr",
-        "name": "Markus Myllyniemi"
+        "name": "Markus Myllyniemi",
+        "first_signers_written": [
+          "Markus Myllyniemen"
+        ],
+        "cosigners": [
+          "Maarit Orko",
+          "Elina Kärkimaa",
+          "Krista Petäjäjärvi",
+          "Sanni Jäppinen",
+          "Reetta Hyvärinen",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Johanna Fleming",
+          "Sini Felipe",
+          "Katja Juuti",
+          "Noora Piili"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Markus Myllyniemen lisäksi seuraavat valtuutetut: Vihreä valtuustoryhmä: Maarit Orko, Elina Kärkimaa, Krista Petäjäjärvi, Sanni Jäppinen, Reetta Hyvärinen, Saara Huhmarni",
+        "first_signers": [
+          "Markus Myllyniemi"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 1 Valtuustoaloite - fullmäktigemotion, 1-2023 Valtuustoaloite nro 1/2023: Koiraladun toteuttaminen Kirkkonummelle Kunnanvaltuusto 30.01.2023 § 8 56/10.03.01.02/2023",
@@ -357,7 +460,36 @@
         "ref": "2/2023",
         "proposer": "teen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Liljequist (RKP)",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Anna Sahiluoma",
+          "Reetta Hyvärinen",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Elina Kärkimaa",
+          "Antti Kilappa",
+          "Anders Adlercreutz",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Sini Felipe",
+          "Noora Piili",
+          "Sanni Jäppinen",
+          "Jani Ekman",
+          "Anna Aintila",
+          "Stefan Gustafsson"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kim Liljequistin lisäksi seuraavat valtuutetut: Josephine Frimodig, Ulf Kjerin, Anna Sahiluoma, Reetta Hyvärinen, Markus Myllyniemi, Maarit Orko, Krista Petäjäjärvi, El",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 2 Valtuustoaloite - fullmäktigemotion, 2-2023 Valtuustoaloite 2/2023: Kirkkonummen kunnan tulee selvittää mahdollisuudet rakentaa yksi tai useampi aurinkopaneelipuisto Kunnanvaltuusto 30.01.2023 § 9 61/00.04.02/2023",

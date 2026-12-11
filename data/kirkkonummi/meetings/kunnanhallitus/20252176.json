@@ -77,6 +77,7 @@
           "kind": "vastaehdotus",
           "text": "Kunta ei puolla vapauttamista tällä hetkellä, sillä tuettujen vuokra-asuntojen kysyntä on todennäköisesti kasvamassa Villa Hagan asemakaavan alueen muutosten myötä. Vastaehdotusta ei kannatettu, joten se raukesi kannattamattomana. Kuntakehitysjohtaja Anna-Kaisa Kauppinen poistui kokouksesta tämän pykälän jälkeen klo 17.42",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         }
       ]
@@ -136,7 +137,25 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252176-4-132007.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Urho Blom",
+          "kind": "vastaehdotus",
+          "text": "Esitetään sivun 1 otsikon 1 alle toista kappaletta kuulumaan seuravasti: \"Kirkkonummi korostaa, että Uudenmaan liiton toiminnan päätarkoituksen tulisi olla kuntien välisen yhteistyön sekä jäsenkuntien ja kaupunkien tavoitteiden edistäminen. Tällainen kuntien tarpeista lähtevä palvelurooli, jossa liitto toimii yhteistyön mahdollistajana ja kuntien äänen vahvistajana, on suoraan linjassa kunnan omien, kestävään kasvuun, elinvoimaan ja saavutettavuuteen tähtäävien strategisten tavoitteiden kanssa. Kirkkonummen näkökulmasta liiton päätehtävän tulisi olla kunnan asettamien päämäärien tukeminen niin strategisessa maankäytössä, elinvoiman vahvistamisessa kuin liikenneyhteyksien kehittämisessä. Tämä malli, jossa liiton työ täydentää Kirkkonummen omaa strategiaa ja vahvistaa kunnan ääntä osana Uudenmaan yhteistä kansallista ja EU-tason vaikuttamista, palvelee Kirkkonummea hyvin.”",
+          "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Kim Åström",
+            "Kim Liljequist",
+            "Jani Kähkönen",
+            "Ulf Kjerin",
+            "Anna Sahiluoma",
+            "Teemu Kelkka",
+            "Martin Valtonen"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20252176-5",
@@ -177,15 +196,19 @@
         {
           "proposer": "Sini Felipe",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Määrätään rakentamattomien rakennuspaikkojen veroprosentiksi 5,9%. Tämä tuo kunnalle 58 300 euron vuosittaisen lisätulon. Vastaehdotusta ei kannatettu, joten se raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Sini Felipen",
           "party": "sdp"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Voimalaitosten veroprosenttia ei oteta käyttöön 2026 kiinteistöverotuksessa. Vastaehdotusta ei kannatettu, joten se raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Ronja Karkisen",
           "party": "vihr"
         }
       ]
@@ -270,8 +293,21 @@
         {
           "proposer": "Sini Felipe",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan alakoulun kuuden kouluvalmentajan palkkaamiseen syyslukukaudesta eteenpäin tarkoitettu määräraha 113 000 euroa",
+          "source": "header",
+          "seconders": [
+            "Teemu Kelkka"
+          ],
+          "proposer_written": "Sini Felipen",
+          "party": "sdp"
+        },
+        {
+          "proposer": "Sini Felipe",
+          "kind": "vastaehdotus",
+          "text": "Pidennetään kirjaston lauantaiaukioloa kello 18 asti. Kustannus katetaan määrärahan lisäyksellä. Vastaehdotusta ei kannatettu, joten se raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Sini Felipen",
           "party": "sdp"
         }
       ]
@@ -305,7 +341,17 @@
         "ref": "10/2022",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Martin Valtonen",
+          "Johanna Fleming",
+          "Katja Ylisiurua",
+          "Anna Aintila",
+          "Päätös Kunnanvaltuuto"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat yllä mainittujen lisäksi Martin Valtonen, Johanna Fleming, Katja Ylisiurua, Anna Aintila, Päätös Kunnanvaltuuto toimittaa aloitteen kunnanh",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon (pdf 674.81 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 10/2022: Kirkkonummen liittyminen Luontoviisaat kunnat -hankkeen verkostoon, Kv Kunnanhallitus 10.11.2025 § 358 610/00.04.02/2022",
@@ -338,7 +384,27 @@
         "ref": "13/2022",
         "proposer": "Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [
+          "Katja Ylisiuruan"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anneli Granström",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Pekka Oksanen",
+          "Tero Suominen",
+          "Johanna Fleming",
+          "Irja Kekkonen",
+          "Ronja Karkinen",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Katja Ylisiuruan lisäksi: Piia Aallonharja, Anneli Granström, Ville Salminen, Tuovi Ronkainen, Sini Felipe, Pekka Oksanen, Tero Suominen, Johanna",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite - fullmäktigemotion 13-2022 (pdf 708.86 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 13/2022: Kilpailutettujen palvelujen henkilöstö-, laatu- ja kustannusvaikutusten arviointi, Kv Kunnanhallitus 10.11.2025 § 359 1044/00.01.02/2022",
@@ -372,7 +438,50 @@
         "ref": "3/2024",
         "proposer": "Kirkkonummen Vihreät ja ensimmäisinä allekirjoittajina Miisa Jeremejew ja Johanna Fleming",
         "party": "vihr",
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Miisa Jeremejewin",
+          "Johanna Flemingin"
+        ],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Saara Huhmarniemi",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Aku Leijala",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Ville Salminen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Nina Bogatenko",
+          "Anna-Mari Toikka",
+          "Patrik Lundell",
+          "Arttu Lankinen",
+          "Jani Kähkönen"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Miisa Jeremejewin ja Johanna Flemingin lisäksi seuraavat valtuutetut ja varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Urho Blom, Jani Ekman, Sini Felipe, Marjut Frantsi-Lankia, Anneli G",
+        "first_signers": [
+          "Miisa Jeremejew",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 S-VL 20.5.2025 oheismateriaali_Valtuustoaloite 3_2024 Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi (pdf 228.89 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 3/2024: Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi, Kv Kunnanhallitus 10.11.2025 § 360 231/01.00.00/2024",
@@ -396,8 +505,12 @@
         {
           "proposer": "Outi Saloranta-Eriksson",
           "kind": "palautusehdotus",
-          "text": "Asia palautetaan valmisteluun siten, että valvonta-ateria mahdollisuus laajennetaan kaikille lapsia ruokailutilanteessa valvoville ja samalla itse malliruokaileville henkilöstöryhmille. Palautusehdotusta kannattivat Sini Felipe ja Ronja Karkinen",
+          "text": "Asia palautetaan valmisteluun siten, että valvonta-ateria mahdollisuus laajennetaan kaikille lapsia ruokailutilanteessa valvoville ja samalla itse malliruokaileville henkilöstöryhmille",
           "source": "introduction",
+          "seconders": [
+            "Sini Felipe",
+            "Ronja Karkinen"
+          ],
           "party": "prok"
         }
       ]
@@ -423,8 +536,16 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "HSL budjetoi vuodelle 2025 suurta nousumäärien kasvua, joka toteutui vain osittain, johtaen yli 50M€ alijäämäennusteeseen vuodelle 2025. Myös vuodelle 2026 on ennakoitu merkittävää tulopuolen kasvua, ja samalla talousarvio on jo lähtökohtaisesti noin 15M€ alijäämäinen. Kirkkonummen kunta pitää tärkeänä, että kiinnitetään vastaisuudessa erityistä huomiota alijäämäriskin hillitsemiseen ja välttämään tulopuolen ylibudjetointia. Evästysehdotusta kannattivat Viveca Lindgren, Urho Blom, Martin Valtonen, Kim Liljequist, Jani Kähkönen ja Teemu Kelkka",
+          "text": "HSL budjetoi vuodelle 2025 suurta nousumäärien kasvua, joka toteutui vain osittain, johtaen yli 50M€ alijäämäennusteeseen vuodelle 2025. Myös vuodelle 2026 on ennakoitu merkittävää tulopuolen kasvua, ja samalla talousarvio on jo lähtökohtaisesti noin 15M€ alijäämäinen. Kirkkonummen kunta pitää tärkeänä, että kiinnitetään vastaisuudessa erityistä huomiota alijäämäriskin hillitsemiseen ja välttämään tulopuolen ylibudjetointia",
           "source": "introduction",
+          "seconders": [
+            "Viveca Lindgren",
+            "Urho Blom",
+            "Martin Valtonen",
+            "Kim Liljequist",
+            "Jani Kähkönen",
+            "Teemu Kelkka"
+          ],
           "party": "kok"
         }
       ]

@@ -68,8 +68,10 @@
         {
           "proposer": "Arttu Lankinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Poistetaan kohdasta \"Asiantuntijuutta ja osaamista vahvistava toimintakulttuuri - osaamisen kehittäminen, kouluttautuminen ja valmennukset\" (sivu 9), teksti \"Tarjotaan tarpeen mukaan tukea äidinkielenään muuta kuin suomea tai ruotsia puhuville, esimerkiksi lisäämällä kielikursseja työajan ulkopuolella ja mahdollistamalla suomen kielen oppimisen tukea myös työaikana erilaisin keinoin\" Perustelu, monet muut tahot, kuten esimerkiksi kansalaisopisto ja kolmas sektori, tarjoavat kielen opiskeluun mahdollisuuksia. Työntekijällä tulee olla työhön otettaessa ammatilliset ja kielelliset valmiudet työn tekemiseen. Muutosesitys raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Arttu Lankisen",
           "party": "ps"
         }
       ]

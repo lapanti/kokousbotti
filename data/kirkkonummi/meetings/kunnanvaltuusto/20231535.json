@@ -322,15 +322,36 @@
         {
           "proposer": "Ari Harinen",
           "kind": "vastaehdotus",
-          "text": "Ehdotan että väliaikaiseen valiokuntaan valitaan kuusi jäsentä. Muutosehdotusta kannattivat Tero Suominen, Pekka Oksanen, Katja Ylisiurua, Ville Salminen ja Johanna Järvinen. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti, että asiasta on äänestettävä",
+          "text": "Ehdotan että väliaikaiseen valiokuntaan valitaan kuusi jäsentä",
           "source": "introduction",
+          "seconders": [
+            "Tero Suominen",
+            "Pekka Oksanen",
+            "Katja Ylisiurua",
+            "Ville Salminen",
+            "Johanna Järvinen"
+          ],
           "party": "sdp"
         },
         {
           "proposer": "Reetta Hyvärinen",
           "kind": "evastysehdotus",
-          "text": "Kunnanvaltuusto pyytää valiokuntaa ottamaan huomioon hallinto-oikeuden vastaavassa asiassa tekemän päätöksen. Evästysehdotusta kannattivat Markus Myllyniemi, Maarit Orko, Irja Kekkonen, Johanna Fleming, Anna-Mari Toikka, Jerri Kämpe-Hellenius, Sanni Jäppinen, Anna Aintila, Josephine Frimodig, Saara Huhmarniemi, Martin Valtonen ja Katja Ylisiurua",
+          "text": "Kunnanvaltuusto pyytää valiokuntaa ottamaan huomioon hallinto-oikeuden vastaavassa asiassa tekemän päätöksen",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Maarit Orko",
+            "Irja Kekkonen",
+            "Johanna Fleming",
+            "Anna-Mari Toikka",
+            "Jerri Kämpe-Hellenius",
+            "Sanni Jäppinen",
+            "Anna Aintila",
+            "Josephine Frimodig",
+            "Saara Huhmarniemi",
+            "Martin Valtonen",
+            "Katja Ylisiurua"
+          ],
           "party": "vihr"
         }
       ]
@@ -381,7 +402,48 @@
         "ref": "7/2023",
         "proposer": "tteen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Liljequist, RKP",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Urho Blom",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Stefan Gustafsson",
+          "Timo Haapaniemi",
+          "Ari Harinen",
+          "Sanni Jäppinen",
+          "Johanna Järvinen",
+          "Ronja Karkinen",
+          "Ulf Kjerin",
+          "Aku Leijala",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Ville Salminen",
+          "Tero Suominen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Maija Jäntti",
+          "Arttu Lankinen",
+          "Leena Virkki",
+          "Patrik Lundell",
+          "Pekka Oksanen",
+          "Irja Kekkonen",
+          "Anna-Mari Toikka"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kim Liljequistin lisäksi seuraavat valtuutetut ja varavaltuutetut: Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Urho Blom, Sini Felipe, Johanna Fleming, Marjut Frantsi-Lankia, Jose",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 7-2023, allekirjoituksineen Valtuustoaloite 7/2023: Kirkkonummen kunnan tulee selvittää mahdollisuus järjestää keskustelutilaisuus liikenneturvallisuudesta Kunnanvaltuusto 09.10.2023 § 78 754/08.00.01/2023",

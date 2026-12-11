@@ -64,7 +64,31 @@
         "ref": "1/2025",
         "proposer": "litus päätti yksimielisesti päätösehdotuksen mukaisesti.       Selostus   Anja Presnukhina",
         "party": null,
-        "name": "Anja Presnukhina"
+        "name": "Anja Presnukhina",
+        "first_signers_written": [],
+        "cosigners": [
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Kari Saari",
+          "Saara Huhmarniemi",
+          "Reetta Hyvärinen",
+          "Minna Hakapää",
+          "Anna-Mari Toikka",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Kati Kaihlaranta",
+          "Johanna Fleming",
+          "Ronja Karkinen",
+          "Martin Valtonen",
+          "Mathilda Björkqvist",
+          "Jenny Mäkinen",
+          "Patrik Lundell"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anja Presnukhina, Maarit Orko, Sanni Jäppinen, Kari Saari, Saara Huhmarniemi, Reetta Hyvärinen, Minna Hakapää, Anna-Mari",
+        "first_signers": [
+          "Anja Presnukhina"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite, Kv 3.2.2025 (pdf 469.71 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 1/2025: Aloite maksuttomien kuukautisvälineiden tarjoamisesta nuorille ja vähävaraisille Kirkkonummella Kunnanvaltuusto 09.03.2026 § 17 100/06.01.03/2025",
@@ -87,8 +111,28 @@
         {
           "proposer": "Lauri Lavanti",
           "kind": "palautusehdotus",
-          "text": "Esitys palauttamisesta valmisteluun (Lavanti Lauri): Koska valtuustoaloite on nimenomaisesti suunnattu nuorille ja vähäosaisille, pitäisi siinä kuulla nuoria ja vähäosaisia. Kuitenkaan aloite ei ole ollut nuorisovaltuuston kommentoitavana, joten se tulee palauttaa käsittelyyn. Palautusehdotusta kannattivat Tuovi Ronkainen, Noora Kettunen, Antti Kilappa, Miisa Jeremejew, Sanni Jäppinen, Timo Haapaniemi, Maarit Orko, Annu Ituarte, Johanna Fleming, Jukka Lahti, Lauri Valli, Suvi Annala, Ronja Karkinen, Oona Ylitolonen, Miika Engström, Urho Blom, Tero Suominen ja Heidi Castrén",
+          "text": "Esitys palauttamisesta valmisteluun (Lavanti Lauri): Koska valtuustoaloite on nimenomaisesti suunnattu nuorille ja vähäosaisille, pitäisi siinä kuulla nuoria ja vähäosaisia. Kuitenkaan aloite ei ole ollut nuorisovaltuuston kommentoitavana, joten se tulee palauttaa käsittelyyn",
           "source": "introduction",
+          "seconders": [
+            "Tuovi Ronkainen",
+            "Noora Kettunen",
+            "Antti Kilappa",
+            "Miisa Jeremejew",
+            "Sanni Jäppinen",
+            "Timo Haapaniemi",
+            "Maarit Orko",
+            "Annu Ituarte",
+            "Johanna Fleming",
+            "Jukka Lahti",
+            "Lauri Valli",
+            "Suvi Annala",
+            "Ronja Karkinen",
+            "Oona Ylitolonen",
+            "Miika Engström",
+            "Urho Blom",
+            "Tero Suominen",
+            "Heidi Castrén"
+          ],
           "party": "vihr"
         }
       ]
@@ -296,7 +340,40 @@
         "ref": "10/2025",
         "proposer": "anhallitus päätti yksimielisesti päätösehdotuksen mukaisesti.     Selostus   Lauri Lavanti",
         "party": null,
-        "name": "Lauri Lavanti"
+        "name": "Lauri Lavanti",
+        "first_signers_written": [
+          "Lauri Lavannin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Tony Björk",
+          "Sofia Björkroth",
+          "Minna Enqvist",
+          "Johanna Fleming",
+          "Josephine Frimodig",
+          "Saara Huhmarniemi",
+          "Miisa Jeremejew",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Antti Kilappa",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Suvi Tapio",
+          "Martin Valtonen",
+          "Oona Ylitolonen",
+          "Linda Basilier",
+          "Suvi Annala",
+          "Elina Utriainen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Lauri Lavannin lisäksi seuraavat valtuutetut: Anna Aintila, Tony Björk, Sofia Björkroth, Minna Enqvist, Johanna Fleming, Josephine Frimodig, Saara Huhmarniemi, Miisa",
+        "first_signers": [
+          "Lauri Lavanti"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite allekirjoituksineen (pdf 1.33 mb) Kokousasian teksti Vastaus valtuustoaloitteeseen 10/2025: vuosittainen Pride-liputus Kirkkonummelle Kunnanvaltuusto 09.03.2026 § 18 603/00.04.02/2025",
@@ -319,15 +396,31 @@
         {
           "proposer": "Marko Kari",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Palautetaan nuorisovaltuustolle kommentoitavaksi ennenkuin tehdään päätös nuoria koskevasta asiasta",
+          "source": "header",
+          "seconders": [
+            "Jani Ekman",
+            "Miika Engström",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Marko Karin",
           "party": "kok"
         },
         {
           "proposer": "Anneli Granström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Pidetään Kirkkonummen liputuskäytäntö entisellään",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila",
+            "Jani Kähkönen",
+            "Arttu Lankinen",
+            "Riikka Purra",
+            "Lauri Valli",
+            "Sami Ragnell",
+            "Henri Taussi"
+          ],
+          "proposer_written": "Anneli Granströmin",
           "party": "ps"
         }
       ]
@@ -374,7 +467,36 @@
         "ref": "3/2026",
         "proposer": "nnanhallitukselle valmisteltavaksi.       Selostus   SDP:n valtuustoryhmä / Noora Kettunen",
         "party": "sdp",
-        "name": "Noora Kettunen"
+        "name": "Noora Kettunen",
+        "first_signers_written": [
+          "Noora Kettusen"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Maiju Kiukas",
+          "Ulf Kjerin",
+          "Nadia Korkman",
+          "Viveca Lahti",
+          "Lauri Lavanti",
+          "Maarit Orko",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Oona Ylitolonen",
+          "Linda Basilier",
+          "Suvi Annala",
+          "Matilda Björkqvist",
+          "Annu Ituarte"
+        ],
+        "signers_evidence": "Noora Kettusen lisäksi valtuustoaloitteen allekirjoittivat Anna Aintila, Minna Enqvist, Sini Felipe, Johanna Fleming, Miisa Jeremejew, Sanni Jäppinen, Ronja Karkinen, Maiju Kiukas",
+        "first_signers": [
+          "Noora Kettunen"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 2\n1 Valtuustoaloite 3-2026, Kirkkonummen kunnan tasa-arvo- ja yhdenvertaisuussuunnitelman laajentaminen (pdf 1.27 mb) Kokousasian teksti Valtuustoaloite 3/2026: Kirkkonummen kunnan tasa-arvo- ja yhdenvertaisuussuunnitelman laajentaminen Kunnanvaltuusto 09.03.2026 § 20 201/00.01.02/2026",
@@ -405,7 +527,40 @@
         "ref": "4/2026",
         "proposer": "to toimittaa aloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Anna Sahiluoma",
         "party": null,
-        "name": "Anna Sahiluoma"
+        "name": "Anna Sahiluoma",
+        "first_signers_written": [
+          "Anna Sahiluoman"
+        ],
+        "cosigners": [
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Marjut Frantsi-Lankia",
+          "Timo Haapaniemi",
+          "Minna Hakapää",
+          "Hans Hedberg",
+          "Sanni Jäppinen",
+          "Antti Kilappa",
+          "Maiju Kiukas",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Eero Lankia",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Sami Ragnell",
+          "Suvi Tapio",
+          "Henri Taussi",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Anna Sahiluoman lisäksi valtuustoaloitteen allekirjoittivat Urho Blom, Heidi Castrén, Jani Ekman, Miika Engström, Marjut Frantsi-Lankia, Timo Haapaniemi, Minna Hakapää, Hans Hedber",
+        "first_signers": [
+          "Anna Sahiluoma"
+        ]
       },
       "sections": {
         "paatos": "Kunnanvaltuusto toimittaa aloitteen kunnanhallitukselle valmisteltavaksi",

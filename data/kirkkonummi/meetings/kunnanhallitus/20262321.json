@@ -134,9 +134,28 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Maa- ja alkutuotannon asema osana kokonaisuutta jää nykyisessä esityksessä riittämättömästi huomioiduksi. Maanviljely ja maatalousalueet muodostavat ison osan alueen maankäytöstä, erityisesti Kirkkonummen kaltaisessa maaseutumaisessa kunnassa, ja siksi niiden toimintaedellytykset tulisi huomioida nykyistä paremmin. Kunnanhallitus katsoo, että VISIO-vaihemaakuntakaavassa tulee tarkastella maatalouden ja alkutuotannon alueiden käyttöä laajemmin, kuin pelkästään energiantuotannon, vihreän siirtymän hankkeiden ja metsätalouden näkökulmasta. Ravinnontuotannon merkitys huoltovarmuuden osalta on keskeinen, eikä vihreän siirtymän toimenpiteiden saisi olennaisesti heikentää kotimaisen ruoantuotannon mahdollisuuksia",
+          "source": "header",
+          "seconders": [
+            "Sari Haapasaari",
+            "Henri Taussi",
+            "Urho Blom",
+            "Martin Valtonen"
+          ],
+          "proposer_written": "Kim Liljequistin",
           "party": "rkp"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "vastaehdotus",
+          "text": "Teollinen tuotanto, kiertotalous ja maa -aineshuolto kohtaan alle: Kirkkonummi näkee viheryhteyksien merkityksen tärkeänä osana VISIO kaavaa",
+          "source": "header",
+          "seconders": [
+            "Ronja Karkinen",
+            "Minna Enqvist"
+          ],
+          "proposer_written": "Sanni Jäppisen",
+          "party": "vihr"
         }
       ]
     },
@@ -245,8 +264,15 @@
         {
           "proposer": "Urho Blom",
           "kind": "vastaehdotus",
-          "text": "Uusi kohta 6: Kunnanvaltuuston 18.11.2024 päättämän mukaisesti talousarvioneuvotteluihin mennessä valtuustoryhmille tuodaan kuntaorganisaation osaamiskartoituksen tulokset. Lisäysehdotusta kannattivat Antti Kilappa, Kim Liljequist, Martin Valtonen, Viveca Lindgren ja Henri Taussi",
+          "text": "Uusi kohta 6: Kunnanvaltuuston 18.11.2024 päättämän mukaisesti talousarvioneuvotteluihin mennessä valtuustoryhmille tuodaan kuntaorganisaation osaamiskartoituksen tulokset",
           "source": "introduction",
+          "seconders": [
+            "Antti Kilappa",
+            "Kim Liljequist",
+            "Martin Valtonen",
+            "Viveca Lindgren",
+            "Henri Taussi"
+          ],
           "party": "kok"
         }
       ]

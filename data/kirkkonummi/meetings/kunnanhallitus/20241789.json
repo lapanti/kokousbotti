@@ -115,7 +115,24 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241789-4-111918.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Timo Haapaniemi",
+          "kind": "vastaehdotus",
+          "text": "Lisäys sivun 5 toiseksi viimeiseksi kappaleeksi: Kirkkonummi korostaa, että rakennusten päästöt ovat liikenteen päästöjä suuremmat, ja painottuvat voimakkaasti rakentamisvaiheeseen. Rakentamisen hiilijalanjälkeen ja vähähiilisyyden edistämiseen tulisi siis kiinnittää voimakkaammin huomiota",
+          "source": "header",
+          "seconders": [
+            "Ulf Kjerin",
+            "Anna Aintila",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Timo Haapaniemen",
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20241789-5",
@@ -156,8 +173,11 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": "”Palautus uuteen valmistelun.” Palautusehdotusta kannatti Timo Haapaniemi",
+          "text": "”Palautus uuteen valmistelun.”",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]

@@ -110,6 +110,9 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Jukka Ylikoski"
+          ],
           "party": "kok"
         }
       ]

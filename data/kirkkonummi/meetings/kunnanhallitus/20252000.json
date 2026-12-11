@@ -230,15 +230,33 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "ja evästysehdotuksen: Matti Kaurilan muutosehdotus: Lausunnon sivu 2: viimeinen kohta muutetaan seuraavaksi; Turunväylän (valtatie 1) liikenteen toimivuutta ja Veikkolan liittymän parantamista tulee edistää",
+          "text": "ja evästysehdotuksen",
           "source": "introduction",
+          "seconders": [],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Lausunnon sivu 2: viimeinen kohta muutetaan seuraavaksi; Turunväylän (valtatie 1) liikenteen toimivuutta ja Veikkolan liittymän parantamista tulee edistää",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Lausunnon tärkeimmät kohdat tulee lihavoida",
+          "source": "header",
+          "seconders": [
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Anna Aintila",
+            "Anneli Granström",
+            "Anna Sahiluoma"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         }
       ]
@@ -367,7 +385,36 @@
         "ref": "2/2023",
         "proposer": "teen kunnanhallitukselle valmisteltavaksi.     Selostus   Valtuutettu Kim Liljequist (RKP)",
         "party": "rkp",
-        "name": "Kim Liljequist"
+        "name": "Kim Liljequist",
+        "first_signers_written": [
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Anna Sahiluoma",
+          "Reetta Hyvärinen",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Elina Kärkimaa",
+          "Antti Kilappa",
+          "Anders Adlercreutz",
+          "Saara Huhmarniemi",
+          "Ronja Karkinen",
+          "Katja Ylisiurua",
+          "Johanna Fleming",
+          "Sini Felipe",
+          "Noora Piili",
+          "Sanni Jäppinen",
+          "Jani Ekman",
+          "Anna Aintila",
+          "Stefan Gustafsson"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Kim Liljequistin lisäksi seuraavat valtuutetut: Josephine Frimodig, Ulf Kjerin, Anna Sahiluoma, Reetta Hyvärinen, Markus Myllyniemi, Maarit Orko, Krista Petäjäjärvi, El",
+        "first_signers": [
+          "Kim Liljequist"
+        ]
       },
       "sections": {
         "liitteet": "Kuvake Numero Otsikko 6 Valtuustoaloite - fullmäktigemotion, 2-2023 Vastaus valtuustoaloitteeseen 2/2023: Kirkkonummen kunnan tulee selvittää mahdollisuudet rakentaa yksi tai useampi aurinkopaneelipuisto, Kv Kunnanhallitus 10.03.2025 § 78 61/00.04.02/2023",

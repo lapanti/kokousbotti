@@ -127,8 +127,11 @@
         {
           "proposer": "Noora Piili",
           "kind": "palautusehdotus",
-          "text": "Palautetaan lisätietoja varten. 1. Tarkempi tieto mihin sitoudutaan? Onko esim euromäärärajoja? 2. Mitä keinoja olisi vaikuttaa jatkossa kilpailutuksen sisältöön ja onko niitä? 3. Voiko kunta kilpailuttaa elintarvikkeita myös itse sopimusaikana? Elina Utriainen kannatti Noora Piilin palautusesitystä",
+          "text": "Palautetaan lisätietoja varten. 1. Tarkempi tieto mihin sitoudutaan? Onko esim euromäärärajoja? 2. Mitä keinoja olisi vaikuttaa jatkossa kilpailutuksen sisältöön ja onko niitä? 3. Voiko kunta kilpailuttaa elintarvikkeita myös itse sopimusaikana?",
           "source": "introduction",
+          "seconders": [
+            "Elina Utriainen"
+          ],
           "party": "pro yl"
         },
         {
@@ -136,6 +139,10 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Jani Ekman"
+          ],
           "party": "vihr"
         }
       ]
@@ -258,6 +265,7 @@
           "kind": "palautusehdotus",
           "text": "Palautetaan valmisteluun ja selvitetään hallintosääntöön soveltuvuus",
           "source": "introduction",
+          "seconders": [],
           "party": "pro yl"
         }
       ]

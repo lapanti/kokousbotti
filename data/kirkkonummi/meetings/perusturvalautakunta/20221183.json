@@ -183,7 +183,8 @@
               "kok": 1
             },
             "tyhja": {}
-          }
+          },
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -216,7 +217,8 @@
               "kok": 1
             },
             "tyhja": {}
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -249,15 +251,31 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "vastaehdotus",
-          "text": "Korotetaan minimikäyttövara 200 euroon kuukaudessa palveluasumisessa. Tehostetun palveluasumisen minimikäyttövara nostetaan myöskin 200 euroon kuukaudessa . Perusturvalautakunnan varajäsen et Ari Suoranta ja Katja Juuti sekä perusturvalautakunnan jäsenet Sini Felipe ja Jenny Mäkinen kannattivat Kjerinin vastaehdotusta. Sini Felipen muutosehdotus: Keskustelujen kuluessa p erusturvalautakunnan",
+          "text": "Korotetaan minimikäyttövara 200 euroon kuukaudessa palveluasumisessa. Tehostetun palveluasumisen minimikäyttövara nostetaan myöskin 200 euroon kuukaudessa . Perusturvalautakunnan varajäsen et Ari Suoranta ja Katja Juuti sekä perusturvalautakunnan jäsenet",
           "source": "introduction",
+          "seconders": [
+            "Sini Felipe",
+            "Jenny Mäkinen"
+          ],
           "party": "rkp"
         },
         {
           "proposer": "Sini Felipe",
           "kind": "vastaehdotus",
-          "text": "Tarjotaan palveluasumisen asukkaille vuoden 2022 loppuun maksuttomat osallisuutta, sosiaalista kanssakäymistä ja toimintakykyä edistävät palvelut. Näin tuetaan asiakkaiden toimintakyvyn säilymistä, joka tutkitusti laskee jo ensimmäisen palveluasumisessa vietetyn vuoden aikana ilman edellä mainittuihin toimintoihin osallistumista. Perusturvalautakunnan varajäsenet Ari Suoranta ja Katja Juuti sekä perusturvalautakunnan jäsen Jenny Mäkinen kannattivat Felipen vastaehdotusta. Koska perusturvalautakunta ei ollut valmis hyväksymään yksimielisesti tehtyjä vastaehdotuksia , niistä äänestettiin. Ensin äänestettiin esittelijän pohjaehdotuksen ja Kjerinin vastaehdotuksen välillä. Lopuksi äänestettiin esittelijän pohjaehdotuksen ja Felipen vastaehdotuksen välillä",
+          "text": "Keskustelujen kuluessa p erusturvalautakunnan",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Sini Felipen",
+          "party": "sdp"
+        },
+        {
+          "proposer": "Sini Felipe",
+          "kind": "vastaehdotus",
+          "text": "Tarjotaan palveluasumisen asukkaille vuoden 2022 loppuun maksuttomat osallisuutta, sosiaalista kanssakäymistä ja toimintakykyä edistävät palvelut. Näin tuetaan asiakkaiden toimintakyvyn säilymistä, joka tutkitusti laskee jo ensimmäisen palveluasumisessa vietetyn vuoden aikana ilman edellä mainittuihin toimintoihin osallistumista. Perusturvalautakunnan varajäsenet Ari Suoranta ja Katja Juuti sekä perusturvalautakunnan",
           "source": "introduction",
+          "seconders": [
+            "Jenny Mäkinen"
+          ],
           "party": "sdp"
         }
       ]

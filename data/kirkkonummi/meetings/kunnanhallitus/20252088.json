@@ -520,8 +520,15 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus päättää, että: 1) ⁠⁠ Käyttömenoja vähennetään 1 miljoonaa euroa viranhaltijoiden valitsemista käyttömenojen kohdista, koska kunnalla on edelleen noin 1 MEUR talouden sopeutustarve. ⁠ Kunnan hankintoja tehostetaan noin 1 MEUR:lla / annum. 2) ⁠ Vastuullisen taloudenpidon kokonaisuudessa veronkorotukset ovat keinovalikoimassa viimesijainen vaihtoehto. 3) ⁠ Kunnanhallituksen 2.6.2025 tekemä päätös HSL-selvityksen teettämisestä käynnistetään välittömästi. (Alkujaan selvitys ollut tarkoitus käynnistää ”heti KKO:n tultua tiedoksi 19.5. kunnanvaltuustolle”). 4) ⁠ Kunnan investointeja arvioidaan kustannushyötylaskelmiin perustuen sen mukaan, parantavatko ne esimerkiksi kunnan verotulokertymää tai tuovat kunnalle jotain muuta hyötyä. 5) Henkilöstön osalta, mikäli täyttölupamenettelyllä ei henkilökustannuksia saada hallittua, tarkastellaan ja tarvittaessa toimeenpannaan muita vaihto",
+          "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Ulf Kjerin",
+            "Timo Haapaniemi"
+          ],
           "party": "kok"
         }
       ]

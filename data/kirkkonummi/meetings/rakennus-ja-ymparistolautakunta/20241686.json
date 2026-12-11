@@ -180,8 +180,12 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "\"Rakennus- ja ympäristölautakunta päättää hyväksyä oikaisuvaatimuksen ja päättää olla suostumatta haettuun toimenpiteeseen. Rakennushanke ei täytä MRL:n 137 § asetettuja erityisiä edellytyksiä suunnittelutarvealueella.\" Tarja Ketola ja Kerstin Grönqvist kannattivat Huhmarniemen vastaesitystä. Vastaesitystä ei kannatettu yksimielisesti, joten siitä oli äänestettävä",
+          "text": "\"Rakennus- ja ympäristölautakunta päättää hyväksyä oikaisuvaatimuksen ja päättää olla suostumatta haettuun toimenpiteeseen. Rakennushanke ei täytä MRL:n 137 § asetettuja erityisiä edellytyksiä suunnittelutarvealueella.\"",
           "source": "introduction",
+          "seconders": [
+            "Tarja Ketola",
+            "Kerstin Grönqvist"
+          ],
           "party": "vihr"
         }
       ]

@@ -724,8 +724,12 @@
         {
           "proposer": "Teemu Kelkka",
           "kind": "vastaehdotus",
-          "text": "Kohdan 11 kommentti muutetaan muotoon: Hakemuksen alueella ei ole virallista venepaikkaa vaan se on kaavassa merkittynä pohjoisemmas Sundet III kaavan alueella. Jossa myöskään veneiden säilytys ei ole säilytys ei ole mahdollista, mutta rantautuminen ja veneily on sallittu. Matti Kaurila, Aleksander Polkko kannattivat ehdotusta",
+          "text": "Kohdan 11 kommentti muutetaan muotoon: Hakemuksen alueella ei ole virallista venepaikkaa vaan se on kaavassa merkittynä pohjoisemmas Sundet III kaavan alueella. Jossa myöskään veneiden säilytys ei ole säilytys ei ole mahdollista, mutta rantautuminen ja veneily on sallittu",
           "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Aleksander Polkko"
+          ],
           "party": "kesk"
         }
       ]

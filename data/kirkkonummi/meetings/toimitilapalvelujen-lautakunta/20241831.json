@@ -150,6 +150,14 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Lauri Lavanti",
+            "Elina Utriainen",
+            "Anneli Granström",
+            "Marko Kari",
+            "Pekka Oksanen",
+            "Jani Ekman"
+          ],
           "party": "pro yl"
         },
         {
@@ -157,6 +165,11 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Jani Kähkönen",
+            "Pekka Oksanen",
+            "Marko Kari"
+          ],
           "party": "kok"
         }
       ]

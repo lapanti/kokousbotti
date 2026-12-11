@@ -160,8 +160,16 @@
         {
           "proposer": "Kati Kaihlaranta",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Selvityksen kohta 3: \"Valtion tulee osaltaan tätä tukea investointiohjelmassa väylä- ja liittymähankkeilla, jotka tukevat maankäytön kehittämistä ja asumisen lisäämistä\" muutetaan muotoon : \"Valtion tulee osaltaan kannustaa MAL-sopimukseen sitoutumista priorisoimalla investointiohjelmassa väylä- ja liittymähankkeita, jotka tukevat maankäytön kehittämistä ja asumisen lisäämistä\"",
+          "source": "header",
+          "seconders": [
+            "Saara Huhmarniemi",
+            "Antti Kilappa",
+            "Anna Aintila",
+            "Anneli Granström",
+            "Piia Aallonharja"
+          ],
+          "proposer_written": "Kati Kaihlarannan",
           "party": "vas"
         },
         {
@@ -169,6 +177,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -289,8 +298,12 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": "Uusi päätöskohta 2. 2. Kunnanhallitus kiinnittää huomion alueen läpi kulkevan avo-ojan putkitukseen ja edellyttää putkituksen suunnittelua ja toteutusta siten, että ojan/putkituksen toimivuus varmistetaan työaikaisessa ja pysyvässä tilanteessa riittävällä varmuudella, jotta mm. ojan yläpuolisten alueiden kuivatus toimii kaikissa tilanteissa. Muutosehdotusta kannattivat Piia Aallonharja ja Kati Kaihlaranta",
+          "text": "Uusi päätöskohta 2. 2. Kunnanhallitus kiinnittää huomion alueen läpi kulkevan avo-ojan putkitukseen ja edellyttää putkituksen suunnittelua ja toteutusta siten, että ojan/putkituksen toimivuus varmistetaan työaikaisessa ja pysyvässä tilanteessa riittävällä varmuudella, jotta mm. ojan yläpuolisten alueiden kuivatus toimii kaikissa tilanteissa",
           "source": "introduction",
+          "seconders": [
+            "Piia Aallonharja",
+            "Kati Kaihlaranta"
+          ],
           "party": "kok"
         }
       ]
@@ -306,7 +319,21 @@
         "ref": "3/2016",
         "proposer": "sesti ehdotuksen mukaisesti.     Selostus     Antti Kilappa ensimmäisenä allekirjoittajana",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Antti Kilappa"
+        ],
+        "cosigners": [
+          "Ari Harinen",
+          "Anders Adlercreutz",
+          "Raija Vahasalo",
+          "Johanna Isomäki-Reik",
+          "Pekka Sinisalo"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet myös seuraavat valtuutetut: Ari Harinen, Anders Adlercreutz, Raija Vahasalo, Johanna Isomäki-Reik ja Pekka Sinisalo. Vastaus valtuustoaloitteese",
+        "first_signers": [
+          "Antti Kilappa"
+        ]
       },
       "sections": {
         "valmistelija": "Yhdyskuntatekniikan johtaja Anna-Kaisa Kauppinen, elinvoimapäällikkö Susanna Hyvärinen, kunnanarkkitehti Tero Luomajärvi, asemakaavapäällikkö Simon Store, kunnangeodeetti Otso Kärkkäinen, maankäyttöinsinööri Aija Aunio, etunimi.sukunimi@kirkkonummi.fi, puh. 09 29671 (vaihde)",
@@ -331,7 +358,15 @@
         "ref": "12/2021",
         "proposer": "anhallitus päätti yksimielisesti ehdotuksen mukaisesti.   Selostus   Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Tony Björk",
+          "Minna Hakapää",
+          "Irja Bergholm"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Vihreän valtuustoryhmän lisäksi seuraavat valtuutetut: Tony Björk, Minna Hakapää ja Irja Bergholm Päätös Kunnanvaltuusto lähettää aloitteen kunnanhallitukselle valmist",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 12/2021: Kunnan maanhankinnan tehostaminen Vastaus valtuustoaloitteeseen 12/2021, kunnan maanhankinnan tehostaminen, Kv Kunnanhallitus 18.12.2023 § 441 503/10.00.01/2021",
@@ -365,7 +400,30 @@
         "ref": "9/2022",
         "proposer": "RKP:n valtuustoryhmä",
         "party": "rkp",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Kim Liljequist",
+          "Tony Björk",
+          "Hans Hedberg",
+          "Ulf Kjerin",
+          "Kim Männikkö",
+          "Josephine Frimodig",
+          "Martin Valtonen",
+          "Stefan Gustafsson",
+          "Anna Aintila",
+          "Patrik Lundell",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Kari Virtanen",
+          "Minna Hakapää",
+          "Antti Salonen",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Johanna Fleming"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat: Kim Liljequist, Tony Björk, Hans Hedberg, Ulf Kjerin, Kim Männikkö, Josephine Frimodig, Martin Valtonen, Stefan Gustafss",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite 9/2022: Kirkkonummen kunnan pitää sitoutua aktiiviseen rasismin vastaiseen toimintaan mm. liittymällä oikeusministeriön #olenantirasisti, #jagärantirasist-kampanjaan Vastaus valtuustoaloitteeseen 9/2022: Kirkkonummen kunnan pitää sitoutua aktiiviseen rasisimin vastaiseen toimintaan mm. liittymällä oikeusministeriön #olenantirasisti, #jagärantirasist-kampanjaan, Kv Kunnanhallitus 18.12.2023 § 442 547/00.04.00/2022",
@@ -654,15 +712,24 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Saara Huhmarniemen muutosesitys: Pykälän 2 kohta: \"Espoon kaupunki yhteistyössä Kirkkonummen kunnan kanssa käynnistää tarvittavat jatkoselvitykset seudullisen lähijunavarikon toteuttamisen mahdollistamiseksi ja varmistamiseksi ja varikon edellyttämän kaavoituksen valmistelemiseksi.\" muutetaan muotoon \"Kirkkonummen kunta käynnistää omalta osaltaan ja yhteistyössä Espoon kaupungin kanssa tarvittavat jatkoselvitykset seudullisen lähijunavarikon toteuttamisen mahdollistamiseksi ja varmistamiseksi ja varikon edellyttämän kaavoituksen valmistelemiseksi.\" Muutosehdotusta kannattivat Sanni Jäppinen ja Kati Kaihlaranta",
-          "source": "introduction",
+          "text": "Pykälän 2 kohta: \"Espoon kaupunki yhteistyössä Kirkkonummen kunnan kanssa käynnistää tarvittavat jatkoselvitykset seudullisen lähijunavarikon toteuttamisen mahdollistamiseksi ja varmistamiseksi ja varikon edellyttämän kaavoituksen valmistelemiseksi.\" muutetaan muotoon \"Kirkkonummen kunta käynnistää omalta osaltaan ja yhteistyössä Espoon kaupungin kanssa tarvittavat jatkoselvitykset seudullisen lähijunavarikon toteuttamisen mahdollistamiseksi ja varmistamiseksi ja varikon edellyttämän kaavoituksen valmistelemiseksi.\"",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Valmistelun aikana selvitetään eri varikkovaihtoehtojen kaavoitukselliset edellytykset ja vaikutukset ympäristöön, asumiseen ja tulevaan kehittämiseen alueilla, mihin varikon vaikutukset kohdistuvat suoraan tai välillisesti. Kaavoituksellisten edellytysten arvioimiseksi pyydetään lausunto maakuntaliitolta. Arvioinnissa selvitetään myös eri vaihtoehtojen melu- ja tärinävaikutukset. Selvityksessä tulee tulla ilmi eri vaihtoehtojen elinkaarikustannukset kokonaisuudessaan sisältäen käyttö- ja huoltokustannukset. Laskennassa on otettava huomioon varsinaisen varikon lisäksi muun eri vaihtoehdoissa tarvittavan infran kustannukset. Selvitys ja sen eri osat tulee laatia riippumattomasti ja eri aihealueisiin perehdyneiden asiantuntijatahojen toimesta. Valmistelu asiassa tehdään avoimesti",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         }
       ]

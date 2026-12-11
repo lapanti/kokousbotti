@@ -108,8 +108,12 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Lämmitysmuodon muutos valmistellaan erillisenä hankkeena, mutta samanaikaisesti sisätilojen korjaustyöhankekokonaisuuden yhteydessä. Lisäysehdotusta kannattivat Ronja Karkinen ja Sari Haapasaari",
+          "text": "Lämmitysmuodon muutos valmistellaan erillisenä hankkeena, mutta samanaikaisesti sisätilojen korjaustyöhankekokonaisuuden yhteydessä",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Sari Haapasaari"
+          ],
           "party": "vihr"
         }
       ]
@@ -205,8 +209,14 @@
         {
           "proposer": "Kim Åström",
           "kind": "evastysehdotus",
-          "text": "Eri avustuskategorioiden kriteeristöt tulisi tulevaisuudessa yhtenäistää esim. sen suhteen, miten kirkkonummelaisten ja muiden jäsenten määrä tai osuus vaikuttaa tukikelpoisuuteen ja tuen suuruuteen. Evästysehdotusta kannattivat Ronja Karkinen, Viveca Lindgren, Jani Kähkönen ja Urho Blom",
+          "text": "Eri avustuskategorioiden kriteeristöt tulisi tulevaisuudessa yhtenäistää esim. sen suhteen, miten kirkkonummelaisten ja muiden jäsenten määrä tai osuus vaikuttaa tukikelpoisuuteen ja tuen suuruuteen",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Viveca Lindgren",
+            "Jani Kähkönen",
+            "Urho Blom"
+          ],
           "party": "kok"
         }
       ]
@@ -268,7 +278,25 @@
         "ref": "3/2025",
         "proposer": "päätti yksimielisesti päätösehdotuksen mukaisesti.     Selostus   Keskustan valtuustoryhmä",
         "party": "kesk",
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Marjut Frantsi-Lankian"
+        ],
+        "cosigners": [
+          "Sini Felipe",
+          "Jukka Ylikoski",
+          "Anna Aintila",
+          "Antti Salonen",
+          "Johanna Fleming",
+          "Matti Kaurila",
+          "Miisa Jeremejew",
+          "Anna-Mari Toikka",
+          "Kati Kaihlaranta"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Marjut Frantsi-Lankian lisäksi Sini Felipe, Jukka Ylikoski, Anna Aintila, Antti Salonen, Johanna Fleming, Matti Kaurila, Miisa Jeremejew, Anna-Mari Toi",
+        "first_signers": [
+          "Marjut Frantsi-Lankia"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite: Ikääntyvien hyvinvoinnin edistäminen ja toimintakyvyn tukeminen yhteistyössä hyvinvointialueen kanssa (pdf 45.13 kb)\n2 Pöytäkirjanote §27, kunnanvaltuusto 3.3.2025 (pdf 136.90 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 3/2025: Ikääntyvien hyvinvoinnin edistäminen ja toimintakyvyn tukeminen yhteistyössä hyvinvointialueen kanssa, Kv Kunnanhallitus 26.01.2026 § 24 213/00.04.02/2025",
@@ -308,7 +336,13 @@
         "ref": "5/2025",
         "proposer": ") valtuustoaloitteen ”Ki",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [
+          "Tony Björk"
+        ],
+        "first_signers": [
+          "Tony Björk"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite Kielto vaalimainonnalle teiden varsilla kaavoitetulla alueella kunnassa (1) (pdf 66.41 kb)\n2 Pöytäkirjanote §40, kunnanvaltuusto 14.4.2025 (pdf 119.92 kb) Kokousasian teksti Vastaus valtuustoaloitteeseen 5/2025: Kielto vaalimainonnalle teiden varsilla kaavoitetulla alueella kunnassa, Kv Kunnanhallitus 26.01.2026 § 25 253/08.00.01/2025",

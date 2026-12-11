@@ -80,8 +80,14 @@
         {
           "proposer": "Anna-Mari Toikka",
           "kind": "vastaehdotus",
-          "text": "Esitän muutosta kohtaan: - yksi ilmainen kansalaisopiston kurssi max 200 euroa muutettavaksi: - ilmaisia kansalaisopiston kursseja 200 euroon asti Tällä varmistetaan, että kaikilla on tasavertainen oikeus osallistua opiston kursseille. Muutosesitystä kannattivat Ville Salminen, Kati Kaihlaranta, Jyki Grönlund ja Anita Forssén",
+          "text": "Esitän muutosta kohtaan: - yksi ilmainen kansalaisopiston kurssi max 200 euroa muutettavaksi: - ilmaisia kansalaisopiston kursseja 200 euroon asti Tällä varmistetaan, että kaikilla on tasavertainen oikeus osallistua opiston kursseille",
           "source": "introduction",
+          "seconders": [
+            "Ville Salminen",
+            "Kati Kaihlaranta",
+            "Jyki Grönlund",
+            "Anita Forssén"
+          ],
           "party": "vihr"
         }
       ]

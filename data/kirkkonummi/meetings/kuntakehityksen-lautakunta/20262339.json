@@ -139,8 +139,28 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "palautusehdotus",
-          "text": "”Asia palautetaan uuteen valmisteluun. Palautuksen aikana tehdään edistämisohjelmasta maksimissaan 20 sivuinen tiivistelmä, joka toimii varsinaisena edistämisohjelmana ja muu materiaali oheismateriaalina. Tiivistelmään tehdään uusi teemakartta, jossa esitetään olemassa olevat koulut ja ne kävelyn ja pyöräilyn toimenpiteet, joilla saadaan säästöjä koulukuljetuskustannuksiin ja parannetaan koulumatkojen turvallisuutta. Nämä toimenpiteet pisteytetään tiivisteraportin vertailussa vahvalla prioriteetillä.” Sami Ragnell, Heidi Castrén, Thomas Vasenius ja Anneli Granström kannattivat ehdotusta",
+          "text": "”Asia palautetaan uuteen valmisteluun. Palautuksen aikana tehdään edistämisohjelmasta maksimissaan 20 sivuinen tiivistelmä, joka toimii varsinaisena edistämisohjelmana ja muu materiaali oheismateriaalina. Tiivistelmään tehdään uusi teemakartta, jossa esitetään olemassa olevat koulut ja ne kävelyn ja pyöräilyn toimenpiteet, joilla saadaan säästöjä koulukuljetuskustannuksiin ja parannetaan koulumatkojen turvallisuutta. Nämä toimenpiteet pisteytetään tiivisteraportin vertailussa vahvalla prioriteetillä.”",
           "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Anneli Granström"
+          ],
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "palautusehdotus",
+          "text": "” Palautuksen aikana esitetään kävelyteiden varsiin rakennettavien penkkien toteutusperiaatteet.”",
+          "source": "introduction",
+          "seconders": [
+            "Sami Ragnell",
+            "Anneli Granström",
+            "Heidi Castrén",
+            "Thomas Vasenius",
+            "Jessica Dannbäck"
+          ],
           "party": "kok"
         }
       ]

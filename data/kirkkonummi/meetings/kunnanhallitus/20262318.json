@@ -173,8 +173,16 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Kunta ei puolla korkotukilainahakemusta. Esitetty korjauskustannus on kaksinkertainen aiemman kuntotutkimuksen arvioon nähden, ja korjaamisen laajuus ja ajoittuminen myös selvästi poikkeavat em. tutkimuksen suosituksista. Vuokratulot eivät riitä lainan riittävään lyhentämiseen. Lisäksi tuloja jouduttaisiin tasaamaan muista kohteista silloinkin kun hanke toteutuu suunnitellusti ja vuokrausaste on 100%. KVA:n taloustilanne ei mahdollista jo lähtökohdistaan ilmeisen tappiollisiin hankkeisiin ryhtymistä. Kunnanhallitus evästää KVA:ta uudelleenarvioimaan korjaustarpeet ja korjausten vaiheistamista esim. kuntotutkimuksen suosituksen mukaisiksi osittain kevyemmiksi korjauksiksi. Vastaesitystä kannattivat Ulf Kjerin, Anneli Granström, Viveca Lindgren, Kim Liljequist, Urho Blom ja Martin Valtonen",
+          "text": "Kunta ei puolla korkotukilainahakemusta. Esitetty korjauskustannus on kaksinkertainen aiemman kuntotutkimuksen arvioon nähden, ja korjaamisen laajuus ja ajoittuminen myös selvästi poikkeavat em. tutkimuksen suosituksista. Vuokratulot eivät riitä lainan riittävään lyhentämiseen. Lisäksi tuloja jouduttaisiin tasaamaan muista kohteista silloinkin kun hanke toteutuu suunnitellusti ja vuokrausaste on 100%. KVA:n taloustilanne ei mahdollista jo lähtökohdistaan ilmeisen tappiollisiin hankkeisiin ryhtymistä. Kunnanhallitus evästää KVA:ta uudelleenarvioimaan korjaustarpeet ja korjausten vaiheistamista esim. kuntotutkimuksen suosituksen mukaisiksi osittain kevyemmiksi korjauksiksi",
           "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin",
+            "Anneli Granström",
+            "Viveca Lindgren",
+            "Kim Liljequist",
+            "Urho Blom",
+            "Martin Valtonen"
+          ],
           "party": "kok"
         }
       ]
@@ -394,8 +402,11 @@
         {
           "proposer": "Sanni Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Kirkkonummi ei lähde mukaan Västra-yhteistyöhön tässä vaiheessa. Vastaesitystä kannatti Ronja Karkinen. Vastaesitystä ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Kirkkonummi ei lähde mukaan Västra-yhteistyöhön tässä vaiheessa",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
           "party": "vihr"
         }
       ]

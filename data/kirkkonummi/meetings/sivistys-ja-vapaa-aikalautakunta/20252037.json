@@ -86,7 +86,50 @@
         "ref": "3/2024",
         "proposer": "Kirkkonummen Vihreät ja ensimmäisinä allekirjoittajina Miisa Jeremejew ja Johanna Fleming",
         "party": "vihr",
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Miisa Jeremejewin",
+          "Johanna Flemingin"
+        ],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Saara Huhmarniemi",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Aku Leijala",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Ville Salminen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Nina Bogatenko",
+          "Anna-Mari Toikka",
+          "Patrik Lundell",
+          "Arttu Lankinen",
+          "Jani Kähkönen"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Miisa Jeremejewin ja Johanna Flemingin lisäksi seuraavat valtuutetut ja varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Urho Blom, Jani Ekman, Sini Felipe, Marjut Frantsi-Lankia, Anneli G",
+        "first_signers": [
+          "Miisa Jeremejew",
+          "Johanna Fleming"
+        ]
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko S-VL 20.5.2025 oheismateriaali_Valtuustoaloite 3_2024 Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi Vastaus valtuustoaloitteeseen 3/2024: Kirkkonummen kunnan varhaiskasvatuksen henkilöstön pito- ja vetovoiman vahvistamiseksi Sivistys- ja vapaa-aikalautakunta 20.05.2025 § 28 231/01.00.00/2024",
@@ -108,7 +151,18 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252037-3-124980.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "vastaehdotus",
+          "text": "Valtuustoaloitteessa tavoitteena on turvata henkilöstön yhdenvertainen asema siten, että ruokailuetu myönnetään kaikille ruokailuun osallistuville työntekijöille – ei ainoastaan tietyissä tehtävissä toimiville, kuten varhaiskasvatuksen opettajille, sosionomeille ja lastenhoitajille. Palautusesityksessä nostettiin esiin myös tarve tasavertaiseen mahdollisuuteen valvonta-ateriaetuun kaikille ruokailuhetkiin osallistuville aterioijille riippumatta tehtävänimikkeestä. Inkluusio on keskeinen osa varhaiskasvatusta, ja erityisesti avustajien jatkuva läsnäolo ruokailuhetkissä on usein välttämätöntä lasten yksilöllisen tuen ja turvallisuuden takaamiseksi. Sivistys- ja vapaa-aikalautakunta esittää, että myös avustajat ja päiväkotiapulaiset, jotka osallistuvat valvonta-aterialle, ovat oikeutettuja valvonta-ateriaetuun. Tämä vahvistaa yhdenvertaisuutta, hyvän ja sitoutuneen henkilöstön saatavuutta,",
+          "source": "introduction",
+          "seconders": [
+            "Tero Suominen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20252037-4",

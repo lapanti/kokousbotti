@@ -161,6 +161,11 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Marko Kari",
+            "Jani Ekman",
+            "Pekka Oksanen"
+          ],
           "party": "pro yl"
         }
       ]
@@ -197,6 +202,12 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Marko Kari",
+            "Elina Utriainen",
+            "Miisa Jeremejew",
+            "Lauri Lavanti"
+          ],
           "party": "kok"
         }
       ]

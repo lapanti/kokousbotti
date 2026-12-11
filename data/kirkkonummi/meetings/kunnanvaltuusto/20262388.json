@@ -195,8 +195,33 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "palautusehdotus",
-          "text": "Asia palautetaan valmisteluun. Valvonta-aterian mahdollisuus tulee olla yhdenvertaisesti ruokailua valvovilla päiväkodin työntekijöillä. Palautusehdotusta kannattivat Noora Kettunen, Lauri Lavanti, Minna Enqvist, Miisa Jeremejew, Edla Niemi, Tuovi Ronkainen, Jukka Lahti, Sanni Jäppinen, Viveca Lahti, Noora Piili, Anna Aintila, Antti Kilappa, Tero Suominen, Linda Basilier, Sini Felipe, Marjut Frantsi-Lankia, Fredrik Kock, Johanna Fleming, Jani Ekman, Marko Kari, Miika Engström, Sami Ragnell ja Lauri Valli. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Asia palautetaan valmisteluun. Valvonta-aterian mahdollisuus tulee olla yhdenvertaisesti ruokailua valvovilla päiväkodin työntekijöillä",
           "source": "introduction",
+          "seconders": [
+            "Noora Kettunen",
+            "Lauri Lavanti",
+            "Minna Enqvist",
+            "Miisa Jeremejew",
+            "Edla Niemi",
+            "Tuovi Ronkainen",
+            "Jukka Lahti",
+            "Sanni Jäppinen",
+            "Viveca Lahti",
+            "Noora Piili",
+            "Anna Aintila",
+            "Antti Kilappa",
+            "Tero Suominen",
+            "Linda Basilier",
+            "Sini Felipe",
+            "Marjut Frantsi-Lankia",
+            "Fredrik Kock",
+            "Johanna Fleming",
+            "Jani Ekman",
+            "Marko Kari",
+            "Miika Engström",
+            "Sami Ragnell",
+            "Lauri Valli"
+          ],
           "party": "vihr"
         }
       ],
@@ -204,7 +229,50 @@
         "ref": "3/2024",
         "proposer": "Kirkkonummen Vihreät ja ensimmäisinä allekirjoittajina Miisa Jeremejew ja Johanna Fleming",
         "party": "vihr",
-        "name": "Johanna Fleming"
+        "name": "Johanna Fleming",
+        "first_signers_written": [
+          "Miisa Jeremejewin",
+          "Johanna Flemingin"
+        ],
+        "cosigners": [
+          "Minna Hakapää",
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Urho Blom",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Saara Huhmarniemi",
+          "Johanna Järvinen",
+          "Marko Kari",
+          "Liisa Kosonen",
+          "Jerri Kämpe-Hellenius",
+          "Aku Leijala",
+          "Kim Liljequist",
+          "Jussi Määttä",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Noora Piili",
+          "Tuovi Ronkainen",
+          "Anna Sahiluoma",
+          "Ville Salminen",
+          "Hannu Valtanen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua",
+          "Kim Åström",
+          "Nina Bogatenko",
+          "Anna-Mari Toikka",
+          "Patrik Lundell",
+          "Arttu Lankinen",
+          "Jani Kähkönen"
+        ],
+        "signers_evidence": "Aloitteen olivat allekirjoittaneet Miisa Jeremejewin ja Johanna Flemingin lisäksi seuraavat valtuutetut ja varavaltuutetut: Minna Hakapää, Piia Aallonharja, Anders Adlercreutz, Urho Blom, Jani Ekman, Sini Felipe, Marjut Frantsi-Lankia, Anneli G",
+        "first_signers": [
+          "Miisa Jeremejew",
+          "Johanna Fleming"
+        ]
       }
     },
     {
@@ -243,7 +311,31 @@
         "ref": "1/2025",
         "proposer": "allitus päätti yksimielisesti päätösehdotuksen mukaisesti.     Selostus   Anja Presnukhina",
         "party": null,
-        "name": "Anja Presnukhina"
+        "name": "Anja Presnukhina",
+        "first_signers_written": [],
+        "cosigners": [
+          "Maarit Orko",
+          "Sanni Jäppinen",
+          "Kari Saari",
+          "Saara Huhmarniemi",
+          "Reetta Hyvärinen",
+          "Minna Hakapää",
+          "Anna-Mari Toikka",
+          "Ville Salminen",
+          "Tuovi Ronkainen",
+          "Sini Felipe",
+          "Kati Kaihlaranta",
+          "Johanna Fleming",
+          "Ronja Karkinen",
+          "Martin Valtonen",
+          "Mathilda Björkqvist",
+          "Jenny Mäkinen",
+          "Patrik Lundell"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Anja Presnukhina, Maarit Orko, Sanni Jäppinen, Kari Saari, Saara Huhmarniemi, Reetta Hyvärinen, Minna Hakapää, Anna-Mari",
+        "first_signers": [
+          "Anja Presnukhina"
+        ]
       }
     },
     {
@@ -407,7 +499,40 @@
         "ref": "11/2026",
         "proposer": "loitteen kunnanhallitukselle valmisteltavaksi.       Selostus   Vasemmisto / Minna Enqvist",
         "party": "vas",
-        "name": "Minna Enqvist"
+        "name": "Minna Enqvist",
+        "first_signers_written": [
+          "Minna Enqvistin"
+        ],
+        "cosigners": [
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Miika Engström",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Noora Kettunen",
+          "Maiju Kiukas",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Jukka Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Tuovi Ronkainen",
+          "Martin Valtonen",
+          "Oona Ylitolonen",
+          "Linda Basilier"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Minna Enqvistin lisäksi Anna Aintila, Sofia Björkroth, Miika Engström, Sini Felipe, Johanna Fleming, Marjut Frantsi-Lankia, Miisa Jeremejew, San",
+        "first_signers": [
+          "Minna Enqvist"
+        ]
       }
     },
     {
@@ -438,7 +563,32 @@
         "ref": "12/2026",
         "proposer": "valmisteltavaksi.   Selostus   Perussuomalaisten Kirkkonummen valtuustoryhmä / Lauri Valli",
         "party": "ps",
-        "name": "Lauri Valli"
+        "name": "Lauri Valli",
+        "first_signers_written": [
+          "Lauri Vallin"
+        ],
+        "cosigners": [
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Anneli Granström",
+          "Timo Haapaniemi",
+          "Matti Kaurila",
+          "Maiju Kiukas",
+          "Jani Kähkönen",
+          "Kim Liljequist",
+          "Riikka Purra",
+          "Martin Valtonen",
+          "Kim Åström",
+          "Arttu Lankinen",
+          "Marko Kari"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Lauri Vallin lisäksi Sofia Björkroth, Urho Blom, Heidi Castrén, Jani Ekman, Miika Engström, Anneli Granström, Timo Haapaniemi, Matti Kaurila,",
+        "first_signers": [
+          "Lauri Valli"
+        ]
       }
     },
     {
@@ -469,7 +619,36 @@
         "ref": "13/2026",
         "proposer": "unnanhallitukselle valmisteltavaksi.     Selostus   RKP / Linda Basilier ja Kim Liljequist",
         "party": "rkp",
-        "name": "Linda Basilier"
+        "name": "Linda Basilier",
+        "first_signers_written": [
+          "Linda Basilierin",
+          "Kim Liljequistin"
+        ],
+        "cosigners": [
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Tony Björk",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Josephine Frimodig",
+          "Minna Hakapää",
+          "Noora Kettunen",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Eero Lankia",
+          "Edla Niemi",
+          "Tuovi Ronkainen",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Kim Åström"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Linda Basilierin ja Kim Liljequistin lisäksi Anders Adlercreutz, Anna Aintila, Tony Björk, Miika Engström, Minna Enqvist, Josephine Frimodig, Minna Hakapää, Noora Ke",
+        "first_signers": [
+          "Linda Basilier",
+          "Kim Liljequist"
+        ]
       }
     },
     {
@@ -500,7 +679,32 @@
         "ref": "14/2026",
         "proposer": "Selostus   Keskustan valtuustoryhmä / puheenjohtaja Marjut Frantsi-Lankia ja Eero Lankia",
         "party": "kesk",
-        "name": "Eero Lankia"
+        "name": "Eero Lankia",
+        "first_signers_written": [
+          "Marjut Frantsi-Lankia",
+          "Eero Lankian"
+        ],
+        "cosigners": [
+          "Sofia Björkroth",
+          "Heidi Castrén",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Ronja Karkinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Maiju Kiukas",
+          "Jukka Lahti",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Suvi Tapio",
+          "Martin Valtonen"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Marjut Frantsi-Lankia ja Eero Lankian lisäksi Sofia Björkroth, Heidi Castrén, Miika Engström, Minna Enqvist, Sini Felipe, Ronja Karkinen, Matti Kaurila, Noora Kettune",
+        "first_signers": [
+          "Marjut Frantsi-Lankia",
+          "Eero Lankia"
+        ]
       }
     },
     {
@@ -531,7 +735,47 @@
         "ref": "15/2026",
         "proposer": "valtuustoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   KD / Maiju Kiukas",
         "party": "kd",
-        "name": "Maiju Kiukas"
+        "name": "Maiju Kiukas",
+        "first_signers_written": [
+          "Maiju Kiukaan"
+        ],
+        "cosigners": [
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Anneli Granström",
+          "Timo Haapaniemi",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Jani Kähkönen",
+          "Jukka Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Sami Ragnell",
+          "Anna Sahiluoma",
+          "Suvi Tapio",
+          "Lauri Valli",
+          "Oona Ylitolonen",
+          "Kim Åström",
+          "Arttu Lankinen",
+          "Marko Kari"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Maiju Kiukaan lisäksi Sofia Björkroth, Urho Blom, Heidi Castrén, Jani Ekman, Miika Engström, Minna Enqvist, Sini Felipe, Johanna Fleming, Marj",
+        "first_signers": [
+          "Maiju Kiukaan"
+        ]
       }
     }
   ],

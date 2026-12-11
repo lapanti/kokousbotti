@@ -123,8 +123,15 @@
         {
           "proposer": "Noora Piili",
           "kind": "palautusehdotus",
-          "text": "Palautetaan tarveselvitys valmisteluun. Palautuksen aikana tulee tarveselvitystä vielä tarkentaa mm. seuraavilla asioilla: - hinta-arvio - myös vaihtoehtotarkastelu - palveluverkkoselvitys tulisi olla laadittu palveluverkkosuunnitelman muotoon, sekä käsitelty sekä hyväksytty, jotta tarveselvityksessä siihen voidaan vedota toimenpidesuosituksena tarveselvityksessä. Marko Kari, Jani Ekman, Anneli Granström, Jani Kähkönen ja Pekka Oksanen kannattivat Noora Piilin palautusesitystä. Varapuheenjohtaja Jani Ekman esitti seuraavan evästyksen: Lautakunnalle tuodaan tietoon asian seuraavan käsittelyn yhteydessä selvitys siitä millä perustein lapsille osoitetaan paikka yksityisestä tai kunnallisesta varhaiskasvatuksesta ja mihin lakeihin nykyinen hoitopaikanosoittamiskäytäntö perustuu. Marko Kari, Anneli Granström ja Jani Kähkönen kannattivat Jani Ekmanin evästystä",
+          "text": "Palautetaan tarveselvitys valmisteluun. Palautuksen aikana tulee tarveselvitystä vielä tarkentaa mm. seuraavilla asioilla: - hinta-arvio - myös vaihtoehtotarkastelu - palveluverkkoselvitys tulisi olla laadittu palveluverkkosuunnitelman muotoon, sekä käsitelty sekä hyväksytty, jotta tarveselvityksessä siihen voidaan vedota toimenpidesuosituksena tarveselvityksessä",
           "source": "introduction",
+          "seconders": [
+            "Marko Kari",
+            "Jani Ekman",
+            "Anneli Granström",
+            "Jani Kähkönen",
+            "Pekka Oksanen"
+          ],
           "party": "pro yl"
         },
         {
@@ -132,6 +139,11 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Marko Kari",
+            "Anneli Granström",
+            "Jani Kähkönen"
+          ],
           "party": "kok"
         }
       ]

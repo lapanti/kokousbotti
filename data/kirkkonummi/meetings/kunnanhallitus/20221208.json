@@ -396,7 +396,25 @@
           }
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Lisäysehdotus s7. ensimmäisen kappaleen loppuun (Kim Åström): Tariffimuutoksella pyritään edistämään HSL:n strategisten tavoitteiden - mm. liikennemäärän kasvu ja hiilidioksidipäästöjen vähentäminen - toteutumista. On kuitenkin kohtuutonta, että maksajiksi joutuisivat ainoastaan kehyskunnat. Kirkkonummen kunta kehottaa HSLn aktiivisesti selvittävän, voisiko valtio tukea vihersiirtymää tukemal la kehyskuntia taloudellisesti uudistuksen toteuttamiseksi",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Piia Aallonharja",
+            "Antti Kilappa",
+            "Ari Harinen",
+            "Tony Björk",
+            "Markus Myllyniemi"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20221208-5",

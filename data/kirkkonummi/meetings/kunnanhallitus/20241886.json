@@ -150,15 +150,23 @@
         {
           "proposer": "Ville Salminen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Valitaan Teija Parkkonen virkaan. Teijalla on pitkä kokemus kunnan asioista ja se on merkittävä asia tasaisessa kilpailussa",
+          "source": "header",
+          "seconders": [
+            "Kati Kaihlaranta"
+          ],
+          "proposer_written": "Ville Salmisen",
           "party": "ps"
         },
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ansiovertailusta ei käy ilmi, millaista kokemusta valittavaksi esitetyllä henkilöllä henkilöstöjohtamisesta, joka on viran kelpoisuusehtona. Kunnanhallituksen tulee kuulla myös rekrytoinnin tukena toiminutta konsulttia. Ainoastaan valittavaksi esitetty henkilö tuli esittäytymään kunnanhallitukseen. Molempien kärkihakijoiden olisi tasapuolisuuden nimissä hyvä käydä esittäytymässä",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
           "party": "vihr"
         }
       ]
@@ -202,7 +210,24 @@
         "ref": "8/2021",
         "proposer": "Vihreä valtuustoryhmä",
         "party": "vihr",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Saara Huhmarniemi",
+          "Markus Myllyniemi",
+          "Emmi Wehka-aho",
+          "Reetta Hyvärinen",
+          "Anna Kylmänen",
+          "Sanni Jäppinen",
+          "Krista Petäjäjärvi",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Irja Bergholm",
+          "Linda Basilier",
+          "Maarit Orko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat seuraavat valtuutetut: Saara Huhmarniemi, Markus Myllyniemi, Emmi Wehka-aho, Reetta Hyvärinen, Anna Kylmänen, Sanni Jäppinen, Krista Petäjäjärv",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite: Walkers-nuorisokahvilan perustaminen Vastaus valtuustoaloitteeseen 8/2021: Walkers-nuorisokahvilan perustaminen Kirkkonummelle, Kv Kunnanhallitus 25.11.2024 § 380 328/12.05.02/2021",

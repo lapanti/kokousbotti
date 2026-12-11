@@ -345,7 +345,11 @@
         "ref": "10/2024",
         "proposer": "valtuutettujen Kim Liljequistin ja Martin Valtosen tekemän valtuustoaloi",
         "party": null,
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [],
+        "signers_evidence": "Aloitteen allekirjoittivat aloitteentekijöiden lisäksi useat kunnanvaltuutetut, ja oheismateriaalina lautakunnalle toimitetaan kopio alkuperäisestä, allekirjoitetusta aloittee",
+        "first_signers": []
       },
       "sections": {
         "valmistelija": "Kunnossapitopäällikkö Annika Selart etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -442,8 +446,11 @@
         {
           "proposer": "Ronja Karkinen",
           "kind": "palautusehdotus",
-          "text": "Palautuksen aikana selvitetään kustannukset, joilla toimenoideohjelma voidaan laatia ja arvio niiden vuosittaisista kustannuksista. Palautusehdotusta kannatti Sanni Jäppinen. Palautusehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Palautuksen aikana selvitetään kustannukset, joilla toimenoideohjelma voidaan laatia ja arvio niiden vuosittaisista kustannuksista",
           "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         }
       ]

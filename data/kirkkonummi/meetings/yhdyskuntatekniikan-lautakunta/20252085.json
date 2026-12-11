@@ -161,15 +161,24 @@
         {
           "proposer": "Teemu Kelkka",
           "kind": "evastysehdotus",
-          "text": "”Tutkitaan mahdollisuutta yhteistyöhön Ely -keskuksen kanssa Överbyntien osalta, jotta reitistö saataisiin mahdollisimman hyvin toimivaksi ja ehyeksi. Tarkastellaan reitistön järkevyyttä Abrahamsintien ja Purokummuntien osalta.” Ronja Karkinen ja Tarja Ketola kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "”Tutkitaan mahdollisuutta yhteistyöhön Ely -keskuksen kanssa Överbyntien osalta, jotta reitistö saataisiin mahdollisimman hyvin toimivaksi ja ehyeksi. Tarkastellaan reitistön järkevyyttä Abrahamsintien ja Purokummuntien osalta.”",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Tarja Ketola"
+          ],
           "party": "kesk"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "evastysehdotus",
-          "text": "” Lisätään Munkinniitynpolku reitistöön”. Ronja Karkinen, Tarja Ketola, Teemu Kelkka ja Jenny Snellman kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "” Lisätään Munkinniitynpolku reitistöön”",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen",
+            "Tarja Ketola",
+            "Teemu Kelkka"
+          ],
           "party": "sdp"
         }
       ]

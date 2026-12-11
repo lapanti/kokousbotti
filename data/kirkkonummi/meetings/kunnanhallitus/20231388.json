@@ -216,7 +216,42 @@
         "ref": "2/2021",
         "proposer": "Kunnanvaltuutettu Timo Haapaniemi",
         "party": null,
-        "name": "Timo Haapaniemi"
+        "name": "Timo Haapaniemi",
+        "first_signers_written": [
+          "Timo Haapaniemen"
+        ],
+        "cosigners": [
+          "Hanna Haikonen",
+          "Susan Honka",
+          "Matti Kaurila",
+          "Kati Kettunen",
+          "Erkki Majanen",
+          "Pekka Rehn",
+          "Jarmo Uimonen",
+          "Raija Vahasalo",
+          "Kim Åström",
+          "Riikka Purra",
+          "Anneli Granström",
+          "Piia Aallonharja",
+          "Pekka Oksanen",
+          "Carl-Johan Kajanti",
+          "Ari Harinen",
+          "Rita Holopainen",
+          "Tero Suominen",
+          "Anna Kylmänen",
+          "Ulla Seppälä",
+          "Ulf Kjerin",
+          "Tony Björk",
+          "Irja Bergholm",
+          "Eja Björkqvist",
+          "Linda Basilier",
+          "Markus Myllyniemi",
+          "Nina Bogatenko"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Timo Haapaniemen lisäksi seuraavat valtuutetut: Hanna Haikonen, Susan Honka, Matti Kaurila, Kati Kettunen, Erkki Majanen, Pekka Rehn, Jarmo Uimonen, Raija Vahasalo, Kim",
+        "first_signers": [
+          "Timo Haapaniemi"
+        ]
       }
     },
     {

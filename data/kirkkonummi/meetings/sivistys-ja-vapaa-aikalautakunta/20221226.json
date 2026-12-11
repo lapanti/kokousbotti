@@ -166,6 +166,7 @@
           "kind": "vastaehdotus",
           "text": "kohtaan 2",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]

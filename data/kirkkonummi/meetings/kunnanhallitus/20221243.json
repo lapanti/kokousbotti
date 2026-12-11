@@ -44,7 +44,6 @@
       "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20221243-3",
       "decision": "Kunnanhallitus päätti yksimielisesti ehdotuksen mukaisesti lisäyksellä, että koulukuraattoreiden määräksi merkitään yhdeksän",
       "sections": {
-        "liitteet": "Kuvake Numero Otsikko 1 Henkilöstön siirtosopimus, Kh 17.10.2022 2 Luettelo siirtyvästä henkilöstä KH 17.10.2022 Henkilöstön siirrot Kirkkonummen kunnasta Länsi-Uudenmaan hyvinvointialueelle Kunnanhallitus 17.10.2022 § 340",
         "valmistelija": "henkilöstöjohtaja Kristina Stenius, etunimi.sukunimi@kirkkonummi.fi",
         "esittelija": "Kunnanjohtaja Aarnio Tarmo",
         "paatosehdotus": "Kunnanhallitus päättää 1 siirtää liitteessä todetut henkilöt Länsi-Uudenmaan hyvinvointialueelle 2 valtuuttaa kunnanjohtajan täydentämään siirtyvää henkilöstöä koskevaa luetteloa ja ilmoittamaan henkilötason muutoksista hyvinvointialueelle 3 vahvistaa liitteenä olevan siirtosopimuksen mukaiset ehdot noudatettavaksi henkilöstösiirroissa 4 valtuuttaa kunnanjohtajan allekirjoittamaan siirtosopimuksen 5 tarkastaa pöytäkirjan tämän pykälän osalta kokouksessa",
@@ -54,7 +53,6 @@
       },
       "lang": "fi",
       "text_encoding": "ok",
-      "paatos_labels": 2,
       "attachments": [
         {
           "group": "liite",
@@ -173,8 +171,24 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": ", että asia jätetään pöydälle. Pöydällejättöä kannattivat Markus Myllyniemi ja Ari Harinen. Pöydällejättöä ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": ", että asia jätetään pöydälle",
           "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Ari Harinen"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "vastaehdotus",
+          "text": "Päätökseen lisätään, että paikalle ei tule tämän myötä lisärakennusoikeutta",
+          "source": "introduction",
+          "seconders": [
+            "Markus Myllyniemi",
+            "Ari Harinen",
+            "Piia Aallonharja"
+          ],
           "party": "vihr"
         }
       ]
@@ -224,8 +238,13 @@
         {
           "proposer": "Tony Björk",
           "kind": "palautusehdotus",
-          "text": "Esitän asian palauttamista viikolla ja uudelleen käsittelyä 7.11.2022. Syy on se, ettei lausunto noudata kunnan aikaisempaa linjausta asiassa, jossa myös muut vaihtoehtoiset vedot on otettava huomioon valmistelussa. Palautusehdotusta kannattivat Timo Haapaniemi, Kim Liljequist ja Antti Kilappa. Kunnanhallitus hyväksyi yksimielisesti palautusehdotuksen",
+          "text": "Esitän asian palauttamista viikolla ja uudelleen käsittelyä 7.11.2022. Syy on se, ettei lausunto noudata kunnan aikaisempaa linjausta asiassa, jossa myös muut vaihtoehtoiset vedot on otettava huomioon valmistelussa",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Kim Liljequist",
+            "Antti Kilappa"
+          ],
           "party": "rkp"
         }
       ]
@@ -431,8 +450,13 @@
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": "Lausunnon loppuun lisätään: Upinniementiellä nopeusrajoitusten noudattamista ja liikenneturvallisuutta todennäköisesti edistäisi rajoitusten määrääminen paikallisesti vaarallisten risteysten kohdalla sen sijaan, että alhainen rajoitus koskee laajasti sellaisiakin tieosuuksia, jossa liikennemaisema sallisi korkeammat nopeudet. Lisäysehdotusta kannattivat Timo Haapaniemi, Kim Liljequist ja Ari Harinen. Lisäysehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Lausunnon loppuun lisätään: Upinniementiellä nopeusrajoitusten noudattamista ja liikenneturvallisuutta todennäköisesti edistäisi rajoitusten määrääminen paikallisesti vaarallisten risteysten kohdalla sen sijaan, että alhainen rajoitus koskee laajasti sellaisiakin tieosuuksia, jossa liikennemaisema sallisi korkeammat nopeudet",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Kim Liljequist",
+            "Ari Harinen"
+          ],
           "party": "kok"
         }
       ]
@@ -892,6 +916,7 @@
           "kind": "palautusehdotus",
           "text": "Palautuksen aikana pyydetään käyttäjälautakunnilta lausunnot esityksestä uudeksi hankeohjeeksi. Lisäksi vertaillaan esitystä muiden kuntien hankeohjeisiin ja hyväksi koettuihin käytäntöihin ja tuodaan esille keskeisiä eroja ja yhteneväisyyksiä. Kunnanhallitus hyväksyi yksimielisesti palautusehdotuksen. Valtuustoryhmille annetaan myös mahdollisuus antaa lausuntonsa",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         }
       ]

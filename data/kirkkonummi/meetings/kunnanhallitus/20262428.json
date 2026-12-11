@@ -150,8 +150,11 @@
         {
           "proposer": "Sanna Jäppinen",
           "kind": "vastaehdotus",
-          "text": "Muutosehdotus päätösesitykseen kohtaan 2: Kävelyn ja pyöräilyn edistämisohjelman resursseista ja edistettävistä kohteista päätetään talousarvioneuvotteluiden yhteydessä. Muutosehdotusta kannatti Ronja Karkinen. Muutosehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Muutosehdotus päätösesitykseen kohtaan 2: Kävelyn ja pyöräilyn edistämisohjelman resursseista ja edistettävistä kohteista päätetään talousarvioneuvotteluiden yhteydessä",
           "source": "introduction",
+          "seconders": [
+            "Ronja Karkinen"
+          ],
           "party": null
         },
         {
@@ -159,6 +162,7 @@
           "kind": "vastaehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]
@@ -192,8 +196,14 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "vastaehdotus",
-          "text": "Lisäys kohtaan Päällysteet ja kunnossapito: Volsintien, Juusjärventien ja Solvikintien päällysteet on uusimisen tarpeessa. Veikkolan ja Pohjois-Kirkkonummen liikenne ohjautuu pääasiassa näiden teiden kautta keskustaan kuten myös HSL:n Veikkolan ja Kirkkonummen välinen linja-autoliikenne. Lisäysehdotusta kannattivat Josephine Frimodig, Martin Valtonen, Sari Haapasaari ja Anna Sahiluoma",
+          "text": "Lisäys kohtaan Päällysteet ja kunnossapito: Volsintien, Juusjärventien ja Solvikintien päällysteet on uusimisen tarpeessa. Veikkolan ja Pohjois-Kirkkonummen liikenne ohjautuu pääasiassa näiden teiden kautta keskustaan kuten myös HSL:n Veikkolan ja Kirkkonummen välinen linja-autoliikenne",
           "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Martin Valtonen",
+            "Sari Haapasaari",
+            "Anna Sahiluoma"
+          ],
           "party": "rkp"
         }
       ]
@@ -428,8 +438,11 @@
         {
           "proposer": "Jani Kähkönen",
           "kind": "vastaehdotus",
-          "text": "kohtaan 1: Kirkkonummen kunta varautuu vastaanottamaan ja aiemmin sovitun mukaisesti osoittamaan enintään 15 kuntapaikkaa vuosille 2027 ja 2029. Muutosehdotusta kannatti Kim Åström. Muutosehdotusta ei hyväksytty yksimielisesti joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "kohtaan 1: Kirkkonummen kunta varautuu vastaanottamaan ja aiemmin sovitun mukaisesti osoittamaan enintään 15 kuntapaikkaa vuosille 2027 ja 2029",
           "source": "introduction",
+          "seconders": [
+            "Kim Åström"
+          ],
           "party": "ps"
         }
       ]
@@ -507,15 +520,29 @@
         {
           "proposer": "Anna Sahiluoma",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutos palkkiosäänön pykälään 9 “palkkioiden maksaminen”: ”Tässä säännössä mainitut palkkiot 31.1., 31.3., 30.6., 30.9. ja 31.12. muutetaan kuulumaan ”Tässä säännössä mainitut palkkiot maksetaan kuukausittain.”",
+          "source": "header",
+          "seconders": [
+            "Viveca Lindgren",
+            "Sari Haapasaari",
+            "Sini Felipe",
+            "Ronja Karkinen"
+          ],
+          "proposer_written": "Anna Sahiluoman",
           "party": "kok"
         },
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Korvausten hakemisen määräaika 6kk. Matka- ja muiden korvausten hakemisen määräaika muutetaan 4 kuukaudesta 6 kuukauteen",
+          "source": "header",
+          "seconders": [
+            "Urho Blom",
+            "Sari Haapasaari",
+            "Jani Kähkönen",
+            "Martin Valtonen"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
         }
       ]
@@ -550,8 +577,13 @@
         {
           "proposer": "Ulf Kjerin",
           "kind": "vastaehdotus",
-          "text": "lausuntoon: Lausunnossa on kiitettävällä tavalla monisanaisesti tuotu esille ikääntyvien yksinäisyys ja siihen liittyvät toimenpiteet. Lausuntoon tulisi lisätä seuraava maininta: Pidämme tärkeänä, että yhteistyö hyvinvointialueen ja kunnan välillä toimii ikääntyneiden liikkumisen lisäämiseksi. Ikääntyneet tarvitsevat aktiivista liikuntaa, tasapainoharjoittelua sekä lihasvoiman ja peruskunnon ylläpitämistä. Toimiva yhteistyö edistää ikäihmisten aktiivisen arjen toteutumista ja samalla toimii myös tehokkaana kaatumisia ehkäisevänä toimenpiteenä. Lisäysehdotusta kannattivat Martin Valtonen, Josephine Frimodig ja Viveca Lindgren",
+          "text": "lausuntoon: Lausunnossa on kiitettävällä tavalla monisanaisesti tuotu esille ikääntyvien yksinäisyys ja siihen liittyvät toimenpiteet. Lausuntoon tulisi lisätä seuraava maininta: Pidämme tärkeänä, että yhteistyö hyvinvointialueen ja kunnan välillä toimii ikääntyneiden liikkumisen lisäämiseksi. Ikääntyneet tarvitsevat aktiivista liikuntaa, tasapainoharjoittelua sekä lihasvoiman ja peruskunnon ylläpitämistä. Toimiva yhteistyö edistää ikäihmisten aktiivisen arjen toteutumista ja samalla toimii myös tehokkaana kaatumisia ehkäisevänä toimenpiteenä",
           "source": "introduction",
+          "seconders": [
+            "Martin Valtonen",
+            "Josephine Frimodig",
+            "Viveca Lindgren"
+          ],
           "party": "rkp"
         }
       ]

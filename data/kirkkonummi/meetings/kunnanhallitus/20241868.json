@@ -370,7 +370,24 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241868-15-114855.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Piia Aallonharja",
+          "kind": "vastaehdotus",
+          "text": "Lisätään Liikenneturvallisuus kohtaan Veikkolassa Lamminpääntien ja Impivaarantien risteyksessä, vastapäätä Lamminpääntie 2 kiinteistöä, sijaitsevan bussipysäkin turvallisuuden parantaminen tai paremman sijainnin tarkastelu. Tällä hetkellä bussipysäkki sijaitsee ELY:n omistamalla Lamminpääntiellä kohdassa, missä ei ole jalkakäytävää eikä suojatietä ja turvallisin paikka odottaa bussia on seistä ojassa eikä ajotiellä. Pysäkki palvelee pääasiassa koulumatkaliikennettä ja paikka on hyvin vaarallinen",
+          "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin",
+            "Matti Kaurila",
+            "Anneli Granström",
+            "Anna Sahiluoma",
+            "Sini Felipe",
+            "Kati Kaihlaranta"
+          ],
+          "party": "ps",
+          "proposer_written": "Aallonharja Piia"
+        }
+      ]
     }
   ],
   "id": "20241868",

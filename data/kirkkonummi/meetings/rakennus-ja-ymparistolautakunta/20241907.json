@@ -190,8 +190,11 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "evastysehdotus",
-          "text": "”Lautakunta evästää, että Jolkbyån vesiensuojeluhankkeissa edettäisiin ripeästi konkreettisiin toimenpiteisiin.” Edla Niemi kannatti ehdotusta",
+          "text": "”Lautakunta evästää, että Jolkbyån vesiensuojeluhankkeissa edettäisiin ripeästi konkreettisiin toimenpiteisiin.”",
           "source": "introduction",
+          "seconders": [
+            "Edla Niemi"
+          ],
           "party": "vihr"
         }
       ]

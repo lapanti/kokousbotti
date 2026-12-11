@@ -188,18 +188,34 @@
       ],
       "proposals": [
         {
-          "proposer": "Sini Felipe",
-          "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "sdp"
-        },
-        {
           "proposer": "Ronja Karkinen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "vihr"
+          "text": "\"Toimiva joukkoliikenne on Kirkkonummelle tärkeä osa kehittyvää yhdyskuntarakennetta ja kohtuuhintainen palvelu on merkittävä osa kuntalaisten toimivaa arkea. Kirkkonummi pitää HSL:n strategista tavoitetta käyttäjämäärien kasvattamisesta hyvänä ja se on kunnan hiilineutraalisuustavoitteen mukainen. Kirkkonummi pitää lipunhintojen korotuksia vahingollisena tavoitteen toteutumiselle, eikä kannata korotuksia.\"",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen"
+          ],
+          "party": "vihr",
+          "proposer_written": "Karkinen Ronja"
+        },
+        {
+          "proposer": "Sini Felipe",
+          "kind": "vastaehdotus",
+          "text": "Muutetaan vastaus kysymykseen a) muodosta: \"Kirkkonummen kunta pitää tärkeänä lipputavoitteen nostamista ja kuntaosuuksien pienentämistä. Kirkkonummi kannattaa esitetyn 6,4% lippujen hintojen korotuksia ja siten, että vähintään vastaavan verran nostetaan Kirkkonummelta käytettävien ABCD, BCD, BD ja D-vyöhykkeiden hintoja. Lippujen hintojen korotukset tulisi kohdistaa kaikkien vyöhykkeiden lippujen hintoihin\" muotoon: Kirkkonummen kunta pitää tärkeänä lipputavoitteen nostamista ja kuntaosuuksien pienentämistä. Kirkkonummi hyväksyy esitetyn 6,4% lippujen hintojen korotuksen, mikäli se on välttämätöntä ja edellyttää, että keskustelu palvelutason parantamisesta Kirkkonummella käynnistetään välittömästi",
+          "source": "introduction",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Ulf Kjerin",
+            "Urho Blom",
+            "Kim Åström",
+            "Viveca Lindgren",
+            "Martin Valtonen",
+            "Josephine Frimodig",
+            "Jani Kähkönen",
+            "Antti Kilappa"
+          ],
+          "party": "sdp",
+          "proposer_written": "Felipe Sini"
         }
       ]
     },
@@ -256,7 +272,8 @@
             "winner": "ei",
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA ja ne jotka kannattavat Jani Kähkösen evästysehdotusta äänestävät EI — annettiin 3 JAA ja 9 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -283,23 +300,67 @@
         {
           "proposer": "Jani Kähkönen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
-          "party": "ps"
+          "text": "Kunnanhallitus evästää, että Veikkolan Koskentien alueen kaupallisista palveluista on pidettävä huolta mahdollistamalla tilat usealle palvelun tarjoajalle. Asuintalojen rakentaminen K-tontille ja LPA-tontille Koskentien alueelle vähentää kaupallisten palveluiden tiloja ja tämän takia kaavamerkintää ei tulisi muuttaa A-alueeksi",
+          "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin",
+            "Ronja Karkinen",
+            "Martin Valtonen",
+            "Urho Blom",
+            "Kim Åström"
+          ],
+          "party": "ps",
+          "proposer_written": "Kähkönen Jani"
+        },
+        {
+          "proposer": "Jani Kähkönen",
+          "kind": "evastysehdotus",
+          "text": "Kunnanhallitus evästää, että korttelin 126 tarkemman suunnittelun yhteydessä on kiinnitettävä huomiota kävelyreittien turvallisuuteen Veikkolantien yli ja näistä eritoten reittiin Veikkolan koululta alueelle Turuntietä pitkin sekä kävelytietä Vartiontieltä Teollisuustielle",
+          "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin",
+            "Sari Haapasaari",
+            "Ronja Karkinen",
+            "Sini Felipe",
+            "Josephine Frimodig",
+            "Antti Kilappa",
+            "Anna Sahiluoma",
+            "Sanni Jäppinen",
+            "Viveca Lindgren",
+            "Urho Blom",
+            "Kim Åström"
+          ],
+          "party": "ps",
+          "proposer_written": "Kähkönen Jani"
         },
         {
           "proposer": "Ulf Kjerin",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
-          "party": "rkp"
+          "text": "Kunnanhallitus evästää että S-marketin nykyisen sijainnin LPA ja K tontit on osana laadittavaa maankäyttösopimusta pyrittävä saamaan kunnan omistukseen",
+          "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Jani Kähkönen"
+          ],
+          "party": "rkp",
+          "proposer_written": "Kjerin Ulf"
         },
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
+          "text": "Muutos käynnistämissopimuksen kohtaan 4. Kohdan 3. kappaleen toinen lause tarkennetaan muotoon: “Tavoitteena on myös tutkia mahdollisuutta muuttaa olemassa olevan marketin tontti muuhun käyttöön, esimerkiksi…”",
+          "source": "introduction",
+          "seconders": [
+            "Anna Sahiluoma",
+            "Ronja Karkinen",
+            "Viveca Lindgren",
+            "Urho Blom",
+            "Antti Kilappa",
+            "Sari Haapasaari",
+            "Josephine Frimodig"
+          ],
+          "party": "kok",
+          "proposer_written": "Åström Kim"
         }
       ]
     },

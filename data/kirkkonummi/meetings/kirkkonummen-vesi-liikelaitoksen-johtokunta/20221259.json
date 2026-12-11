@@ -142,8 +142,12 @@
         {
           "proposer": "Maija Lounamaa",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Esitän, että johtokunta pitäytyy alkuperäisessä 21.9.2022 valmistelijan laatimassa esityksessä Kirkkonummen Veden hinnastoksi 2023, jonka mukaan veden käyttömaksua korotetaan 4 %, jäteveden käyttömaksua korotetaan 6,5 % ja veden- ja jäteveden perusmaksuja korotetaan 10 %",
+          "source": "header",
+          "seconders": [
+            "Siv Ahlberg"
+          ],
+          "proposer_written": "Maija Lounamaan",
           "party": "pro yl"
         }
       ]

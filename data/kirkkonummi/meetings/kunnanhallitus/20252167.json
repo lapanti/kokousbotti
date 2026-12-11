@@ -140,7 +140,40 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252167-4-132789.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Sini Felipe",
+          "kind": "vastaehdotus",
+          "text": "Lisätään suunnitelman yhdeksi tavoitteeksi hyvinvoinnin lisääminen kulttuurin avulla; toimenpiteeksi hyvinvointia ja yhteisöllisyyttä lisäävien kulttuuripalveluiden kehittäminen ja tarjoaminen. Toteutuksen arviointina esimerkiksi kuntalaiskysely (tarvittaessa esim. toisen kyselyn yhteydessä)",
+          "source": "header",
+          "seconders": [
+            "Sanni Jäppinen",
+            "Antti Kilappa",
+            "Ronja Karkinen",
+            "Martin Valtonen",
+            "Sari Haapasaari"
+          ],
+          "proposer_written": "Sini Felipen",
+          "party": "sdp"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "vastaehdotus",
+          "text": "Lisäys sivulle 69 kohtaan \"Tavoite: Asukkaiden yhteisöllisyys ja turvallisuuden tunne ovat hyvällä tasolla\": Lisäys toimenpiteet-kohtaan: \"Aluesuunnittelussa kiinnitetään erityistä huomiota toteutettavien maankäyttöratkaisujen turvallisuustekijöihin (ml. alueiden turvallisuus ja kunnossapidettävyys, valaistus, asuntotyyppien- ja kokojen jakauma)\". Mittari: \"Asukaskyselyt\"",
+          "source": "header",
+          "seconders": [
+            "Viveca Lindgren",
+            "Anna Sahiluoma",
+            "Martin Valtonen",
+            "Jani Kähkönen",
+            "Sanni Jäppinen",
+            "Antti Kilappa",
+            "Sari Haapasaari"
+          ],
+          "proposer_written": "Kim Åströmin",
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20252167-5",
@@ -504,39 +537,79 @@
       ],
       "proposals": [
         {
-          "proposer": "Kim Åström",
-          "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
-          "party": "kok"
-        },
-        {
           "proposer": "Martin Valtonen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Villa Hagan puisto_kaavaehdotus.jpg, AK-korttelialueet: Kullakin AK-korttelialueella asuntojen lukumäärästä enintään 30 % saa olla yhden asuinhuoneen asuntoja, lukuunottamatta rakennuksia, joissa on erityisryhmien asuntoja",
+          "source": "header",
+          "seconders": [
+            "Ulf Kjerin",
+            "Josephine Frimodig",
+            "Kim Åström",
+            "Anna Sahiluoma",
+            "Urho Blom",
+            "Viveca Lindgren",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Martin Valtosen",
           "party": "rkp"
         },
         {
           "proposer": "Kim Åström",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutos kaavamääräyksiin: Yksiöiden osuus: Kullakin AK-korttelialueella asuntojen lukumäärästä enintään 25 % saa olla yhden asuinhuoneen asuntoja, lukuun ottamatta rakennuksia, joissa on erityisryhmien asuntoja",
+          "source": "header",
+          "seconders": [
+            "Jani Kähkönen Martin"
+          ],
+          "proposer_written": "Kim Åströmin",
           "party": "kok"
+        },
+        {
+          "proposer": "Ronja Karkinen",
+          "kind": "vastaehdotus",
+          "text": "Rakennuskannan inventointiin lisätään puuttuvat rakennukset riittävin tiedoin, joilla niiden kulttuurillista ja historiallista merkitystä voidaan arvioida",
+          "source": "header",
+          "seconders": [
+            "Ulf Kjerin",
+            "Martin Valtonen",
+            "Sanni Jäppinen",
+            "Antti Kilappa",
+            "Kim Åström"
+          ],
+          "proposer_written": "Ronja Karkisen",
+          "party": "vihr"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Villa Hagan puistosuunnitelma on tuotava aikanaan kuntakehityslautakunnalle esittelyyn ja päätettäväksi",
+          "source": "header",
+          "seconders": [
+            "Ronja Karkinen",
+            "Martin Valtonen",
+            "Antti Kilappa",
+            "Kim Åström",
+            "Urho Blom"
+          ],
+          "proposer_written": "Sanni Jäppisen",
           "party": "vihr"
         },
         {
           "proposer": "Ronja Karkinen",
           "kind": "evastysehdotus",
+          "text": "Puistossa nyt näkyvä parkkipaikka harkitaan jätettäväksi sille paikalle, jossa se tällä hetkellä on leikkipuiston länsipuolella sen sijaan, että nykyisen paikan eteläpuolelle rakennetaan uutta pysäköintialuetta. Ronja Karkisen evästysehdotus raukesi kannattamattomana",
+          "source": "header",
+          "seconders": [],
+          "proposer_written": "Ronja Karkisen",
+          "party": "vihr"
+        },
+        {
+          "proposer": "Kim Åström",
+          "kind": "palautusehdotus",
           "text": null,
           "source": "order",
-          "party": "vihr"
+          "seconders": [],
+          "party": "kok"
         }
       ]
     },
@@ -727,7 +800,33 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20252167-10-132439.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "vastaehdotus",
+          "text": "Lapinkylän tien kevytliikenneväylä Lisätään lausuntoon, kevyenliikenteen väylän toteutusta Lapinkyläntien osuudella Navalan vpk - Evitskogintien risteys. Lyhyt osuus Lapinkyläntien kahden kevyenliikenteen väylien välistä, joka on jäänyt toteutematta. Tämä vähentää merkittävästi kevytliikenneväylän käyttöä ja kevytliikenteen turvallisuutta",
+          "source": "header",
+          "seconders": [
+            "Josephine Frimodig",
+            "Martin Valtonen",
+            "Sari Haapasaari"
+          ],
+          "proposer_written": "Ulf Kjerinin",
+          "party": "rkp"
+        },
+        {
+          "proposer": "Ulf Kjerin",
+          "kind": "vastaehdotus",
+          "text": "Volsintien päällystäminen Liitetään lausuntoon Volsintien korjaus ja asfaltointi kuntakeskusksesta, Solvikiin Juusjärveen. Tämä tie on kesksisin yhteys kunnan pohjoisista alueista kuntakeskustaan. Tie on huomokuntoinen ja sen kunto heikkenee joka talvena",
+          "source": "header",
+          "seconders": [
+            "Josephine Frimodig",
+            "Martin Valtonen"
+          ],
+          "proposer_written": "Ulf Kjerinin",
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20252167-11",

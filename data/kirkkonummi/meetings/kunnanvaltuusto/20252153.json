@@ -271,16 +271,67 @@
         {
           "proposer": "Sini Felipe",
           "kind": "palautusehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ohjelma linjauksineen palautetaan valmisteluun siten, että linjaukset tulevat hyväksyttäväksi yhtä aikaa ohjelman kanssa. Valtuustoryhmillä tulee olla tosiasiallinen mahdollisuus vaikuttaa ohjelman sisältöön. Ohjelma valmistellaan luonteeltaan ylätason toimintaa ohjaavaksi ohjelmaksi, eikä siinä oteta kantaa yksittäisiin päätöksentekoon tuleviin asioihin tai valtuustoaloitteisiin",
+          "source": "header",
+          "seconders": [
+            "Noora Piili",
+            "Viveca Lahti",
+            "Jukka Lahti",
+            "Tero Suominen",
+            "Noora Kettunen",
+            "Tuovi Ronkainen",
+            "Minna Enqvist"
+          ],
+          "proposer_written": "Sini Felipen",
           "party": "sdp"
         },
         {
           "proposer": "Edla Niemi",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Muutetaan ensimmäinen linjaus muotoon: \"Talouden saattaminen tasapainoon siten, että tavoittelemme vuosittain ylijäämäistä tulosta. Tämä on tärkeää, koska kunnan velkamäärä ja korkokulut kasvavat investointien suuren määrän vuoksi. Ylijäämäinen tulos tarkoittaa vuosittain talousarvioon toimintaa tehostavia toimenpiteitä. Tasapainottamistoimien kokonaisuudessa tarkastelemme myös verotusta ja muita tulopohjaa kasvattavia keinoja kestävän talouden turvaamiseksi. Kestävän kuntatalouden ohjelma tarjoaa toimenpide-ehdotuksia talouden kestävyyden edistämiseksi. Operatiivinen organisaatio valmistelee talouden tasapainottamiseen liittyviä toimenpiteitä ja esittää ne päätettäväksi sille toimielimelle tai viranhaltijalle, jolla on asiassa toimivalta hallintosäännön mukaan. Osana jatkuvaa talouden tasapainottamistyötä reagoimme tarvittaessa muuttuneisiin talouden reunaehtoihin myös talousarviovuosi",
+          "source": "header",
+          "seconders": [
+            "Minna Enqvist",
+            "Noora Kettunen",
+            "Johanna Fleming",
+            "Marjut Frantsi-Lankia",
+            "Eero Lankia"
+          ],
+          "proposer_written": "Edla Niemen",
           "party": "vas"
+        },
+        {
+          "proposer": "Saara Huhmarniemi",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuusto toteaa pontenaan, että Kirkkonummi kiinnittää erityistä huomiota päätösten vaikutusten arviointiin. Kunnan talouden tasapainottaminen kestävällä tavalla edellyttää, että päätöksenteon tueksi tehdään riittävän monipuolinen vaikutusten arviointi",
+          "source": "header",
+          "seconders": [
+            "Lauri Lavanti",
+            "Noora Kettunen",
+            "Miisa Jeremejew",
+            "Minna Enqvist",
+            "Edla Niemi",
+            "Maarit Orko",
+            "Johanna Fleming",
+            "Sanni Jäppinen",
+            "Noora Piili",
+            "Marjut Frantsi-Lankia",
+            "Nadia Korkman",
+            "Anna Aintila",
+            "Ronja Karkinen",
+            "Viveca Lahti",
+            "Jukka Lahti",
+            "Jani Ekman",
+            "Tuovi Ronkainen",
+            "Kim Åström",
+            "Miika Engström",
+            "Anneli Granström",
+            "Sofia Björkroth",
+            "Oona Ylitolonen",
+            "Lauri Valli"
+          ],
+          "proposer_written": "Saara Huhmarniemen",
+          "party": "vihr"
         }
       ]
     },
@@ -328,7 +379,21 @@
         "ref": "9/2024",
         "proposer": "e valmisteltavaksi.   Selostus   Kirkkonummen Vasemmiston valtuustoryhmä / Katja Ylisiurua",
         "party": "vas",
-        "name": "Katja Ylisiurua"
+        "name": "Katja Ylisiurua",
+        "first_signers_written": [],
+        "cosigners": [
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Sanni Jäppinen",
+          "Ronja Karkinen",
+          "Elina Kärkimaa",
+          "Markus Myllyniemi",
+          "Irja Tamm"
+        ],
+        "signers_evidence": "valtuustoaloitteen allekirjoittivat seuraavat valtuutetut / varavaltuutetut: Sini Felipe, Johanna Fleming, Sanni Jäppinen, Ronja Karkinen, Elina Kärkimaa, Markus Myllyniemi ja Irja Tamm.",
+        "first_signers": [
+          "Katja Ylisiurua"
+        ]
       },
       "sections": {
         "oheismateriaali": "Otsikko\n1 Valtuustoaloite 9-2024 allekirjoituksineen - Kirkkonummen taisteltava asunnottomuutta vastaan (pdf 1.09 mb) Kokousasian teksti Vastaus valtuustoaloitteeseen 9/2024: Kirkkonummen taisteltava asunnottomuutta vastaan Kunnanvaltuusto 06.10.2025 § 97 763/10.04.00/2024",
@@ -390,7 +455,44 @@
         "ref": "14/2025",
         "proposer": "stoaloitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Josephine Frimodig (RKP)",
         "party": "rkp",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Tony Björk",
+          "Sofia Björkroth",
+          "Jani Ekman",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Minna Hakapää",
+          "Hans Hedberg",
+          "Miisa Jeremejew",
+          "Sanni Jäppinen",
+          "Noora Kettunen",
+          "Maiju Kiukas",
+          "Ulf Kjerin",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jani Kähkönen",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Lauri Lavanti",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Noora Piili",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström"
+        ],
+        "signers_evidence": "valtuustoaloitteen allekirjoittivat Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Tony Björk, Sofia Björkroth, Jani Ekman, Miika Engström, Minna Enqvi",
+        "first_signers": []
       },
       "sections": {
         "liitteet": "Numero Otsikko 4\n1 Valtuustoaloite 14-2025 Turvallisempi ja tarkoituksenmukaisempi iltapäivätoiminta 1.–2.-luokkalaisille, allekirjoituksin (pdf 1.19 mb) Kokousasian teksti Valtuustoaloite 14/2025: Turvallisempi ja tarkoituksenmukaisempi iltapäivätoiminta 1.–2.-luokkalaisille Kunnanvaltuusto 06.10.2025 § 99 819/12.01.03/2025",
@@ -421,7 +523,36 @@
         "ref": "15/2025",
         "proposer": "oitteen kunnanhallitukselle valmisteltavaksi.     Selostus   Pro Kirkkonummi / Lauri Valli",
         "party": "prok",
-        "name": "Lauri Valli"
+        "name": "Lauri Valli",
+        "first_signers_written": [
+          "Lauri Vallin"
+        ],
+        "cosigners": [
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Sami Ragnell",
+          "Suvi Tapio",
+          "Matti Kaurila",
+          "Kim Åström",
+          "Jani Ekman",
+          "Sofia Björkroth",
+          "Timo Haapaniemi",
+          "Heidi Castrén",
+          "Maiju Kiukas",
+          "Kim Liljequist",
+          "Jani Kähkönen",
+          "Piia Aallonharja",
+          "Viveca Lindgren",
+          "Miika Engström",
+          "Henri Taussi",
+          "Urho Blom",
+          "Martin Valtonen",
+          "Noora Piili"
+        ],
+        "signers_evidence": "Lauri Vallin lisäksi valtuustoaloitteen allekirjoittivat Antti Kilappa, Minna Hakapää, Sami Ragnell, Suvi Tapio, Matti Kaurila, Kim Åström, Jani Ekman, Sofia Björkroth, Timo Haa",
+        "first_signers": [
+          "Lauri Valli"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 5\n1 Valtuustoaloite 15-2025 Robottipohjaisen siivouksen hyödyntäminen Kirkkonummen kunnan tiloissa, allekirjoituksin (pdf 775.91 kb) Kokousasian teksti Valtuustoaloite 15/2025: Valtuustoaloite: Robottipohjaisen siivouksen hyödyntäminen Kirkkonummen kunnan tiloissa Kunnanvaltuusto 06.10.2025 § 100 823/10.03.02.05/2025",
@@ -452,7 +583,58 @@
         "ref": "16/2025",
         "proposer": "kunnanhallitukselle valmisteltavaksi.     Selostus   Kristillisdemokraatit / Maiju Kiukas",
         "party": "kd",
-        "name": "Maiju Kiukas"
+        "name": "Maiju Kiukas",
+        "first_signers_written": [
+          "Maiju Kiukaan"
+        ],
+        "cosigners": [
+          "Piia Aallonharja",
+          "Anders Adlercreutz",
+          "Anna Aintila",
+          "Sofia Björkroth",
+          "Urho Blom",
+          "Heidi Castrén",
+          "Jani Ekman",
+          "Miika Engström",
+          "Minna Enqvist",
+          "Sini Felipe",
+          "Johanna Fleming",
+          "Marjut Frantsi-Lankia",
+          "Josephine Frimodig",
+          "Anneli Granström",
+          "Timo Haapaniemi",
+          "Minna Hakapää",
+          "Miisa Jeremejew",
+          "Ronja Karkinen",
+          "Matti Kaurila",
+          "Noora Kettunen",
+          "Maiju Kiukas",
+          "Fredrik Kock",
+          "Nadia Korkman",
+          "Jani Kähkönen",
+          "Jukka Lahti",
+          "Viveca Lahti",
+          "Eero Lankia",
+          "Lauri Lavanti",
+          "Kim Liljequist",
+          "Viveca Lindgren",
+          "Edla Niemi",
+          "Maarit Orko",
+          "Sami Ragnell",
+          "Tuovi Ronkainen",
+          "Tero Suominen",
+          "Suvi Tapio",
+          "Henri Taussi",
+          "Lauri Valli",
+          "Martin Valtonen",
+          "Thomas Vasenius",
+          "Oona Ylitolonen",
+          "Kim Åström"
+        ],
+        "signers_evidence": "Valtuustoaloitteen allekirjoittivat Maiju Kiukaan lisäksi Piia Aallonharja, Anders Adlercreutz, Anna Aintila, Sofia Björkroth, Urho Blom, Heidi Castrén, Jani Ekman, Miika Engströ",
+        "first_signers": [
+          "Maiju Kiukaan"
+        ]
       },
       "sections": {
         "liitteet": "Numero Otsikko 6\n1 Valtuustoaloite 16-2025 Suojatien turvallisuuden parantaminen Veikkolan Vartiontien parkkialueella, allekirjoituksin (pdf 1.15 mb) Kokousasian teksti Valtuustoaloite 16/2025: Suojatien turvallisuuden parantaminen Veikkolan Vartiontien parkkialueella Kunnanvaltuusto 06.10.2025 § 101 824/08.00.01/2025",

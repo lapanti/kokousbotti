@@ -136,10 +136,30 @@
       ],
       "proposals": [
         {
+          "proposer": "Kim Liljequist",
+          "kind": "evastysehdotus",
+          "text": "Keskusmetsän yleissuunnitelman pääreitin mahdollisen valaistuksen valosaaste on minimoitava, koska ylimitoitettu tai liian tehokas valaistus häiritsee sekä metsässä asuvia eläimiä että myös lähiasutusta",
+          "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig",
+            "Kim Åström",
+            "Hannu Valtanen",
+            "Jenny Snellman",
+            "Pekka Jäppinen",
+            "Sanni Jäppinen",
+            "Teemu Kelkka"
+          ],
+          "party": "rkp"
+        },
+        {
           "proposer": "Teemu Kelkka",
           "kind": "evastysehdotus",
-          "text": "Pääväylä rakennetaan noin kaksi metriä leveänä hiekkapohjaisena kulkuväylänä Keskustasta Masalaan. Siitä rakennetaan yhteydet matkanvarrella oleville asuinalueille myös noin kaksi metriä leveinä ja hiekkapohjaisina väylinä. Väylien suunnittelussa otetaan huomioon maaston muodot ja mahdollistetaan myös pyörällisillä apuvälineillä liikkuvien kuntalaisten liikkuminen luonnossa elämän alusta loppuun asti. Kim Åström, Pekka Jäppinen ja Hannu Valtanen kannattivat evästystä. Evästystä kannattettiin yksimielisesti. Väylien suunnittelussa tulee ottaa huomioon mahdollisuus latukoneen käyttöön talviaikana. Jenny Snellman, Kim Åström ja Hannu Valtanen kannattivat evästystä. Evästystä kannattettiin yksimielisesti",
+          "text": "Pääväylä rakennetaan noin kaksi metriä leveänä hiekkapohjaisena kulkuväylänä Keskustasta Masalaan. Siitä rakennetaan yhteydet matkanvarrella oleville asuinalueille myös noin kaksi metriä leveinä ja hiekkapohjaisina väylinä. Väylien suunnittelussa otetaan huomioon maaston muodot ja mahdollistetaan myös pyörällisillä apuvälineillä liikkuvien kuntalaisten liikkuminen luonnossa elämän alusta loppuun asti",
           "source": "introduction",
+          "seconders": [
+            "Kim Åström",
+            "Pekka Jäppinen"
+          ],
           "party": "kesk"
         },
         {
@@ -147,21 +167,54 @@
           "kind": "palautusehdotus",
           "text": "Ehdotusta kannatettiin yksimielisesti",
           "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
           "proposer": "Sanni Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Luonnonsuojelualueiden läpi ei osoiteta pääreittejä Ronja Karkinen kannatti evästystä",
+          "text": "Luonnonsuojelualueiden läpi ei osoiteta pääreittejä",
           "source": "introduction",
+          "seconders": [],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "evastysehdotus",
+          "text": "Reittisuunnitelman pohjana käytettävä esim. Meikon kierroksen ratkaisuja leveydeltään, materiaaleiltaan ja hoitotavoiltaan",
+          "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen"
+          ],
+          "party": "vihr"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "evastysehdotus",
+          "text": "Jatkovalmistelussa osallistuttava alueen asukkaita ja asukasyhdistykset",
+          "source": "introduction",
+          "seconders": [],
           "party": "vihr"
         },
         {
           "proposer": "Pekka Jäppinen",
           "kind": "evastysehdotus",
-          "text": "Tärkein asia on, että alue säilyy metsänä, kevyempi reitistö riittänee. Esteeteetön 5.5m leveä reitti keskustasta Masalaan lienee melko arvokas, kannattaa tutkia tarkemmin esteettöömyyden vaatimusta. Valaistus jos sitä tarvitaan tulee toteuttaa \"älykkäänä\" jottei valaista turhaan. Pääsyä reitille tulee tutkia keskusmetsään myös pohjoisesta Sepänkyläntieltä. Hannu Valtanen, Teemu Kelkka, Ronja Karkinen ja Sanni Jäppinen kannattivat evästystä Evästystä kannattettiin yksimielisesti",
+          "text": "Tärkein asia on, että alue säilyy metsänä, kevyempi reitistö riittänee. Esteeteetön 5.5m leveä reitti keskustasta Masalaan lienee melko arvokas, kannattaa tutkia tarkemmin esteettöömyyden vaatimusta. Valaistus jos sitä tarvitaan tulee toteuttaa \"älykkäänä\" jottei valaista turhaan. Pääsyä reitille tulee tutkia keskusmetsään myös pohjoisesta Sepänkyläntieltä",
           "source": "introduction",
+          "seconders": [
+            "Hannu Valtanen",
+            "Teemu Kelkka",
+            "Ronja Karkinen"
+          ],
           "party": "sdp"
+        },
+        {
+          "proposer": "Sanni Jäppinen",
+          "kind": "evastysehdotus",
+          "text": "Yleissuunnitelmasta järjestetään seuraavassa vaiheessa kuntalaistilaisuus",
+          "source": "introduction",
+          "seconders": [],
+          "party": "vihr"
         }
       ]
     },
@@ -208,8 +261,11 @@
         {
           "proposer": "Kim Liljequist",
           "kind": "evastysehdotus",
-          "text": "EVÄSTYS: Olkoon päätös jatkaa tai olla jatkamatta Hemvikintien läpiajokieltoa, niin Kirkkonummen kunnan tulisi joka tapauksessa huolehtia Hemvikintien ja Sokerimestaritien sekä Kantvikin koulun lähialueiden liikenneturvallisuuden parantamisesta ja ajonopeuksien hillitsemisestä. Nämä parannukset eivät voi jäädä odottamaan alueen kehittämistä/tulevia kaavoja/asuntomessuja tms. Josephine Frimodig ja Jenny Snellman kannattivat evästystä. Evästystä kannatettiin yksimielisesti",
+          "text": "EVÄSTYS: Olkoon päätös jatkaa tai olla jatkamatta Hemvikintien läpiajokieltoa, niin Kirkkonummen kunnan tulisi joka tapauksessa huolehtia Hemvikintien ja Sokerimestaritien sekä Kantvikin koulun lähialueiden liikenneturvallisuuden parantamisesta ja ajonopeuksien hillitsemisestä. Nämä parannukset eivät voi jäädä odottamaan alueen kehittämistä/tulevia kaavoja/asuntomessuja tms",
           "source": "introduction",
+          "seconders": [
+            "Josephine Frimodig"
+          ],
           "party": "rkp"
         },
         {
@@ -217,6 +273,7 @@
           "kind": "vastaehdotus",
           "text": "päätösesitykseen: Koulun liikenneturvallisuuden tilanne tulee selvittää ja selvityksen perusteella tarvittavat toimenpiteet suorittaa mahdollisimman pian. Lisäystä kannatettiin yksimielisesti Kunnanarkkitehti Tero Luomajärvi poistui kokouksesta klo 19.26 pykälän käsittelyn aikana. Josephine Frimodig, Kim Liljequist ja Jenny Snellman poistuivat kokouksesta klo 19.39 pykälän käsittelyn jälkeen",
           "source": "introduction",
+          "seconders": [],
           "party": "kok"
         }
       ]
@@ -280,6 +337,7 @@
           "kind": "vastaehdotus",
           "text": "Lisätään kohtaan 3.2 Edylletetään: -Henkilöltä, joka osallistuu tiellä tehtävään tienpitoon liittyvään työhön. -Tie- ja päällystysmateriaaleja kuljettavan auton kuljettajalta. -Työkoneen kuljettajalta muussa kuin kertaluonteisessa työssä. -Muussa työssä yleisellä tiellä työskentelevältä. Tieturva 1 koulutusta. Ehdotusta kannatettiin yksimielisesti",
           "source": "introduction",
+          "seconders": [],
           "party": "kesk"
         }
       ]

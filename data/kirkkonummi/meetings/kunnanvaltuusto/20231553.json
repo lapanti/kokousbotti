@@ -160,7 +160,22 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231553-3-98494.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Jerri Kämpe-Hellenius",
+          "kind": "ponsiehdotus",
+          "text": "Sopimukseen lautakunnan paikkajakoon ryhmien kesken pitäisi lisäksi sopia yhteistyökuntien kesken sovellettavan sopimuskuntien vaalituloksen mukaista puolueiden välistä vaalitulosta 2025 kuntavaaleista alkaen",
+          "source": "introduction",
+          "seconders": [
+            "Katja Ylisiurua",
+            "Ulf Kjerin",
+            "Martin Valtonen",
+            "Linda Basilier",
+            "Patrik Lundell"
+          ],
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20231553-4",
@@ -208,7 +223,43 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231553-4-98241.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Antti Kilappa",
+          "kind": "ponsiehdotus",
+          "text": "Kunnanvaltuusto evästää, että Nissniku-talon liikuntasalin lattiamateriaali on parketti",
+          "source": "introduction",
+          "seconders": [
+            "Aku Leijala",
+            "Noora Piili",
+            "Tero Suominen",
+            "Timo Haapaniemi",
+            "Ari Harinen",
+            "Jussi Määttä",
+            "Kari Virtanen",
+            "Ulf Kjerin",
+            "Ville Salminen",
+            "Urho Blom",
+            "Johanna Järvinen",
+            "Patrik Lundell",
+            "Antti Salonen",
+            "Carl-Johan Kajanti",
+            "Kim Åström",
+            "Ulla Seppälä",
+            "Piia Aallonharja",
+            "Minna Hakapää",
+            "Anna Sahiluoma",
+            "Jani Ekman",
+            "Eero Lankia",
+            "Jani Kähkönen",
+            "Liisa Kosonen",
+            "Martin Valtonen",
+            "Kim Liljequist",
+            "Matti Kaurila"
+          ],
+          "party": "pro yl"
+        }
+      ]
     },
     {
       "id": "20231553-5",
@@ -305,7 +356,8 @@
             "winner": "jaa",
             "source": "parsed",
             "evidence": "ne jotka kannattavat pohjaehdotusta äänestävät JAA, ja ne jotka kannattavat Jerri Kämpe-Helleniuksen muutosehdotusta äänestävät EI — annettiin 34 JAA ja 9 EI ääntä."
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -340,7 +392,20 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231553-5-98652.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Jerri Kämpe-Hellenius",
+          "kind": "vastaehdotus",
+          "text": "Muutetaan rahaston sääntöjen Pykälä 3 § Rahaston tuotto 2m muotoon Testamentin käsittävien kiinteistöjen alueella tonttien myyntituloista siiretään 20 % osuus rahaston pääomaan. Kyseinen sääntöihin kirjoittamaton käytäntö on ollut jo käytössä pitkään - on oikeus ja kohtuus testamentin henkeä kohtaan tehdä siitä pysyvä käytäntö, kun koko ajan Eerikinkartanon maita otetaan muuhun käyttöön. Ja miksi emme maksaisi korvausta kaikista Eerikinkartanon maanmyynnistä joista kunta saa tuloja, siis myös kaavoittamattomalla alueella -- jos&kun niin joskus tullaan tekemään?",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Jerri Kämpe-Helleniuksen",
+          "party": "rkp"
+        }
+      ]
     },
     {
       "id": "20231553-6",
@@ -374,7 +439,40 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20231553-6-98392.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Aku Leijala",
+          "kind": "ponsiehdotus",
+          "text": "Poistosuunnitelman ja -menetelmän muutoksien tuoma kirjanpidollinen liikkumatila ei saisi johtaa kunnan toimintakulujen nousuun lähivuosina",
+          "source": "introduction",
+          "seconders": [
+            "Matti Kaurila",
+            "Jani Ekman",
+            "Antti Kilappa",
+            "Hannu Valtanen",
+            "Anna Sahiluoma",
+            "Kari Virtanen",
+            "Marko Kari",
+            "Antti Salonen",
+            "Ari Harinen",
+            "Urho Blom",
+            "Patrik Lundell",
+            "Ulla Seppälä",
+            "Piia Aallonharja",
+            "Johanna Järvinen",
+            "Jani Kähkönen",
+            "Eero Lankia",
+            "Anneli Granström",
+            "Tero Suominen",
+            "Martin Valtonen",
+            "Timo Haapaniemi",
+            "Liisa Kosonen",
+            "Sanni Jäppinen",
+            "Jussi Määttä"
+          ],
+          "party": "pro yl"
+        }
+      ]
     },
     {
       "id": "20231553-7",
@@ -387,7 +485,28 @@
         "ref": "7/2022",
         "proposer": "Pro Kirkkonummen valtuustoryhmän",
         "party": "prok",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Antti Salonen",
+          "Antti Kilappa",
+          "Minna Hakapää",
+          "Noora Piili",
+          "Aku Leijala",
+          "Pekka M. Sinisalo",
+          "Matti Kaurila",
+          "Katja Ylisiurua",
+          "Josephine Frimodig",
+          "Ulf Kjerin",
+          "Tony Björk",
+          "Ville Salminen",
+          "Anna Sahiluoma",
+          "Antti Karkola",
+          "Martin Valtonen",
+          "Marjut Frantsi-Lankia"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat: Antti Salonen, Antti Kilappa, Minna Hakapää, Noora Piili, Aku Leijala, Pekka M. Sinisalo, Matti Kaurila, Katja Ylisiurua",
+        "first_signers": []
       },
       "sections": {
         "oheismateriaali": "Kuvake Otsikko Valtuustoaloite Kirkkonummen järvien sekä rannikko- ja virtavesien kunnostamiseksi Vastaus valtuustoaloitteeseen 7/2022: Kirkkonummen järvien sekä rannikko- ja virtavesien kunnostaminen Kunnanvaltuusto 30.10.2023 § 85 472/10.03.01.03/2022",

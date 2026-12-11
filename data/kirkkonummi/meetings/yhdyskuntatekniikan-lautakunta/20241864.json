@@ -125,15 +125,33 @@
         {
           "proposer": "Saara Brax",
           "kind": "vastaehdotus",
-          "text": "Lisätään lausuntoon seuraava kappale lukuun Liikenneturvallisuus: \"Kirkkonummen kunta katsoo edelleen tarpeelliseksi parantaa Kylmäläntien turvallisuutta. Talvikunnossapidon luokituksen nostamisesta huolimatta koulukuljetukset kärsivät päivittäisistä keskeytyksistä talvikaudella, eikä korvaavaa reittiä ole. ELY-keskuksen tulisi kiinnittää huomiota päällysteen kunnon ja kunnossapidon lisäksi tien profiiliin ja piennarten leveyteen koulukuljetusten ja joukkoliikenteen sujuvoittamiseksi.\" Kim Liljequist, Jenny Snellman, Ann-Christine Sved, Kim Åström, Antti Salonen, Ronja Karkinen, Teemu Kelkka ja Sanni Jäppinen kannattivat ehdotusta",
+          "text": "Lisätään lausuntoon seuraava kappale lukuun Liikenneturvallisuus: \"Kirkkonummen kunta katsoo edelleen tarpeelliseksi parantaa Kylmäläntien turvallisuutta. Talvikunnossapidon luokituksen nostamisesta huolimatta koulukuljetukset kärsivät päivittäisistä keskeytyksistä talvikaudella, eikä korvaavaa reittiä ole. ELY-keskuksen tulisi kiinnittää huomiota päällysteen kunnon ja kunnossapidon lisäksi tien profiiliin ja piennarten leveyteen koulukuljetusten ja joukkoliikenteen sujuvoittamiseksi.\"",
           "source": "introduction",
+          "seconders": [
+            "Kim Liljequist",
+            "Jenny Snellman",
+            "Ann-Christine Sved",
+            "Kim Åström",
+            "Antti Salonen",
+            "Ronja Karkinen",
+            "Teemu Kelkka"
+          ],
           "party": "kok"
         },
         {
           "proposer": "Kim Liljequist",
           "kind": "vastaehdotus",
-          "text": "Lisäys liittyen 111.1-kohtaan: ELY-keskuksella tulee olla valmius Kylmäläntien ja Sjökullantien bussi- ja taksireittien kunnossapidon nostamiseen, jos nykytoimenpiteet osoittautuisivat riittämättömiksi turvalliselle koululaisliikenteelle. Saara Brax, Jenny Snellman, Ann-Christine Sved, Teemu Kelkka, Sanni Jäppinen, Antti Salonen ja Kim Åström kannattivat ehdotusta",
+          "text": "Lisäys liittyen 111.1-kohtaan: ELY-keskuksella tulee olla valmius Kylmäläntien ja Sjökullantien bussi- ja taksireittien kunnossapidon nostamiseen, jos nykytoimenpiteet osoittautuisivat riittämättömiksi turvalliselle koululaisliikenteelle",
           "source": "introduction",
+          "seconders": [
+            "Saara Brax",
+            "Jenny Snellman",
+            "Ann-Christine Sved",
+            "Teemu Kelkka",
+            "Sanni Jäppinen",
+            "Antti Salonen",
+            "Kim Åström"
+          ],
           "party": "rkp"
         }
       ]

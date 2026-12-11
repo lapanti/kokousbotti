@@ -260,7 +260,31 @@
         "ref": "6/2023",
         "proposer": "teen kunnanhallitukselle valmisteltavaksi.     Selostus   Kunnanvaltuutettu Ronja Karkinen",
         "party": null,
-        "name": "Ronja Karkinen"
+        "name": "Ronja Karkinen",
+        "first_signers_written": [
+          "Ronja Karkisen"
+        ],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Anna Aintila",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Minna Hakapää",
+          "Saara Huhmarniemi",
+          "Sanni Jäppinen",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Tuovi Ronkainen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Ronja Karkisen lisäksi seuraavat valtuutetut ja varavaltuutetut: Reetta Hyvärinen, Anna Aintila, Jani Ekman, Sini Felipe, Minna Hakapää, Saara Huhmarniemi, Sanni Jäppinen, Kim Liljequis",
+        "first_signers": [
+          "Ronja Karkinen"
+        ]
       },
       "sections": {
         "paatos": "Kunnanvaltuusto lähettää aloitteen kunnanhallitukselle valmisteltavaksi",

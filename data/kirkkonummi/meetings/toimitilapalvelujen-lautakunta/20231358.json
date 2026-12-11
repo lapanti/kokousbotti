@@ -57,6 +57,7 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [],
           "party": "vihr"
         }
       ]

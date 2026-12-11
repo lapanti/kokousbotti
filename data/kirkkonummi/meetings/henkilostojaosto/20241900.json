@@ -54,7 +54,20 @@
       "lang": "fi",
       "text_encoding": "ok",
       "attachments": [],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "evastysehdotus",
+          "text": "Henkilöstöjaosto toivoo edelleen seurantaa ja raportointia jaoston kokouksiin säännöllisesti siten, että seuraamme ilmoitusten määrää, tehtyjä toimenpiteitä sekä mahdollisia vaikutuksia",
+          "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen",
+            "Kati Kaihlaranta",
+            "Jyki Grönlund"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241900-4",
@@ -164,7 +177,18 @@
           "url": "https://kirkkonummi.oncloudos.com/kokous/20241900-7-116356.PDF"
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna-Mari Toikka",
+          "kind": "evastysehdotus",
+          "text": "Dokumentin koulutussuunnitelmaan kuvataan myös yleinen koko henkilöstölle tarjottava koulutus, pakolliset sekä vapaaehtoiset. Erityisesti HR, turvallisuus, tietoturva- ja suojakoulutusta tulisi tarjota henkilöstölle pakollisena. Koulutukseen osallistumisia tulee seurata ja puututtava, mikäli pakollisiin koulutuksiin ei osallistuta",
+          "source": "introduction",
+          "seconders": [
+            "Arttu Lankinen"
+          ],
+          "party": "vihr"
+        }
+      ]
     },
     {
       "id": "20241900-8",

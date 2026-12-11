@@ -147,8 +147,11 @@
         {
           "proposer": "Kim Männikkö",
           "kind": "vastaehdotus",
-          "text": "\"Vaihtoehto VE0+ poistetaan lausunnosta.\" Kerstin Grönqvist kannatti Männikön ehdotusta. Esitystä ei kannatettu yksimielisesti, joten siitä oli äänestettävä",
+          "text": "\"Vaihtoehto VE0+ poistetaan lausunnosta.\"",
           "source": "introduction",
+          "seconders": [
+            "Kerstin Grönqvist"
+          ],
           "party": "rkp"
         }
       ]

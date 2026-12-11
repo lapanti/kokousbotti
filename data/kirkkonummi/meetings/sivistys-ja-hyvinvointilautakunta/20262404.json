@@ -130,8 +130,14 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Palautetaan valmisteluun. Valmistelun aikana Tarveselvitys- ja hankesuunnitelmaan tuodaan vaihtoehtona uudisrakennushankkeen tiedot. Korjausaste-arviot ovat merkittävät, ja näin ollen uudisrakennusmahdollisuus tulee ottaa huomioon tarveselvitys- ja hankesuunnitelmavaiheessa. Kantaa tulee ottaa myös toiminnallisuuteen, mikä on ero mikä saavutetaan peruskorjauksella - ja mikä uudisrakennushankkeilla - päiväkotikohtaisesti. Esitystä kannattivat Tero Suominen, Arttu Lankinen, Annika Eriksson ja Kari Virtanen. Sivistys- ja hyvinvointilautakunta hyväksyi vastaesityksen yksimielisesti",
+          "text": "Palautetaan valmisteluun. Valmistelun aikana Tarveselvitys- ja hankesuunnitelmaan tuodaan vaihtoehtona uudisrakennushankkeen tiedot. Korjausaste-arviot ovat merkittävät, ja näin ollen uudisrakennusmahdollisuus tulee ottaa huomioon tarveselvitys- ja hankesuunnitelmavaiheessa. Kantaa tulee ottaa myös toiminnallisuuteen, mikä on ero mikä saavutetaan peruskorjauksella - ja mikä uudisrakennushankkeilla - päiväkotikohtaisesti",
           "source": "introduction",
+          "seconders": [
+            "Tero Suominen",
+            "Arttu Lankinen",
+            "Annika Eriksson",
+            "Kari Virtanen"
+          ],
           "party": "prok"
         }
       ]
@@ -204,7 +210,7 @@
             "Kajanti Carl-Johan",
             "Oittinen Paula",
             "Presnukhina Anja",
-            "Virtanen Kari Kokouksessa päätettiin pitää lyhyt tauko tämän asian käsittelyn jälkeen klo 18:41"
+            "Virtanen Kari"
           ],
           "tyhja": [],
           "totals": {
@@ -212,6 +218,15 @@
             "ei": 5,
             "tyhja": 0
           },
+          "names_trimmed": [
+            {
+              "outcome": "ei",
+              "from": [
+                "Virtanen Kari Kokouksessa päätettiin pitää lyhyt tauko tämän asian käsittelyn jälkeen klo 18:41"
+              ],
+              "to": "Virtanen Kari"
+            }
+          ],
           "parties": {
             "jaa": {
               "ps": 1,
@@ -222,7 +237,7 @@
             "ei": {
               "rkp": 2,
               "vihr": 2,
-              "tuntematon": 1
+              "kok": 1
             },
             "tyhja": {}
           }
@@ -232,8 +247,12 @@
         {
           "proposer": "Carl-Johan Kajanti",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Ruotsinkielinen etsivä nuorisotyö ostetaan jatkossakin SVEPSiltä, sen nykyistä laajuutta kaventamatta. Perustelu: SVEPSillä on laajemmat mahdollisuudet varmistaa ruotsinkielinen palvelu kaikissa tilanteissa. Kunnalla ei myöskään ole omaa ruotsinkielistä pajatoimintaa. Muilta sidosryhmäläisiltä saadun palautteen perusteella yhteistyö on ollut toimivaa SVEPSin (ja kunnan) kanssa, mutta yhteydenottojen perusteella ehdotus näyttää tulleen heille yllätyksenä, ja huoli ruotsinkielisille suunnattujen palvelujen tasosta on laaja nyt ehdotetun mallin toteutuessa. Vantaalla on aikaisemmin päätetty nyt ehdotetun mukaisesti, mutta lyhyehkön jakson jälkeen palattu ostamaan SVEPSin tuottamaa palvelua. Kustannusvaikutuksen ollessa lisäksi neutraali, ei ole perusteltua päättää päätösesityksen mukaisesti",
+          "source": "introduction",
+          "seconders": [
+            "Annika Eriksson",
+            "Kari Virtanen"
+          ],
           "party": "rkp"
         }
       ]
@@ -328,8 +347,11 @@
         {
           "proposer": "Paula Oittinen",
           "kind": "vastaehdotus",
-          "text": "2 . hyväksyä Tähtitieteellinen yhdistys Kirkkonummen Komeetta ry:n oikaisuvaatimuksen, koska avustusohjesääntö ei yksiselitteisesti vaadi kohdeavustuksen saajalta samoja kriteerejä kirkkonummelaisjäsenten suhteen kuin yleisavustuksen hakijalta. Esitystä kannatti Tarja Siivonen. Sivistys- ja hyvinvointilautakunta ei hyväksynyt vastaesitystä yksimielisesti. Asiasta päätettiin äänestää siten, että ne, jotka kannattavat päätösehdotusta, äänestävät ’JAA’ ja ne, jotka kannattavat Paula Oittisen vastaesitystä, äänestävät ’EI’",
+          "text": "2 . hyväksyä Tähtitieteellinen yhdistys Kirkkonummen Komeetta ry:n oikaisuvaatimuksen, koska avustusohjesääntö ei yksiselitteisesti vaadi kohdeavustuksen saajalta samoja kriteerejä kirkkonummelaisjäsenten suhteen kuin yleisavustuksen hakijalta",
           "source": "introduction",
+          "seconders": [
+            "Tarja Siivonen"
+          ],
           "party": "vihr"
         }
       ]
@@ -386,8 +408,14 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Palautetaan keskustelun jälkeen valmisteluun lisäselvityksiä varten. Esitystä kannattivat Paula Oittinen, Tero Suominen, Kari Virtanen ja Arttu Lankinen. Sivistys- ja hyvinvointilautakunta hyväksyi vastaesityksen yksimielisesti",
+          "text": "Palautetaan keskustelun jälkeen valmisteluun lisäselvityksiä varten",
           "source": "introduction",
+          "seconders": [
+            "Paula Oittinen",
+            "Tero Suominen",
+            "Kari Virtanen",
+            "Arttu Lankinen"
+          ],
           "party": "prok"
         }
       ]

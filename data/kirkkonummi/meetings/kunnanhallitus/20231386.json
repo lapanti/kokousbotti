@@ -121,8 +121,12 @@
         {
           "proposer": "Saara Huhmarniemi",
           "kind": "vastaehdotus",
-          "text": "Poistetaan kannanoton viimeinen lause: \"Kirkkonummen kunta vastustaa tasahinnoittelumallin toteuttamista esitetyllä rahoitusmallilla lähivuosina.\" Lisätään kannanoton loppuun: \"Tasatariffilla on positiivisia vaikutuksia Kirkkonummen joukkoliikenteeseen ja vetovoimaisuuteen. Kirkkonummi kannattaa tasatariffiin siirtymistä, mikäli rahoitusmalliin löydetään Kirkkonummen talouden kannalta kestävä ratkaisu.\" Muutosehdotusta kannattivat Anna Aintila ja Sanni Jäppinen. Muutosehdotusta ei hyväksytty yksimielisesti, joten puheenjohtaja ilmoitti että asiasta on äänestettävä",
+          "text": "Poistetaan kannanoton viimeinen lause: \"Kirkkonummen kunta vastustaa tasahinnoittelumallin toteuttamista esitetyllä rahoitusmallilla lähivuosina.\" Lisätään kannanoton loppuun: \"Tasatariffilla on positiivisia vaikutuksia Kirkkonummen joukkoliikenteeseen ja vetovoimaisuuteen. Kirkkonummi kannattaa tasatariffiin siirtymistä, mikäli rahoitusmalliin löydetään Kirkkonummen talouden kannalta kestävä ratkaisu.\"",
           "source": "introduction",
+          "seconders": [
+            "Anna Aintila",
+            "Sanni Jäppinen"
+          ],
           "party": "vihr"
         }
       ]
@@ -236,8 +240,12 @@
         {
           "proposer": "Piia Aallonharja",
           "kind": "palautusehdotus",
-          "text": "Palautetaan valmisteluun ja valmistelun aikana Rotorway Oy:ltä pyydetään selvitys toiminnan melu- ja ympäristövaikutuksista ja mille vuorokauden ajoille toiminta tulee sijoittumaan. Palautusehdotusta kannattivat Anneli Granström ja Timo Haapaniemi",
+          "text": "Palautetaan valmisteluun ja valmistelun aikana Rotorway Oy:ltä pyydetään selvitys toiminnan melu- ja ympäristövaikutuksista ja mille vuorokauden ajoille toiminta tulee sijoittumaan",
           "source": "introduction",
+          "seconders": [
+            "Anneli Granström",
+            "Timo Haapaniemi"
+          ],
           "party": "ps"
         }
       ]

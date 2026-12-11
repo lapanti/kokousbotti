@@ -88,7 +88,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaesitystä, äänestävät JAA, ja ne, jotka kannattavat Lankisen muutosesitystä, äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -238,7 +239,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaesitystä, äänestävät JAA, ja ne, jotka kannattavat Sinisalon muutosesitystä, äänestävät EI"
-          }
+          },
+          "totals_missing": true
         },
         {
           "jaa": [
@@ -282,7 +284,8 @@
             "winner": null,
             "source": "parsed",
             "evidence": "ne, jotka kannattavat pohjaesitystä, äänestävät JAA, ja ne, jotka kannattavat Lankisen evästystä, äänestävät EI"
-          }
+          },
+          "totals_missing": true
         }
       ],
       "sections": {
@@ -299,8 +302,9 @@
         {
           "proposer": "Pekka Sinisalo",
           "kind": "vastaehdotus",
-          "text": "päätösehdotukseen: Kohta 5. Opetuslautakunnille tuodaan syksyllä 2025 selvitys Urhea-konseptiin palaamisesta 2027 syksyllä. Selvityksessä selvitetään ainoastaan sitä mahdollisuutta, että Kirkkonummella on 1–2 Urhea-konseptiin kuuluvaa koulua. Nykyinen järjestelmä ei toimi, sillä Kirkkonummella ei ole tarpeeksi motivoituneita urheilijoita kaikkiin yläkouluihin. Jäsen Arttu Lankinen kannatti muutosesitystä. Koska kokouksessa oli tehty kannatettu muutosesitys, josta ei oltu yksimielisiä, oli äänestettävä",
+          "text": "päätösehdotukseen: Kohta 5. Opetuslautakunnille tuodaan syksyllä 2025 selvitys Urhea-konseptiin palaamisesta 2027 syksyllä. Selvityksessä selvitetään ainoastaan sitä mahdollisuutta, että Kirkkonummella on 1–2 Urhea-konseptiin kuuluvaa koulua. Nykyinen järjestelmä ei toimi, sillä Kirkkonummella ei ole tarpeeksi motivoituneita urheilijoita kaikkiin yläkouluihin",
           "source": "introduction",
+          "seconders": [],
           "party": "pro yl"
         }
       ]

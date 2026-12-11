@@ -388,22 +388,122 @@
         {
           "proposer": "Matti Kaurila",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "4.4.2 Seudullisista strategioista johdetut tavoitteet Vaihdetaan otsikko (pois) MAL-sopimus (tilalle) Helsingin seudun kuntien ja valtion välinen Maankäytön, asumisen ja liikenteen sopimus 2024–2035 Päivitetään sivun 52 kohdan 4.4.2 toisesta kappaleesta alkaen teksti vastaamaan Helsingin seudun kuntien ja valtion välinen maankäytön, asumisen ja liikenteen sopimusta 2024–2035",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Maija Jäntti",
+            "Piia Aallonharja",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Matti Kaurila",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Kunnanhallitus evästää jatkosuunnittelua siten, että Tiiviin asumisen vyöhykkeet tulee kaavoittaa pääosin pienkerrostaloista ja tiiviistä rivitaloista koostuviksi",
+          "source": "header",
+          "seconders": [
+            "Maija Jäntti",
+            "Piia Aallonharja",
+            "Anneli Granström",
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Alueen eteläpään AO/eko alue muutetaan kokonaisuudessaan AO-1 alueeksi, ja muutetaan suojavyöhykkeen määritelmä valtioneuvoston asetuksen 1101/2015 mukaiseksi. Perustelu: Alueella on jo kunnallistekniikka ja joukkoliikenne ja kevyen liikenteen väylä on suunnitteilla. Maanomistajien kohtelu tulisi olla tasapuolista. Kaavataloudellisesti AO-alueet ovat kannattavia ja alueen potentiaali erityisen suuri. Puolustusvoimien lausunto rakennuskiellosta on epätarkka eikä noudata esikunnan linjaa joka ollut sallivampi. Varuskunta-alueellakin on merkittävästi pysyvää asutusta ja kokoontumistiloja sisempienkin suojavyöhykkeiden sisällä. Kyseessä on suojavyöhykkeen uloin alue, jossa valtioneuvoston asetuksen 1101/2015 nojalla kielletään sijoittamasta sairaalaa, hoitokotia, lastentarhaa tai muuta vastaavaa laitosta, jossa olevat ihmiset tarvitsevat apua evakuointitilanteessa. Sen sijaan asunnoille ei",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Carl-Johan Kajanti"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Nostetaan AO-alueiden rakennuksen enimmäiskoko vastaamaan muualla kunnassa sallittua, missä tonttikoko on riittävä. Kaavamääräykseen enimmäiskoko 300 m2 tai tehokkuusluvun jäädessä alle 0.05 enintään 450 m2. Pienipiirteisyyttä edistetään lisäämällä kaavamääräyksiin määräys julkisivun sallituista väreistä ja muista maisemassa erottuvuutta rajoittavista tekijöistä",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Timo Haapaniemi",
+            "Anneli Granström",
+            "Maija Jäntti",
+            "Piia Aallonharja",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "AO-3 alueen erillispientalon maksimikoko nostetaan 200-> enintään 300 m2",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Maija Jäntti",
+            "Ulf Kjerin"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "evastysehdotus",
+          "text": "Jatkosuunnittelun tavoitteena on kaavoittaa erillispientalojen asuntoalueille vähintään yleiskaavan 2020 mukainen kantatilalaskelmaan perustuva rakennuspaikkojen määrä",
+          "source": "header",
+          "seconders": [
+            "Carl-Johan Kajanti",
+            "Piia Aallonharja",
+            "Timo Haapaniemi",
+            "Maija Jäntti",
+            "Ulf Kjerin",
+            "Anneli Granström"
+          ],
+          "proposer_written": "Matti Kaurilan",
+          "party": "kok"
+        },
+        {
+          "proposer": "Matti Kaurila",
+          "kind": "vastaehdotus",
+          "text": "Lisätään AO-1 kaavamääräykseen lause: Uudisrakentaminen ja peruskorjaaminen on mittasuhteiltaan, tyyliltään ja materiaaleiltaan sovitettava alueen maisema- ja kyläkuvaan",
+          "source": "header",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Carl-Johan Kajanti",
+            "Maija Jäntti",
+            "Anneli Granström",
+            "Piia Aallonharja",
+            "Ulf Kjerin",
+            "Antti Kilappa"
+          ],
+          "proposer_written": "Matti Kaurilan",
           "party": "kok"
         },
         {
           "proposer": "Carl-Johan Kajanti",
           "kind": "evastysehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Jatkosuunnittelun aikana kunta uudelleenaktivoi keskustelut niiden maanomistajien kanssa, joiden kohdalla nyt esitetty kaavaehdotus tarkoittaa merkittäviä muutoksia siihen nähden mitä heidän kanssan on aikaisemmin (ainakin 2022) keskusteltu – esimerkiksi rakennuspaikkojen määrästä ja sijoittumsesta sekä VR alueen laajuutta versus AO3 alueiden suuruutta, käytännössä ajateltujen AO3 alueiden merkittävää pienentämistä. Toisin kun nyt on kaavaehdotuksessa tehty, yleiskaavan mukaisia, kantatilalaskelmaan perustuvia rakennusoikeuksia ei vähennetä",
+          "source": "header",
+          "seconders": [
+            "Matti Kaurila"
+          ],
+          "proposer_written": "Carl-Johan Kajannin",
           "party": "rkp"
         }
       ]

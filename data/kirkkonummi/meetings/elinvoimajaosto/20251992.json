@@ -265,25 +265,38 @@
       ],
       "proposals": [
         {
-          "proposer": "Jenny Mäkinen",
-          "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
-          "party": "rkp"
-        },
-        {
           "proposer": "Ville Salminen",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Life in Kirkkonummi -ryhmittymälle myönnetään 17 400 €, SVK Liitto ry:lle 2 600 € Kirkkonummella tapahtuvaan toimintaan ja HCK Salamat ry:lle 5000 €",
+          "source": "introduction",
+          "seconders": [
+            "Sini Felipe",
+            "Tuovi Ronkainen",
+            "Ulf Kjerin",
+            "Anni-Mari Syväniemi",
+            "Marko Kari"
+          ],
           "party": "ps"
         },
         {
           "proposer": "Marko Kari",
           "kind": "vastaehdotus",
-          "text": null,
-          "source": "order",
+          "text": "Esitän että SVK Liitto ry:lle ei myönnetä avustusta perustuen tilaisuuksien järjestämiseen Kirkkonummen ulkopuolella. Aiotut rahat laitetaan kohdeavustuksiksi erikseen haettaviksi",
+          "source": "introduction",
+          "seconders": [
+            "Jani Ekman"
+          ],
           "party": "kok"
+        },
+        {
+          "proposer": "Jenny Mäkinen",
+          "kind": "vastaehdotus",
+          "text": "Life in Kirkkonummelle myönnetään 20 000 € ja SVK Liitto ry:lle 0 €, koska hakemuksessa ei ole esitetty toimintaa tapahtuvaksi Kirkkonummella. HCK Salamat ry:lle myönnetään 5000 €",
+          "source": "introduction",
+          "seconders": [
+            "Ulf Kjerin"
+          ],
+          "party": "rkp"
         }
       ]
     },

@@ -112,7 +112,31 @@
         "ref": "6/2023",
         "proposer": "ätti päätösehdotuksen mukaisesti.   Tiedoksi   Selostus   Kunnanvaltuutettu Ronja Karkinen",
         "party": null,
-        "name": "Ronja Karkinen"
+        "name": "Ronja Karkinen",
+        "first_signers_written": [
+          "Ronja Karkisen"
+        ],
+        "cosigners": [
+          "Reetta Hyvärinen",
+          "Anna Aintila",
+          "Jani Ekman",
+          "Sini Felipe",
+          "Minna Hakapää",
+          "Saara Huhmarniemi",
+          "Sanni Jäppinen",
+          "Kim Liljequist",
+          "Markus Myllyniemi",
+          "Maarit Orko",
+          "Krista Petäjäjärvi",
+          "Tuovi Ronkainen",
+          "Martin Valtonen",
+          "Kari Virtanen",
+          "Katja Ylisiurua"
+        ],
+        "signers_evidence": "Aloitteen allekirjoitti Ronja Karkisen lisäksi seuraavat valtuutetut ja varavaltuutetut: Reetta Hyvärinen, Anna Aintila, Jani Ekman, Sini Felipe, Minna Hakapää, Saara Huhmarniemi, Sanni Jäppinen, Kim Liljequis",
+        "first_signers": [
+          "Ronja Karkinen"
+        ]
       },
       "sections": {
         "valmistelija": "palvelujohtaja Johanna Tuppurainen etunimi.sukunimi@kirkkonummi.fi , puh. 09 29671 (vaihde)",
@@ -130,6 +154,9 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Elina Kärkimaa"
+          ],
           "party": "vihr"
         }
       ]
@@ -184,22 +211,56 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Toimitilapalveluiden lautakunta päättää, että korjausohjelmassa oleva kunnantalon muutostyöt 420 000 €, sekä sähköautojen lataustolpat 200 000 € siirretään pois korjausohjelmasta, ja nämä katetaan muusta budjetista. Korjausohjelmaan tuodaan lisää kohteita resurssien ja budjetin mukaisesti. Elina Utriainen, Marko Kari, Pekka Oksanen ja Miisa Jeremejew kannattivat Noora Piilin vastaesitystä. Keskustelun jälkeen Noora Piili veti em. vastaesityksensä pois",
+          "text": "Toimitilapalveluiden lautakunta päättää, että korjausohjelmassa oleva kunnantalon muutostyöt 420 000 €, sekä sähköautojen lataustolpat 200 000 € siirretään pois korjausohjelmasta, ja nämä katetaan muusta budjetista. Korjausohjelmaan tuodaan lisää kohteita resurssien ja budjetin mukaisesti",
           "source": "introduction",
+          "seconders": [
+            "Elina Utriainen",
+            "Marko Kari",
+            "Pekka Oksanen",
+            "Miisa Jeremejew"
+          ],
           "party": "pro yl"
         },
         {
           "proposer": "Elina Kärkimaa",
           "kind": "vastaehdotus",
-          "text": "Kunnantalon muutostöihin varataan ainakin osin määrärahat muualta niin, että tuleville kunnan ulkopuolisille vuokralaisille vyörytettävät kustannukset eivät pienennä korjausohjelman budjettia. Näin varmistetaan riittävät määrärahat tarvittaviin rakennusten korjauksiin eikä kerrytetä korjausvelkaa, kunnan resurssit huomioiden. Jani Ekman, Elina Utriainen, Pekka Oksanen, Miisa Jeremejew ja Johanna Järvinen kannattivat Elina Kärkimaan vastaesitystä. Keskustelun jälkeen Elina Kärkimaa veti em. vastaesityksensä pois. Jani Ekman esitti seuraavan lisäyksen: Lisätään käyttösuunnitelman riskilistaan uusi riski: investointikustannusten ylittyminen. Pekka Oksanen, Noora Piili, Marko Kari, Miisa Jeremejew, Elina Utriainen ja Johanna Järvinen kannattivat Jani Ekmanin lisäystä",
+          "text": "Kunnantalon muutostöihin varataan ainakin osin määrärahat muualta niin, että tuleville kunnan ulkopuolisille vuokralaisille vyörytettävät kustannukset eivät pienennä korjausohjelman budjettia. Näin varmistetaan riittävät määrärahat tarvittaviin rakennusten korjauksiin eikä kerrytetä korjausvelkaa, kunnan resurssit huomioiden",
           "source": "introduction",
+          "seconders": [
+            "Jani Ekman",
+            "Elina Utriainen",
+            "Pekka Oksanen",
+            "Miisa Jeremejew",
+            "Johanna Järvinen"
+          ],
           "party": "vihr"
+        },
+        {
+          "proposer": "Noora Piili",
+          "kind": "vastaehdotus",
+          "text": "Päätetään korjausohjelmasta muilta osin, paitsi kunnantalon muutostöiden (420 000 €) sekä sähköautojen lataustolppien osalta (200 000 €). Näistä pyydetään lisätietoa, miten saataisiin pois korjausohjelman määrärahoista ja tilalle resussien ja budjetin mukaan muita korjauskohteita",
+          "source": "introduction",
+          "seconders": [
+            "Miisa Jeremejew",
+            "Hans Hedberg",
+            "Elina Utriainen",
+            "Elina Kärkimaa",
+            "Marko Kari"
+          ],
+          "party": "pro yl"
         },
         {
           "proposer": "Miisa Jeremejew",
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Noora Piili",
+            "Elina Utriainen",
+            "Johanna Järvinen",
+            "Marko Kari",
+            "Elina Kärkimaa"
+          ],
           "party": "vihr"
         },
         {
@@ -207,6 +268,9 @@
           "kind": "evastysehdotus",
           "text": null,
           "source": "order",
+          "seconders": [
+            "Jani Ekman"
+          ],
           "party": "kok"
         }
       ]

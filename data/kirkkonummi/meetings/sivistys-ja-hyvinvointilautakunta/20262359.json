@@ -152,8 +152,12 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Palautetaan valmisteluun. Valmistelun aikana pyydetään tuomaan yhdistyksen jäsenmäärästä sekä harrastajien ikäjakaumasta tietoa lautakunnalle. Lisäksi halutaan tarkemmin tietoa vuoden 2025 käytetystä avustuksesta, mihin kustannuksiin tarkemmin avustusmääräraha on käytetty. Lisäksi halutaan lisätietoa paljonko konserteilla on saatu tuottoa yhdistykselle. Esitystä kannattivat Tero Suominen ja Annika Eriksson. Esitystä ei hyväksytty yksimielisesti",
+          "text": "Palautetaan valmisteluun. Valmistelun aikana pyydetään tuomaan yhdistyksen jäsenmäärästä sekä harrastajien ikäjakaumasta tietoa lautakunnalle. Lisäksi halutaan tarkemmin tietoa vuoden 2025 käytetystä avustuksesta, mihin kustannuksiin tarkemmin avustusmääräraha on käytetty. Lisäksi halutaan lisätietoa paljonko konserteilla on saatu tuottoa yhdistykselle",
           "source": "introduction",
+          "seconders": [
+            "Tero Suominen",
+            "Annika Eriksson"
+          ],
           "party": "prok"
         }
       ]

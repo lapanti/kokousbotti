@@ -191,15 +191,28 @@
         {
           "proposer": "Noora Piili",
           "kind": "vastaehdotus",
-          "text": "Päätetään hinnan korotuksesta vaihtoehtoisten hinnankorotusten perusteella: \"Osaviikkoisen toiminnan kuukausimaksu olisi 120 euroa. Kokoviikkoisen toiminnan kuukausimaksu korottuisi samassa suhteessa 186 euroon, ja aamutoiminnan kuukausimaksu 84 euroon.\" Esitystä kannattivat Tero Suominen, Arttu Lankinen, Sami Rantala, Paula Oittinen, Kari Virtanen ja Fredrik Kock. Sivistys- ja hyvinvointilautakunta hyväksyi vastaesityksen yksimielisesti. Käsittelyn aikana varapuheenjohtaja",
+          "text": "Päätetään hinnan korotuksesta vaihtoehtoisten hinnankorotusten perusteella: \"Osaviikkoisen toiminnan kuukausimaksu olisi 120 euroa. Kokoviikkoisen toiminnan kuukausimaksu korottuisi samassa suhteessa 186 euroon, ja aamutoiminnan kuukausimaksu 84 euroon.\"",
           "source": "introduction",
+          "seconders": [
+            "Tero Suominen",
+            "Arttu Lankinen",
+            "Sami Rantala",
+            "Paula Oittinen",
+            "Kari Virtanen",
+            "Fredrik Kock"
+          ],
           "party": "prok"
         },
         {
           "proposer": "Kari Virtanen",
           "kind": "vastaehdotus",
-          "text": "Tehdään maksujen korotusten lisäämiseksi kolmen vuoden suunnitelma, jolloin päästään uudelle tasolle asteittain. Maksuvapautus ja -kevennys auttaa perheitä myös asteittaisten korotusten aikana. Esitystä kannattivat Tarja Siivonen, Fredrik Kock ja Pia Furu. Esitystä ei hyväksytty yksimielisesti",
+          "text": "Tehdään maksujen korotusten lisäämiseksi kolmen vuoden suunnitelma, jolloin päästään uudelle tasolle asteittain. Maksuvapautus ja -kevennys auttaa perheitä myös asteittaisten korotusten aikana",
           "source": "introduction",
+          "seconders": [
+            "Tarja Siivonen",
+            "Fredrik Kock",
+            "Pia Furu"
+          ],
           "party": "kok"
         }
       ]

@@ -156,7 +156,21 @@
           }
         }
       ],
-      "proposals": []
+      "proposals": [
+        {
+          "proposer": "Anna Sahiluoma",
+          "kind": "poydallepanoehdotus",
+          "text": "Esitän, että pöydätään ja käsitellään rekrytoinnit osana talousarvioneuvotteluja",
+          "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Antti Kilappa",
+            "Kim Åström",
+            "Piia Aallonharja"
+          ],
+          "party": "kok"
+        }
+      ]
     },
     {
       "id": "20221270-6",
@@ -244,7 +258,18 @@
         "ref": "14/2021",
         "proposer": "Kirkkoummen SDP:n valtuustoryhmä",
         "party": "sdp",
-        "name": null
+        "name": null,
+        "first_signers_written": [],
+        "cosigners": [
+          "Johanna Fleming",
+          "Pirkko Lehtinen",
+          "Ari Harinen",
+          "Tero Suominen",
+          "Jukka Lahti",
+          "Pekka Oksanen"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat SDP:n valtuustoryhmä / Johanna Fleming, Pirkko Lehtinen, Ari Harinen, Tero Suominen, Jukka Lahti ja Pekka Oksanen sekä heidän lisäksi Irja Berg",
+        "first_signers": []
       }
     },
     {
@@ -278,8 +303,18 @@
         {
           "proposer": "Marjut Frantsi-Lankia",
           "kind": "vastaehdotus",
-          "text": "Esitän, että asia palautetaan valmisteluun sillä evästyksellä, että saadaan selvitys siitä miten, millä toimin ja resurssilla laajan järjestökentän yhteistyötä kunnan kanssa sekä toiminnan suunnitelmallisuutta ja vaikuttavuutta voidaan lisätä. Muutosehdotusta kannattivat Timo Haapaniemi, Markus Myllyniemi, Tony Björk, Anna Sahiluoma, Anna Aintila, Antti Kilappa, Kim Åström ja Ari Harinen",
+          "text": "Esitän, että asia palautetaan valmisteluun sillä evästyksellä, että saadaan selvitys siitä miten, millä toimin ja resurssilla laajan järjestökentän yhteistyötä kunnan kanssa sekä toiminnan suunnitelmallisuutta ja vaikuttavuutta voidaan lisätä",
           "source": "introduction",
+          "seconders": [
+            "Timo Haapaniemi",
+            "Markus Myllyniemi",
+            "Tony Björk",
+            "Anna Sahiluoma",
+            "Anna Aintila",
+            "Antti Kilappa",
+            "Kim Åström",
+            "Ari Harinen"
+          ],
           "party": "kesk"
         }
       ],
@@ -287,7 +322,25 @@
         "ref": "19/2021",
         "proposer": "Keskustan valtuustoryhmän puheenjohtaja Marjut Frantsi-Lankia",
         "party": "kesk",
-        "name": "Marjut Frantsi-Lankia"
+        "name": "Marjut Frantsi-Lankia",
+        "first_signers_written": [
+          "Marjut Frantsi-Lankian"
+        ],
+        "cosigners": [
+          "Miika Engström",
+          "Irja Bergholm",
+          "Krista Petäjäjärvi",
+          "Linda Basilier",
+          "Anni-Mari Syväniemi",
+          "Sanni Jäppinen",
+          "Maarit Orko",
+          "Outi Saloranta-Eriksson",
+          "Anna-Mari Toikka"
+        ],
+        "signers_evidence": "Aloitteen allekirjoittivat Marjut Frantsi-Lankian lisäksi seuraavat valtuutetut: Miika Engström, Irja Bergholm, Krista Petäjäjärvi, Linda Basilier, Anni-Mari Syväniemi, Sanni Jäppinen, Maarit Orko, Out",
+        "first_signers": [
+          "Marjut Frantsi-Lankia"
+        ]
       }
     },
     {
