@@ -16,7 +16,7 @@ from kuntapaatokset import config, crawl
 from kuntapaatokset.http import Fetcher
 
 from bot import upcoming
-from bot.brief import _alignment, _theme, euro_amounts, is_initiative
+from bot.brief import _alignment, _theme, _with_nonpublic, euro_amounts, is_initiative
 from bot.caseno import case_no_of, extract_case_no
 from bot.related import Index, classify_outcome, is_routine, lost_proposals, related_items
 from tests import fixture  # noqa: F401 — tests read tests/fixtures/data, never data/
@@ -241,6 +241,25 @@ class RelatedTest(unittest.TestCase):
     def test_routine_has_no_history(self):
         item = {"title": "Kokouksen laillisuus ja päätösvaltaisuus"}
         self.assertEqual(related_items(self.idx, item, {"id": "5", "date": "2026-01-01"}), [])
+
+
+class NonpublicTest(unittest.TestCase):
+    def test_rows_go_back_in_agenda_order(self):
+        items = [{"id": "9-1"}, {"id": "9-2"}]
+        rows: list[dict] = [
+            {"number": "5", "after": None, "title": "A", "ground": None},
+            {"number": "7", "after": "9-1", "title": "B", "ground": "Laki X"},
+            {"number": "8", "after": "9-1", "title": "C", "ground": "Laki X"},
+            {"number": "9", "after": "9-7", "title": "D", "ground": None},
+        ]
+        out = _with_nonpublic(items, rows)
+        self.assertEqual([i.get("title") or i["id"] for i in out], ["A", "9-1", "B", "C", "9-2", "D"])
+        self.assertEqual(len({i["id"] for i in out}), len(out))
+        self.assertTrue(all(i["nonpublic"] and i["url"] is None for i in out if "title" in i))
+
+    def test_none_leaves_items_as_they_are(self):
+        items = [{"id": "9-1"}]
+        self.assertEqual(_with_nonpublic(items, []), items)
 
 
 class AlignmentTest(unittest.TestCase):

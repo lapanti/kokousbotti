@@ -148,6 +148,15 @@ class BriefEdgeTest(unittest.TestCase):
         self.assertIsNone(brief["term"])
         self.assertEqual(brief["alignment"]["roll_calls"], 0)
 
+    def test_nonpublic_row_reaches_the_post(self):
+        first = self.meeting["items"][0]["id"]
+        row = {"number": "99", "after": first, "title": "Kuvitteellinen hankinta", "ground": "Laki X (1/2000)"}
+        meeting = {**self.meeting, "nonpublic_items": [row]}
+        brief = analyze_meeting(self.muni, meeting, "kunnanhallitus", idx=self.idx, focus="vihr")
+        self.assertEqual([i["id"] for i in brief["items"]][:2], [first, f"nonpublic-{first}-0"])
+        desc = render.full_message(brief, ())["embeds"][0]["description"].splitlines()
+        self.assertEqual(desc[1], f"{render.SECRET_MARK} Kuvitteellinen hankinta *(salassa pidettävä)*")
+
     def test_focus_party_absent_from_the_vote(self):
         brief = analyze_meeting(self.muni, self.meeting, "kunnanhallitus", idx=self.idx, focus="kd")
         self.assertEqual(brief["alignment"]["rows"], [])  # no side to compare against

@@ -209,6 +209,35 @@ def _focus_lost(idx: Index, item: dict, meeting: dict, focus: str) -> list[dict]
     return sorted(out, key=lambda r: r["date"], reverse=True)
 
 
+def _with_nonpublic(items: list[dict], rows: list[dict]) -> list[dict]:
+    """`items` with the agenda's rows that have no item page (a salassa pidettävä asia) put
+    back in agenda order: each after the item whose id is its `after`, or first when None."""
+    out = []
+    pending = list(rows)
+
+    def take(after: str | None) -> None:
+        for n, row in enumerate(r for r in pending if r.get("after") == after):
+            out.append(
+                {
+                    "id": f"nonpublic-{after}-{n}",
+                    "ordinal": None,
+                    "title": row.get("title"),
+                    "ground": row.get("ground"),
+                    "url": None,
+                    "nonpublic": True,
+                }
+            )
+
+    take(None)
+    for item in items:
+        out.append(item)
+        take(item.get("id"))
+    known = {None} | {i.get("id") for i in items}
+    for after in dict.fromkeys(r.get("after") for r in rows if r.get("after") not in known):
+        take(after)  # an `after` this meeting does not list: keep the row, at the end
+    return out
+
+
 def analyze_meeting(
     muni: Municipality,
     meeting: dict,
@@ -296,7 +325,7 @@ def analyze_meeting(
             "url": meeting.get("url"),
         },
         "term": term.election if term else None,
-        "items": items,
+        "items": _with_nonpublic(items, meeting.get("nonpublic_items") or []),
         "alignment": _alignment(term_entries, focus),
         "initiatives": initiatives,
     }
