@@ -28,6 +28,7 @@ TITLE_MAX = 90
 BIG_AMOUNT = 100_000
 MARK = "🔸"  # outside the BMP: two UTF-16 units, so `_size` counts it twice
 LOST_MARK = "❗"  # the focus party's proposal lost a roll call on this case before
+SECRET_MARK = "🔒"  # an agenda row with no item page, such as a salassa pidettävä asia
 
 WEEKDAYS = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"]
 
@@ -203,6 +204,10 @@ def reasons(item: dict) -> tuple[list[str], list[str]]:
 def item_line(item: dict, level: int) -> str:
     """One agenda item at a detail level: 3 every note, 2 attention reasons, 1 the first
     reason, 0 the title alone. The 🔸 stays at every level."""
+    if item.get("nonpublic"):
+        # Listed by heading only, with no item page: nothing more is public to say.
+        label = "salassa pidettävä" if item.get("ground") else "ei julkista asiasivua"
+        return f"{SECRET_MARK} {_clean(item.get('title'))} *({label})*"
     # Routine items (laillisuus, tarkastajat, …): the title is all there is to say.
     attention, context = ([], []) if item.get("routine") else reasons(item)
     mark = f"{LOST_MARK} " if item.get("focus_lost") and not item.get("routine") else f"{MARK} " if attention else ""
@@ -240,11 +245,13 @@ def _truncate(text: str, budget: int) -> str:
 def fit(items: list[dict], budget: int) -> str:
     """Agenda-order item lines within `budget` characters, shedding detail lowest-signal first."""
     body = list(items)
-    level = {i["id"]: 0 if i.get("routine") else 3 for i in body}
+    level = {i["id"]: 0 if i.get("routine") or i.get("nonpublic") else 3 for i in body}
     dropped: set[str] = set()
     # Detail is shed first (routine items have none). Then items drop: routine ones first,
-    # then lowest priority, later before earlier on a tie.
-    order = sorted(body, key=lambda i: (not i.get("routine"), priority(i), -int(i["ordinal"] or 0)))
+    # then lowest priority, later before earlier on a tie. A nonpublic row never drops: its
+    # one line is all anyone outside the meeting learns of it.
+    droppable = [i for i in body if not i.get("nonpublic")]
+    order = sorted(droppable, key=lambda i: (not i.get("routine"), priority(i), -int(i["ordinal"] or 0)))
 
     def render() -> str:
         lines = [item_line(i, level[i["id"]]) for i in body if i["id"] not in dropped]

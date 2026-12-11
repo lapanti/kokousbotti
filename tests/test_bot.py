@@ -128,6 +128,24 @@ class RenderTest(unittest.TestCase):
         msg = render.full_message(_brief(60), (MEMBER,))
         self.assertIn("pykälää esityslistalla", msg["embeds"][0]["description"])
 
+    def test_nonpublic_row_in_order_and_never_dropped(self):
+        brief = _brief(60)
+        row = {"id": "nonpublic-1-2-0", "ordinal": None, "title": "Kuvitteellinen hankinta", "url": None}
+        brief["items"].insert(2, {**row, "ground": "Laki X (1/2000)", "nonpublic": True})
+        desc = render.full_message(brief, ())["embeds"][0]["description"]
+        self.assertIn("pykälää esityslistalla", desc)  # other items dropped, this one kept
+        line = f"{render.SECRET_MARK} Kuvitteellinen hankinta *(salassa pidettävä)*"
+        lines = desc.splitlines()
+        self.assertIn(line, lines)
+        self.assertNotIn("**§3**", "\n".join(lines[: lines.index(line)]))  # before §3, as listed
+        self.assertEqual(render.full_message(brief, ())["content"].count("61 pykälää"), 1)
+
+    def test_nonpublic_row_without_ground(self):
+        item = {"id": "x", "ordinal": None, "title": "Salassa pidettävä asia", "url": None, "nonpublic": True}
+        self.assertEqual(
+            render.item_line(item, 3), f"{render.SECRET_MARK} Salassa pidettävä asia *(ei julkista asiasivua)*"
+        )
+
     def test_agenda_order_kept(self):
         desc = render.full_message(_brief(8), ())["embeds"][0]["description"]
         ordinals = [int(x) for x in re.findall(r"\*\*§(\d+)\*\*", desc)]

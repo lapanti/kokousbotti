@@ -18,6 +18,8 @@ ja varajäsenten verkosto, kansalaisjärjestö tai paikallistoimittajat.
   selkokielellä: asiasta on äänestetty, siitä on jätetty eriävä mielipide, siinä mainitaan vähintään
   100 000 €, tai sen aihepiiristä äänestetään usein. Taustaosiossa näkyvät saman asian aiemmat
   käsittelyt ja se, kuinka usein seurattava puolue on äänestänyt samalla puolella kuin muut puolueet.
+  Salassa pidettävä pykälä, jolla ei ole julkista asiasivua, näkyy listalla 🔒:llä otsikkonsa
+  kanssa, eikä se putoa pois pitkästäkään listasta.
 - **`full`-tila** tägää toimielimen varsinaiset jäsenet ja lisää ketjuun läsnäolokyselyn. Kun joku
   vastaa, ettei pääse, botti pyytää varajäsentä paikalle. **`short`-tila** on tarkoitettu
   toimielimille, joissa ryhmällä ei ole edustusta. Postaus on silloin samanlainen, mutta ketään ei
