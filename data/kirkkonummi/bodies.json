@@ -108,20 +108,5 @@
     "id": "137",
     "name": "Nimistötoimikunta",
     "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetings&id=137"
-  },
-  {
-    "id": "138",
-    "name": "Nuorisovaltuusto",
-    "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetings&id=138"
-  },
-  {
-    "id": "147",
-    "name": "Vammaisneuvosto",
-    "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetings&id=147"
-  },
-  {
-    "id": "148",
-    "name": "Vanhusneuvosto",
-    "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?page=meetings&id=148"
   }
 ]
