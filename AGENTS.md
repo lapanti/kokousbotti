@@ -36,6 +36,8 @@ never start. `test.yml` runs lint, types and tests on every pull request and pus
 - Vote figures stay raw JAA/EI/TYHJÄ counts. The bot never infers who was "for" something.
 - Output is deterministic: no LLM calls, no guessing. Post and poll copy is Finnish.
 - `data/` is derived from public minutes; change it via CI or `sync-data.sh`, not by hand.
+  Both run `python -m bot trim`, which keeps only the fields the bot reads: when the brief starts
+  to read a new field from history, add it to `bot/trim.py` and sync again.
 - Run the tests, `ruff check`, `ruff format` and `mypy` before every commit. Tests read only the made-up
   `tests/fixtures/data` (`tests/fixture.py`), never `data/`; a test module imports `tests.fixture`.
 

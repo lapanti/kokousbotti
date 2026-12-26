@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+
+import kuntapaatokset
 
 SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "sync-data.sh"
 # A throwaway repository: none of the user's git config (signing, hooks) applies to it.
@@ -20,6 +23,15 @@ GIT_ENV = {
     "GIT_AUTHOR_EMAIL": "t@example.invalid",
     "GIT_COMMITTER_NAME": "t",
     "GIT_COMMITTER_EMAIL": "t@example.invalid",
+}
+
+# The parser package the tests run with: the throwaway checkout below holds only data.
+KP_PATH = str(Path(kuntapaatokset.__file__).resolve().parent.parent)
+MINUTES = {
+    "id": "1",
+    "doctype": "Pöytäkirja",
+    "date": "2026-09-01",
+    "items": [{"title": "Testiasia", "sections": {"selostus": "Teksti."}}],
 }
 
 
@@ -36,11 +48,13 @@ class SyncDataTest(unittest.TestCase):
         self.bot = tmp / "bot"
         (self.bot / "scripts").mkdir(parents=True)
         shutil.copy(SCRIPT, self.bot / "scripts" / "sync-data.sh")
+        shutil.copytree(SCRIPT.parent.parent / "bot", self.bot / "bot")  # the script runs `bot trim`
         self.kp = tmp / "kp"
         src = self.kp / "data" / "testikunta"
-        (src / "meetings" / "lautakunta").mkdir(parents=True)
-        (src / "bodies.json").write_text("[]")
-        (src / "meetings" / "lautakunta" / "1.json").write_text("{}")
+        for slug in ("lautakunta", "testineuvosto"):
+            (src / "meetings" / slug).mkdir(parents=True)
+            (src / "meetings" / slug / "1.json").write_text(json.dumps(MINUTES))
+        (src / "bodies.json").write_text(json.dumps([{"name": "Lautakunta"}, {"name": "Testineuvosto"}]))
         (src / "candidates-2025.json").write_text("[]")  # derived: not copied
         _git("init", "-q", "-b", "main", cwd=self.kp)
         _git("add", ".", cwd=self.kp)
@@ -56,10 +70,23 @@ class SyncDataTest(unittest.TestCase):
     def _sync(self, muni: str = "testikunta") -> subprocess.CompletedProcess:
         return subprocess.run(
             ["bash", str(self.bot / "scripts" / "sync-data.sh"), str(self.kp), muni],
-            env=GIT_ENV,
+            env={**GIT_ENV, "PYTHONPATH": KP_PATH},
+            cwd=self.kp.parent,  # not the repository: `-m bot` would find its package there
             capture_output=True,
             text=True,
         )
+
+    def test_trims_the_copy(self):
+        exclude = self.bot / "data" / "testikunta" / "EXCLUDE"
+        exclude.parent.mkdir(parents=True)
+        exclude.write_text("testineuvosto\n")
+        self._push()
+        proc = self._sync()
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        meetings = exclude.parent / "meetings"
+        self.assertEqual([p.name for p in meetings.iterdir()], ["lautakunta"])
+        item = json.loads((meetings / "lautakunta" / "1.json").read_text())["items"][0]
+        self.assertEqual(item, {"title": "Testiasia"})
 
     def test_copies_without_rosters_and_records_the_ref(self):
         self._push()

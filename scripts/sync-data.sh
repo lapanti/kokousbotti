@@ -6,7 +6,9 @@
 #   scripts/sync-data.sh <kuntapaatokset checkout> <municipality slug>
 #
 # Copies what the bot reads: bodies.json, the rosters that party attribution uses, and
-# meetings/. Leaves out candidates-*.json, persons.json and every other derived file.
+# meetings/. Leaves out candidates-*.json, persons.json and every other derived file. Then
+# `python -m bot trim` cuts the copy down to the fields the bot reads and drops the bodies in
+# data/<muni>/EXCLUDE (bot/trim.py).
 # Meetings the bot crawled itself are overwritten by the dataset's version of the same id.
 # Records the kuntapaatokset commit in data/<muni>/SOURCE and in KUNTAPAATOKSET_REF, which CI
 # checks out: the parser that wrote the data has to match the one the bot runs (a parser
@@ -35,6 +37,9 @@ if [ ${#rosters[@]} -gt 0 ]; then
   cp "${rosters[@]}" "$dst/"
 fi
 cp -r "$src/meetings/." "$dst/meetings/"
+kp_abs="$(cd "$kp" && pwd)"
+# From $root: `-m bot` looks in the working directory first.
+(cd "$root" && PYTHONPATH="$kp_abs${PYTHONPATH:+:$PYTHONPATH}" python3 -m bot trim "$dst")
 printf 'kuntapaatokset %s\nsynced %s\n' "${rev:0:7}" "$(date -u +%F)" > "$dst/SOURCE"
 echo "$rev" > "$root/KUNTAPAATOKSET_REF"
 echo "$dst: $(find "$dst/meetings" -name '*.json' | wc -l) meetings, KUNTAPAATOKSET_REF ${rev:0:7}"

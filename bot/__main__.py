@@ -23,6 +23,7 @@ import os
 import sys
 import tempfile
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Any
 
 from kuntapaatokset import config as kconfig
@@ -35,6 +36,7 @@ from .brief import analyze_meeting
 from .config import BodyConfig, Config, ConfigError, from_env
 from .discord import Discord, DiscordError
 from .related import Index, build_index
+from .trim import trim_dir
 from .upcoming import upcoming_meetings
 
 
@@ -319,14 +321,23 @@ def main(argv: list[str] | None = None) -> int:
     p_polls.add_argument("--config", default=None, help="local config JSON instead of BOT_CONFIG")
     p_tags = sub.add_parser("tags", help="list the forum's tag names and ids (local only)")
     p_tags.add_argument("--config", default=None, help="local config JSON instead of BOT_CONFIG")
+    p_trim = sub.add_parser("trim", help="cut data/<muni>/ down to the fields the bot reads")
+    p_trim.add_argument("dirs", nargs="+", type=Path, help="data/<muni> directories")
     args = parser.parse_args(argv)
     # Last line of defence for the public log: a traceback would print exception messages,
     # and a requests error's message carries the URL with the guild or forum id in it.
     try:
-        return {"tags": tags, "polls": polls, "run": run}[args.command](args)
+        return {"tags": tags, "polls": polls, "run": run, "trim": trim}[args.command](args)
     except Exception as e:  # noqa: BLE001
         log.error(type(e).__name__)
         return 1
+
+
+def trim(args) -> int:
+    """Trim the given data/<muni>/ directories in place (bot/trim.py)."""
+    for root in args.dirs:
+        log.counts(**trim_dir(root, datetime.date.today().isoformat()))
+    return 0
 
 
 def tags(args, *, discord: Discord | None = None) -> int:

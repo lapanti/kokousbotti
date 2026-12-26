@@ -55,7 +55,12 @@ jobs:
       # Also after a failed run: meetings crawled before the failure are history worth keeping.
       - name: commit new meetings
         if: ${{ !cancelled() && github.event.schedule != '43 * * * *' && inputs.mode != 'polls' }}
+        env:
+          PYTHONPATH: kuntapaatokset
+        # Only the fields the bot reads are committed (bot/trim.py). The step's shell stops at a
+        # failed trim, so untrimmed data is never pushed.
         run: |
+          python -m bot trim data/*/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
