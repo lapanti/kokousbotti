@@ -30,10 +30,10 @@ from collections import defaultdict
 from kuntapaatokset.analysis import MIN_AGREE_N, _side
 from kuntapaatokset.config import Municipality
 from kuntapaatokset.issues import classify_theme, norm_party
-from kuntapaatokset.parse import parse_dissents
 
 from .caseno import case_no_of
 from .related import Index, build_index, is_routine, lost_proposals, related_items
+from .trim import item_dissents
 
 # A theme counts as often voted in a body when at least this many of its items this term
 # went to a roll call, out of at least THEME_MIN_N items.
@@ -184,10 +184,9 @@ def _dissents(idx: Index, item: dict, history: list[dict]) -> list[dict]:
             continue
         for e in idx.by_case.get(item.get("case_no") or "", []):
             if e["item"].get("url") == h["url"]:
-                text = " ".join(str(v) for v in (e["item"].get("sections") or {}).values())
                 out += [
                     {"date": h["date"], "body": h["body"], "url": h["url"], "parties": d["parties"]}
-                    for d in parse_dissents(text)
+                    for d in item_dissents(e["item"])
                 ]
     return out
 

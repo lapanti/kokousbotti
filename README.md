@@ -86,7 +86,8 @@ python -m bot run --config $C                                    # oikea ajo: uu
 ```
 
 Kokouksen id on kuntapaatokset-datan kokous-id, esim. tiedostonimi kansiossa
-`data/<kunta>/meetings/<toimielin>/`. Kun kokeilet ensimmäistä kertaa, luo erillinen testiforumi
+`data/<kunta>/meetings/<toimielin>/`. Valitse tuleva kokous: menneistä kokouksista on tallessa vain
+osa kentistä (ks. [Data](#data)), joten niiden viestistä puuttuu tietoja, kuten euromäärät. Kun kokeilet ensimmäistä kertaa, luo erillinen testiforumi
 tai -palvelin. Botti ei postaa samaa kokousta kahdesti, joten testipostaus oikeaan forumiin estäisi
 myöhemmin varsinaisen postauksen.
 
@@ -186,16 +187,24 @@ versiolla data on jäsennetty. Version pitää vastata sitä parseria, jota bott
 hakee kuntapaatokset-repon juuritiedoston `KUNTAPAATOKSET_REF` nimeämästä commitista.
 Testityönkulku ajetaan lisäksi viikoittain kuntapaatokset-repon uusinta versiota vastaan.
 
+Historiassa on vain ne kentät, jotka botti lukee: otsikko, päätös, diaarinumero, linkki,
+äänestysluvut puolueittain, esitysten tekijät, aloitteen tiedot ja eriävän mielipiteen jättäneiden
+puolueet. Asiatekstejä, liiteluetteloita ja äänestäjien nimiä ei tallenneta. `python -m bot trim
+data/<kunta>` karsii muut kentät, ja sekä CI että `sync-data.sh` ajavat sen. Tuleva esityslista
+säilyy kokonaisena kokouspäivään asti, jotta epäonnistunut postaus voidaan yrittää uudelleen.
+`data/<kunta>/EXCLUDE` luettelee toimielimet, joita ei tallenneta (kansion nimi, yksi per rivi).
+Niitä ei voi seurata konfiguraatiossa.
+
 - **CI** osoittaa `KUNTAPAATOKSET_DATA`-muuttujan tähän kansioon ja committaa ajossa hakemansa uudet
-  kokoukset takaisin.
+  kokoukset takaisin karsittuina.
 - **Täydennys** kuntapaatokset-datasetistä tehdään komennolla
   `scripts/sync-data.sh <kuntapaatokset-checkout> <kunta>`. Se päivittää myös
   `KUNTAPAATOKSET_REF`-tiedoston ja kieltäytyy, jos checkoutin commitia ei ole pushattu. Sitä tarvitaan, kun otetaan käyttöön
   uusi kunta, kun data on jäsennetty uudelleen parserimuutoksen jälkeen (`reparse`) tai kun
   pöytäkirja korvaa esityslistan.
 
-kuntapaatokset ei tallenna diaarinumeroa. Historiassa se luetaan kohdan osioista, joista puuttuu
-sivun otsake. Osioista löytyy numero noin puolelle niistä kohdista, joille koko sivulta löytyisi.
+kuntapaatokset ei tallenna diaarinumeroa. Historiaan se luetaan karsinnan yhteydessä kohdan
+osioista, joista puuttuu sivun otsake. Osioista löytyy numero noin puolelle niistä kohdista, joille koko sivulta löytyisi.
 
 ## Jatkokehitys
 
@@ -203,12 +212,13 @@ sivun otsake. Osioista löytyy numero noin puolelle niistä kohdista, joille kok
 
 | Moduuli | Tehtävä |
 |---|---|
-| `bot/__main__.py` | komennot `run`, `polls` ja `tags`; ajon kulku ja tuplapostausten esto |
+| `bot/__main__.py` | komennot `run`, `polls`, `tags` ja `trim`; ajon kulku ja tuplapostausten esto |
 | `bot/config.py` | `BOT_CONFIG`-konfiguraation jäsennys ja tarkistus |
 | `bot/upcoming.py` | seurattujen toimielinten uudet kokoukset kuntapaatokset-crawlerilla |
 | `bot/caseno.py` | diaarinumero kohdan sivulta (uudet kokoukset) tai otsikosta ja osioista (historia) |
 | `bot/related.py` | saman asian aiemmat käsittelyt: diaarinumerolla, muuten otsikon sanoilla |
 | `bot/brief.py` | briiffi yhdelle esityslistalle: 🔸-perusteet ja same-side-osuudet |
+| `bot/trim.py` | `data/`-kansion karsinta botin lukemiin kenttiin (`trim`-komento) |
 | `bot/render.py` | Discord-viesti, ketjun nimi ja tuplapostausavaimet |
 | `bot/attendance.py` | läsnäolokysely ja varajäsenten pingauslogiikka |
 | `bot/discord.py` | minimaalinen Discord REST -asiakas |
